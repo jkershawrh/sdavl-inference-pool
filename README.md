@@ -1,70 +1,140 @@
-# SDAVL inference pool
+# Workload-Side Inference
 
-An evidence-driven prototype for matching a workload's requirements to an appropriate inference capability and checking the result. The product direction is **Workload-Side Inference**: document processing, software, analysis and operations can supply their own task contracts and verifiers. Operations provided the initial experiments; it does not define the product boundary.
+**Match the work to an appropriate inference capability—and verify that the result meets the task's requirements.**
 
-**SDAVL = Sense → Decide → Act → Verify → Learn.** The inference pool is logical: select a suitable capability near the workload's evidence and tools. Moving model weights or changing infrastructure placement is outside this prototype.
+Workload-Side Inference starts with the business task: the result needed, the available evidence, the permitted data scope, the deadline and the capacity available to serve it. Its purpose is to make model and capability selection an explicit, evidence-based decision that can be inspected and evaluated.
 
-## Current implementation
+This repository, `sdavl-inference-pool`, develops that approach through **SDAVL: Sense → Decide → Act → Verify → Learn**. The inference pool is logical: existing capabilities can serve workloads without physically moving models to each application.
 
-- A workload-neutral capability selector consumes task requirements, synthetic qualification records and current capacity observations. It compares adaptive selection with equally constrained fixed CPU/GPU choices in an offline document experiment.
-- A separate document adapter checks values, exact citations, request/profile bindings and deadlines against frozen reference labels. A non-document record-normalization contract test exercises the same unchanged selector; it is not a complete second workload implementation.
-- A shared decision core evaluates current evidence, explicit hypothesis support and falsifiers, permissions, environment scope and declared capability availability.
-- Three adapters translate VM, batch-build and approval-workflow data into a common evidence packet. The core stays unchanged across these adapters.
-- An AAP-specific pilot checks exact read requests and records a hash-linked investigation history.
-- A Cascade memory adapter retains evidence-linked candidate lessons with scope, expiry and revocation checks. Recall does not increase a lesson's strength or grant execution authority.
+**Current status:** an executable offline prototype with 57 passing tests. Capability selection, task-specific verification and bounded candidate memory are implemented as experiments. Live dispatch, production admission, broad scalability and measurable business benefit remain to be validated.
 
-This is a read-only engineering prototype. The offline demonstration selects operations and capability profiles; it does not execute them, call models, modify workloads or establish a successful remediation. Profiles are illustrative declarations, not measured model qualifications. The earlier live investigation used separately authorized reads; its operational captures are excluded from this repository.
+## The business problem
 
-Start with the [product definition](docs/product-definition.md), [document experiment and results](docs/document-experiment-results.md), and [draft capability contract](docs/capability-record-draft.md). [Governed Agent Fabric](https://github.com/jkershawrh/governed-agent-fabric) remains a separate qualification project. There is no runtime import, service connection or implemented producer adapter between the repositories.
+An application can have several models or tools available and still lack a defensible way to choose among them. A configuration that works for one task may fail on a longer input, an unfamiliar document, a stricter deadline or a different data boundary. A previously suitable endpoint may also be unavailable or overloaded.
+
+The cost of a poor choice includes incorrect answers, unnecessary review, missed deadlines, wasted capacity and work sent outside its permitted scope. Successful generation alone does not establish successful completion of the business task.
+
+Workload-Side Inference aims to answer four questions for each task:
+
+1. What result is required, and what evidence would establish that it is acceptable?
+2. Which capabilities have supporting evidence for this task and its constraints?
+3. Which eligible capability fits the current conditions—or should the task wait or require review?
+4. Did the returned result meet the requirements, and what can responsibly inform a later decision?
+
+## Who it serves and what value to measure
+
+- **Application and workflow owners:** make capability selection reusable across steps, with explicit reasons for selection, escalation and refusal.
+- **Business process owners:** evaluate completed, acceptable work and human review effort rather than generation volume alone.
+- **Platform teams:** expose measured capabilities and capacity limits without embedding infrastructure-specific choices throughout applications.
+- **Risk and governance teams:** inspect the evidence, scope and checks behind a proposed selection and its result.
+
+The value hypothesis is more acceptable work completed within its constraints, with better use of available resources and fewer unsupported outcomes. Evaluate it through accepted tasks within deadline, reviewer effort, resource use per accepted task, boundary violations and recovery behavior. Savings, quality improvement and adaptive-routing superiority are hypotheses, not established results.
+
+## Workload-agnostic core, workload-specific verification
+
+The shared selector accepts task and rubric identifiers, capability records, input limits, sensitivity, environment, deadlines and availability. It contains no document parsing, incident diagnosis, CPU/GPU routing rule or model-server integration. Hardware and profile names are data supplied by the caller.
+
+Each workload supplies an adapter and a definition of success:
+
+- **Document processing:** extract a requested fact and verify its value and source citation. Implemented as an offline experiment with fictional documents and response stubs.
+- **Operations and provisioning:** distinguish insufficient evidence from an observed failure, evaluate diagnostic hypotheses and choose a permitted next read. Implemented in the original VM, build and workflow experiments.
+- **Structured data processing:** select against a schema/rubric and input-size contract. A record-normalization contract test exercises the unchanged selector; a complete processing adapter is still future work.
+- **Software development:** select an implementation or review capability, then validate through tests and task acceptance criteria. Proposed application.
+- **Analysis and planning:** compare explanations or options against evidence, uncertainty and stated objectives. Proposed application.
+
+Agnostic means the selection mechanism is reusable. It does not mean arbitrary tasks already work. New workloads still need their own input mapping, qualification evidence, reference data and verifier. Hypothesis falsification is appropriate for diagnosis; extraction uses source checks, and software can use executable tests.
+
+## Technical approach
+
+```mermaid
+flowchart LR
+    T[Task requirements] --> S[Capability selection]
+    E[Scoped qualification evidence] --> S
+    C[Current capacity] --> S
+    S --> D[Select, defer or abstain]
+    D -->|Selected profile binding| V[Task-specific verifier]
+    D -->|Defer or abstain| H[Refresh evidence or capacity]
+    R[Returned answer or offline stub] --> V
+    V --> O[Accepted result, review or rejection]
+```
+
+The current selector and verifier operate offline. The diagram does not imply that a selected profile has been invoked. A future runtime adapter must independently enforce authorization and admission before execution.
+
+The SDAVL lifecycle provides the broader development structure:
+
+1. **Sense:** identify the task, current evidence, constraints and availability. Keep missing, stale and conflicting information visible.
+2. **Decide:** filter unsuitable capabilities before applying a declared preference. Preserve the reasons for exclusions and the option to abstain.
+3. **Act:** submit a bounded request through an independently authorized runtime. This connection is planned; current selection outputs are proposals only.
+4. **Verify:** check the returned result against the workload's rubric, evidence and deadline. An accepted request or valid JSON response does not establish task success.
+5. **Learn:** retain scoped, evidence-linked candidate lessons and evaluate their usefulness on later cases. Candidate recall exists in a separate experiment; automatic promotion, model training and a connected learning loop are not implemented.
+
+## Contracts, governance and scale
+
+Three separate inputs keep qualification distinct from current conditions:
+
+- **Task request:** required task/rubric, subject digest, environment, sensitivity, input unit and size, requested concurrency and deadline.
+- **Capability record:** exact profile binding, applicable task/rubric and scope, quality state, evidenced load points, validity interval and preference rank.
+- **Availability observation:** current configuration binding, readiness, work already in flight and available slots.
+
+The selector checks exact scope and configuration matches, qualification freshness and explicit quality status. When fresh capacity is available, it checks **existing in-flight work plus requested concurrency** against an exact evidenced load point. It does not interpolate untested concurrency levels. A p95 within a deadline is a screening condition; the verifier separately checks whether the returned answer met its deadline.
+
+Selections include rejection reasons and always retain `authorizes_execution=false`. A deferral does not enqueue work, and a capacity snapshot does not reserve it. The current records and observations are synthetic, trusted development inputs; their digests do not authenticate producers or establish truth.
+
+Production scale requires further work: atomic admission, bounded fan-out, tenant fairness, backpressure, durable queues, cancellation, recovery and task quality under load. Serving and orchestration systems should provide execution and capacity management. This repository develops the task-facing decision and verification behavior that must operate within those limits.
+
+See the [draft capability contract](docs/capability-record-draft.md) for exact semantics and limitations.
+
+## Relationship to qualification and memory
+
+[Governed Agent Fabric](https://github.com/jkershawrh/governed-agent-fabric) is a separate qualification project. Its responsibility is to establish what a procedure/model/runtime configuration has demonstrated. Workload-Side Inference's responsibility is to use appropriate qualification evidence for a current task and verify the result.
+
+There is no runtime dependency, service connection or implemented record exporter between the repositories. The proposed handoff is a versioned capability record. The prototype can run independently of a particular evidence producer, agent framework, serving platform or cluster.
+
+The included Cascade adapter supports scoped advisory memory with evidence-revision checks, expiry and revocation. Retrieval strength is not confidence or authority. The vendored engine is a frozen proof snapshot with [license and provenance](vendor/README.md), not qualification of the current upstream release.
+
+## What the current evidence shows
+
+The document experiment evaluates **20 authored scenarios under three policies**: adaptive selection, fixed CPU and fixed private GPU. All three use the same eligibility gates and answer verifier. The scenarios cover unavailable capacity, missing qualification, privacy boundaries, configuration changes, unsupported answers and deadlines.
+
+Adaptive selection produced 10 accepted extractions. Fixed GPU produced the same 10 plus one correct request for human review. Adaptive selection's three incorrect or late answer stubs were rejected by the verifier. These results do **not** establish an adaptive advantage overall.
+
+All capability profiles, quality statements, timings and answers in this experiment are synthetic. There are zero model calls and zero workload actions. The 57-test suite also preserves the original operational/memory checks and tests a non-document contract against the same selector. This is engineering evidence about controlled behavior, not a model-quality, financial or scalability benchmark.
+
+Read the [experiment protocol](docs/document-experiment-protocol.md), [results](docs/document-experiment-results.md) and [validation history](docs/validation.md).
 
 ## Run locally
 
-Tested with Python 3.9.6 and the versions in `requirements.txt`. From the repository root:
+Tested with Python 3.9.6 and the pinned dependencies in `requirements.txt`. From the repository root:
 
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python -m unittest discover -s tests -v
 .venv/bin/python -m sdavl.document_experiment
-.venv/bin/python -m sdavl.demo
 ```
 
-No credentials or external services are required after dependency installation. The document experiment prints summaries for all three policies over twenty fictional scenarios. Add `--output /path/to/new-report.json` to retain the full report; the destination must not exist. The older operations demo prints the next read selected from a summary, the more specific read selected after details arrive, and an advisory memory recall. Both use a fixed illustrative clock for repeatable freshness tests.
+No credentials or external services are required after dependency installation. To retain the full report, add `--output /path/to/new-report.json`; its parent directory must exist and the file must not already exist. The experiment uses a fixed illustrative clock for repeatable freshness checks.
 
-Expected detailed-case selections:
+Run the original operations and candidate-memory examples with `.venv/bin/python -m sdavl.demo`.
 
-- VM not ready: inspect guest conditions.
-- Build reports source-fetch failure: inspect source retrieval diagnostics.
-- Workflow awaits required approval: inspect the approval owner and deadline.
+## Repository guide
 
-All three remain read-only and report `remediation_verified: false`.
+- `sdavl/capability_selection.py`: workload-neutral capability and capacity selection.
+- `sdavl/document_workload.py`: document request adapter and reference-based answer verifier.
+- `sdavl/document_experiment.py`: frozen comparison of adaptive and fixed policies.
+- `contracts/`, `fixtures/document-review/`: draft schemas, fictional inputs, responses and reference labels.
+- `sdavl/portability.py`, `sdavl/workloads.py`, `sdavl/loop.py`: original operational contracts, hypothesis assessment, exact-read checks and investigation ledger.
+- `sdavl/memory_adapter.py`, `sdavl/learning_memory.py`: evidence-linked candidate memory.
+- `tests/`: regression and contract-boundary checks.
+- `docs/product-definition.md`: product responsibility and validation criteria.
+- `vendor/`: frozen Cascade modules, license and provenance.
 
-## Evidence and limits
+## Validation roadmap
 
-The suite has **57 passing tests**, including the original 30 operational/memory tests. VM and batch fixtures are deidentified derivatives of observed mechanisms. The workflow and document/capability scenarios are synthetic. These are development cases, not an independent accuracy benchmark or proof of generalized learning. See [validation and provenance](docs/validation.md).
+1. **Measured capability evidence:** replace authored assumptions with results bound to a matching task, rubric, configuration and operating conditions. Preserve unknown and failed gates.
+2. **Independent workload evaluation:** freeze fresh annotated cases before authorized model runs. Compare adaptive selection with credible fixed-policy baselines using identical quality and scope checks.
+3. **Connected execution and scale:** enforce admission separately, then measure acceptable completion under mixed load, interruptions and changing capacity.
+4. **Learning that transfers:** test candidate lessons on new cases before promotion. Keep evaluation data separate from any future training or tuning.
+5. **Business validation:** measure reviewer effort and resources per acceptable outcome before claiming improvement or defining commercial packaging.
 
-Workload independence applies to the decision contract. Each workload still needs its own schema adapter, identity rules, evidence collector, permitted operations and success criteria. The first portability demonstration covers those contracts, not complete production integrations. See the [business use case](docs/business-use-case.md).
-
-## Repository map
-
-- `sdavl/capability_selection.py`: workload-neutral synthetic qualification and capacity consumer.
-- `sdavl/document_workload.py`, `sdavl/document_experiment.py`: document adapter, verifier and frozen comparison.
-- `contracts/`, `fixtures/document-review/`: draft schemas, fictional inputs, answer stubs and reference labels.
-- `sdavl/portability.py`: shared evidence and capability selection.
-- `sdavl/workloads.py`: workload contracts, adapters and demo capability registry.
-- `sdavl/loop.py`: AAP evidence gate, exact read authorization and investigation ledger.
-- `sdavl/memory_adapter.py`, `sdavl/learning_memory.py`: Cascade integration and candidate lessons.
-- `fixtures/`, `tests/`: sanitized examples and contract tests.
-- `vendor/`: frozen Cascade proof-engine snapshot with license and provenance.
-
-## Next development steps
-
-1. Review the two product boundaries and this consumer contract before implementing an exporter in Fabric.
-2. Replace authored qualification assumptions with measured results for a precisely matching task and rubric; preserve unknowns and provenance.
-3. Freeze independently annotated documents before actual authorized model runs. Compare with fixed routing and existing demo routing where available.
-4. Test quality, deadline completion and admission under real concurrent load. A fresh capacity snapshot does not reserve capacity.
-5. Test any candidate lesson on a new case before promotion. Keep policy, authority and automatic learning unchanged during evaluation.
-
-When contributing, keep operational captures, credentials and runtime memory out of Git. Add a contract test for changes to evidence, authority or outcome semantics and rerun the suite and demo. Do not edit the vendored engine casually: its recorded hashes identify the tested snapshot.
-
-Related repositories: [StarGate](https://github.com/rhpds/stargate), [Cascade proof implementation](https://github.com/jkershawrh/cascade-production-proof), and [Cascade upstream](https://github.com/andrew-jones/cascade-compression). See [third-party attribution](vendor/README.md).
+When contributing, keep operational captures, credentials and runtime memory out of Git. Changes to evidence, selection, authority or outcome semantics need relevant boundary tests. Preserve the hashes and attribution of the vendored snapshot.
