@@ -1,0 +1,17 @@
+{
+  "experiment": "document-workload/v0.2",
+  "origin": "authored_synthetic_development",
+  "case_count": 20,
+  "clock": "2000-01-01T00:01:00Z",
+  "model_calls": 0,
+  "fixture_sha256": {
+    "base.json": "6421d71040179961a20a73cce9aaf73f2d178611b4267903a15972640c64fe8a",
+    "cases.json": "8bef8a9e90f8cb89c484c26f653b85837d79418cb419fd2661a82566d5f24012",
+    "references.json": "63c972c1587c322b3e70fec8345a3e47c723f894118a1188bd364a132042bc53",
+    "responses.json": "e30aca4e37fbd24321ade682cdd068aeef7cbb2a9bc1363bbcf3e8178b7dd134",
+    "expected.json": "b95b28a24e1ef7f3c735580b5109eae98fc19615ce58327b8f9b8b9ebf83c01a"
+  },
+  "protocol_sha256": "de155c3e0c0f5aff39d3af9d2449dab342e8a991d9d884ee974a2d0bdf6d38dc",
+  "note": "Expected decisions and reference labels frozen before the experiment runner. Data are authored examples, not a blinded or held-out evaluation. Profile metrics are assumptions, not measurements.",
+  "revision_note": "v0.2 adds active-request counts to the authored capacity fixtures. The first development run motivated this correction; expected selections and references are unchanged."
+}

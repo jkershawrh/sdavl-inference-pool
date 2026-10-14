@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "origin": {
+      "const": "synthetic_fixture",
+      "title": "Origin",
+      "type": "string"
+    },
+    "profile_id": {
+      "minLength": 1,
+      "title": "Profile Id",
+      "type": "string"
+    },
+    "profile_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Profile Sha256",
+      "type": "string"
+    },
+    "environment": {
+      "minLength": 1,
+      "title": "Environment",
+      "type": "string"
+    },
+    "observed_at": {
+      "title": "Observed At",
+      "type": "string"
+    },
+    "ready": {
+      "title": "Ready",
+      "type": "boolean"
+    },
+    "active_requests": {
+      "minimum": 0,
+      "title": "Active Requests",
+      "type": "integer"
+    },
+    "available_slots": {
+      "minimum": 0,
+      "title": "Available Slots",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "origin",
+    "profile_id",
+    "profile_sha256",
+    "environment",
+    "observed_at",
+    "ready",
+    "active_requests",
+    "available_slots"
+  ],
+  "title": "Availability",
+  "type": "object"
+}

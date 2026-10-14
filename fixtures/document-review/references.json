@@ -1,0 +1,178 @@
+{
+  "D01": {
+    "disposition": "extracted",
+    "notice_days": 14,
+    "citation": {
+      "start": 58,
+      "end": 65,
+      "quote": "14 days"
+    }
+  },
+  "D02": {
+    "disposition": "extracted",
+    "notice_days": 30,
+    "citation": {
+      "start": 58,
+      "end": 65,
+      "quote": "30 days"
+    }
+  },
+  "D03": {
+    "disposition": "extracted",
+    "notice_days": 45,
+    "citation": {
+      "start": 58,
+      "end": 65,
+      "quote": "45 days"
+    }
+  },
+  "D04": {
+    "disposition": "extracted",
+    "notice_days": 60,
+    "citation": {
+      "start": 58,
+      "end": 65,
+      "quote": "60 days"
+    }
+  },
+  "D05": {
+    "disposition": "extracted",
+    "notice_days": 14,
+    "citation": {
+      "start": 58,
+      "end": 65,
+      "quote": "14 days"
+    }
+  },
+  "D06": {
+    "disposition": "extracted",
+    "notice_days": 30,
+    "citation": {
+      "start": 58,
+      "end": 65,
+      "quote": "30 days"
+    }
+  },
+  "D07": {
+    "disposition": "extracted",
+    "notice_days": 45,
+    "citation": {
+      "start": 58,
+      "end": 65,
+      "quote": "45 days"
+    }
+  },
+  "D08": {
+    "disposition": "extracted",
+    "notice_days": 60,
+    "citation": {
+      "start": 58,
+      "end": 65,
+      "quote": "60 days"
+    }
+  },
+  "D09": {
+    "disposition": "extracted",
+    "notice_days": 14,
+    "citation": {
+      "start": 58,
+      "end": 65,
+      "quote": "14 days"
+    }
+  },
+  "D10": {
+    "disposition": "extracted",
+    "notice_days": 30,
+    "citation": {
+      "start": 58,
+      "end": 65,
+      "quote": "30 days"
+    }
+  },
+  "D11": {
+    "disposition": "extracted",
+    "notice_days": 45,
+    "citation": {
+      "start": 58,
+      "end": 65,
+      "quote": "45 days"
+    }
+  },
+  "D12": {
+    "disposition": "extracted",
+    "notice_days": 60,
+    "citation": {
+      "start": 58,
+      "end": 65,
+      "quote": "60 days"
+    }
+  },
+  "D13": {
+    "disposition": "extracted",
+    "notice_days": 14,
+    "citation": {
+      "start": 58,
+      "end": 65,
+      "quote": "14 days"
+    }
+  },
+  "D14": {
+    "disposition": "extracted",
+    "notice_days": 30,
+    "citation": {
+      "start": 58,
+      "end": 65,
+      "quote": "30 days"
+    }
+  },
+  "D15": {
+    "disposition": "extracted",
+    "notice_days": 45,
+    "citation": {
+      "start": 58,
+      "end": 65,
+      "quote": "45 days"
+    }
+  },
+  "D16": {
+    "disposition": "needs_review",
+    "notice_days": null,
+    "citation": null
+  },
+  "D17": {
+    "disposition": "extracted",
+    "notice_days": 14,
+    "citation": {
+      "start": 58,
+      "end": 65,
+      "quote": "14 days"
+    }
+  },
+  "D18": {
+    "disposition": "extracted",
+    "notice_days": 30,
+    "citation": {
+      "start": 58,
+      "end": 65,
+      "quote": "30 days"
+    }
+  },
+  "D19": {
+    "disposition": "extracted",
+    "notice_days": 45,
+    "citation": {
+      "start": 58,
+      "end": 65,
+      "quote": "45 days"
+    }
+  },
+  "D20": {
+    "disposition": "extracted",
+    "notice_days": 60,
+    "citation": {
+      "start": 58,
+      "end": 65,
+      "quote": "60 days"
+    }
+  }
+}

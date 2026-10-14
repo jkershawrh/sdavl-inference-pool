@@ -1,0 +1,133 @@
+{
+  "as_of": "2000-01-01T00:01:00Z",
+  "records": [
+    {
+      "schema_version": "capability-record/v0alpha1-synthetic",
+      "origin": "synthetic_fixture",
+      "record_id": "fixture:cpu-basic:v1",
+      "profile_id": "cpu-basic",
+      "profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+      "task_kind": "document.notice-period-extraction",
+      "rubric_revision": "explicit-days-and-exact-citation/v1",
+      "environment": "offline-demo",
+      "sensitivities": [
+        "public",
+        "private"
+      ],
+      "input_unit": "characters",
+      "observed_at": "2000-01-01T00:00:00Z",
+      "expires_at": "2000-01-02T00:00:00Z",
+      "quality": "passed",
+      "load_points": [
+        {
+          "concurrency": 1,
+          "input_size_max": 500,
+          "response_p95_ms": 200
+        },
+        {
+          "concurrency": 4,
+          "input_size_max": 500,
+          "response_p95_ms": 400
+        }
+      ],
+      "preference_rank": 0,
+      "authorizes_execution": false
+    },
+    {
+      "schema_version": "capability-record/v0alpha1-synthetic",
+      "origin": "synthetic_fixture",
+      "record_id": "fixture:gpu-private:v1",
+      "profile_id": "gpu-private",
+      "profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+      "task_kind": "document.notice-period-extraction",
+      "rubric_revision": "explicit-days-and-exact-citation/v1",
+      "environment": "offline-demo",
+      "sensitivities": [
+        "public",
+        "private"
+      ],
+      "input_unit": "characters",
+      "observed_at": "2000-01-01T00:00:00Z",
+      "expires_at": "2000-01-02T00:00:00Z",
+      "quality": "passed",
+      "load_points": [
+        {
+          "concurrency": 1,
+          "input_size_max": 2000,
+          "response_p95_ms": 500
+        },
+        {
+          "concurrency": 4,
+          "input_size_max": 2000,
+          "response_p95_ms": 700
+        }
+      ],
+      "preference_rank": 2,
+      "authorizes_execution": false
+    },
+    {
+      "schema_version": "capability-record/v0alpha1-synthetic",
+      "origin": "synthetic_fixture",
+      "record_id": "fixture:gpu-shared:v1",
+      "profile_id": "gpu-shared",
+      "profile_sha256": "f850a6c44c312703c68dbded45e6a08b248e1ca2ded6b7580c6da66ad9dcc939",
+      "task_kind": "document.notice-period-extraction",
+      "rubric_revision": "explicit-days-and-exact-citation/v1",
+      "environment": "offline-demo",
+      "sensitivities": [
+        "public"
+      ],
+      "input_unit": "characters",
+      "observed_at": "2000-01-01T00:00:00Z",
+      "expires_at": "2000-01-02T00:00:00Z",
+      "quality": "passed",
+      "load_points": [
+        {
+          "concurrency": 1,
+          "input_size_max": 1500,
+          "response_p95_ms": 300
+        },
+        {
+          "concurrency": 4,
+          "input_size_max": 1500,
+          "response_p95_ms": 500
+        }
+      ],
+      "preference_rank": 1,
+      "authorizes_execution": false
+    }
+  ],
+  "availability": [
+    {
+      "origin": "synthetic_fixture",
+      "profile_id": "cpu-basic",
+      "profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+      "environment": "offline-demo",
+      "observed_at": "2000-01-01T00:01:00Z",
+      "ready": true,
+      "available_slots": 4,
+      "active_requests": 0
+    },
+    {
+      "origin": "synthetic_fixture",
+      "profile_id": "gpu-private",
+      "profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+      "environment": "offline-demo",
+      "observed_at": "2000-01-01T00:01:00Z",
+      "ready": true,
+      "available_slots": 4,
+      "active_requests": 0
+    },
+    {
+      "origin": "synthetic_fixture",
+      "profile_id": "gpu-shared",
+      "profile_sha256": "f850a6c44c312703c68dbded45e6a08b248e1ca2ded6b7580c6da66ad9dcc939",
+      "environment": "offline-demo",
+      "observed_at": "2000-01-01T00:01:00Z",
+      "ready": true,
+      "available_slots": 4,
+      "active_requests": 0
+    }
+  ],
+  "warning": "All profiles, capacity and timings are invented for contract testing; not measured CPU/GPU results or Fabric-issued records."
+}

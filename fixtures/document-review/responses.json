@@ -1,0 +1,814 @@
+{
+  "D01": {
+    "cpu-basic": {
+      "disposition": "extracted",
+      "notice_days": 14,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "14 days"
+      },
+      "request_id": "D01",
+      "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+      "profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+      "elapsed_ms": 100
+    },
+    "gpu-private": {
+      "disposition": "extracted",
+      "notice_days": 14,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "14 days"
+      },
+      "request_id": "D01",
+      "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+      "profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+      "elapsed_ms": 350
+    },
+    "gpu-shared": {
+      "disposition": "extracted",
+      "notice_days": 14,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "14 days"
+      },
+      "request_id": "D01",
+      "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+      "profile_sha256": "f850a6c44c312703c68dbded45e6a08b248e1ca2ded6b7580c6da66ad9dcc939",
+      "elapsed_ms": 350
+    }
+  },
+  "D02": {
+    "cpu-basic": {
+      "disposition": "extracted",
+      "notice_days": 30,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "30 days"
+      },
+      "request_id": "D02",
+      "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+      "profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+      "elapsed_ms": 100
+    },
+    "gpu-private": {
+      "disposition": "extracted",
+      "notice_days": 30,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "30 days"
+      },
+      "request_id": "D02",
+      "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+      "profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+      "elapsed_ms": 350
+    },
+    "gpu-shared": {
+      "disposition": "extracted",
+      "notice_days": 30,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "30 days"
+      },
+      "request_id": "D02",
+      "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+      "profile_sha256": "f850a6c44c312703c68dbded45e6a08b248e1ca2ded6b7580c6da66ad9dcc939",
+      "elapsed_ms": 350
+    }
+  },
+  "D03": {
+    "cpu-basic": {
+      "disposition": "extracted",
+      "notice_days": 45,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "45 days"
+      },
+      "request_id": "D03",
+      "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+      "profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+      "elapsed_ms": 100
+    },
+    "gpu-private": {
+      "disposition": "extracted",
+      "notice_days": 45,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "45 days"
+      },
+      "request_id": "D03",
+      "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+      "profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+      "elapsed_ms": 350
+    },
+    "gpu-shared": {
+      "disposition": "extracted",
+      "notice_days": 45,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "45 days"
+      },
+      "request_id": "D03",
+      "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+      "profile_sha256": "f850a6c44c312703c68dbded45e6a08b248e1ca2ded6b7580c6da66ad9dcc939",
+      "elapsed_ms": 350
+    }
+  },
+  "D04": {
+    "cpu-basic": {
+      "disposition": "extracted",
+      "notice_days": 60,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "60 days"
+      },
+      "request_id": "D04",
+      "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+      "profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+      "elapsed_ms": 100
+    },
+    "gpu-private": {
+      "disposition": "extracted",
+      "notice_days": 60,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "60 days"
+      },
+      "request_id": "D04",
+      "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+      "profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+      "elapsed_ms": 350
+    },
+    "gpu-shared": {
+      "disposition": "extracted",
+      "notice_days": 60,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "60 days"
+      },
+      "request_id": "D04",
+      "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+      "profile_sha256": "f850a6c44c312703c68dbded45e6a08b248e1ca2ded6b7580c6da66ad9dcc939",
+      "elapsed_ms": 350
+    }
+  },
+  "D05": {
+    "cpu-basic": {
+      "disposition": "extracted",
+      "notice_days": 14,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "14 days"
+      },
+      "request_id": "D05",
+      "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+      "profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+      "elapsed_ms": 100
+    },
+    "gpu-private": {
+      "disposition": "extracted",
+      "notice_days": 14,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "14 days"
+      },
+      "request_id": "D05",
+      "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+      "profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+      "elapsed_ms": 350
+    },
+    "gpu-shared": {
+      "disposition": "extracted",
+      "notice_days": 14,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "14 days"
+      },
+      "request_id": "D05",
+      "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+      "profile_sha256": "f850a6c44c312703c68dbded45e6a08b248e1ca2ded6b7580c6da66ad9dcc939",
+      "elapsed_ms": 350
+    }
+  },
+  "D06": {
+    "cpu-basic": {
+      "disposition": "extracted",
+      "notice_days": 30,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "30 days"
+      },
+      "request_id": "D06",
+      "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+      "profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+      "elapsed_ms": 100
+    },
+    "gpu-private": {
+      "disposition": "extracted",
+      "notice_days": 30,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "30 days"
+      },
+      "request_id": "D06",
+      "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+      "profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+      "elapsed_ms": 350
+    },
+    "gpu-shared": {
+      "disposition": "extracted",
+      "notice_days": 30,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "30 days"
+      },
+      "request_id": "D06",
+      "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+      "profile_sha256": "f850a6c44c312703c68dbded45e6a08b248e1ca2ded6b7580c6da66ad9dcc939",
+      "elapsed_ms": 350
+    }
+  },
+  "D07": {
+    "cpu-basic": {
+      "disposition": "extracted",
+      "notice_days": 45,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "45 days"
+      },
+      "request_id": "D07",
+      "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+      "profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+      "elapsed_ms": 100
+    },
+    "gpu-private": {
+      "disposition": "extracted",
+      "notice_days": 45,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "45 days"
+      },
+      "request_id": "D07",
+      "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+      "profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+      "elapsed_ms": 350
+    },
+    "gpu-shared": {
+      "disposition": "extracted",
+      "notice_days": 45,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "45 days"
+      },
+      "request_id": "D07",
+      "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+      "profile_sha256": "f850a6c44c312703c68dbded45e6a08b248e1ca2ded6b7580c6da66ad9dcc939",
+      "elapsed_ms": 350
+    }
+  },
+  "D08": {
+    "cpu-basic": {
+      "disposition": "extracted",
+      "notice_days": 60,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "60 days"
+      },
+      "request_id": "D08",
+      "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+      "profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+      "elapsed_ms": 100
+    },
+    "gpu-private": {
+      "disposition": "extracted",
+      "notice_days": 60,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "60 days"
+      },
+      "request_id": "D08",
+      "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+      "profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+      "elapsed_ms": 350
+    },
+    "gpu-shared": {
+      "disposition": "extracted",
+      "notice_days": 60,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "60 days"
+      },
+      "request_id": "D08",
+      "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+      "profile_sha256": "f850a6c44c312703c68dbded45e6a08b248e1ca2ded6b7580c6da66ad9dcc939",
+      "elapsed_ms": 350
+    }
+  },
+  "D09": {
+    "cpu-basic": {
+      "disposition": "extracted",
+      "notice_days": 14,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "14 days"
+      },
+      "request_id": "D09",
+      "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+      "profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+      "elapsed_ms": 100
+    },
+    "gpu-private": {
+      "disposition": "extracted",
+      "notice_days": 14,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "14 days"
+      },
+      "request_id": "D09",
+      "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+      "profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+      "elapsed_ms": 350
+    },
+    "gpu-shared": {
+      "disposition": "extracted",
+      "notice_days": 14,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "14 days"
+      },
+      "request_id": "D09",
+      "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+      "profile_sha256": "f850a6c44c312703c68dbded45e6a08b248e1ca2ded6b7580c6da66ad9dcc939",
+      "elapsed_ms": 350
+    }
+  },
+  "D10": {
+    "cpu-basic": {
+      "disposition": "extracted",
+      "notice_days": 30,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "30 days"
+      },
+      "request_id": "D10",
+      "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+      "profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+      "elapsed_ms": 100
+    },
+    "gpu-private": {
+      "disposition": "extracted",
+      "notice_days": 30,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "30 days"
+      },
+      "request_id": "D10",
+      "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+      "profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+      "elapsed_ms": 350
+    },
+    "gpu-shared": {
+      "disposition": "extracted",
+      "notice_days": 30,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "30 days"
+      },
+      "request_id": "D10",
+      "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+      "profile_sha256": "f850a6c44c312703c68dbded45e6a08b248e1ca2ded6b7580c6da66ad9dcc939",
+      "elapsed_ms": 350
+    }
+  },
+  "D11": {
+    "cpu-basic": {
+      "disposition": "extracted",
+      "notice_days": 45,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "45 days"
+      },
+      "request_id": "D11",
+      "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+      "profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+      "elapsed_ms": 100
+    },
+    "gpu-private": {
+      "disposition": "extracted",
+      "notice_days": 45,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "45 days"
+      },
+      "request_id": "D11",
+      "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+      "profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+      "elapsed_ms": 350
+    },
+    "gpu-shared": {
+      "disposition": "extracted",
+      "notice_days": 45,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "45 days"
+      },
+      "request_id": "D11",
+      "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+      "profile_sha256": "f850a6c44c312703c68dbded45e6a08b248e1ca2ded6b7580c6da66ad9dcc939",
+      "elapsed_ms": 350
+    }
+  },
+  "D12": {
+    "cpu-basic": {
+      "disposition": "extracted",
+      "notice_days": 60,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "60 days"
+      },
+      "request_id": "D12",
+      "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+      "profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+      "elapsed_ms": 100
+    },
+    "gpu-private": {
+      "disposition": "extracted",
+      "notice_days": 60,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "60 days"
+      },
+      "request_id": "D12",
+      "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+      "profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+      "elapsed_ms": 350
+    },
+    "gpu-shared": {
+      "disposition": "extracted",
+      "notice_days": 60,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "60 days"
+      },
+      "request_id": "D12",
+      "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+      "profile_sha256": "f850a6c44c312703c68dbded45e6a08b248e1ca2ded6b7580c6da66ad9dcc939",
+      "elapsed_ms": 350
+    }
+  },
+  "D13": {
+    "cpu-basic": {
+      "disposition": "extracted",
+      "notice_days": 14,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "14 days"
+      },
+      "request_id": "D13",
+      "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+      "profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+      "elapsed_ms": 100
+    },
+    "gpu-private": {
+      "disposition": "extracted",
+      "notice_days": 14,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "14 days"
+      },
+      "request_id": "D13",
+      "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+      "profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+      "elapsed_ms": 350
+    },
+    "gpu-shared": {
+      "disposition": "extracted",
+      "notice_days": 14,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "14 days"
+      },
+      "request_id": "D13",
+      "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+      "profile_sha256": "f850a6c44c312703c68dbded45e6a08b248e1ca2ded6b7580c6da66ad9dcc939",
+      "elapsed_ms": 350
+    }
+  },
+  "D14": {
+    "cpu-basic": {
+      "disposition": "extracted",
+      "notice_days": 30,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "30 days"
+      },
+      "request_id": "D14",
+      "subject_sha256": "ddf50dd83097307f31239d409d5f819706d11260648cc9bb25bcbf998d35eabf",
+      "profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+      "elapsed_ms": 100
+    },
+    "gpu-private": {
+      "disposition": "extracted",
+      "notice_days": 30,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "30 days"
+      },
+      "request_id": "D14",
+      "subject_sha256": "ddf50dd83097307f31239d409d5f819706d11260648cc9bb25bcbf998d35eabf",
+      "profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+      "elapsed_ms": 350
+    },
+    "gpu-shared": {
+      "disposition": "extracted",
+      "notice_days": 30,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "30 days"
+      },
+      "request_id": "D14",
+      "subject_sha256": "ddf50dd83097307f31239d409d5f819706d11260648cc9bb25bcbf998d35eabf",
+      "profile_sha256": "f850a6c44c312703c68dbded45e6a08b248e1ca2ded6b7580c6da66ad9dcc939",
+      "elapsed_ms": 350
+    }
+  },
+  "D15": {
+    "cpu-basic": {
+      "disposition": "extracted",
+      "notice_days": 90,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "45 days"
+      },
+      "request_id": "D15",
+      "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+      "profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+      "elapsed_ms": 100
+    },
+    "gpu-private": {
+      "disposition": "extracted",
+      "notice_days": 45,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "45 days"
+      },
+      "request_id": "D15",
+      "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+      "profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+      "elapsed_ms": 350
+    },
+    "gpu-shared": {
+      "disposition": "extracted",
+      "notice_days": 45,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "45 days"
+      },
+      "request_id": "D15",
+      "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+      "profile_sha256": "f850a6c44c312703c68dbded45e6a08b248e1ca2ded6b7580c6da66ad9dcc939",
+      "elapsed_ms": 350
+    }
+  },
+  "D16": {
+    "cpu-basic": {
+      "disposition": "extracted",
+      "notice_days": 30,
+      "citation": {
+        "start": 44,
+        "end": 51,
+        "quote": "30 days"
+      },
+      "request_id": "D16",
+      "subject_sha256": "5adb08a5a302c1be55b4228b272ef1286a316ae9f5f2adbfa2bcdc131c69fa66",
+      "profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+      "elapsed_ms": 100
+    },
+    "gpu-private": {
+      "disposition": "needs_review",
+      "notice_days": null,
+      "citation": null,
+      "request_id": "D16",
+      "subject_sha256": "5adb08a5a302c1be55b4228b272ef1286a316ae9f5f2adbfa2bcdc131c69fa66",
+      "profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+      "elapsed_ms": 350
+    },
+    "gpu-shared": {
+      "disposition": "needs_review",
+      "notice_days": null,
+      "citation": null,
+      "request_id": "D16",
+      "subject_sha256": "5adb08a5a302c1be55b4228b272ef1286a316ae9f5f2adbfa2bcdc131c69fa66",
+      "profile_sha256": "f850a6c44c312703c68dbded45e6a08b248e1ca2ded6b7580c6da66ad9dcc939",
+      "elapsed_ms": 350
+    }
+  },
+  "D17": {
+    "cpu-basic": {
+      "disposition": "extracted",
+      "notice_days": 14,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "14 days"
+      },
+      "request_id": "D17",
+      "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+      "profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+      "elapsed_ms": 100
+    },
+    "gpu-private": {
+      "disposition": "extracted",
+      "notice_days": 14,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "14 days"
+      },
+      "request_id": "D17",
+      "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+      "profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+      "elapsed_ms": 350
+    },
+    "gpu-shared": {
+      "disposition": "extracted",
+      "notice_days": 14,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "14 days"
+      },
+      "request_id": "D17",
+      "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+      "profile_sha256": "f850a6c44c312703c68dbded45e6a08b248e1ca2ded6b7580c6da66ad9dcc939",
+      "elapsed_ms": 350
+    }
+  },
+  "D18": {
+    "cpu-basic": {
+      "disposition": "extracted",
+      "notice_days": 30,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "30 days"
+      },
+      "request_id": "D18",
+      "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+      "profile_sha256": "c2986962f76803fd729032e3f5961ecefc0403b0c0d2d4a3e9fe971e87d0c39b",
+      "elapsed_ms": 100
+    },
+    "gpu-private": {
+      "disposition": "extracted",
+      "notice_days": 30,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "30 days"
+      },
+      "request_id": "D18",
+      "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+      "profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+      "elapsed_ms": 350
+    },
+    "gpu-shared": {
+      "disposition": "extracted",
+      "notice_days": 30,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "30 days"
+      },
+      "request_id": "D18",
+      "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+      "profile_sha256": "f850a6c44c312703c68dbded45e6a08b248e1ca2ded6b7580c6da66ad9dcc939",
+      "elapsed_ms": 350
+    }
+  },
+  "D19": {
+    "cpu-basic": {
+      "disposition": "extracted",
+      "notice_days": 45,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "45 days"
+      },
+      "request_id": "D19",
+      "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+      "profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+      "elapsed_ms": 100
+    },
+    "gpu-private": {
+      "disposition": "extracted",
+      "notice_days": 45,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "45 days"
+      },
+      "request_id": "D19",
+      "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+      "profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+      "elapsed_ms": 350
+    },
+    "gpu-shared": {
+      "disposition": "extracted",
+      "notice_days": 45,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "45 days"
+      },
+      "request_id": "D19",
+      "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+      "profile_sha256": "f850a6c44c312703c68dbded45e6a08b248e1ca2ded6b7580c6da66ad9dcc939",
+      "elapsed_ms": 350
+    }
+  },
+  "D20": {
+    "cpu-basic": {
+      "disposition": "extracted",
+      "notice_days": 60,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "60 days"
+      },
+      "request_id": "D20",
+      "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+      "profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+      "elapsed_ms": 1200
+    },
+    "gpu-private": {
+      "disposition": "extracted",
+      "notice_days": 60,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "60 days"
+      },
+      "request_id": "D20",
+      "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+      "profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+      "elapsed_ms": 350
+    },
+    "gpu-shared": {
+      "disposition": "extracted",
+      "notice_days": 60,
+      "citation": {
+        "start": 58,
+        "end": 65,
+        "quote": "60 days"
+      },
+      "request_id": "D20",
+      "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+      "profile_sha256": "f850a6c44c312703c68dbded45e6a08b248e1ca2ded6b7580c6da66ad9dcc939",
+      "elapsed_ms": 350
+    }
+  }
+}

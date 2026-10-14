@@ -1,5 +1,7 @@
 # Business use case
 
+This document records the initial operations pilot's business framing. The broader current scope, including non-operational workloads and independence from the OCTO demo, is in the [Workload-Side Inference product definition](product-definition.md).
+
 Operations teams often receive a generic failure message, search historical incidents, choose an expert, try a fix and manually check the result. A familiar symptom can tempt the team to reuse a remedy before confirming that the current cause and permissions match.
 
 SDAVL aims to make that investigation repeatable. It identifies the workload and constraints, checks whether the available evidence is sufficient, chooses an eligible specialist and records what observations would support or contradict each hypothesis. After a permitted action, workload-specific postconditions determine what actually changed. Evidence-backed lessons can then help a later investigation within an explicit scope.

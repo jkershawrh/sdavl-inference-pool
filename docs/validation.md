@@ -1,5 +1,7 @@
 # Validation and provenance
 
+The newer workload-side development experiment and its 57-test regression suite are documented in [document experiment results](document-experiment-results.md). The initial operational pilot below remains historical evidence with its original scope.
+
 ## Initial repository verification
 
 On 2026-10-14, the offline suite passed 30 tests using Python 3.9.6, Pydantic 2.13.4 and PyYAML 6.0.3. The suite contains 17 tests adapted from the AAP/candidate-memory pilot and 13 workload-contract tests. The demo makes zero model calls and executes zero workload actions.

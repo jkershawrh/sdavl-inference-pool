@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "request_id": {
+      "minLength": 1,
+      "title": "Request Id",
+      "type": "string"
+    },
+    "subject_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Subject Sha256",
+      "type": "string"
+    },
+    "task_kind": {
+      "minLength": 1,
+      "title": "Task Kind",
+      "type": "string"
+    },
+    "rubric_revision": {
+      "minLength": 1,
+      "title": "Rubric Revision",
+      "type": "string"
+    },
+    "environment": {
+      "minLength": 1,
+      "title": "Environment",
+      "type": "string"
+    },
+    "sensitivity": {
+      "enum": [
+        "public",
+        "private"
+      ],
+      "title": "Sensitivity",
+      "type": "string"
+    },
+    "input_unit": {
+      "enum": [
+        "characters",
+        "tokens",
+        "bytes",
+        "items"
+      ],
+      "title": "Input Unit",
+      "type": "string"
+    },
+    "input_size": {
+      "exclusiveMinimum": 0,
+      "title": "Input Size",
+      "type": "integer"
+    },
+    "requested_concurrency": {
+      "exclusiveMinimum": 0,
+      "title": "Requested Concurrency",
+      "type": "integer"
+    },
+    "deadline_ms": {
+      "exclusiveMinimum": 0,
+      "title": "Deadline Ms",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "request_id",
+    "subject_sha256",
+    "task_kind",
+    "rubric_revision",
+    "environment",
+    "sensitivity",
+    "input_unit",
+    "input_size",
+    "requested_concurrency",
+    "deadline_ms"
+  ],
+  "title": "TaskRequest",
+  "type": "object"
+}

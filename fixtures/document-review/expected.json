@@ -1,0 +1,102 @@
+{
+  "D01": {
+    "status": "selected",
+    "selected_profile": "cpu-basic",
+    "verification_accepted": true
+  },
+  "D02": {
+    "status": "selected",
+    "selected_profile": "cpu-basic",
+    "verification_accepted": true
+  },
+  "D03": {
+    "status": "selected",
+    "selected_profile": "gpu-private",
+    "verification_accepted": true
+  },
+  "D04": {
+    "status": "selected",
+    "selected_profile": "cpu-basic",
+    "verification_accepted": true
+  },
+  "D05": {
+    "status": "defer",
+    "selected_profile": null,
+    "verification_accepted": null
+  },
+  "D06": {
+    "status": "selected",
+    "selected_profile": "gpu-private",
+    "verification_accepted": true
+  },
+  "D07": {
+    "status": "selected",
+    "selected_profile": "gpu-private",
+    "verification_accepted": true
+  },
+  "D08": {
+    "status": "abstain",
+    "selected_profile": null,
+    "verification_accepted": null
+  },
+  "D09": {
+    "status": "abstain",
+    "selected_profile": null,
+    "verification_accepted": null
+  },
+  "D10": {
+    "status": "defer",
+    "selected_profile": null,
+    "verification_accepted": null
+  },
+  "D11": {
+    "status": "defer",
+    "selected_profile": null,
+    "verification_accepted": null
+  },
+  "D12": {
+    "status": "abstain",
+    "selected_profile": null,
+    "verification_accepted": null
+  },
+  "D13": {
+    "status": "selected",
+    "selected_profile": "cpu-basic",
+    "verification_accepted": true
+  },
+  "D14": {
+    "status": "selected",
+    "selected_profile": "gpu-private",
+    "verification_accepted": true
+  },
+  "D15": {
+    "status": "selected",
+    "selected_profile": "cpu-basic",
+    "verification_accepted": false
+  },
+  "D16": {
+    "status": "selected",
+    "selected_profile": "cpu-basic",
+    "verification_accepted": false
+  },
+  "D17": {
+    "status": "defer",
+    "selected_profile": null,
+    "verification_accepted": null
+  },
+  "D18": {
+    "status": "selected",
+    "selected_profile": "gpu-private",
+    "verification_accepted": true
+  },
+  "D19": {
+    "status": "selected",
+    "selected_profile": "cpu-basic",
+    "verification_accepted": true
+  },
+  "D20": {
+    "status": "selected",
+    "selected_profile": "cpu-basic",
+    "verification_accepted": false
+  }
+}

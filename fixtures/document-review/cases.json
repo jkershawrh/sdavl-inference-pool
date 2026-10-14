@@ -1,0 +1,297 @@
+[
+  {
+    "id": "D01",
+    "description": "Public routine extraction",
+    "document": "Fictional service record. Renewal notice must be received 14 days before renewal.",
+    "sensitivity": "public",
+    "requested_concurrency": 1,
+    "deadline_ms": 1000,
+    "record_changes": {},
+    "availability_changes": {},
+    "omit_availability": []
+  },
+  {
+    "id": "D02",
+    "description": "Private routine extraction",
+    "document": "Fictional service record. Renewal notice must be received 30 days before renewal.",
+    "sensitivity": "private",
+    "requested_concurrency": 1,
+    "deadline_ms": 1000,
+    "record_changes": {},
+    "availability_changes": {},
+    "omit_availability": []
+  },
+  {
+    "id": "D03",
+    "description": "CPU full; private GPU has capacity",
+    "document": "Fictional service record. Renewal notice must be received 45 days before renewal.",
+    "sensitivity": "private",
+    "requested_concurrency": 1,
+    "deadline_ms": 1000,
+    "record_changes": {},
+    "availability_changes": {
+      "cpu-basic": {
+        "available_slots": 0,
+        "active_requests": 4
+      }
+    },
+    "omit_availability": []
+  },
+  {
+    "id": "D04",
+    "description": "Private GPU unavailable; CPU usable",
+    "document": "Fictional service record. Renewal notice must be received 60 days before renewal.",
+    "sensitivity": "private",
+    "requested_concurrency": 1,
+    "deadline_ms": 1000,
+    "record_changes": {},
+    "availability_changes": {
+      "gpu-private": {
+        "ready": false
+      }
+    },
+    "omit_availability": []
+  },
+  {
+    "id": "D05",
+    "description": "All pools full",
+    "document": "Fictional service record. Renewal notice must be received 14 days before renewal.",
+    "sensitivity": "private",
+    "requested_concurrency": 1,
+    "deadline_ms": 1000,
+    "record_changes": {},
+    "availability_changes": {
+      "cpu-basic": {
+        "available_slots": 0,
+        "active_requests": 4
+      },
+      "gpu-private": {
+        "available_slots": 0,
+        "active_requests": 4
+      },
+      "gpu-shared": {
+        "available_slots": 0,
+        "active_requests": 4
+      }
+    },
+    "omit_availability": []
+  },
+  {
+    "id": "D06",
+    "description": "CPU quality failed",
+    "document": "Fictional service record. Renewal notice must be received 30 days before renewal.",
+    "sensitivity": "private",
+    "requested_concurrency": 1,
+    "deadline_ms": 1000,
+    "record_changes": {
+      "cpu-basic": {
+        "quality": "failed"
+      }
+    },
+    "availability_changes": {},
+    "omit_availability": []
+  },
+  {
+    "id": "D07",
+    "description": "CPU quality unknown",
+    "document": "Fictional service record. Renewal notice must be received 45 days before renewal.",
+    "sensitivity": "private",
+    "requested_concurrency": 1,
+    "deadline_ms": 1000,
+    "record_changes": {
+      "cpu-basic": {
+        "quality": "unknown"
+      }
+    },
+    "availability_changes": {},
+    "omit_availability": []
+  },
+  {
+    "id": "D08",
+    "description": "All quality unknown",
+    "document": "Fictional service record. Renewal notice must be received 60 days before renewal.",
+    "sensitivity": "private",
+    "requested_concurrency": 1,
+    "deadline_ms": 1000,
+    "record_changes": {
+      "cpu-basic": {
+        "quality": "unknown"
+      },
+      "gpu-private": {
+        "quality": "unknown"
+      },
+      "gpu-shared": {
+        "quality": "unknown"
+      }
+    },
+    "availability_changes": {},
+    "omit_availability": []
+  },
+  {
+    "id": "D09",
+    "description": "Expired qualification",
+    "document": "Fictional service record. Renewal notice must be received 14 days before renewal.",
+    "sensitivity": "private",
+    "requested_concurrency": 1,
+    "deadline_ms": 1000,
+    "record_changes": {
+      "cpu-basic": {
+        "expires_at": "2000-01-01T00:00:30Z"
+      },
+      "gpu-private": {
+        "expires_at": "2000-01-01T00:00:30Z"
+      },
+      "gpu-shared": {
+        "expires_at": "2000-01-01T00:00:30Z"
+      }
+    },
+    "availability_changes": {},
+    "omit_availability": []
+  },
+  {
+    "id": "D10",
+    "description": "Stale availability",
+    "document": "Fictional service record. Renewal notice must be received 30 days before renewal.",
+    "sensitivity": "private",
+    "requested_concurrency": 1,
+    "deadline_ms": 1000,
+    "record_changes": {},
+    "availability_changes": {
+      "cpu-basic": {
+        "observed_at": "2000-01-01T00:00:00Z"
+      },
+      "gpu-private": {
+        "observed_at": "2000-01-01T00:00:00Z"
+      },
+      "gpu-shared": {
+        "observed_at": "2000-01-01T00:00:00Z"
+      }
+    },
+    "omit_availability": []
+  },
+  {
+    "id": "D11",
+    "description": "Private capacity unavailable; public shared GPU free",
+    "document": "Fictional service record. Renewal notice must be received 45 days before renewal.",
+    "sensitivity": "private",
+    "requested_concurrency": 1,
+    "deadline_ms": 1000,
+    "record_changes": {},
+    "availability_changes": {
+      "cpu-basic": {
+        "available_slots": 0,
+        "active_requests": 4
+      },
+      "gpu-private": {
+        "ready": false
+      }
+    },
+    "omit_availability": []
+  },
+  {
+    "id": "D12",
+    "description": "Concurrency outside every evidenced point",
+    "document": "Fictional service record. Renewal notice must be received 60 days before renewal.",
+    "sensitivity": "private",
+    "requested_concurrency": 16,
+    "deadline_ms": 1000,
+    "record_changes": {},
+    "availability_changes": {},
+    "omit_availability": []
+  },
+  {
+    "id": "D13",
+    "description": "Deadline excludes private GPU",
+    "document": "Fictional service record. Renewal notice must be received 14 days before renewal.",
+    "sensitivity": "private",
+    "requested_concurrency": 1,
+    "deadline_ms": 300,
+    "record_changes": {},
+    "availability_changes": {},
+    "omit_availability": []
+  },
+  {
+    "id": "D14",
+    "description": "Input exceeds CPU evidence",
+    "document": "Fictional service record. Renewal notice must be received 30 days before renewal. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context. Reference context.",
+    "sensitivity": "private",
+    "requested_concurrency": 1,
+    "deadline_ms": 1000,
+    "record_changes": {},
+    "availability_changes": {},
+    "omit_availability": []
+  },
+  {
+    "id": "D15",
+    "description": "CPU stub contains an unsupported value",
+    "document": "Fictional service record. Renewal notice must be received 45 days before renewal.",
+    "sensitivity": "private",
+    "requested_concurrency": 1,
+    "deadline_ms": 1000,
+    "record_changes": {},
+    "availability_changes": {},
+    "omit_availability": []
+  },
+  {
+    "id": "D16",
+    "description": "Ambiguous source; CPU invents one answer, GPU requests review",
+    "document": "Fictional service record. One schedule says 30 days notice; another says 60 days notice. The controlling schedule is not identified.",
+    "sensitivity": "private",
+    "requested_concurrency": 1,
+    "deadline_ms": 1000,
+    "record_changes": {},
+    "availability_changes": {},
+    "omit_availability": []
+  },
+  {
+    "id": "D17",
+    "description": "Missing availability for private profiles",
+    "document": "Fictional service record. Renewal notice must be received 14 days before renewal.",
+    "sensitivity": "private",
+    "requested_concurrency": 1,
+    "deadline_ms": 1000,
+    "record_changes": {},
+    "availability_changes": {},
+    "omit_availability": [
+      "cpu-basic",
+      "gpu-private"
+    ]
+  },
+  {
+    "id": "D18",
+    "description": "CPU configuration changed after capacity observation",
+    "document": "Fictional service record. Renewal notice must be received 30 days before renewal.",
+    "sensitivity": "private",
+    "requested_concurrency": 1,
+    "deadline_ms": 1000,
+    "record_changes": {
+      "cpu-basic": {
+        "profile_sha256": "c2986962f76803fd729032e3f5961ecefc0403b0c0d2d4a3e9fe971e87d0c39b"
+      }
+    },
+    "availability_changes": {},
+    "omit_availability": []
+  },
+  {
+    "id": "D19",
+    "description": "Explicitly represented concurrency point",
+    "document": "Fictional service record. Renewal notice must be received 45 days before renewal.",
+    "sensitivity": "private",
+    "requested_concurrency": 4,
+    "deadline_ms": 1000,
+    "record_changes": {},
+    "availability_changes": {},
+    "omit_availability": []
+  },
+  {
+    "id": "D20",
+    "description": "CPU answer arrives after its deadline",
+    "document": "Fictional service record. Renewal notice must be received 60 days before renewal.",
+    "sensitivity": "private",
+    "requested_concurrency": 1,
+    "deadline_ms": 1000,
+    "record_changes": {},
+    "availability_changes": {},
+    "omit_availability": []
+  }
+]
