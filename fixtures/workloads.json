@@ -1,0 +1,43 @@
+{
+  "fixture_policy": "Identities and timestamps are illustrative. VM and batch fields preserve selected observed mechanisms; workflow fields are simulated. These are development fixtures, not blind evaluation cases or raw operational evidence.",
+  "observed_at": "2000-01-01T00:00:00+00:00",
+  "cases": [
+    {
+      "kind": "vm",
+      "native": {
+        "case_id": "vm-demo",
+        "scope": {"environment": "offline-demo", "resource_id": "vm-demo-uid"},
+        "source": "deidentified AAP failed-item result",
+        "provenance": "Derived from one observed VM-readiness case; source identifiers and timestamps removed.",
+        "summary": "One or more items failed",
+        "result": {
+          "attempts": 30,
+          "api_found": true,
+          "resources": [{"kind": "VirtualMachine", "status": {"printableStatus": "Starting", "conditions": [{"type": "Ready", "status": "False", "reason": "GuestNotRunning"}]}}]
+        }
+      }
+    },
+    {
+      "kind": "batch",
+      "native": {
+        "case_id": "batch-demo",
+        "scope": {"environment": "offline-demo", "resource_id": "build-demo-uid"},
+        "source": "deidentified OpenShift Build status",
+        "provenance": "Phase and reason observed in a historical failed build on 2026-10-14; identity and times removed. No logs, independent root-cause check or artifact test.",
+        "status": {"phase": "Failed", "reason": "FetchSourceFailed"}
+      }
+    },
+    {
+      "kind": "workflow",
+      "native": {
+        "case_id": "workflow-demo",
+        "scope": {"environment": "offline-demo", "resource_id": "request-demo-uid"},
+        "source": "synthetic workflow state",
+        "provenance": "Simulated approval wait; no real workflow or queue incident is claimed.",
+        "state": "waiting",
+        "approval_required": true,
+        "approval_state": "pending"
+      }
+    }
+  ]
+}

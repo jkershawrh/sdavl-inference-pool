@@ -1,0 +1,29 @@
+{
+  "engine": "restricted local proof implementation; not current public OSS qualification",
+  "base_commit": "540063161132eb88769bc4424bbeb524241433f2",
+  "working_tree_dirty": true,
+  "frozen_module_sha256": {
+    "cascade_compression/routing/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cascade_compression/resources.py": "371ec235705425a43eefa3d1622c8825f6c23345f7c9b911467209c5ed3847a3",
+    "cascade_compression/routing/bootstrapper.py": "c9fd6212b448e86bfc0cc944e3d4b9d96b050c11e3a461cee9cb00b468663925",
+    "cascade_compression/grades.py": "bc63012f4ff4c3c028cb2ced9fd3052fe87eb6696aec56e9c649a9b2e3d5f83d",
+    "cascade_compression/routing/corpora.py": "c81ac1e35043f3858c3a036bf3718488f6a67999f1ca8df1b398e006e17be701",
+    "cascade_compression/infra/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cascade_compression/infra/scaler.py": "496c8a420e972f5173d15d8168e437e5fd9a612d9ef896a6e852e33f9b3695a0",
+    "cascade_compression/routing/strategy_router.py": "ff99cdd23f76d733f1af7b86d8234fa6e9ed28539b664db36744e30914a0bc12",
+    "cascade_compression/infra/fleet_manager.py": "18ff5476e44e72561c4768bfbdd341bc4236f34139092d7674b64754742de2f3",
+    "cascade_compression/routing/models.py": "0774f794236c8e3128e31ed8e87cfbd934fe5676ae8f252cb29dd693d2266df3",
+    "cascade_compression/routing/task_mapping.py": "329028aab01cbafdd7f20163436ffaa0dbfed760bc3b16ec9b4f4c2b726cbeba",
+    "cascade_compression/__init__.py": "c099243f898fe8ddd29caa0736349db51956c9166b82d192f45ac213ddc52d6c",
+    "cascade_compression/cascade/protocol.py": "2b690a7ceb01d355171397ce870dbcb217d2e186a55c269c30f75cec51cba0f2",
+    "cascade_compression/cascade/pipeline.py": "61991de9cd94b6971a28d422bd6efca3bcc0c26ba2d7578bb3d67407a29ecb9e",
+    "cascade_compression/cascade/router.py": "0bb59f7bf6de92132c8ff1c384bf4bfda715087dad92fb40df2b4bbf3ce79be5",
+    "cascade_compression/cascade/promotion.py": "a31472b329a425997bfc2162b78bb89647cdf55273735086be58db05d8b30126",
+    "cascade_compression/cascade/evidence.py": "41fa17b020cc95514f2b3266dd360e2c7a28e2ef9e64444aaa9503e8d5cf72a2",
+    "cascade_compression/cascade/memory.py": "a9d175fe4cf9b40d703dd72491f5dfc4ecf66f5f3b6ae0066273546a8077c856",
+    "cascade_compression/cascade/recall.py": "63d6c55093f5ad4f2649d2626ea85a4ca6a08db1f8dbfa3570db512b1be3ade2",
+    "cascade_compression/cascade/__init__.py": "57c63f1b232c7b79b3bbac74b1e55c3f4052ffa1fac0d5235387f1a54a2d2c70"
+  },
+  "source_repository": "https://github.com/jkershawrh/cascade-production-proof",
+  "note": "Selected frozen proof-engine files retain prior bytes. This is not qualification of the public OSS release."
+}
