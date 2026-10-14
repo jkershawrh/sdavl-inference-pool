@@ -18,6 +18,8 @@ The [existing-proxy 8B comparison](https://github.com/jkershawrh/governed-agent-
 
 Post-run source inspection also found a suspected reference-location/task mismatch: one positive governing-law window contains the annotated state name in an incorporation description, while the actual governing-law clause is outside the excerpt. Frozen scores remain unchanged and reference integrity is AMBER pending independent adjudication. This caveat applies to prior scores using the same case. The immediate quality step is to review reference construction consistently, including agreement cases, and freeze independently reviewed unused cases before another confirmatory run. Selecting the known winning method case by case would not demonstrate learned routing. No current product gate is promoted by this comparison.
 
+The [all-case source audit](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/reference-audit-results-v1.md) reproduced the source text and annotation rule for all 40 cases with no structural mismatches and zero model calls. This does not resolve semantic validity. Fabric now separates frozen-reference agreement from reference integrity and refuses a development-screen pass for the unreviewed legacy verifier. A reference-blind packet is ready for independent review of all cases, not only model disagreements. Existing scores and consumer product gates remain unchanged; no passing capability record is exported.
+
 ## Connected scale and recovery
 
 The existing MaaS proxy now provides a reachable live model endpoint, using the user's existing credential. This resolves inference access for the bounded public-data comparison; it does not restore cluster inspection access or supply physical CPU, admission, load or recovery evidence.
