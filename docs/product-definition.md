@@ -36,6 +36,10 @@ The initial document experiment checks only decision and verification behavior w
 
 Selection must respect a profile's evidenced input and concurrency conditions, fresh availability and task deadlines. A snapshot is not a reservation. Atomic admission, fairness across tenants, concurrent workers, queue persistence, backpressure and recovery belong in a later connected load test with the serving system. Hardware concurrency numbers in synthetic fixtures are illustrative conditions, not measurements.
 
+## Later operational validation
+
+After all required current gates are GREEN, apply the approach to a bounded RHPDS workload using StarGate for read-only evidence access first. Assess which tasks the available data can support, then compare shadow proposals with independently reviewed outcomes under a frozen protocol. RHPDS needs its own qualification matrix and production-release criteria. Keep the access and workload mappings in optional adapters; neither RHPDS nor StarGate becomes a core dependency. The [staged path](gap-closure.md#later-rhpds-validation-through-stargate) preserves the distinction between qualification, selection and permission to act.
+
 ## Attribution and contribution
 
 The user-supplied OCTO materials, “Private, Governed Agents on Hybrid CPU + GPU Inference” (draft v0.1) and “OCTO Demo: Validation JIRA Stories (V1–V18),” inform the document-workload scenario and validation questions. Their routing, evaluation, governance and resilience work remains credited to that effort. No text, deployment scripts, benchmark results or JIRA backlog is imported here.

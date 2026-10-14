@@ -138,6 +138,7 @@ The [gap-closure record](docs/gap-closure.md) tracks the evidence still required
 3. **Connected execution and scale:** enforce admission separately, then measure acceptable completion under mixed load, interruptions and changing capacity.
 4. **Learning that transfers:** test candidate lessons on new cases before promotion. Keep evaluation data separate from any future training or tuning.
 5. **Business validation:** measure reviewer effort and resources per acceptable outcome before claiming improvement or defining commercial packaging.
+6. **RHPDS validation through StarGate, after current gates are GREEN:** discover suitable operational evidence through read-only access, freeze a bounded workload evaluation, and compare shadow decisions with independently reviewed outcomes. RHPDS receives its own qualification and production-release gates; current prototype success does not establish production readiness. StarGate remains an optional adapter. See the [staged RHPDS path](docs/gap-closure.md#later-rhpds-validation-through-stargate).
 
 ## Engineering and evaluation discipline
 
