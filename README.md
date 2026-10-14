@@ -131,6 +131,8 @@ Run the original operations and candidate-memory examples with `.venv/bin/python
 
 ## Validation roadmap
 
+The [gap-closure record](docs/gap-closure.md) tracks the evidence still required and the first real-model findings without changing the rubric.
+
 1. **Measured capability evidence:** replace authored assumptions with results bound to a matching task, rubric, configuration and operating conditions. Preserve unknown and failed gates.
 2. **Independent workload evaluation:** freeze fresh annotated cases before authorized model runs. Compare adaptive selection with credible fixed-policy baselines using identical quality and scope checks.
 3. **Connected execution and scale:** enforce admission separately, then measure acceptable completion under mixed load, interruptions and changing capacity.
