@@ -1,0 +1,216 @@
+{
+  "schema_version": "sdavl.engineering-rubric/v1",
+  "methods": {
+    "TDD": "test-driven development; retain test-first RED and subsequent GREEN",
+    "EDD": "evaluation-driven development; preregister criteria, baselines and falsifiers",
+    "CDD": "contract-driven development; versioned typed boundaries",
+    "BDD": "behavior-driven development; executable observable scenarios",
+    "CBT": "independent component checks; acronym expansion not assumed"
+  },
+  "colors": {
+    "GREEN": "All checks affirmatively passed in the exact declared scope.",
+    "RED": "Demonstrated required-check failure; vetoes the aggregate.",
+    "AMBER": "Missing, skipped, unknown or insufficient evidence; not a pass."
+  },
+  "test_groups": {
+    "selector_tests": {
+      "prefix": "test_document_experiment.CapabilitySelectionTests.",
+      "minimum": 18
+    },
+    "verifier_tests": {
+      "prefix": "test_document_experiment.DocumentVerificationTests.",
+      "minimum": 6
+    },
+    "scenario_tests": {
+      "prefix": "test_document_experiment.FrozenExperimentTests.",
+      "minimum": 3
+    },
+    "authority_tests": {
+      "prefix": "test_loop.EvidenceAndAuthority.",
+      "minimum": 11
+    },
+    "memory_tests": {
+      "prefix": "test_loop.CandidateMemory.",
+      "minimum": 6
+    },
+    "workload_contract_tests": {
+      "prefix": "test_portability.PortableContracts.",
+      "minimum": 13
+    },
+    "matrix_tests": {
+      "prefix": "test_validation.MatrixRules.",
+      "minimum": 9
+    },
+    "schema_contract_tests": {
+      "prefix": "test_schema_sync.PublishedSchemaChecks.",
+      "minimum": 3
+    }
+  },
+  "gates": [
+    {
+      "id": "regression",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "CBT"
+      ],
+      "scope": "Complete current local unittest inventory",
+      "required_checks": [
+        "all_tests",
+        "test_inventory_complete",
+        "source_unchanged_during_run"
+      ]
+    },
+    {
+      "id": "contracts",
+      "category": "engineering",
+      "methods": [
+        "CDD"
+      ],
+      "scope": "Synthetic consumer inputs and published schema consistency",
+      "required_checks": [
+        "published_schemas_match",
+        "selector_tests",
+        "workload_contract_tests",
+        "schema_contract_tests"
+      ]
+    },
+    {
+      "id": "behaviors",
+      "category": "engineering",
+      "methods": [
+        "BDD"
+      ],
+      "scope": "20 frozen authored scenarios across three policies",
+      "required_checks": [
+        "scenario_tests",
+        "frozen_evaluation"
+      ]
+    },
+    {
+      "id": "selector",
+      "category": "engineering",
+      "methods": [
+        "CBT"
+      ],
+      "scope": "Workload-neutral selection on synthetic records",
+      "required_checks": [
+        "selector_tests"
+      ]
+    },
+    {
+      "id": "verifier",
+      "category": "engineering",
+      "methods": [
+        "CBT"
+      ],
+      "scope": "Reference-based fictional document answer checks",
+      "required_checks": [
+        "verifier_tests"
+      ]
+    },
+    {
+      "id": "evidence-authority",
+      "category": "engineering",
+      "methods": [
+        "CBT"
+      ],
+      "scope": "Local evidence, exact-read and authority boundaries",
+      "required_checks": [
+        "authority_tests",
+        "workload_contract_tests"
+      ]
+    },
+    {
+      "id": "candidate-memory",
+      "category": "engineering",
+      "methods": [
+        "CBT"
+      ],
+      "scope": "Local candidate persistence, scope, expiry and revocation",
+      "required_checks": [
+        "memory_tests"
+      ]
+    },
+    {
+      "id": "authored-evaluation",
+      "category": "engineering",
+      "methods": [
+        "EDD"
+      ],
+      "scope": "Same 20 authored cases and checks for adaptive and fixed baselines; no advantage claim",
+      "required_checks": [
+        "frozen_evaluation",
+        "scenario_tests"
+      ]
+    },
+    {
+      "id": "matrix-rules",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "CBT"
+      ],
+      "scope": "Scoped RED/GREEN/AMBER aggregation and retained-output protection",
+      "required_checks": [
+        "matrix_tests"
+      ]
+    },
+    {
+      "id": "prior-tdd-provenance",
+      "category": "process",
+      "methods": [
+        "TDD"
+      ],
+      "scope": "Original selector test-before-implementation sequence; not retroactively established",
+      "required_checks": [
+        "prior_selector_red_green_retained"
+      ]
+    },
+    {
+      "id": "measured-quality",
+      "category": "product",
+      "methods": [
+        "EDD"
+      ],
+      "scope": "Independent fresh workload quality under actual inference",
+      "required_checks": [
+        "fresh_independent_quality_passed"
+      ]
+    },
+    {
+      "id": "connected-scale",
+      "category": "product",
+      "methods": [
+        "EDD",
+        "BDD"
+      ],
+      "scope": "Measured acceptable completion under declared mixed load and recovery",
+      "required_checks": [
+        "live_scale_and_recovery_passed"
+      ]
+    },
+    {
+      "id": "business-value",
+      "category": "product",
+      "methods": [
+        "EDD"
+      ],
+      "scope": "Preregistered benefit and risk thresholds versus credible baselines",
+      "required_checks": [
+        "measured_business_thresholds_met"
+      ]
+    },
+    {
+      "id": "learning-transfer",
+      "category": "product",
+      "methods": [
+        "EDD"
+      ],
+      "scope": "Fresh-case comparison with and without candidate memory before promotion",
+      "required_checks": [
+        "independent_learning_transfer_passed"
+      ]
+    }
+  ]
+}

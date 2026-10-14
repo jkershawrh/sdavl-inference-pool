@@ -1,5 +1,7 @@
 # Validation and provenance
 
+The current [engineering validation rubric](engineering-validation.md) separates local correctness, process provenance and product claims. The [retained matrix implementation run](../evidence/validation-v1/README.md) records 69 passing tests and the remaining AMBER gates; rerun for the current source revision.
+
 The newer workload-side development experiment and its 57-test regression suite are documented in [document experiment results](document-experiment-results.md). The initial operational pilot below remains historical evidence with its original scope.
 
 ## Initial repository verification

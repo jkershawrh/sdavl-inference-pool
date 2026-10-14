@@ -1,0 +1,32 @@
+# Engineering validation rubric v1
+
+Protocol declared before implementing the matrix command on 2026-10-14. It supplements, and does not modify, the frozen document-workload v0.2 protocol or its outcomes.
+
+## Question and acceptance criteria
+
+Can the repository report scoped engineering checks without presenting passing synthetic tests as product qualification?
+
+The new command must discover and run the complete local unittest suite, retain its output, verify published schemas against their runtime models, and run the frozen document comparison. It must retain all 60 case/arm rows, reference the frozen manifest and capture hashes of relevant source, tests, contracts, fixtures, dependencies and this protocol before and after the run. A source change during collection is RED. Reports are written only to a new directory.
+
+The machine-readable definition is `contracts/engineering-rubric.json`. Each row declares its methods, scope and required checks. Required False is RED; all required checks exactly True is GREEN; missing, skipped or non-boolean checks are AMBER. RED dominates AMBER, which dominates GREEN. Empty gates cannot pass. Component coverage uses declared test-class prefixes and minimum counts; the full-suite gate additionally includes newly discovered tests. Counts guard against accidental loss, not semantic adequacy.
+
+Test these rules before implementation: all three colors, failed-check veto, empty/incomplete input, boolean strictness, invalid or duplicate gate definitions, separation of engineering from product scope, unchanged execution authority, empty/skipped/failed component runs, and refusal to overwrite a retained run. These are the falsifiers for the matrix implementation. The initial missing-module failure must be labeled as such, not as an observed runtime safety failure.
+
+## Current scope and gaps
+
+- TDD history for the original selector is **AMBER**: this repository has no retained test-before-implementation RED/GREEN sequence for that change. New tests cannot retroactively establish it. Retain the matrix command's new RED and GREEN evidence separately.
+- CDD checks cover strict request/capability/availability boundaries and published-schema consistency. They do not establish compatibility with a live external producer.
+- BDD checks exercise the frozen 20 scenarios and three policies. For example: given private work with only a public pool available, when selecting, then defer; given an unsupported answer, when verifying, then reject it. `fixtures/document-review/cases.json` and `expected.json` bind these assertions. An expected rejection is a successful guardrail check, not successful task completion.
+- CBT reports selector, verifier, operational-contract and memory tests separately. Components remain in this repository; no service integration is introduced.
+- EDD compares adaptive, fixed CPU and fixed GPU on the same authored cases. The fixed GPU's stronger result stays visible. It is development evaluation, not independent model-quality evidence.
+- Measured model quality, business value, connected scale and learning transfer remain **AMBER**. There is no new live inference, deployment, model training or automatic promotion in this change.
+
+## Running and interpreting the report
+
+Run `python -m sdavl.validation --output-dir runs/NEW-RUN`. Exit 0 means all rubric rows GREEN; 2 means RED; 3 means AMBER. The current full matrix is expected to be AMBER. `--require engineering` gates only engineering rows while still writing and printing the complete matrix, including process and product gaps. CI uses this engineering scope; its success must never be called product qualification.
+
+The run directory retains `matrix.json`, `tests.txt` and `document-experiment.json`. The matrix includes observations, provenance and artifact hashes. Data are locally collected, not independently attested. Current checks are recomputed, not imported from a previous GREEN. Process/product rows without collectors cannot turn GREEN by changing their labels. Adding a new measured gate requires an explicit protocol, collector, tests and review of its scope.
+
+## Next evaluation gates
+
+Before live quality or value claims, preregister a fresh independently labeled corpus, credible baselines, risk and benefit thresholds, all-case reporting and adjudication. Before scale claims, declare workload mix and load points, then measure quality, accepted completion, tail latency, admission races, fairness and interruption/recovery under actual load. Before learning claims, compare memory-enabled and memory-disabled decisions on new cases, retain counterexamples and require explicit promotion, expiry and revocation rules. These are independent gates; success in one does not promote another.

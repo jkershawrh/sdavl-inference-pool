@@ -1,0 +1,32 @@
+test_changed_contract_cannot_pass (test_schema_sync.PublishedSchemaChecks) ... ERROR
+test_declared_dialect_and_model_schema_match (test_schema_sync.PublishedSchemaChecks) ... ERROR
+test_missing_or_wrong_dialect_is_not_silently_ignored (test_schema_sync.PublishedSchemaChecks) ... ERROR
+
+======================================================================
+ERROR: test_changed_contract_cannot_pass (test_schema_sync.PublishedSchemaChecks)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_schema_sync.py", line 24, in test_changed_contract_cannot_pass
+    self.assertFalse(validation.schema_matches(published, schema))
+AttributeError: module 'sdavl.validation' has no attribute 'schema_matches'
+
+======================================================================
+ERROR: test_declared_dialect_and_model_schema_match (test_schema_sync.PublishedSchemaChecks)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_schema_sync.py", line 10, in test_declared_dialect_and_model_schema_match
+    self.assertTrue(validation.schema_matches(published, schema))
+AttributeError: module 'sdavl.validation' has no attribute 'schema_matches'
+
+======================================================================
+ERROR: test_missing_or_wrong_dialect_is_not_silently_ignored (test_schema_sync.PublishedSchemaChecks)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_schema_sync.py", line 18, in test_missing_or_wrong_dialect_is_not_silently_ignored
+    self.assertFalse(validation.schema_matches(published, schema))
+AttributeError: module 'sdavl.validation' has no attribute 'schema_matches'
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+FAILED (errors=3)

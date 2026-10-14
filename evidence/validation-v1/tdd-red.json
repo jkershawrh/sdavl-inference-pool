@@ -1,0 +1,13 @@
+{
+  "observed_at": "2026-10-14T22:55:17.325552+00:00",
+  "baseline_revision": "2a44acaf655da94acb3adac490076f2b12286903",
+  "command": "python -m unittest discover -s tests -p test_validation.py -v",
+  "exit_code": 1,
+  "expected_failure": "ModuleNotFoundError: No module named 'sdavl.validation'",
+  "scope": "New matrix tests written before implementation. Missing module, not a runtime safety incident. Does not establish prior selector TDD history.",
+  "artifact_sha256": "49bf08391ba910d878dcd54480d516d70f18605444e9784c477bf84ceb696f95",
+  "source_sha256": {
+    "tests/test_validation.py": "7fc6b4d835f5357d5e81460b60c50b946a089ff06f09d75514c4bc5710753724",
+    "docs/engineering-validation.md": "027b073214bce523aae0bfeb08c6a1dde30f37ed637c97b4e5d07eed2eae36d0"
+  }
+}

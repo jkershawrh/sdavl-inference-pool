@@ -1,0 +1,161 @@
+"""Collect fresh, local engineering checks; never authorize execution."""
+import argparse
+from datetime import datetime, timezone
+import hashlib
+import json
+from pathlib import Path
+import platform
+import subprocess
+import unittest
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def grade_checks(required, observations):
+    values = [observations.get(name) for name in required]
+    if any(value is False for value in values):
+        return 'RED'
+    return 'GREEN' if values and all(value is True for value in values) else 'AMBER'
+
+
+def aggregate(colors):
+    colors = list(colors)
+    if 'RED' in colors:
+        return 'RED'
+    return 'GREEN' if colors and all(color == 'GREEN' for color in colors) else 'AMBER'
+
+
+def build_matrix(rubric, observations):
+    rows, ids = [], set()
+    if not rubric.get('gates'):
+        raise ValueError('At least one scoped gate is required')
+    for gate in rubric['gates']:
+        required = gate.get('required_checks')
+        if (not isinstance(gate.get('id'), str) or not gate['id'] or gate['id'] in ids
+                or gate.get('category') not in {'engineering', 'process', 'product'}
+                or not isinstance(required, list) or not required
+                or any(not isinstance(name, str) or not name for name in required)
+                or len(set(required)) != len(required)
+                or not gate.get('scope')):
+            raise ValueError('Invalid or duplicate rubric gate')
+        ids.add(gate['id'])
+        rows.append({**gate, 'color': grade_checks(required, observations),
+                     'observations': {name: observations.get(name) for name in required}})
+    categories = {category: aggregate(row['color'] for row in rows if row['category'] == category)
+                  for category in sorted({row['category'] for row in rows})}
+    return {'schema_version': 'sdavl.engineering-matrix/v1', 'rows': rows,
+            'categories': categories, 'overall': aggregate(row['color'] for row in rows),
+            'authorizes_execution': False,
+            'boundary': 'Local source-bound observations, not independent attestation or product qualification.'}
+
+
+def check_tests(ids, outcomes, minimum):
+    values = [outcomes.get(name) for name in ids]
+    if any(value is False for value in values):
+        return False
+    if not ids or len(ids) < minimum or any(value is not True for value in values):
+        return None
+    return True
+
+
+def new_run_directory(path):
+    Path(path).mkdir(parents=True, exist_ok=False)
+
+
+def schema_matches(published, model_schema):
+    return published == {'$schema': 'https://json-schema.org/draft/2020-12/schema', **model_schema}
+
+
+def snapshot():
+    paths = [ROOT / 'requirements.txt', ROOT / 'CONTRIBUTING.md', ROOT / 'docs/engineering-validation.md',
+             ROOT / 'docs/document-experiment-protocol.md']
+    for folder in ('sdavl', 'tests', 'contracts', 'fixtures', 'vendor', '.github'):
+        paths.extend(p for p in (ROOT / folder).rglob('*')
+                     if p.is_file() and '__pycache__' not in p.parts and p.suffix != '.pyc')
+    return {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
+            for p in sorted(paths)}
+
+
+def test_ids(suite):
+    for item in suite:
+        if isinstance(item, unittest.TestSuite):
+            yield from test_ids(item)
+        else:
+            yield item.id()
+
+
+def collect(output):
+    from .capability_selection import Availability, CapabilityRecord, TaskRequest
+    from .document_experiment import run
+
+    output = Path(output)
+    new_run_directory(output)
+    started = datetime.now(timezone.utc).isoformat()
+    before = snapshot()
+    rubric = json.loads((ROOT / 'contracts/engineering-rubric.json').read_text())
+    observations = {}
+    suite = unittest.defaultTestLoader.discover(str(ROOT / 'tests'))
+    planned = list(test_ids(suite))
+    with (output / 'tests.txt').open('x') as stream:
+        result = unittest.TextTestRunner(stream=stream, verbosity=2).run(suite)
+    outcomes = dict.fromkeys(planned, True)
+    for test, _ in result.skipped + result.expectedFailures:
+        outcomes[test.id()] = None
+    for test, _ in result.failures + result.errors:
+        outcomes[test.id()] = False
+    for test in result.unexpectedSuccesses:
+        outcomes[test.id()] = False
+    observations['all_tests'] = check_tests(set(planned), outcomes, 1)
+    observations['test_inventory_complete'] = len(planned) == len(set(planned)) == result.testsRun
+    component_counts = {}
+    for name, spec in rubric['test_groups'].items():
+        ids = {test for test in planned if test.startswith(spec['prefix'])}
+        observations[name] = check_tests(ids, outcomes, spec['minimum'])
+        component_counts[name] = len(ids)
+
+    schema_models = {'availability': Availability, 'capability-record': CapabilityRecord, 'task-request': TaskRequest}
+    observations['published_schemas_match'] = all(
+        schema_matches(json.loads((ROOT / ('contracts/' + name + '.schema.json')).read_text()), model.model_json_schema())
+        for name, model in schema_models.items())
+    try:
+        experiment = run()
+        observations['frozen_evaluation'] = (
+            not experiment['expectation_mismatches'] and len(experiment['rows']) == 60
+            and set(experiment['summaries']) == {'adaptive', 'fixed_cpu', 'fixed_gpu'}
+            and all(summary['planned_cases'] == 20 for summary in experiment['summaries'].values())
+            and experiment['model_calls'] == 0 and experiment['workload_actions'] == 0
+            and experiment['authorizes_execution'] is False)
+    except Exception as exc:
+        observations['frozen_evaluation'] = False
+        experiment = {'error': type(exc).__name__, 'message': str(exc), 'authorizes_execution': False}
+    (output / 'document-experiment.json').write_text(json.dumps(experiment, indent=2) + '\n')
+    observations['source_unchanged_during_run'] = before == snapshot()
+    report = build_matrix(rubric, observations)
+    revision = subprocess.run(['git', '-C', str(ROOT), 'rev-parse', 'HEAD'], capture_output=True, text=True)
+    report.update(generated_at=datetime.now(timezone.utc).isoformat(), started_at=started,
+                  source_revision=revision.stdout.strip() if revision.returncode == 0 else None,
+                  source_revision_note='HEAD at collection; source_sha256 binds exact working files, including uncommitted edits.',
+                  source_sha256=before, python=platform.python_version(),
+                  test_count=result.testsRun, component_test_counts=component_counts,
+                  test_outcomes=outcomes,
+                  artifact_sha256={name: hashlib.sha256((output / name).read_bytes()).hexdigest()
+                                   for name in ('tests.txt', 'document-experiment.json')})
+    (output / 'matrix.json').write_text(json.dumps(report, indent=2) + '\n')
+    return report
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output-dir', required=True, type=Path, help='New directory for retained evidence.')
+    parser.add_argument('--require', choices=('all', 'engineering'), default='all',
+                        help='Exit-code scope; all rows remain visible in either mode.')
+    args = parser.parse_args()
+    report = collect(args.output_dir)
+    print(json.dumps({key: report[key] for key in ('overall', 'categories', 'test_count', 'rows')}, indent=2))
+    color = report['overall'] if args.require == 'all' else report['categories']['engineering']
+    return {'GREEN': 0, 'RED': 2, 'AMBER': 3}[color]
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

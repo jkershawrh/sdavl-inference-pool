@@ -1,0 +1,8 @@
+{
+  "observed_at": "2026-10-14T22:57:26.996353+00:00",
+  "command": "python -m unittest discover -s tests -p test_schema_sync.py -v",
+  "exit_code": 1,
+  "scope": "Regression tests for schema-dialect comparison after the first matrix run exposed a metadata-only false failure.",
+  "test_sha256": "1066c75f8bfb5f847b8b96c6da68afecd92cbdfc73d6e882645cc6bed4ec7c39",
+  "artifact_sha256": "8288888ed3e3a8a2212cffb0a38ceaddc228d24d6c22e3ef1f5432f48f12fd44"
+}

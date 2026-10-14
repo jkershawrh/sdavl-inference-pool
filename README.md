@@ -6,7 +6,7 @@ Workload-Side Inference starts with the business task: the result needed, the av
 
 This repository, `sdavl-inference-pool`, develops that approach through **SDAVL: Sense → Decide → Act → Verify → Learn**. The inference pool is logical: existing capabilities can serve workloads without physically moving models to each application.
 
-**Current status:** an executable offline prototype with 57 passing tests. Capability selection, task-specific verification and bounded candidate memory are implemented as experiments. Live dispatch, production admission, broad scalability and measurable business benefit remain to be validated.
+**Current status:** an executable offline prototype. Capability selection, task-specific verification and bounded candidate memory are implemented as experiments. The [validation rubric](docs/engineering-validation.md) reports engineering checks separately from unproven product claims. Live dispatch, production admission, broad scalability and measurable business benefit remain to be validated.
 
 ## The business problem
 
@@ -98,7 +98,7 @@ The document experiment evaluates **20 authored scenarios under three policies**
 
 Adaptive selection produced 10 accepted extractions. Fixed GPU produced the same 10 plus one correct request for human review. Adaptive selection's three incorrect or late answer stubs were rejected by the verifier. These results do **not** establish an adaptive advantage overall.
 
-All capability profiles, quality statements, timings and answers in this experiment are synthetic. There are zero model calls and zero workload actions. The 57-test suite also preserves the original operational/memory checks and tests a non-document contract against the same selector. This is engineering evidence about controlled behavior, not a model-quality, financial or scalability benchmark.
+All capability profiles, quality statements, timings and answers in this experiment are synthetic. There are zero model calls and zero workload actions. The regression suite also preserves the original operational/memory checks and tests a non-document contract against the same selector. This is engineering evidence about controlled behavior, not a model-quality, financial or scalability benchmark.
 
 Read the [experiment protocol](docs/document-experiment-protocol.md), [results](docs/document-experiment-results.md) and [validation history](docs/validation.md).
 
@@ -137,4 +137,12 @@ Run the original operations and candidate-memory examples with `.venv/bin/python
 4. **Learning that transfers:** test candidate lessons on new cases before promotion. Keep evaluation data separate from any future training or tuning.
 5. **Business validation:** measure reviewer effort and resources per acceptable outcome before claiming improvement or defining commercial packaging.
 
-When contributing, keep operational captures, credentials and runtime memory out of Git. Changes to evidence, selection, authority or outcome semantics need relevant boundary tests. Preserve the hashes and attribution of the vendored snapshot.
+## Engineering and evaluation discipline
+
+We use **TDD** (test-driven development), **EDD** (evaluation-driven development), **CDD** (contract-driven development), **BDD** (behavior-driven development) and **CBT** (independent component checks, following the existing repository convention). The [contribution rules](CONTRIBUTING.md) require declared hypotheses and baselines, versioned contracts, observable scenarios, retained test-first evidence and component boundary checks.
+
+The [machine-readable rubric](contracts/engineering-rubric.json) reports **GREEN** for complete scoped evidence, **RED** for a demonstrated required failure and **AMBER** for missing or insufficient evidence. Failures cannot be averaged away. Passing synthetic software checks does not establish model quality, business value, scale or learning transfer, and no grade grants execution authority.
+
+Run `.venv/bin/python -m sdavl.validation --output-dir runs/NEW-RUN --require engineering` to retain the complete test output, frozen evaluation and matrix. CI gates engineering checks and retains the product gaps. The [validation protocol](docs/engineering-validation.md) explains scope, exit codes and the original selector's unresolved TDD provenance. Approved changes go directly to main after checks.
+
+Keep operational captures, credentials and runtime memory out of Git. Preserve the hashes and attribution of the vendored snapshot.
