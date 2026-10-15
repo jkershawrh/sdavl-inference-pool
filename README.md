@@ -100,6 +100,8 @@ Fabric's subsequent [source-alignment revision](https://github.com/jkershawrh/go
 
 Fabric's later [standalone checker repair](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/clause-evidence-results-v6.md) passes 89/89 exposed response replays across 88 identities, with zero new model calls and retained behavioral RED/GREEN evidence. Its optional live adapter and nine-case diagnostic gate are now implemented, and the [frozen live probe passed 9/9](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/clause-live-probe-results-v6.md). It produced three automatic completions and six correct reviews; all eighteen model/baseline decisions completed and two audits reproduced exactly. New-cohort inference has not begun; the earlier 34/40 confirmation remains RED.
 
+Fabric's [new reference boundary](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/clause-reference-v2.md) now distinguishes a reproducible 80-case proposal from adopted evaluation references. It refuses unadopted or altered records. The owner decision remains pending; no new-case quality result or capability is imported here.
+
 An optional [three-way clause adapter](docs/clause-adapter-protocol-v1.md) now supplies category-specific requests and reference-based answer checks through the unchanged selector. It binds category, excerpt, request, profile, rubric and deadline, and separates correct review from automatic completion. Ten component tests and the full 112-test engineering matrix pass. This is an offline adapter with authored references; the versioned producer handoff, live dispatch and compatible quality/load evidence remain unimplemented.
 
 ## What the current evidence shows
