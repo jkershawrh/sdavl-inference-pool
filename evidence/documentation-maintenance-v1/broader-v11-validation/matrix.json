@@ -1,0 +1,541 @@
+{
+  "schema_version": "sdavl.engineering-matrix/v2",
+  "rows": [
+    {
+      "id": "regression",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "CBT"
+      ],
+      "scope": "Complete current local unittest inventory",
+      "required_checks": [
+        "all_tests",
+        "test_inventory_complete",
+        "source_unchanged_during_run"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "all_tests": true,
+        "test_inventory_complete": true,
+        "source_unchanged_during_run": true
+      }
+    },
+    {
+      "id": "contracts",
+      "category": "engineering",
+      "methods": [
+        "CDD"
+      ],
+      "scope": "Synthetic consumer inputs and published schema consistency",
+      "required_checks": [
+        "published_schemas_match",
+        "selector_tests",
+        "workload_contract_tests",
+        "schema_contract_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "published_schemas_match": true,
+        "selector_tests": true,
+        "workload_contract_tests": true,
+        "schema_contract_tests": true
+      }
+    },
+    {
+      "id": "behaviors",
+      "category": "engineering",
+      "methods": [
+        "BDD"
+      ],
+      "scope": "20 frozen authored scenarios across three policies",
+      "required_checks": [
+        "scenario_tests",
+        "frozen_evaluation"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "scenario_tests": true,
+        "frozen_evaluation": true
+      }
+    },
+    {
+      "id": "selector",
+      "category": "engineering",
+      "methods": [
+        "CBT"
+      ],
+      "scope": "Workload-neutral selection on synthetic records",
+      "required_checks": [
+        "selector_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "selector_tests": true
+      }
+    },
+    {
+      "id": "verifier",
+      "category": "engineering",
+      "methods": [
+        "CBT"
+      ],
+      "scope": "Reference-based fictional document answer checks",
+      "required_checks": [
+        "verifier_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "verifier_tests": true
+      }
+    },
+    {
+      "id": "evidence-authority",
+      "category": "engineering",
+      "methods": [
+        "CBT"
+      ],
+      "scope": "Local evidence, exact-read and authority boundaries",
+      "required_checks": [
+        "authority_tests",
+        "workload_contract_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "authority_tests": true,
+        "workload_contract_tests": true
+      }
+    },
+    {
+      "id": "candidate-memory",
+      "category": "engineering",
+      "methods": [
+        "CBT"
+      ],
+      "scope": "Local candidate persistence, scope, expiry and revocation",
+      "required_checks": [
+        "memory_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "memory_tests": true
+      }
+    },
+    {
+      "id": "authored-evaluation",
+      "category": "engineering",
+      "methods": [
+        "EDD"
+      ],
+      "scope": "Same 20 authored cases and checks for adaptive and fixed baselines; no advantage claim",
+      "required_checks": [
+        "frozen_evaluation",
+        "scenario_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "frozen_evaluation": true,
+        "scenario_tests": true
+      }
+    },
+    {
+      "id": "matrix-rules",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "CBT"
+      ],
+      "scope": "Scoped RED/GREEN/AMBER aggregation and retained-output protection",
+      "required_checks": [
+        "matrix_tests",
+        "historical_observation_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "matrix_tests": true,
+        "historical_observation_tests": true
+      }
+    },
+    {
+      "id": "local-admission",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Single-host dedicated SQLite budget, synthetic scope checks, competing processes, dispatch-intent/cancellation/recovery boundaries; no live scale claim",
+      "required_checks": [
+        "admission_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "admission_tests": true
+      }
+    },
+    {
+      "id": "clause-adapter",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Optional three-way clause requests and offline pinned-reference verification on authored fixtures; unchanged selector; no live inference or producer compatibility claim",
+      "required_checks": [
+        "clause_adapter_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "clause_adapter_tests": true
+      }
+    },
+    {
+      "id": "prior-tdd-provenance",
+      "category": "process",
+      "methods": [
+        "TDD"
+      ],
+      "scope": "Historical original-selector finding remains RED; explicitly excepted from required aggregation by owner decision, conditional on unchanged approval and history evidence.",
+      "required_checks": [
+        "prior_selector_red_green_retained"
+      ],
+      "legacy_exception": "original-selector-before-tdd-request",
+      "color": "RED",
+      "required_for_overall": false,
+      "disposition": "approved_legacy_exception",
+      "observations": {
+        "prior_selector_red_green_retained": false
+      }
+    },
+    {
+      "id": "legacy-exception-boundary",
+      "category": "process",
+      "methods": [
+        "TDD",
+        "CBT"
+      ],
+      "scope": "Retained owner-approved original-selector exception and tested aggregation boundary; subsequent changes remain subject to CONTRIBUTING test-first requirements. This is not a claim of repository-wide historical TDD.",
+      "required_checks": [
+        "selector_legacy_exception_valid",
+        "legacy_exception_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "selector_legacy_exception_valid": true,
+        "legacy_exception_tests": true
+      }
+    },
+    {
+      "id": "measured-quality",
+      "category": "product",
+      "methods": [
+        "EDD"
+      ],
+      "scope": "Independent fresh workload quality under actual inference",
+      "required_checks": [
+        "fresh_independent_quality_passed"
+      ],
+      "color": "AMBER",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "fresh_independent_quality_passed": null
+      }
+    },
+    {
+      "id": "connected-scale",
+      "category": "product",
+      "methods": [
+        "EDD",
+        "BDD"
+      ],
+      "scope": "Measured acceptable completion under declared mixed load and recovery",
+      "required_checks": [
+        "live_scale_and_recovery_passed"
+      ],
+      "color": "AMBER",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "live_scale_and_recovery_passed": null
+      }
+    },
+    {
+      "id": "business-value",
+      "category": "product",
+      "methods": [
+        "EDD"
+      ],
+      "scope": "Preregistered benefit and risk thresholds versus credible baselines",
+      "required_checks": [
+        "measured_business_thresholds_met"
+      ],
+      "color": "AMBER",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "measured_business_thresholds_met": null
+      }
+    },
+    {
+      "id": "learning-transfer",
+      "category": "product",
+      "methods": [
+        "EDD"
+      ],
+      "scope": "Fresh-case comparison with and without candidate memory before promotion",
+      "required_checks": [
+        "independent_learning_transfer_passed"
+      ],
+      "color": "AMBER",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "independent_learning_transfer_passed": null
+      }
+    }
+  ],
+  "categories": {
+    "engineering": "GREEN",
+    "process": "GREEN",
+    "product": "AMBER"
+  },
+  "overall": "AMBER",
+  "overall_including_excepted_history": "RED",
+  "authorizes_execution": false,
+  "boundary": "Local source-bound observations, not independent attestation or product qualification.",
+  "generated_at": "2026-10-15T17:46:15.624016+00:00",
+  "started_at": "2026-10-15T17:46:14.286529+00:00",
+  "source_revision": "3017d69be454aea9a18866578a98a11f1d1875e9",
+  "source_revision_note": "HEAD at collection; source_sha256 binds exact working files, including uncommitted edits.",
+  "source_sha256": {
+    ".github/workflows/validate.yml": "f8bfb2c468d1ab99d87a6b4a241f8851f0eab4e9c9b6660fd8e5ee5ae2220ad3",
+    "CONTRIBUTING.md": "e6a2be9a5681701898a82572c279ad5129dc9c8f7a960d09a085cf2a340a529a",
+    "contracts/availability.schema.json": "44ebb7c1a575137826ff372068bdbc4c9912a4110e80e7cfb0f2ae235a3b0a0a",
+    "contracts/capability-record.schema.json": "ac0958e292aafeb741bc85e2fd7808ddf3840fb15fe898571404c973b3b6af05",
+    "contracts/engineering-rubric.json": "0538ed262887d5ea5124cc410d0eb66142cd377eb31cbb4eb659bce954e8e04c",
+    "contracts/task-request.schema.json": "e3ca91ce2e894f5ff072b28d83e939f058cab90de8dd0f02d2766cfdd6cdc6b0",
+    "docs/admission-protocol-v1.md": "553db41088b8aa23f18e3fefe238e5c40c2b63973987a39f858aae3a3f73fe96",
+    "docs/clause-adapter-protocol-v1.md": "80d5b7a64e9148849429a1cb68cd524cc2cef3fc79c6fc2f301653ff986e8e60",
+    "docs/document-experiment-protocol.md": "de155c3e0c0f5aff39d3af9d2449dab342e8a991d9d884ee974a2d0bdf6d38dc",
+    "docs/engineering-validation.md": "07ab800ba2b22913c9c6e05dd507de2ccaaf0da5c683a5e265388802ae61f08f",
+    "evidence/legacy-exception-v1/decision.json": "a433d8012c15d9fe8960bbd8730cef7870f31a404a7b343fc1712ff6251f37c2",
+    "evidence/selector-history-v1/audit.json": "d8adcd7e13fb5f5a2ddc5814879c4069c7fef36c8304544a31905fb0d6e0e219",
+    "fixtures/document-review/base.json": "6421d71040179961a20a73cce9aaf73f2d178611b4267903a15972640c64fe8a",
+    "fixtures/document-review/cases.json": "8bef8a9e90f8cb89c484c26f653b85837d79418cb419fd2661a82566d5f24012",
+    "fixtures/document-review/expected.json": "b95b28a24e1ef7f3c735580b5109eae98fc19615ce58327b8f9b8b9ebf83c01a",
+    "fixtures/document-review/manifest.json": "982897a14b3b8b28877256354cc75df14279aea0e1eb1f47ca3ac766458b5362",
+    "fixtures/document-review/references.json": "63c972c1587c322b3e70fec8345a3e47c723f894118a1188bd364a132042bc53",
+    "fixtures/document-review/responses.json": "e30aca4e37fbd24321ade682cdd068aeef7cbb2a9bc1363bbcf3e8178b7dd134",
+    "fixtures/workloads.json": "85eaacda4b458b4230a2ee32850bf751525ae5c845f864fdcc538e8261bfa5af",
+    "requirements.txt": "c66806bc651675d37e2d17328481e6c8745c9fa6876c87d91afa065c14bccc57",
+    "sdavl/__init__.py": "b3894f200a895db87206acb06ccb62b9d11ee62eeb91a1eef885ff310d0e3641",
+    "sdavl/admission.py": "c328735a2be5559323b7da7c21ec26c875f230365bf03029955d03fb97a414fa",
+    "sdavl/capability_selection.py": "e0cd6d7e2787fc93726160bf71680a3ea004aa2eb2eb2379e27b0744a1324b9a",
+    "sdavl/clause_workload.py": "17c843f7fd28e2982556b4b3a6b1b7c5f974e79e6af304d0ee9c815c67b110c1",
+    "sdavl/demo.py": "b609cda41b7149647eb801d5221f3cea129f69e482404c8a2692f17e41dd2686",
+    "sdavl/demo_data.py": "5589a737da0bd37f55d05ec6112f279ae7cf0bc030594990b31c5d829221ece3",
+    "sdavl/document_experiment.py": "39c5747cf43a65597df8e010a39630012ff139280b33db42bce38c106fcb519e",
+    "sdavl/document_workload.py": "b808a8c4864e0a39663807acceefb17fb9244240ccaa566ffcd64fa94be4d22c",
+    "sdavl/learning_memory.py": "bae2be4f9486b4c71e5e1451b16befebf774ac6f5cac3fcc695dfd6665d0c7a8",
+    "sdavl/loop.py": "02b32ed992b64bc64c1ff3233ed6fb703ec168ad1138f1ad45a7898d2d04b4ac",
+    "sdavl/memory_adapter.py": "329ce435668c033241ae173ccdbe662e3e6a028ae4f8adac34f89bf883a4f41f",
+    "sdavl/portability.py": "016f631104a3c220ae6b8c9d773352b6baf3a62cf9505f0cec04eb7975f2dc20",
+    "sdavl/validation.py": "0b29f96b558e1b0fee49c8e4718d17e5cc19179b8588fb599e96f7c89224c01c",
+    "sdavl/workloads.py": "db6a813435506070ec53a4891ac6f0146608afb75a9f02451df0441ed2021c26",
+    "tests/test_admission.py": "b403031f399eac2dcd081dbbc499dc10e4f4390fd649ef707e43b53ea0a4e032",
+    "tests/test_admission_storage.py": "859175d2b6e2f71876a3ac9a20193287dc611fbcd5cb563b9bb3379f39753491",
+    "tests/test_clause_workload.py": "44a4dd6eef935f208298a683e230901d886490552e440fa1ab1e34c3a70329e8",
+    "tests/test_document_experiment.py": "68fbb440a9bed759bd51bbbeae30b1990e49d09a8133bdd98a2548bb9ed075d2",
+    "tests/test_historical_process.py": "d6907534f422f2e239942ccedad824701a0afa0223d61ad2bc8d4d20f6a7a307",
+    "tests/test_legacy_exception.py": "61a7e594f0d3ea2966daf9856df9356e20147f21d770839aea0fe736ce6eb635",
+    "tests/test_loop.py": "86fa0e0235042dce2dbdc0b9920df04cd710dbab4e22f6918c44b2a1d2aae821",
+    "tests/test_portability.py": "7390ced1e7e0aa947cd9d486265243699cc2b76477e54d86a371b6dd8c13de38",
+    "tests/test_schema_sync.py": "1066c75f8bfb5f847b8b96c6da68afecd92cbdfc73d6e882645cc6bed4ec7c39",
+    "tests/test_validation.py": "7fc6b4d835f5357d5e81460b60c50b946a089ff06f09d75514c4bc5710753724",
+    "vendor/CASCADE_LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "vendor/README.md": "ee4402549247ef1849cbe4bd28b89edfe13383a4fae2eb2b760fb966b004f985",
+    "vendor/cascade_compression/__init__.py": "c099243f898fe8ddd29caa0736349db51956c9166b82d192f45ac213ddc52d6c",
+    "vendor/cascade_compression/cascade/__init__.py": "57c63f1b232c7b79b3bbac74b1e55c3f4052ffa1fac0d5235387f1a54a2d2c70",
+    "vendor/cascade_compression/cascade/evidence.py": "41fa17b020cc95514f2b3266dd360e2c7a28e2ef9e64444aaa9503e8d5cf72a2",
+    "vendor/cascade_compression/cascade/memory.py": "a9d175fe4cf9b40d703dd72491f5dfc4ecf66f5f3b6ae0066273546a8077c856",
+    "vendor/cascade_compression/cascade/pipeline.py": "61991de9cd94b6971a28d422bd6efca3bcc0c26ba2d7578bb3d67407a29ecb9e",
+    "vendor/cascade_compression/cascade/promotion.py": "a31472b329a425997bfc2162b78bb89647cdf55273735086be58db05d8b30126",
+    "vendor/cascade_compression/cascade/protocol.py": "2b690a7ceb01d355171397ce870dbcb217d2e186a55c269c30f75cec51cba0f2",
+    "vendor/cascade_compression/cascade/recall.py": "63d6c55093f5ad4f2649d2626ea85a4ca6a08db1f8dbfa3570db512b1be3ade2",
+    "vendor/cascade_compression/cascade/router.py": "0bb59f7bf6de92132c8ff1c384bf4bfda715087dad92fb40df2b4bbf3ce79be5",
+    "vendor/cascade_compression/grades.py": "bc63012f4ff4c3c028cb2ced9fd3052fe87eb6696aec56e9c649a9b2e3d5f83d",
+    "vendor/cascade_compression/infra/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vendor/cascade_compression/infra/fleet_manager.py": "18ff5476e44e72561c4768bfbdd341bc4236f34139092d7674b64754742de2f3",
+    "vendor/cascade_compression/infra/scaler.py": "496c8a420e972f5173d15d8168e437e5fd9a612d9ef896a6e852e33f9b3695a0",
+    "vendor/cascade_compression/resources.py": "371ec235705425a43eefa3d1622c8825f6c23345f7c9b911467209c5ed3847a3",
+    "vendor/cascade_compression/routing/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vendor/cascade_compression/routing/bootstrapper.py": "c9fd6212b448e86bfc0cc944e3d4b9d96b050c11e3a461cee9cb00b468663925",
+    "vendor/cascade_compression/routing/corpora.py": "c81ac1e35043f3858c3a036bf3718488f6a67999f1ca8df1b398e006e17be701",
+    "vendor/cascade_compression/routing/models.py": "0774f794236c8e3128e31ed8e87cfbd934fe5676ae8f252cb29dd693d2266df3",
+    "vendor/cascade_compression/routing/strategy_router.py": "ff99cdd23f76d733f1af7b86d8234fa6e9ed28539b664db36744e30914a0bc12",
+    "vendor/cascade_compression/routing/task_mapping.py": "329028aab01cbafdd7f20163436ffaa0dbfed760bc3b16ec9b4f4c2b726cbeba",
+    "vendor/provenance.json": "30ec5aadbfe8e8116b8b294aa2c6de8429439bf3938ae5cd32454c7dda5864bd"
+  },
+  "python": "3.9.6",
+  "test_count": 112,
+  "component_test_counts": {
+    "selector_tests": 18,
+    "verifier_tests": 6,
+    "scenario_tests": 3,
+    "authority_tests": 11,
+    "memory_tests": 6,
+    "workload_contract_tests": 13,
+    "matrix_tests": 9,
+    "schema_contract_tests": 3,
+    "admission_tests": 23,
+    "historical_observation_tests": 4,
+    "legacy_exception_tests": 6,
+    "clause_adapter_tests": 10
+  },
+  "test_outcomes": {
+    "test_admission.AdmissionTests.test_clock_regression_and_naive_time_fail_without_mutation": true,
+    "test_admission.AdmissionTests.test_competing_claims_have_one_winner_across_processes": true,
+    "test_admission.AdmissionTests.test_dispatch_cancellation_retains_capacity_until_matching_terminal_receipt": true,
+    "test_admission.AdmissionTests.test_dispatch_rechecks_remaining_deadline_and_releases_failed_screen": true,
+    "test_admission.AdmissionTests.test_entire_budget_envelope_requires_exact_load_and_input_evidence": true,
+    "test_admission.AdmissionTests.test_expired_reservation_and_deferral_do_not_reset_or_roll_back_expiry": true,
+    "test_admission.AdmissionTests.test_explicit_deferred_retry_keeps_deadline_and_transition_history": true,
+    "test_admission.AdmissionTests.test_invalid_contracts_and_budgets_are_rejected": true,
+    "test_admission.AdmissionTests.test_late_terminal_receipt_releases_unknown_but_retains_missed_deadline": true,
+    "test_admission.AdmissionTests.test_pending_cancellation_releases_once_and_cannot_be_dispatched": true,
+    "test_admission.AdmissionTests.test_process_contention_never_overbooks_and_keeps_every_request": true,
+    "test_admission.AdmissionTests.test_qualification_scope_quality_input_and_validity_are_rechecked": true,
+    "test_admission.AdmissionTests.test_reconfiguration_is_blocked_by_reserved_and_uncertain_work": true,
+    "test_admission.AdmissionTests.test_request_identity_cannot_be_reused_with_changed_intent": true,
+    "test_admission.AdmissionTests.test_reservation_is_bound_and_never_authority_or_execution": true,
+    "test_admission.AdmissionTests.test_restart_and_timeout_keep_uncertain_dispatch_and_forbid_reclaim": true,
+    "test_admission.AdmissionTests.test_selected_proposal_requires_exact_binding_and_false_authority": true,
+    "test_admission.AdmissionTests.test_terminal_receipt_requires_attempt_and_is_idempotent_not_task_verification": true,
+    "test_admission.AdmissionTests.test_unconfigured_or_changed_profile_and_oversized_slot_request_reject": true,
+    "test_admission.AdmissionTests.test_unknown_database_schema_is_refused_without_changing_it": true,
+    "test_admission.AdmissionTests.test_weighted_slots_and_duplicate_reservation": true,
+    "test_admission_storage.AdmissionStorageTests.test_missing_version_metadata_is_explicitly_refused_without_repair": true,
+    "test_admission_storage.AdmissionStorageTests.test_oversized_integer_request_is_retained_as_rejected": true,
+    "test_clause_workload.ClauseAdapterTests.test_boolean_request_budget_cannot_equal_an_integer_binding": true,
+    "test_clause_workload.ClauseAdapterTests.test_category_and_exact_excerpt_are_bound_without_reference_leakage": true,
+    "test_clause_workload.ClauseAdapterTests.test_correct_automatic_decisions_are_separate_from_correct_review": true,
+    "test_clause_workload.ClauseAdapterTests.test_deadline_is_strict_and_boolean_time_is_not_a_duration": true,
+    "test_clause_workload.ClauseAdapterTests.test_existing_selector_requires_exact_task_and_rubric": true,
+    "test_clause_workload.ClauseAdapterTests.test_incorrect_malformed_or_unnecessary_review_is_rejected": true,
+    "test_clause_workload.ClauseAdapterTests.test_invalid_input_scope_and_budgets_are_refused": true,
+    "test_clause_workload.ClauseAdapterTests.test_protocol_is_bound_in_validation_snapshot": true,
+    "test_clause_workload.ClauseAdapterTests.test_reference_digest_and_full_task_binding_are_required": true,
+    "test_clause_workload.ClauseAdapterTests.test_request_selection_profile_and_subject_substitution_are_rejected": true,
+    "test_document_experiment.CapabilitySelectionTests.test_actual_slots_must_cover_requested_concurrency": true,
+    "test_document_experiment.CapabilitySelectionTests.test_boolean_sizes_negative_slots_naive_times_and_extra_fields_rejected": true,
+    "test_document_experiment.CapabilitySelectionTests.test_duplicate_observation_or_record_fails_instead_of_selecting_one": true,
+    "test_document_experiment.CapabilitySelectionTests.test_existing_load_is_included_in_the_evidenced_concurrency_point": true,
+    "test_document_experiment.CapabilitySelectionTests.test_expired_and_future_qualification_cannot_route": true,
+    "test_document_experiment.CapabilitySelectionTests.test_fixed_arm_uses_same_boundaries": true,
+    "test_document_experiment.CapabilitySelectionTests.test_independent_non_document_task_uses_unchanged_selector": true,
+    "test_document_experiment.CapabilitySelectionTests.test_input_and_deadline_limits_are_selection_constraints": true,
+    "test_document_experiment.CapabilitySelectionTests.test_missing_active_load_is_not_assumed_idle": true,
+    "test_document_experiment.CapabilitySelectionTests.test_missing_load_evidence_is_not_zero_latency_or_unlimited_capacity": true,
+    "test_document_experiment.CapabilitySelectionTests.test_order_does_not_change_choice": true,
+    "test_document_experiment.CapabilitySelectionTests.test_public_pool_cannot_receive_private_work": true,
+    "test_document_experiment.CapabilitySelectionTests.test_qualification_is_explicitly_synthetic_and_cannot_grant_authority": true,
+    "test_document_experiment.CapabilitySelectionTests.test_reference_and_expected_answers_do_not_enter_selection": true,
+    "test_document_experiment.CapabilitySelectionTests.test_stale_future_missing_and_wrong_configuration_availability": true,
+    "test_document_experiment.CapabilitySelectionTests.test_task_rubric_environment_and_units_are_exact_boundaries": true,
+    "test_document_experiment.CapabilitySelectionTests.test_unknown_and_failed_quality_cannot_route": true,
+    "test_document_experiment.CapabilitySelectionTests.test_unmeasured_intermediate_concurrency_is_not_interpolated": true,
+    "test_document_experiment.DocumentVerificationTests.test_exact_value_and_source_span_accepted": true,
+    "test_document_experiment.DocumentVerificationTests.test_late_answer_cannot_be_counted_as_success": true,
+    "test_document_experiment.DocumentVerificationTests.test_missing_and_extra_fields_rejected": true,
+    "test_document_experiment.DocumentVerificationTests.test_wrong_document_profile_request_and_selection_binding_rejected": true,
+    "test_document_experiment.DocumentVerificationTests.test_wrong_source_span_cannot_pass_even_with_correct_value": true,
+    "test_document_experiment.DocumentVerificationTests.test_wrong_value_bool_or_missing_citation_rejected": true,
+    "test_document_experiment.FrozenExperimentTests.test_every_planned_case_retained_and_expectations_match": true,
+    "test_document_experiment.FrozenExperimentTests.test_fixed_gpu_successes_and_adaptive_failures_remain_visible": true,
+    "test_document_experiment.FrozenExperimentTests.test_tampered_fixture_cannot_be_silently_replayed": true,
+    "test_historical_process.HistoricalProcessTests.test_a_changed_pin_is_not_a_route_to_retroactive_green": true,
+    "test_historical_process.HistoricalProcessTests.test_missing_or_changed_audit_cannot_claim_verified_history": true,
+    "test_historical_process.HistoricalProcessTests.test_process_failure_leaves_engineering_scope_distinct": true,
+    "test_historical_process.HistoricalProcessTests.test_recovered_contrary_history_is_false_not_unknown_or_passed": true,
+    "test_legacy_exception.LegacyExceptionTests.test_approval_is_bound_and_contrary_history_is_unchanged": true,
+    "test_legacy_exception.LegacyExceptionTests.test_changed_history_prevents_exception_validation": true,
+    "test_legacy_exception.LegacyExceptionTests.test_exception_cannot_be_applied_to_another_gate_or_changed_history_check": true,
+    "test_legacy_exception.LegacyExceptionTests.test_exception_retains_red_row_but_does_not_waive_product": true,
+    "test_legacy_exception.LegacyExceptionTests.test_missing_nonboolean_or_failed_approval_never_exempts_history": true,
+    "test_legacy_exception.LegacyExceptionTests.test_missing_or_altered_approval_is_unknown": true,
+    "test_loop.CandidateMemory.test_claimed_verified_remedy_rejected": true,
+    "test_loop.CandidateMemory.test_duplicate_lesson_retained_once": true,
+    "test_loop.CandidateMemory.test_expiry_wrong_scope_and_revocation": true,
+    "test_loop.CandidateMemory.test_future_evidence_withheld": true,
+    "test_loop.CandidateMemory.test_restored_candidate_keeps_limits": true,
+    "test_loop.CandidateMemory.test_tampered_support_withheld": true,
+    "test_loop.EvidenceAndAuthority.test_concrete_precondition_is_not_generic": true,
+    "test_loop.EvidenceAndAuthority.test_exact_get_allowed": true,
+    "test_loop.EvidenceAndAuthority.test_generic_error_cannot_be_repaired_by_memory": true,
+    "test_loop.EvidenceAndAuthority.test_missing_citation_rejected": true,
+    "test_loop.EvidenceAndAuthority.test_missing_evidence_is_not_falsification": true,
+    "test_loop.EvidenceAndAuthority.test_mutation_and_relaunch_blocked": true,
+    "test_loop.EvidenceAndAuthority.test_other_job_controller_and_extra_query_blocked": true,
+    "test_loop.EvidenceAndAuthority.test_permission_absence_blocks": true,
+    "test_loop.EvidenceAndAuthority.test_previous_command_failure_gets_details": true,
+    "test_loop.EvidenceAndAuthority.test_unknown_task_and_error_require_evidence": true,
+    "test_loop.EvidenceAndAuthority.test_valid_chain_and_modified_record": true,
+    "test_portability.PortableContracts.test_approval_wait_does_not_become_authority_to_approve": true,
+    "test_portability.PortableContracts.test_conflicting_collection_cannot_claim_success": true,
+    "test_portability.PortableContracts.test_current_conflicting_facts_force_evidence_collection": true,
+    "test_portability.PortableContracts.test_failed_collection_is_not_an_empty_healthy_result": true,
+    "test_portability.PortableContracts.test_false_is_not_missing": true,
+    "test_portability.PortableContracts.test_generic_summaries_require_evidence": true,
+    "test_portability.PortableContracts.test_historical_memory_cannot_satisfy_current_evidence": true,
+    "test_portability.PortableContracts.test_identity_and_adapter_mismatch_block": true,
+    "test_portability.PortableContracts.test_missing_fact_cannot_falsify": true,
+    "test_portability.PortableContracts.test_permissions_and_profile_availability_gate_routing": true,
+    "test_portability.PortableContracts.test_stale_future_and_unresolved_citations_rejected": true,
+    "test_portability.PortableContracts.test_success_requires_workload_specific_postconditions": true,
+    "test_portability.PortableContracts.test_three_adapters_use_one_core_with_distinct_operations": true,
+    "test_schema_sync.PublishedSchemaChecks.test_changed_contract_cannot_pass": true,
+    "test_schema_sync.PublishedSchemaChecks.test_declared_dialect_and_model_schema_match": true,
+    "test_schema_sync.PublishedSchemaChecks.test_missing_or_wrong_dialect_is_not_silently_ignored": true,
+    "test_validation.MatrixRules.test_complete_scope_is_green": true,
+    "test_validation.MatrixRules.test_component_needs_every_required_test_without_skips": true,
+    "test_validation.MatrixRules.test_duplicate_empty_and_unknown_category_gates_are_rejected": true,
+    "test_validation.MatrixRules.test_empty_rubric_cannot_pass": true,
+    "test_validation.MatrixRules.test_existing_evidence_directory_is_never_overwritten": true,
+    "test_validation.MatrixRules.test_failure_vetoes_missing_or_successful_checks": true,
+    "test_validation.MatrixRules.test_missing_empty_skipped_and_non_boolean_never_pass": true,
+    "test_validation.MatrixRules.test_red_product_is_retained_even_when_engineering_passes": true,
+    "test_validation.MatrixRules.test_synthetic_green_does_not_promote_product_or_authority": true
+  },
+  "artifact_sha256": {
+    "tests.txt": "8ec59e16918b331c5328c01a9389fdd17b9c091ca102e81c4ee1f57b69730b70",
+    "document-experiment.json": "009680836e10e258252de139ac355e912e0076ce89f14681f4eb4762d06a5c52"
+  }
+}
