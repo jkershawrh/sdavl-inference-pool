@@ -1,0 +1,20 @@
+{
+  "at": "2026-10-15T20:57:48.554160+00:00",
+  "scope": "Documentation-only update for running qualification; no implementation or product-gate change",
+  "validation_record_sha256": "55b2f4e11d9c8bcb84b6ce27797573e3397fe837ca62c73d2f87d02317eadb07",
+  "tests_previously_passed": 112,
+  "tests_rerun_for_documentation_only_change": false,
+  "source_files": 67,
+  "artifact_files": 2,
+  "all_bindings_unchanged": true,
+  "current_document_sha256": {
+    "docs/gap-closure.md": "b05c8d6f7df6c345025559c30b66f6bf548f459bab97c7addf6b0229a5ea06de"
+  },
+  "links_checked": 77,
+  "broken_links": [],
+  "external_links_unchecked": 3,
+  "qualification_status": "running; complete result unavailable",
+  "confirmation_status": "unrun; prerequisite required",
+  "product_gates": "all four AMBER",
+  "compatible_measured_capability_imported": false
+}
