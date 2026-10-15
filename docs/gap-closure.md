@@ -1,6 +1,6 @@
 # Current status and gap-closure plan
 
-Updated October 15, 2026, after Fabric reference-set v2 adoption and preparation of its qualification freeze, before candidate access. This is the maintained consumer status page. The [documentation index](index.md) separates current guides, versioned specifications and historical results. Producer progress is maintained in [Fabric's status](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/status.md), rather than duplicated here as an expanding chronology.
+Updated October 15, 2026, after Fabric completed fresh qualification v2 and reproduced its two audits. This is the maintained consumer status page. The [documentation index](index.md) separates current guides, versioned specifications and historical results. Producer progress is maintained in [Fabric's status](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/status.md), rather than duplicated here as an expanding chronology.
 
 ## What is implemented
 
@@ -14,14 +14,14 @@ The [20-scenario synthetic document comparison](document-experiment-results.md) 
 
 ## Four product gates remain AMBER
 
-1. **Fresh independent quality.** Establish a matching task, rubric, profile and reference scope using independent judgments and frozen cases. Fabric's old confirmation remains RED at 34/40. Its repaired candidate passed exposed diagnostics; the new 80-case reference set is adopted, but neither adoption nor engineering tests establish fresh quality. First freeze and run qualification; separate confirmation is allowed only after a complete unchanged-candidate pass. All original scores and exposure histories remain intact.
+1. **Fresh independent quality.** Fabric's [new qualification failed at 34/40 final decisions](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/fresh-clause-qualification-results-v2.md), versus 38/40 raw and 34/40 baseline decisions. All 80 decisions completed; two audits reproduced exactly. The checker corrected one error and introduced five. The stage required 40/40, so confirmation remains unused and blocked. This is distinct from the historical v1 confirmation failure, which also scored 34/40. No compatible measured capability is imported; the consumer's product gate stays AMBER rather than inheriting an engineering or diagnostic pass.
 2. **Connected scale and recovery.** Connect only through an optional adapter after compatible evidence and dispatch authority are established. Freeze workload mix, sizes, concurrency points and deadlines. Measure quality under load, accepted work, queueing, tail latency, races, fairness, interruptions and terminal receipts. A serial model run or local ledger contention check does not establish provider capacity or distributed recovery.
 3. **Measured business value.** The first target is more accepted tasks within deadline at equal capacity. Freeze numerical benefit/risk thresholds, reviewer effort, resource limits, quality boundaries and the strongest feasible fixed or deterministic baseline before confirmation. Count every planned task, error, deferral and review, including orchestration and evaluation overhead. Those measurements and thresholds are not yet complete.
 4. **Independent learning transfer.** Freeze scoped candidate lessons and supporting evidence before new cases. Compare memory enabled/disabled and a credible fixed baseline with identical information and constraints. Measure correct outcomes, harmful transfer, abstention and overhead. Recall, replay or a changed prompt is not proof of transfer; promotion remains explicit.
 
 ## Immediate sequence
 
-Finish the producer's frozen fresh qualification, retain the entire result and reproduce the audit. A failure stops confirmation and remains part of the evidence. A pass permits separate confirmation, not consumer or production promotion.
+Diagnose the consumed qualification cohort, preserve all scores, and establish prospective failing tests and negative controls before repair. A changed candidate needs a new preregistered fresh-evaluation path. The failed cohort cannot become fresh again, and the reserved confirmation set must remain out of tuning. The current protocol does not allow confirmation after failed qualification.
 
 Then agree the minimum measured handoff against the existing [draft capability contract](capability-record-draft.md). Preserve exact task/reference/profile identity, unknowns, failed gates, validity and provenance. Add a byte-level fixture and compatibility/refusal checks in both separate repositories before connecting it. No core dependency on Fabric, a model provider or a serving framework is needed.
 
@@ -48,3 +48,5 @@ For every active gate, retain the protocol and thresholds written before the run
 Update this page when consumer behavior, evidence or a gate changes. Keep the README's status brief and link to the producer's maintained status rather than copying its test counts and chronology. Before a direct-main commit, verify current commands, local and cross-repository links, code/contract claims and the full engineering matrix. Add new documents to the index. Leave frozen protocols and historical evidence unchanged; their pending/current language applies to the recorded stage. Record later decisions separately.
 
 The [October 15 documentation audit](../evidence/documentation-maintenance-v1/README.md) records checked commands, link scope and preserved historical records.
+
+The [post-qualification link audit](../evidence/documentation-maintenance-v1/post-qualification-audit.json) checks the updated current status and result links.

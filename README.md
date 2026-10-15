@@ -92,7 +92,7 @@ See the [draft capability contract](docs/capability-record-draft.md) for exact s
 
 There is no runtime dependency, service connection or implemented record exporter between the repositories. The proposed handoff is a versioned capability record. The prototype can run independently of a particular evidence producer, agent framework, serving platform or cluster.
 
-Fabric's [maintained qualification status](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/status.md) records its current evidence and next gate. Its earlier confirmation remains RED at 34/40 final decisions; the repaired candidate has diagnostic evidence and an adopted new reference set, with fresh quality still pending. No result is imported as an admitted capability here. Different tasks, rubrics and reference versions require explicit compatibility checks.
+Fabric's [maintained qualification status](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/status.md) records its current evidence and next gate. Its new qualification failed at 34/40 final decisions versus 38/40 raw model decisions; all 80 model/baseline decisions completed. Confirmation remains unused after that failed prerequisite. The earlier 34/40 confirmation is a separate historical failure. No result is imported as an admitted capability here. Different tasks, rubrics and reference versions require explicit compatibility checks.
 
 The included Cascade adapter supports scoped advisory memory with evidence-revision checks, expiry and revocation. Retrieval strength is not confidence or authority. The vendored engine is a frozen proof snapshot with [license and provenance](vendor/README.md), not qualification of the current upstream release.
 
