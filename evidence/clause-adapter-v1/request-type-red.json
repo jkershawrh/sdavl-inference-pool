@@ -1,0 +1,10 @@
+{
+  "at": "2026-10-15T05:06:17.190551+00:00",
+  "exit_code": 1,
+  "source_sha256": {
+    "tests/test_clause_workload.py": "44a4dd6eef935f208298a683e230901d886490552e440fa1ab1e34c3a70329e8",
+    "sdavl/clause_workload.py": "869c7fb9fd1499d0d2845e2ad7351fe3160543dca890c0c1af69b2ac000af3bd"
+  },
+  "scope": "Behavioral counterexample: Python dictionary equality admitted boolean True for integer concurrency 1; test added before repair",
+  "model_calls": 0
+}

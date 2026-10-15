@@ -1,0 +1,11 @@
+# Optional clause-adapter evidence
+
+The [protocol](../../docs/clause-adapter-protocol-v1.md) and nine initial component tests preceded implementation. `red.json`, `red.txt` and `initial-tests.py.txt` retain the actual missing-module failure, baseline revision and source hashes. This establishes missing implementation; it is not a behavioral model run. The first implementation passed those nine checks (`component-green.txt`).
+
+A tenth test then exposed a request-type boundary failure: dictionary equality treated boolean `True` as integer concurrency `1`. `request-type-red.*`, `request-type-tests.py.txt` and `implementation-before-request-type-fix.py.txt` retain the failing test and implementation before repair. Strict `TaskRequest` validation now runs before request comparison. `component-green-final.txt` records all ten component tests passing. This supplemental test was added during implementation before its fix, not part of the original nine-test snapshot.
+
+`green/matrix.json` binds the complete **112-test** run, protocol, source, rubric, tests and unchanged authored experiment. Engineering and the approved historical-exception boundary are GREEN. All four product gates and the required aggregate remain AMBER; the aggregate including excepted history remains RED. `green/document-experiment.json` retains all sixty prior case/policy rows unchanged. The shared selector, notice-day extraction adapter and frozen document fixtures are unchanged. There were zero model calls or workload actions in this adapter evaluation.
+
+The new adapter separates governing-law and renewal-notice classification by task identifier and hashes category plus exact excerpt. It verifies answer shape, reference integrity, request/profile bindings and elapsed time. Correct review is accepted separately from automatic completion. References are host-pinned authored test inputs; matching them does not establish legal reliability or authenticated producer provenance. The tests exercise reference-agreement mechanics, not live semantic quality.
+
+No Fabric report is imported or admitted. The producer's richer verifier/procedure/profile lineage still needs an explicit compatible handoff and measured load/current availability. This local engineering result does not promote independent quality, scale, value, learning transfer or RHPDS readiness.

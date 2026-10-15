@@ -1,0 +1,25 @@
+{
+  "at": "2026-10-15T05:08:02.404250+00:00",
+  "artifact_sha256": {
+    "README.md": "4f62a805e1f608a852102e518d6990907c8efc6bedda4ff6f890a5fc2b4aa697",
+    "component-green-final.txt": "eeb376eb8f0dc9f1a16ddcff4b39c0a1b54f5bc2cbdb788716ade39b1df04188",
+    "component-green.txt": "2d8378a13345dcaab98f730e2c048137bd5000d8ae638d2bf11a60f15aa15990",
+    "green/document-experiment.json": "009680836e10e258252de139ac355e912e0076ce89f14681f4eb4762d06a5c52",
+    "green/matrix.json": "84b0cced279cfdfc30fb6a44b1641f8dda104c25ec46e65cde03efe5c4c76da2",
+    "green/tests.txt": "193489ca2b86598647fd78eaec088828b7dec4bcb50a1ab98971ea8a6e712eb7",
+    "implementation-before-request-type-fix.py.txt": "869c7fb9fd1499d0d2845e2ad7351fe3160543dca890c0c1af69b2ac000af3bd",
+    "initial-tests.py.txt": "98d5515b879360ca11b739ed55160fdae907d9a11eada81a15205657dddbd6dd",
+    "red.json": "6d173c3ed50200767e99e4cf9ef43f64b4afaada102afbae10115b433c49e812",
+    "red.txt": "4477e98533f35db7a41f9f6b8f6932a07f84b7e436e2714ab8d30d2678ee7595",
+    "request-type-red.json": "cbabc3d13a4100e0425d2ec4a46b54295a712b5944c6b7d48b02cae4c21ad445",
+    "request-type-red.txt": "70344e8667304de399338fad4339a913f0a7a6610b1b6b88a498b31669f8d519",
+    "request-type-tests.py.txt": "44a4dd6eef935f208298a683e230901d886490552e440fa1ab1e34c3a70329e8",
+    "validation-console.txt": "78ce1e9152c743bace81146e371c6166b673084e325b3a4c2847a815cdf4e4a4"
+  },
+  "selector_unchanged": true,
+  "document_adapter_and_fixtures_unchanged": true,
+  "model_calls": 0,
+  "workload_actions": 0,
+  "authorizes_execution": false,
+  "scope": "Locally recorded engineering evidence; no external producer qualification or authentication"
+}

@@ -1,0 +1,26 @@
+{
+  "at": "2026-10-15T05:05:39.609634+00:00",
+  "baseline_revision": "56d461fe2994856f2e6fc00efc026d0f356eda8e",
+  "command": [
+    "/Users/jkershaw/Documents/cascade-compression/.venv/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_clause_workload.py",
+    "-v"
+  ],
+  "exit_code": 1,
+  "source_sha256": {
+    "tests/test_clause_workload.py": "98d5515b879360ca11b739ed55160fdae907d9a11eada81a15205657dddbd6dd",
+    "docs/clause-adapter-protocol-v1.md": "80d5b7a64e9148849429a1cb68cd524cc2cef3fc79c6fc2f301653ff986e8e60",
+    "sdavl/capability_selection.py": "e0cd6d7e2787fc93726160bf71680a3ea004aa2eb2eb2379e27b0744a1324b9a",
+    "sdavl/validation.py": "0a57303ab7d9423e8647fb0615c06fe4e16dc1059830afe972199fd859036fbe",
+    "contracts/engineering-rubric.json": "88956742c7a80d235234bd0d0a71155640baa9e736c8e35237d098b47119b405"
+  },
+  "scope": "Missing adapter module before implementation; no behavioral execution or model calls; nine authored component tests declared",
+  "model_calls": 0,
+  "workload_actions": 0
+}

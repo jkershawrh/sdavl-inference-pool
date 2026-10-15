@@ -56,6 +56,10 @@
     "legacy_exception_tests": {
       "prefix": "test_legacy_exception.LegacyExceptionTests.",
       "minimum": 6
+    },
+    "clause_adapter_tests": {
+      "prefix": "test_clause_workload.ClauseAdapterTests.",
+      "minimum": 10
     }
   },
   "gates": [
@@ -181,6 +185,20 @@
       "scope": "Single-host dedicated SQLite budget, synthetic scope checks, competing processes, dispatch-intent/cancellation/recovery boundaries; no live scale claim",
       "required_checks": [
         "admission_tests"
+      ]
+    },
+    {
+      "id": "clause-adapter",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Optional three-way clause requests and offline pinned-reference verification on authored fixtures; unchanged selector; no live inference or producer compatibility claim",
+      "required_checks": [
+        "clause_adapter_tests"
       ]
     },
     {
