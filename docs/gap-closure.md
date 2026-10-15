@@ -1,6 +1,6 @@
 # Current status and gap-closure plan
 
-Updated October 15, 2026, after Fabric's v9 mechanical stop and audited incomplete result. This is the maintained consumer status page. The [documentation index](index.md) separates current guides, versioned specifications and historical results. Producer progress is maintained in [Fabric's status](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/status.md), rather than duplicated here as an expanding chronology.
+Updated October 15, 2026, after Fabric's separate transport diagnostic. This is the maintained consumer status page. The [documentation index](index.md) separates current guides, versioned specifications and historical results. Producer progress is maintained in [Fabric's status](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/status.md), rather than duplicated here as an expanding chronology.
 
 ## What is implemented
 
@@ -8,7 +8,7 @@ The workload-neutral selector filters exact task/rubric/profile/scope bindings a
 
 There is no real capability-record importer/exporter, model dispatch, provider-confirmed capacity reservation or production execution authority. Qualification records remain synthetic. The implemented clause adapter's original protocol identifies the v1 producer reference boundary; Fabric's newly adopted v2 references are a different scope and are not automatically compatible or imported.
 
-The latest retained [112-test engineering matrix](../evidence/documentation-maintenance-v1/v9-stop-validation/matrix.json) has GREEN required engineering and exception-boundary checks. The original selector's [historical TDD violation](selector-history-audit.md) remains a visible RED row under the owner's explicit legacy exception; the exception changes aggregation, not the historical sequence. New behavior still requires prospective TDD. The four product gates and required aggregate remain AMBER.
+The latest retained [112-test engineering matrix](../evidence/documentation-maintenance-v1/transport-probe-validation/matrix.json) has GREEN required engineering and exception-boundary checks. The original selector's [historical TDD violation](selector-history-audit.md) remains a visible RED row under the owner's explicit legacy exception; the exception changes aggregation, not the historical sequence. New behavior still requires prospective TDD. The four product gates and required aggregate remain AMBER.
 
 The [20-scenario synthetic document comparison](document-experiment-results.md) does not show an adaptive advantage: adaptive selection accepted ten extractions; fixed GPU accepted the same ten and one correct review. These are authored responses and timings, with zero model calls.
 
@@ -21,7 +21,7 @@ The [20-scenario synthetic document comparison](document-experiment-results.md) 
 
 ## Immediate sequence
 
-Fabric's [v9 comparison](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/clause-context-results-v9.md) stopped after twelve completed calls, with one failed worker and twenty-three unrun slots. Both audits reproduced the result, but the incomplete study establishes no prompt-quality pass or advantage. Its claim is consumed. The next research step improves operational failure evidence and declares any later attempt separately; no timeout increase, retry or historical regrading follows. A later candidate still needs fresh independent qualification, and reserved confirmation remains outside tuning. Consumer behavior and all four product gates are unchanged; no capability is exported or admitted.
+Fabric's [v9 comparison](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/clause-context-results-v9.md) stopped after twelve completed calls, with one failed worker and twenty-three unrun slots. Both audits reproduced the result, but the incomplete study establishes no prompt-quality pass or advantage. Its claim is consumed. A separately frozen [one-request transport diagnostic passed](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/clause-transport-probe-results-v1.md) using the optional failure-observation worker and unchanged bounds. That single authored request establishes neither reliability nor quality, does not diagnose the earlier failure and is not added to the v9 denominator. Any later comparison must be declared separately. A later candidate still needs fresh independent qualification, and reserved confirmation remains outside tuning. Consumer behavior and all four product gates are unchanged; no capability is exported or admitted.
 
 Then agree the minimum measured handoff against the existing [draft capability contract](capability-record-draft.md). Preserve exact task/reference/profile identity, unknowns, failed gates, validity and provenance. Add a byte-level fixture and compatibility/refusal checks in both separate repositories before connecting it. No core dependency on Fabric, a model provider or a serving framework is needed.
 
@@ -49,4 +49,4 @@ Update this page when consumer behavior, evidence or a gate changes. Keep the RE
 
 The [October 15 documentation audit](../evidence/documentation-maintenance-v1/README.md) records checked commands, link scope and preserved historical records.
 
-The [post-v9-stop link audit](../evidence/documentation-maintenance-v1/post-v9-stop-audit.json) checks the updated current status and result links.
+The [post-diagnostic link audit](../evidence/documentation-maintenance-v1/post-transport-probe-audit.json) checks the updated current status and result links.
