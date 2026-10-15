@@ -16,7 +16,7 @@ The primary users are platform operations, service owners and support teams. The
 - **Event pipelines and queues:** a future adapter would distinguish backlog, delivery failure and downstream rejection, then verify progress and handling semantics.
 - **AI workloads:** a future adapter could combine task requirements, privacy, cost and latency constraints with measured capability profiles, then validate the output against task-specific criteria.
 
-The last two are proposed applications. Only VM, build and workflow contracts are implemented, and the workflow example is simulated.
+The last two are proposed applications. At the time of this initial pilot, VM, build and workflow contracts were implemented, with a simulated workflow example. The later document and clause adapters are tracked in the [current status](gap-closure.md).
 
 ## What stays shared
 

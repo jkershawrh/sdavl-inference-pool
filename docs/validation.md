@@ -1,8 +1,8 @@
 # Validation and provenance
 
-The current [engineering validation rubric](engineering-validation.md) separates local correctness, process provenance and product claims. The [retained matrix implementation run](../evidence/validation-v1/README.md) records 69 passing tests and the remaining AMBER gates; rerun for the current source revision.
+This page preserves the initial validation and provenance history. See [current status](gap-closure.md) for the latest evidence and remaining gates. The [engineering validation rubric](engineering-validation.md) separates local correctness, process provenance and product claims. The historical [matrix implementation run](../evidence/validation-v1/README.md) recorded 69 passing tests; it is not today's test count.
 
-The newer workload-side development experiment and its 57-test regression suite are documented in [document experiment results](document-experiment-results.md). The initial operational pilot below remains historical evidence with its original scope.
+The subsequent workload-side development experiment and its then-57-test regression suite are documented in [document experiment results](document-experiment-results.md). The initial operational pilot below remains historical evidence with its original scope.
 
 ## Initial repository verification
 
@@ -36,6 +36,6 @@ Hashes detect alterations relative to stored hashes. They do not authenticate a 
 
 The registry is trusted configuration containing declared capabilities, environment eligibility, permissions and a fixed cost rank. The selected profile has not run. Before integrating execution, collectors must authenticate evidence and bind it to the exact requested target; capabilities need measured qualification; and actions need independent enforcement and outcome verification.
 
-## Next test plan
+## Original proposed follow-up
 
 Freeze a small held-out set before tuning: a new VM case, a new build/data case and a real workflow or queue case. Pre-register hypotheses and falsifiers, collect evidence with explicit identity and time boundaries, and have an independent reviewer score the next step. Include unavailable evidence, access denial, changing resource state and contradictory observations. Compare memory-assisted and memory-free decisions without allowing future evidence into either run. Promote a lesson only after repeated, scoped validation; record contrary cases and expiry rules.

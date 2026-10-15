@@ -1,6 +1,6 @@
 # Workload-Side Inference
 
-Status: proposed product responsibility; implemented offline experiments, not a production service.
+Status: implemented offline experiments, not a production service. See [current status and remaining gates](gap-closure.md).
 
 ## User and problem
 
@@ -16,7 +16,7 @@ The selection layer filters unsuitable capabilities before applying a declared p
 
 ## Boundary with Governed Agent Fabric
 
-[Fabric](https://github.com/jkershawrh/governed-agent-fabric) owns qualification experiments and their evidence. Workload-Side Inference consumes the resulting records and owns task-level selection and verification. Neither product owns the serving engine, fleet autoscaler or external authorization system. GCL is a candidate reusable governance component; Cascade provides bounded advisory memory. This experiment does not add integrations with either.
+[Fabric](https://github.com/jkershawrh/governed-agent-fabric) owns qualification experiments and their evidence. Workload-Side Inference consumes the resulting records and owns task-level selection and verification. Neither product owns the serving engine, fleet autoscaler or external authorization system. GCL remains a candidate governance component without an integration here. The included Cascade adapter implements bounded advisory memory using a vendored proof snapshot; it does not establish learning transfer.
 
 Keep the repositories separate. First establish the smallest useful record through an offline consumer experiment. A producer adapter and compatibility test follow when actual measured results and their export semantics are agreed. A synthetic capability record must never be represented as an issued Fabric qualification.
 
@@ -24,7 +24,7 @@ Keep the repositories separate. First establish the smallest useful record throu
 
 The OCTO demo is an optional evidence producer and consumer example, not the product host or an upstream dependency. This repository imports no demo code, SDK, deployment configuration or endpoint. Its tests need no OpenClaw, OpenShell, llm-d, Kubernetes, GPU or external service. Core selection accepts opaque task/rubric identities and generic input units; document interpretation and answer checks stay in the document adapter. Profile names and CPU/GPU preferences live in fixtures, not in core selection rules.
 
-Another workflow can supply its own task and rubric without changing the selector. The record-normalization test demonstrates that boundary only; a second complete workload still needs its own adapter, reference data and verifier. The initial public/private sensitivity vocabulary and load-point model are bounded experimental contracts, not a claim that all workload requirements are already represented.
+Another workflow can supply its own task and rubric without changing the selector. The document and optional three-way clause adapters now exercise that boundary with separate reference-based verifiers. Both remain offline experiments; additional workloads need their own adapter, reference data and success criteria. The initial public/private sensitivity vocabulary and load-point model are bounded experimental contracts, not a claim that all workload requirements are already represented.
 
 ## Value hypothesis and validation
 

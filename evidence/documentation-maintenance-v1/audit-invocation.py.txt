@@ -1,0 +1,71 @@
+"""Read-only link and documentation inventory audit; never prints case content."""
+import hashlib
+import json
+import re
+import subprocess
+from pathlib import Path
+from urllib.parse import unquote, urlsplit
+
+ROOTS = {
+    'governed-agent-fabric': Path('/Users/jkershaw/Documents/Codex/2026-10-14/jus/work/governed-agent-fabric'),
+    'sdavl-inference-pool': Path('/Users/jkershaw/Documents/Codex/sdavl-inference-pool'),
+}
+def inventory(root):
+    files = subprocess.check_output(['git', 'ls-files', '--cached', '--others', '--exclude-standard'], cwd=root, text=True).splitlines()
+    return sorted(set(files))
+
+def anchors(path):
+    found, counts = set(), {}
+    text = re.sub(r'```.*?```', '', path.read_text(), flags=re.S)
+    for match in re.finditer(r'^#{1,6}\s+(.+?)\s*#*$', text, re.M):
+        title = re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', match[1]).lower()
+        slug = re.sub(r'[^\w\- ]', '', title).replace(' ', '-')
+        count = counts.get(slug, 0)
+        counts[slug] = count + 1
+        found.add(slug + (('-' + str(count)) if count else ''))
+    found.update(re.findall(r'(?:id|name)=["\']([^"\']+)', text))
+    return found
+
+report = {'scope': 'tracked and nonignored repository Markdown; vendor excluded; local links and GitHub main links between these two checkouts', 'limitations': ['External sites, private runtime paths and historical commit URLs are not checked.', 'Semantic status claims require manual source/evidence review.'], 'repositories': {}}
+for name, root in ROOTS.items():
+    files = inventory(root)
+    docs = [p for p in files if p.endswith('.md') and not p.startswith('vendor/')]
+    bad, checked, external, pin_mentions = [], 0, 0, {}
+    for file in files:
+        if not file.endswith('.json'):
+            continue
+        raw = (root / file).read_text()
+        for doc in docs:
+            if json.dumps(doc) in raw and re.search(r'[a-f0-9]{64}', raw):
+                pin_mentions.setdefault(doc, []).append(file)
+    for doc in docs:
+        body = re.sub(r'```.*?```', '', (root / doc).read_text(), flags=re.S)
+        targets = re.findall(r'\]\(([^\s)]+)(?:\s+"[^"]*")?\)', body)
+        targets += re.findall(r'^\s*\[[^\]]+\]:\s*(\S+)', body, re.M)
+        for raw_target in targets:
+            target = raw_target.strip('<>')
+            parts = urlsplit(target)
+            dst = None
+            if parts.scheme in ('https', 'http'):
+                match = re.fullmatch(r'/jkershawrh/([^/]+)/blob/main/(.+)', parts.path)
+                if parts.netloc == 'github.com' and match and match[1] in ROOTS:
+                    dst = ROOTS[match[1]] / unquote(match[2])
+                else:
+                    external += 1
+                    continue
+            elif parts.scheme:
+                external += 1
+                continue
+            else:
+                dst = (root / doc).parent / unquote(parts.path) if parts.path else root / doc
+            checked += 1
+            if not dst.exists():
+                bad.append({'document': doc, 'target': target, 'reason': 'missing file'})
+            elif parts.fragment and dst.suffix == '.md' and unquote(parts.fragment) not in anchors(dst):
+                bad.append({'document': doc, 'target': target, 'reason': 'missing heading'})
+    report['repositories'][name] = {'markdown_count': len(docs), 'links_checked': checked, 'external_links_unchecked': external, 'broken_links': bad, 'possible_historical_digest_mentions': pin_mentions, 'document_sha256': {p: hashlib.sha256((root / p).read_bytes()).hexdigest() for p in docs}}
+out = Path(__file__).with_name('documentation-audit.json')
+out.write_text(json.dumps(report, indent=2) + '\n')
+for name, info in report['repositories'].items():
+    print(name, json.dumps({k: v for k, v in info.items() if k not in ('possible_historical_digest_mentions', 'document_sha256')}))
+print('Full inventory saved:', out)

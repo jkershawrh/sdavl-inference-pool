@@ -1,0 +1,38 @@
+# Workload-Side Inference documentation index
+
+Current guides describe maintained product scope and workflow. Versioned protocols and component specifications record the rules for a particular experiment or implementation stage; consult current status before interpreting a prerequisite as still pending. Historical results and evidence notes describe their original recorded revision and observations. They are not current health or readiness claims.
+
+Frozen source-bound documents and raw evidence remain unchanged. Later decisions belong in a new result and the current status page, preserving old labels, failures, uncertainty and denominators. Historical test counts are the counts for those runs, not competing claims about today's suite. Vendored third-party documentation remains under its own provenance and is excluded from this project-documentation index.
+
+## Current guides
+
+- [Engineering and evaluation discipline](../CONTRIBUTING.md)
+- [Workload-Side Inference](../README.md)
+- [Draft capability-record consumer](capability-record-draft.md)
+- [Current status and gap-closure plan](gap-closure.md)
+- [Workload-Side Inference](product-definition.md)
+
+## Versioned protocols and component specifications
+
+- [Local admission experiment v1](admission-protocol-v1.md)
+- [Optional three-way clause adapter: engineering protocol v1](clause-adapter-protocol-v1.md)
+- [Document-workload experiment v0.2](document-experiment-protocol.md)
+- [Engineering validation rubric v2](engineering-validation.md)
+
+## Historical results and provenance
+
+- [Local admission results v1](admission-results-v1.md)
+- [Business use case](business-use-case.md)
+- [Document-workload experiment: development results](document-experiment-results.md)
+- [Original selector history: a resolved provenance question](selector-history-audit.md)
+- [Validation and provenance](validation.md)
+
+## Evidence snapshot notes
+
+- [Local admission evidence](../evidence/admission-v1/README.md)
+- [Optional clause-adapter evidence](../evidence/clause-adapter-v1/README.md)
+- [Approved original-selector legacy exception](../evidence/legacy-exception-v1/README.md)
+- [Recovered original-selector process evidence](../evidence/selector-history-v1/README.md)
+- [Engineering validation evidence — 2026-10-14](../evidence/validation-v1/README.md)
+
+- [Documentation maintenance — October 15, 2026](../evidence/documentation-maintenance-v1/README.md)

@@ -1,0 +1,83 @@
+{
+  "scope": "tracked and nonignored repository Markdown; vendor excluded; local links and GitHub main links between these two checkouts",
+  "limitations": [
+    "External sites, private runtime paths and historical commit URLs are not checked.",
+    "Semantic status claims require manual source/evidence review."
+  ],
+  "repository": "sdavl-inference-pool",
+  "markdown_count": 21,
+  "links_checked": 68,
+  "external_links_unchecked": 3,
+  "broken_links": [],
+  "possible_historical_digest_mentions": {
+    "CONTRIBUTING.md": [
+      "evidence/admission-v1/green/matrix.json",
+      "evidence/clause-adapter-v1/green/matrix.json",
+      "evidence/documentation-maintenance-v1/validation/matrix.json",
+      "evidence/legacy-exception-v1/green/matrix.json",
+      "evidence/selector-history-v1/current/matrix.json",
+      "evidence/validation-v1/final/matrix.json"
+    ],
+    "docs/admission-protocol-v1.md": [
+      "evidence/admission-v1/green/matrix.json",
+      "evidence/admission-v1/red.json",
+      "evidence/clause-adapter-v1/green/matrix.json",
+      "evidence/documentation-maintenance-v1/validation/matrix.json",
+      "evidence/legacy-exception-v1/green/matrix.json",
+      "evidence/selector-history-v1/current/matrix.json"
+    ],
+    "docs/document-experiment-protocol.md": [
+      "evidence/admission-v1/green/matrix.json",
+      "evidence/clause-adapter-v1/green/matrix.json",
+      "evidence/documentation-maintenance-v1/validation/matrix.json",
+      "evidence/legacy-exception-v1/green/matrix.json",
+      "evidence/selector-history-v1/current/matrix.json",
+      "evidence/validation-v1/final/matrix.json",
+      "evidence/validation-v1/schema-comparison-red/matrix.json"
+    ],
+    "docs/engineering-validation.md": [
+      "evidence/admission-v1/green/matrix.json",
+      "evidence/clause-adapter-v1/green/matrix.json",
+      "evidence/documentation-maintenance-v1/validation/matrix.json",
+      "evidence/legacy-exception-v1/green/matrix.json",
+      "evidence/selector-history-v1/current/matrix.json",
+      "evidence/validation-v1/final/matrix.json",
+      "evidence/validation-v1/schema-comparison-red/matrix.json",
+      "evidence/validation-v1/tdd-red.json"
+    ],
+    "README.md": [
+      "evidence/admission-v1/manifest.json",
+      "evidence/clause-adapter-v1/manifest.json",
+      "evidence/legacy-exception-v1/manifest.json",
+      "evidence/selector-history-v1/manifest.json"
+    ],
+    "docs/clause-adapter-protocol-v1.md": [
+      "evidence/clause-adapter-v1/green/matrix.json",
+      "evidence/clause-adapter-v1/red.json",
+      "evidence/documentation-maintenance-v1/validation/matrix.json"
+    ]
+  },
+  "document_sha256": {
+    "CONTRIBUTING.md": "e6a2be9a5681701898a82572c279ad5129dc9c8f7a960d09a085cf2a340a529a",
+    "README.md": "7c0807c197da4673477e9a3a57245439ecc748cbef8c172f148254581b00e763",
+    "docs/admission-protocol-v1.md": "553db41088b8aa23f18e3fefe238e5c40c2b63973987a39f858aae3a3f73fe96",
+    "docs/admission-results-v1.md": "9955aead08ffd07cee97ca90dc289ea5e7b20551c482af469ead3fcc09dad9e0",
+    "docs/business-use-case.md": "b5fea49025eab1a1c6a2de5620e4b1c8abc40de8043b4e2b39821e3a3689a0c3",
+    "docs/capability-record-draft.md": "a8633cf5b29271d943d11c10466926c300bcd61012723d3f6a70d8bd2e7bb17d",
+    "docs/clause-adapter-protocol-v1.md": "80d5b7a64e9148849429a1cb68cd524cc2cef3fc79c6fc2f301653ff986e8e60",
+    "docs/document-experiment-protocol.md": "de155c3e0c0f5aff39d3af9d2449dab342e8a991d9d884ee974a2d0bdf6d38dc",
+    "docs/document-experiment-results.md": "fefd7bb6eae1a416f286158a0dbecd060186c7b0ef4844d62b449485bf750472",
+    "docs/engineering-validation.md": "07ab800ba2b22913c9c6e05dd507de2ccaaf0da5c683a5e265388802ae61f08f",
+    "docs/gap-closure.md": "98d4fdf12f57376f315094569ad244c7205f1c682eabc8717104ebeda88974c3",
+    "docs/index.md": "ee691d85c944fe384408186a294de516447399236875c10300df3fe458a44ccb",
+    "docs/product-definition.md": "8b344c635f526f485e2adc75c6b10ca474c0d25b789b62529c6d79d290348d12",
+    "docs/selector-history-audit.md": "8e6ed2abc5423a8fb549f2e41c07d520b5cffd4d63bffbcc596ac96d1b8d78dc",
+    "docs/validation.md": "bf65682a4a4e58a22aed1cc148976be53cd0f09f48e21ba075989ae08002b3a6",
+    "evidence/admission-v1/README.md": "943695ca7296e31b3159d2a1b0856ec3749e468084172171f98b832607423b20",
+    "evidence/clause-adapter-v1/README.md": "4f62a805e1f608a852102e518d6990907c8efc6bedda4ff6f890a5fc2b4aa697",
+    "evidence/documentation-maintenance-v1/README.md": "309a701d46b4781896f8eb6416a4091b2a75021571fc9764dc53921977481306",
+    "evidence/legacy-exception-v1/README.md": "f92e1cf90c4a0e5d71474357f36d34077ef7fa081e5a123d8fa6cbc74ea629a3",
+    "evidence/selector-history-v1/README.md": "5abe632c21bb18072224ad4f50811f579dfcfea44a63cbd980b88cf5ab461e2e",
+    "evidence/validation-v1/README.md": "8b6d20ea539d7d3c7ed679b25e8679130d6e7774a6ca319cce835a8b27e891c7"
+  }
+}

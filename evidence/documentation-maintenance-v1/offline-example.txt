@@ -1,0 +1,43 @@
+{
+  "scope": "Offline routing and verifier behavior on authored scenarios; no model, value or scale qualification.",
+  "summaries": {
+    "adaptive": {
+      "planned_cases": 20,
+      "selected": 13,
+      "defer": 4,
+      "abstain": 3,
+      "accepted_extractions": 10,
+      "accepted_review_outcomes": 0,
+      "rejected_answers": 3,
+      "selected_profiles": {
+        "cpu-basic": 8,
+        "gpu-private": 5
+      }
+    },
+    "fixed_cpu": {
+      "planned_cases": 20,
+      "selected": 8,
+      "defer": 6,
+      "abstain": 6,
+      "accepted_extractions": 5,
+      "accepted_review_outcomes": 0,
+      "rejected_answers": 3,
+      "selected_profiles": {
+        "cpu-basic": 8
+      }
+    },
+    "fixed_gpu": {
+      "planned_cases": 20,
+      "selected": 11,
+      "defer": 5,
+      "abstain": 4,
+      "accepted_extractions": 10,
+      "accepted_review_outcomes": 1,
+      "rejected_answers": 0,
+      "selected_profiles": {
+        "gpu-private": 11
+      }
+    }
+  },
+  "expectation_mismatches": []
+}
