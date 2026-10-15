@@ -12,7 +12,7 @@ The product question is: **given this task and current conditions, which evidenc
 
 Inputs are a task contract, the relevant document or other evidence, versioned capability records, current availability observations and a separately established permitted scope. The task contract names its output rubric and limits. Capability records describe scoped qualification evidence; they do not grant permission or prove present availability.
 
-The selection layer filters unsuitable capabilities before applying a declared preference. It records why candidates were excluded, returns a proposed selection or an explicit defer/abstain result, and uses a task-specific verifier on a returned answer. A failed answer is retained for review. The current experiment does not automatically retry, dispatch a model, reserve capacity, learn a policy or grant execution authority.
+The selection layer filters unsuitable capabilities before applying a declared preference. It records why candidates were excluded, returns a proposed selection or an explicit defer/abstain result, and uses a task-specific verifier on a returned answer. A failed answer is retained for review. The document experiment does not automatically retry, dispatch a model, reserve capacity, learn a policy or grant execution authority. A separate optional local ledger now tests capacity reservation and recovery using synthetic qualification records; it does not invoke a model.
 
 ## Boundary with Governed Agent Fabric
 
@@ -34,7 +34,7 @@ The initial document experiment checks only decision and verification behavior w
 
 ## Scale responsibility
 
-Selection must respect a profile's evidenced input and concurrency conditions, fresh availability and task deadlines. A snapshot is not a reservation. Atomic admission, fairness across tenants, concurrent workers, queue persistence, backpressure and recovery belong in a later connected load test with the serving system. Hardware concurrency numbers in synthetic fixtures are illustrative conditions, not measurements.
+Selection must respect a profile's evidenced input and concurrency conditions, fresh availability and task deadlines. A snapshot is not a reservation. The [local admission experiment](admission-protocol-v1.md) checks a dedicated budget across concurrent processes and preserves uncertain in-flight work after cancellation, timeout or restart. Actual provider capacity, authorized dispatch, fairness across tenants, queue persistence, backpressure and provider-confirmed recovery still require a connected load test with the serving system. Hardware concurrency numbers in synthetic fixtures are illustrative conditions, not measurements.
 
 ## Later operational validation
 

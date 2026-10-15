@@ -20,6 +20,8 @@ Post-run source inspection also found a suspected reference-location/task mismat
 
 The [all-case source audit](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/reference-audit-results-v1.md) reproduced the source text and annotation rule for all 40 cases with no structural mismatches and zero model calls. This does not resolve semantic validity. Fabric now separates frozen-reference agreement from reference integrity and refuses a development-screen pass for the unreviewed legacy verifier. A reference-blind packet is ready for independent review of all cases, not only model disagreements. Existing scores and consumer product gates remain unchanged; no passing capability record is exported.
 
+Fabric has also [frozen 80 previously unused public cases](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/fresh-reference-results-v1.md), split into source-disjoint qualification and confirmation cohorts across 75 contracts. All original-test contracts are excluded; structural checks and packet bindings pass. Semantic references remain unreviewed, with no new inference calls or passing qualification export. Candidate access to confirmation requires completed independent review and a frozen live protocol first. Public training exposure remains unknown. This supplies the next review inputs without adding a runtime dependency to this consumer.
+
 ## Connected scale and recovery
 
 The existing MaaS proxy now provides a reachable live model endpoint, using the user's existing credential. This resolves inference access for the bounded public-data comparison; it does not restore cluster inspection access or supply physical CPU, admission, load or recovery evidence.
