@@ -102,6 +102,8 @@ Fabric's later [standalone checker repair](https://github.com/jkershawrh/governe
 
 Fabric's [new reference boundary](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/clause-reference-v2.md) now distinguishes a reproducible 80-case proposal from adopted evaluation references. It refuses unadopted or altered records. The owner decision remains pending; no new-case quality result or capability is imported here.
 
+Fabric's [fresh-stage runner](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/fresh-clause-runner-v2.md) now enforces committed evaluation freezes and one-attempt qualification/confirmation gates. This is producer-side experiment control; both fresh cohorts remain unused, and no quality result or capability is imported here.
+
 An optional [three-way clause adapter](docs/clause-adapter-protocol-v1.md) now supplies category-specific requests and reference-based answer checks through the unchanged selector. It binds category, excerpt, request, profile, rubric and deadline, and separates correct review from automatic completion. Ten component tests and the full 112-test engineering matrix pass. This is an offline adapter with authored references; the versioned producer handoff, live dispatch and compatible quality/load evidence remain unimplemented.
 
 ## What the current evidence shows
