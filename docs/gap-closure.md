@@ -1,6 +1,6 @@
 # Current status and gap-closure plan
 
-Updated October 15, 2026, after Fabric completed fresh qualification v2 and reproduced its two audits. This is the maintained consumer status page. The [documentation index](index.md) separates current guides, versioned specifications and historical results. Producer progress is maintained in [Fabric's status](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/status.md), rather than duplicated here as an expanding chronology.
+Updated October 15, 2026, after Fabric's separate verifier development repair. This is the maintained consumer status page. The [documentation index](index.md) separates current guides, versioned specifications and historical results. Producer progress is maintained in [Fabric's status](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/status.md), rather than duplicated here as an expanding chronology.
 
 ## What is implemented
 
@@ -8,7 +8,7 @@ The workload-neutral selector filters exact task/rubric/profile/scope bindings a
 
 There is no real capability-record importer/exporter, model dispatch, provider-confirmed capacity reservation or production execution authority. Qualification records remain synthetic. The implemented clause adapter's original protocol identifies the v1 producer reference boundary; Fabric's newly adopted v2 references are a different scope and are not automatically compatible or imported.
 
-The latest retained [112-test engineering matrix](../evidence/documentation-maintenance-v1/validation/matrix.json) has GREEN required engineering and exception-boundary checks. The original selector's [historical TDD violation](selector-history-audit.md) remains a visible RED row under the owner's explicit legacy exception; the exception changes aggregation, not the historical sequence. New behavior still requires prospective TDD. The four product gates and required aggregate remain AMBER.
+The latest retained [112-test engineering matrix](../evidence/documentation-maintenance-v1/verifier-v7-validation/matrix.json) has GREEN required engineering and exception-boundary checks. The original selector's [historical TDD violation](selector-history-audit.md) remains a visible RED row under the owner's explicit legacy exception; the exception changes aggregation, not the historical sequence. New behavior still requires prospective TDD. The four product gates and required aggregate remain AMBER.
 
 The [20-scenario synthetic document comparison](document-experiment-results.md) does not show an adaptive advantage: adaptive selection accepted ten extractions; fixed GPU accepted the same ten and one correct review. These are authored responses and timings, with zero model calls.
 
@@ -21,7 +21,7 @@ The [20-scenario synthetic document comparison](document-experiment-results.md) 
 
 ## Immediate sequence
 
-Diagnose the consumed qualification cohort, preserve all scores, and establish prospective failing tests and negative controls before repair. A changed candidate needs a new preregistered fresh-evaluation path. The failed cohort cannot become fresh again, and the reserved confirmation set must remain out of tuning. The current protocol does not allow confirmation after failed qualification.
+Fabric's [v7 development repair](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/clause-evidence-results-v7.md) addresses the verifier-induced failures while preserving the remaining task error. It has no live adapter or consumer capability export. The next research step tests the distinction between ordinary termination, renewal notice and ambiguous evidence. A later candidate needs a new preregistered fresh-evaluation path. Exposed replay cannot replace the failed fresh result, and the reserved confirmation set must remain out of tuning. The current protocol does not allow confirmation after failed qualification. Consumer behavior and all four product gates are unchanged.
 
 Then agree the minimum measured handoff against the existing [draft capability contract](capability-record-draft.md). Preserve exact task/reference/profile identity, unknowns, failed gates, validity and provenance. Add a byte-level fixture and compatibility/refusal checks in both separate repositories before connecting it. No core dependency on Fabric, a model provider or a serving framework is needed.
 
