@@ -1,0 +1,21 @@
+{
+  "at": "2026-10-15T21:24:15.322866+00:00",
+  "scope": "Audited result and documentation publication only; no candidate or consumer implementation change",
+  "validation_record_sha256": "55b2f4e11d9c8bcb84b6ce27797573e3397fe837ca62c73d2f87d02317eadb07",
+  "tests_previously_passed": 112,
+  "tests_rerun_for_data_and_documentation_only_change": false,
+  "source_files": 67,
+  "artifact_files": 2,
+  "all_bindings_unchanged": true,
+  "documents_sha256": {
+    "README.md": "303d4af28995108715d27856984d07ba226e742c24a4a31728999c9c1f1256ae",
+    "docs/gap-closure.md": "4456fe78bcdcdf83d80b935df2d9af013194a16e5bd245f9e662f457cc078539"
+  },
+  "links_checked": 73,
+  "broken_links": [],
+  "external_links_unchecked": 3,
+  "qualification": "RED 38/40 final; all80 decisions complete",
+  "confirmation": "UNRUN; failed prerequisite",
+  "product_gates": "all four AMBER",
+  "authorizes_execution": false
+}
