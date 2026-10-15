@@ -12,6 +12,9 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 SELECTOR_HISTORY_PATH = ROOT / 'evidence/selector-history-v1/audit.json'
 SELECTOR_HISTORY_SHA256 = 'd8adcd7e13fb5f5a2ddc5814879c4069c7fef36c8304544a31905fb0d6e0e219'
+LEGACY_EXCEPTION_PATH = ROOT / 'evidence/legacy-exception-v1/decision.json'
+LEGACY_EXCEPTION_SHA256 = 'a433d8012c15d9fe8960bbd8730cef7870f31a404a7b343fc1712ff6251f37c2'
+LEGACY_EXCEPTION_ID = 'original-selector-before-tdd-request'
 
 
 def selector_tdd_observation(path=SELECTOR_HISTORY_PATH):
@@ -36,6 +39,27 @@ def grade_checks(required, observations):
     return 'GREEN' if values and all(value is True for value in values) else 'AMBER'
 
 
+def selector_legacy_exception_observation(path=LEGACY_EXCEPTION_PATH):
+    """Validate this retained owner decision, never a historical TDD pass."""
+    try:
+        raw = Path(path).read_bytes()
+        if hashlib.sha256(raw).hexdigest() != LEGACY_EXCEPTION_SHA256:
+            return None
+        record = json.loads(raw)
+    except (OSError, ValueError):
+        return None
+    if (record.get('id') == LEGACY_EXCEPTION_ID
+            and record.get('owner_decision') == 'approved'
+            and record.get('excepted_gate') == 'prior-tdd-provenance'
+            and record.get('history_sha256') == SELECTOR_HISTORY_SHA256
+            and record.get('historical_observation') is False
+            and record.get('product_requirements_unchanged') is True
+            and record.get('authorizes_execution') is False
+            and selector_tdd_observation() is False):
+        return True
+    return None
+
+
 def aggregate(colors):
     colors = list(colors)
     if 'RED' in colors:
@@ -57,12 +81,25 @@ def build_matrix(rubric, observations):
                 or not gate.get('scope')):
             raise ValueError('Invalid or duplicate rubric gate')
         ids.add(gate['id'])
+        exception = gate.get('legacy_exception')
+        if exception is not None and not (
+                exception == LEGACY_EXCEPTION_ID and gate['id'] == 'prior-tdd-provenance'
+                and gate['category'] == 'process'
+                and required == ['prior_selector_red_green_retained']):
+            raise ValueError('Legacy exception is limited to the original selector history')
+        excepted = (exception == LEGACY_EXCEPTION_ID
+                    and observations.get('selector_legacy_exception_valid') is True)
         rows.append({**gate, 'color': grade_checks(required, observations),
+                     'required_for_overall': not excepted,
+                     'disposition': 'approved_legacy_exception' if excepted else 'required',
                      'observations': {name: observations.get(name) for name in required}})
-    categories = {category: aggregate(row['color'] for row in rows if row['category'] == category)
+    categories = {category: aggregate(row['color'] for row in rows
+                                      if row['category'] == category and row['required_for_overall'])
                   for category in sorted({row['category'] for row in rows})}
-    return {'schema_version': 'sdavl.engineering-matrix/v1', 'rows': rows,
-            'categories': categories, 'overall': aggregate(row['color'] for row in rows),
+    return {'schema_version': 'sdavl.engineering-matrix/v2', 'rows': rows,
+            'categories': categories,
+            'overall': aggregate(row['color'] for row in rows if row['required_for_overall']),
+            'overall_including_excepted_history': aggregate(row['color'] for row in rows),
             'authorizes_execution': False,
             'boundary': 'Local source-bound observations, not independent attestation or product qualification.'}
 
@@ -89,6 +126,8 @@ def snapshot():
              ROOT / 'docs/document-experiment-protocol.md', ROOT / 'docs/admission-protocol-v1.md']
     if SELECTOR_HISTORY_PATH.is_file():
         paths.append(SELECTOR_HISTORY_PATH)
+    if LEGACY_EXCEPTION_PATH.is_file():
+        paths.append(LEGACY_EXCEPTION_PATH)
     for folder in ('sdavl', 'tests', 'contracts', 'fixtures', 'vendor', '.github'):
         paths.extend(p for p in (ROOT / folder).rglob('*')
                      if p.is_file() and '__pycache__' not in p.parts and p.suffix != '.pyc')
@@ -113,7 +152,8 @@ def collect(output):
     started = datetime.now(timezone.utc).isoformat()
     before = snapshot()
     rubric = json.loads((ROOT / 'contracts/engineering-rubric.json').read_text())
-    observations = {'prior_selector_red_green_retained': selector_tdd_observation()}
+    observations = {'prior_selector_red_green_retained': selector_tdd_observation(),
+                    'selector_legacy_exception_valid': selector_legacy_exception_observation()}
     suite = unittest.defaultTestLoader.discover(str(ROOT / 'tests'))
     planned = list(test_ids(suite))
     with (output / 'tests.txt').open('x') as stream:

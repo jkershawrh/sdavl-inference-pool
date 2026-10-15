@@ -1,0 +1,17 @@
+{
+  "schema_version": "sdavl.legacy-process-exception/v1",
+  "id": "original-selector-before-tdd-request",
+  "owner_decision": "approved",
+  "owner_quote": "yes let's do both",
+  "approval_context": "Owner approved the proposed three-way evaluation and the disclosed original-selector legacy TDD exception in this chat.",
+  "approval_date_local": "2026-10-14",
+  "timezone": "America/Chicago",
+  "history_sha256": "d8adcd7e13fb5f5a2ddc5814879c4069c7fef36c8304544a31905fb0d6e0e219",
+  "excepted_gate": "prior-tdd-provenance",
+  "excepted_revision": "4b516a2a9cd321097c96edbecb8444f87c285b45",
+  "historical_finding": "implementation_preceded_tests",
+  "historical_observation": false,
+  "scope": "Original selector only; work predates the explicit TDD request. Subsequent behavior changes require actual test-first RED/GREEN evidence.",
+  "product_requirements_unchanged": true,
+  "authorizes_execution": false
+}

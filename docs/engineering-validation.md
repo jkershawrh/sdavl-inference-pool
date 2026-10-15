@@ -1,4 +1,4 @@
-# Engineering validation rubric v1
+# Engineering validation rubric v2
 
 Protocol declared before implementing the matrix command on 2026-10-14. It supplements, and does not modify, the frozen document-workload v0.2 protocol or its outcomes.
 
@@ -14,7 +14,7 @@ Test these rules before implementation: all three colors, failed-check veto, emp
 
 ## Current scope and gaps
 
-- The original selector's historical test-first claim is now **RED**: a [recovered task-history audit](selector-history-audit.md) shows implementation before the test file and a passing first test command. The sequence predates the explicit TDD request. Earlier reports correctly retained AMBER when the sequence was unknown; they remain unchanged. The collector binds the retained audit by digest and returns False for this contrary evidence, or unknown if it is missing/changed. It has no route to manufacture a historical pass. New changes' actual RED/GREEN sequences remain separate; an owner-approved legacy exception would require an explicit rubric revision.
+- The original selector's historical test-first claim is now **RED**: a [recovered task-history audit](selector-history-audit.md) shows implementation before the test file and a passing first test command. The sequence predates the explicit TDD request. Earlier reports correctly retained AMBER when the sequence was unknown; they remain unchanged. The collector binds the retained audit by digest and returns False for this contrary evidence, or unknown if it is missing/changed. It has no route to manufacture a historical pass. New changes' actual RED/GREEN sequences remain separate; the owner-approved legacy exception is now recorded in rubric v2. Its historical row remains RED and visible, with `required_for_overall: false` only when the pinned approval and unchanged contrary history validate. A separate required process row checks that boundary. No other gate can use the exception.
 - CDD checks cover strict request/capability/availability boundaries and published-schema consistency. They do not establish compatibility with a live external producer.
 - BDD checks exercise the frozen 20 scenarios and three policies. For example: given private work with only a public pool available, when selecting, then defer; given an unsupported answer, when verifying, then reject it. `fixtures/document-review/cases.json` and `expected.json` bind these assertions. An expected rejection is a successful guardrail check, not successful task completion.
 - CBT reports selector, verifier, operational-contract and memory tests separately. Components remain in this repository; no service integration is introduced.
@@ -24,7 +24,7 @@ Test these rules before implementation: all three colors, failed-check veto, emp
 
 ## Running and interpreting the report
 
-Run `python -m sdavl.validation --output-dir runs/NEW-RUN`. Exit 0 means all rubric rows GREEN; 2 means RED; 3 means AMBER. The current full matrix is expected to be RED because of the historical process finding, while product gates remain AMBER. `--require engineering` gates only engineering rows while still writing and printing the complete matrix, including process and product gaps. CI uses this engineering scope; its success must never be called product qualification.
+Run `python -m sdavl.validation --output-dir runs/NEW-RUN`. Exit 0 means all required rubric rows GREEN; 2 means a required RED; 3 means AMBER. The current full matrix is expected to be AMBER because product evidence remains missing. `overall_including_excepted_history` retains RED. The process GREEN describes the approved exception boundary, not a historical TDD pass. `--require engineering` gates only engineering rows while still writing and printing the complete matrix, including process and product gaps. CI uses this engineering scope; its success must never be called product qualification.
 
 The run directory retains `matrix.json`, `tests.txt` and `document-experiment.json`. The matrix includes observations, provenance and artifact hashes. Data are locally collected, not independently attested. Current checks are recomputed, not imported from a previous GREEN. Process/product rows without collectors cannot turn GREEN by changing their labels. Adding a new measured gate requires an explicit protocol, collector, tests and review of its scope.
 

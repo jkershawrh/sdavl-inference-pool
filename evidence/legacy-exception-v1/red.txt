@@ -1,0 +1,59 @@
+test_approval_is_bound_and_contrary_history_is_unchanged (test_legacy_exception.LegacyExceptionTests) ... ERROR
+test_changed_history_prevents_exception_validation (test_legacy_exception.LegacyExceptionTests) ... ERROR
+test_exception_cannot_be_applied_to_another_gate_or_changed_history_check (test_legacy_exception.LegacyExceptionTests) ... FAIL
+test_exception_retains_red_row_but_does_not_waive_product (test_legacy_exception.LegacyExceptionTests) ... ERROR
+test_missing_nonboolean_or_failed_approval_never_exempts_history (test_legacy_exception.LegacyExceptionTests) ... ERROR
+test_missing_or_altered_approval_is_unknown (test_legacy_exception.LegacyExceptionTests) ... ERROR
+
+======================================================================
+ERROR: test_approval_is_bound_and_contrary_history_is_unchanged (test_legacy_exception.LegacyExceptionTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_legacy_exception.py", line 17, in test_approval_is_bound_and_contrary_history_is_unchanged
+    self.assertIs(True, v.selector_legacy_exception_observation())
+AttributeError: module 'sdavl.validation' has no attribute 'selector_legacy_exception_observation'
+
+======================================================================
+ERROR: test_changed_history_prevents_exception_validation (test_legacy_exception.LegacyExceptionTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_legacy_exception.py", line 63, in test_changed_history_prevents_exception_validation
+    self.assertIsNone(v.selector_legacy_exception_observation())
+AttributeError: module 'sdavl.validation' has no attribute 'selector_legacy_exception_observation'
+
+======================================================================
+ERROR: test_exception_retains_red_row_but_does_not_waive_product (test_legacy_exception.LegacyExceptionTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_legacy_exception.py", line 32, in test_exception_retains_red_row_but_does_not_waive_product
+    self.assertFalse(row['required_for_overall'])
+KeyError: 'required_for_overall'
+
+======================================================================
+ERROR: test_missing_nonboolean_or_failed_approval_never_exempts_history (test_legacy_exception.LegacyExceptionTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_legacy_exception.py", line 47, in test_missing_nonboolean_or_failed_approval_never_exempts_history
+    self.assertTrue(row['required_for_overall'])
+KeyError: 'required_for_overall'
+
+======================================================================
+ERROR: test_missing_or_altered_approval_is_unknown (test_legacy_exception.LegacyExceptionTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_legacy_exception.py", line 23, in test_missing_or_altered_approval_is_unknown
+    self.assertIsNone(v.selector_legacy_exception_observation(path))
+AttributeError: module 'sdavl.validation' has no attribute 'selector_legacy_exception_observation'
+
+======================================================================
+FAIL: test_exception_cannot_be_applied_to_another_gate_or_changed_history_check (test_legacy_exception.LegacyExceptionTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_legacy_exception.py", line 58, in test_exception_cannot_be_applied_to_another_gate_or_changed_history_check
+    v.build_matrix(rubric, {'selector_legacy_exception_valid':True})
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.045s
+
+FAILED (failures=1, errors=5)

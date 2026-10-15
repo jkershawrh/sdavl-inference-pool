@@ -1,0 +1,15 @@
+{
+  "schema_version": "sdavl.legacy-exception-evidence/v1",
+  "files": {
+    "README.md": "f92e1cf90c4a0e5d71474357f36d34077ef7fa081e5a123d8fa6cbc74ea629a3",
+    "decision.json": "a433d8012c15d9fe8960bbd8730cef7870f31a404a7b343fc1712ff6251f37c2",
+    "green/document-experiment.json": "009680836e10e258252de139ac355e912e0076ce89f14681f4eb4762d06a5c52",
+    "green/matrix.json": "3a2b260d8603a0f00529f9dfe9cf211691bfb78a0dec3f2b9c4f9f5b4e1620da",
+    "green/tests.txt": "52075815480433008556a9c5f690ee626ea9048cefe9eeaf133642f8db90dc56",
+    "red.json": "f221ac438755ce1af97a4e6fe580e31426022ec317b929eac3ae4c6f1d0d085f",
+    "red.txt": "3d589b0464c6a5aaf760a476bba98cb570eeaf684370ec1f9c2997629ceb7933"
+  },
+  "full_test_count": 102,
+  "overall": "AMBER",
+  "historical_finding_preserved": true
+}

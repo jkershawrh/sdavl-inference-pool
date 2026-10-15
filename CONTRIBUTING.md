@@ -21,7 +21,7 @@ Business-value evaluations must include appropriate fixed or deterministic basel
 ## Color and scope rules
 
 - **GREEN:** every required check has affirmative evidence for the declared scope and revision.
-- **RED:** a required behavior, integrity check or declared safety bound demonstrably failed. One RED vetoes the aggregate; do not average it away.
+- **RED:** a required behavior, integrity check or declared safety bound demonstrably failed. One required RED vetoes the aggregate; do not average it away. The sole owner-approved original-selector legacy exception remains a visible RED row and never applies to subsequent changes or product gates.
 - **AMBER:** missing, unrun, skipped, stale, uncertain, incompatible or insufficient evidence. AMBER is not a pass or permission to deploy.
 
 Keep engineering correctness, process provenance and product validation separate. A synthetic GREEN does not qualify a model, workload population, live runtime, load level, business benefit or learning transfer. A stored report describes its recorded source hashes and time; rerun after relevant changes. Hashes bind files, not independent producer identity or truth. No grade authorizes execution.

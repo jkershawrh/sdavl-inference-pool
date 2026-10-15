@@ -1,5 +1,5 @@
 {
-  "schema_version": "sdavl.engineering-rubric/v1",
+  "schema_version": "sdavl.engineering-rubric/v2",
   "methods": {
     "TDD": "test-driven development; retain test-first RED and subsequent GREEN",
     "EDD": "evaluation-driven development; preregister criteria, baselines and falsifiers",
@@ -52,6 +52,10 @@
     "historical_observation_tests": {
       "prefix": "test_historical_process.HistoricalProcessTests.",
       "minimum": 4
+    },
+    "legacy_exception_tests": {
+      "prefix": "test_legacy_exception.LegacyExceptionTests.",
+      "minimum": 6
     }
   },
   "gates": [
@@ -185,9 +189,23 @@
       "methods": [
         "TDD"
       ],
-      "scope": "Recovered original selector sequence: implementation preceded tests, before the explicit TDD request; no legacy exception applied",
+      "scope": "Historical original-selector finding remains RED; explicitly excepted from required aggregation by owner decision, conditional on unchanged approval and history evidence.",
       "required_checks": [
         "prior_selector_red_green_retained"
+      ],
+      "legacy_exception": "original-selector-before-tdd-request"
+    },
+    {
+      "id": "legacy-exception-boundary",
+      "category": "process",
+      "methods": [
+        "TDD",
+        "CBT"
+      ],
+      "scope": "Retained owner-approved original-selector exception and tested aggregation boundary; subsequent changes remain subject to CONTRIBUTING test-first requirements. This is not a claim of repository-wide historical TDD.",
+      "required_checks": [
+        "selector_legacy_exception_valid",
+        "legacy_exception_tests"
       ]
     },
     {

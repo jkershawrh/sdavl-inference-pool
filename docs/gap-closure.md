@@ -1,6 +1,6 @@
 # Remaining gates and evidence required
 
-The active objective is to close the gaps in the RED/GREEN/AMBER rubric. Existing gates and their meanings remain unchanged. Passing local software tests is necessary but does not prove the product claims below.
+The active objective is to close the gaps in the RED/GREEN/AMBER rubric. Product gates and their meanings remain unchanged. The owner approved the explicit original-selector legacy TDD exception; the historical finding remains visible. Passing local software tests is necessary but does not prove the product claims below.
 
 ## Current evidence and critical path
 
@@ -8,7 +8,7 @@ The [separate blinded model review](https://github.com/jkershawrh/governed-agent
 
 The remaining order is:
 
-1. Settle the proposed uncertainty handling and the separate historical TDD scope decision. The [inactive task proposal](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/uncertainty-aware-clause-proposal-v1.md) preserves every case and distinguishes relevant, irrelevant and needs-review decisions. Correctly requesting review would not count as a completed business task. No proposal or legacy exception has been adopted.
+1. Apply the owner-approved three-way task contract and original-selector historical TDD exception. The [approved task proposal](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/uncertainty-aware-clause-proposal-v1.md) preserves every case and distinguishes relevant, irrelevant and needs-review decisions. Correctly requesting review would not count as a completed business task. The owner approved both decisions; implementation and fresh qualification follow that approval.
 2. Freeze the adopted references, compatible verifier/procedure, numerical criteria and candidate identities. Use qualification for development, then freeze the final procedure before untouched confirmation. Preserve the strongest feasible baselines and all outcomes.
 3. Implement the smallest compatible evidence handoff and connect admission, dispatch and terminal receipts. The current notice-day extraction consumer and clause-classification benchmark are different tasks; one cannot inherit the other's quality result. A classification consumer requires its own matching adapter/verifier while leaving the shared selector workload agnostic.
 4. Measure accepted completion under declared mixed arrivals and recovery, and compare value at equal capacity. The serial Qwen experiment and owner-supplied configuration do not close these gates.
@@ -18,7 +18,7 @@ This is the existing full objective and dependency order, not a narrower replace
 
 ## Historical TDD provenance
 
-The [recovered task-history audit](selector-history-audit.md) shows the original selector was implemented before its test file, and the first recorded test command passed. Both files then entered commit `4b516a2`. This predates the user's explicit TDD request, but contradicts the rubric's historical test-first claim; that process gate is now **RED**, rather than merely unknown. Rerunning tests cannot change the sequence. An explicit owner decision is needed to treat the earlier work as a disclosed legacy exception and apply TDD prospectively; this would be a visible scope decision, not recovered historical proof. New changes retain their actual RED/GREEN sequence. No historical gate has been silently removed or marked GREEN.
+The [recovered task-history audit](selector-history-audit.md) shows the original selector was implemented before its test file, and the first recorded test command passed. Both files then entered commit `4b516a2`. This predates the user's explicit TDD request, but contradicts the rubric's historical test-first claim; that process gate is now **RED**, rather than merely unknown. Rerunning tests cannot change the sequence. The owner has approved treating the earlier work as a disclosed legacy exception and applying TDD prospectively. This is a visible scope decision, not recovered historical proof. New changes retain their actual RED/GREEN sequence. Matrix v2 preserves the historical RED row as explicitly excepted, conditioned on the retained approval and unchanged history. No product gate is waived.
 
 ## Measured workload quality
 
