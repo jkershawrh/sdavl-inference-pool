@@ -1,0 +1,26 @@
+{
+  "schema_version": "sdavl.admission-evidence/v1",
+  "authorizes_execution": false,
+  "initial_red_source_bindings_match": true,
+  "storage_red_source_bindings_match": true,
+  "green_source_bindings_match": true,
+  "test_count": 92,
+  "admission_tests": 23,
+  "categories": {
+    "engineering": "GREEN",
+    "process": "AMBER",
+    "product": "AMBER"
+  },
+  "artifact_sha256": {
+    "README.md": "943695ca7296e31b3159d2a1b0856ec3749e468084172171f98b832607423b20",
+    "green/document-experiment.json": "009680836e10e258252de139ac355e912e0076ce89f14681f4eb4762d06a5c52",
+    "green/matrix.json": "03bc85159677109e8725d499c2dd85ff81569f321872f44504f495161ad3a0cb",
+    "green/tests.txt": "f0f3795deee4fbe90b7963916607373eeb53d38d7dbf1b1b22cd1bacfb65c1ec",
+    "implementation-before-storage-fixes.py.txt": "a257c620a14b0510d83098a7b08c8bdea7050eab035e81d8cb3f4aad50734f11",
+    "implementation-check.txt": "25ce71068cf2f7043f9695f0838ab83eaa8783c7015fb542c686268830c1af46",
+    "red.json": "efc25dcb71c485df61f084f22d9b5cfbd382927ccd1071adfecfa39644f64809",
+    "red.txt": "236c20a91d0201d23100a9c68a13a103772229fd2426b724c109750b5236fe9d",
+    "storage-red.json": "ad0f66a9792d00d05533324157dff0d60ac23df64c0e48e34fbc3c36ecb2653d",
+    "storage-red.txt": "d61b9d5d6b7947f91484085651b9e90834985fd37f5933635aaf523790c62d0e"
+  }
+}

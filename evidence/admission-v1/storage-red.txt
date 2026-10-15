@@ -1,0 +1,27 @@
+test_missing_version_metadata_is_explicitly_refused_without_repair (test_admission_storage.AdmissionStorageTests) ... ERROR
+test_oversized_integer_request_is_retained_as_rejected (test_admission_storage.AdmissionStorageTests) ... ERROR
+
+======================================================================
+ERROR: test_missing_version_metadata_is_explicitly_refused_without_repair (test_admission_storage.AdmissionStorageTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_admission_storage.py", line 34, in test_missing_version_metadata_is_explicitly_refused_without_repair
+    AdmissionLedger(path)
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/sdavl/admission.py", line 52, in __init__
+    if db.execute("SELECT value FROM metadata WHERE key='version'").fetchone()[0] != VERSION:
+TypeError: 'NoneType' object is not subscriptable
+
+======================================================================
+ERROR: test_oversized_integer_request_is_retained_as_rejected (test_admission_storage.AdmissionStorageTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_admission_storage.py", line 19, in test_oversized_integer_request_is_retained_as_rejected
+    result = ledger.reserve(request, record, proposal, as_of=NOW)
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/sdavl/admission.py", line 214, in reserve
+    db.execute('INSERT INTO requests(request_id, profile_id, intent_sha256, request_json, '
+OverflowError: Python int too large to convert to SQLite INTEGER
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.010s
+
+FAILED (errors=2)

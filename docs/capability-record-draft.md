@@ -27,4 +27,6 @@ Every result retains `authorizes_execution=false`, `profile_executed=false`, `ca
 
 This is a snapshot decision, with no reservation or synchronization between concurrent selectors. It does not establish queue fairness, aggregate memory safety, throughput, mixed-input load behavior, failover or real autoscaling. Public/private labels are experimental scope labels, not authenticated data classification.
 
+The separate [local admission experiment](admission-protocol-v1.md) can consume a selected proposal and reserve a dedicated SQLite-backed budget across cooperating processes. It rechecks the same synthetic scope plus a conservative envelope of every allowed occupancy level. It does not change selector outputs, authenticate these records, measure provider capacity or connect to a model. Reservation and dispatch intent remain separate from authorization and task verification.
+
 Fabric reports currently use richer per-gate colors and keep operational eligibility false. Do not flatten those reports into `quality=passed` or invent load points. A future adapter must explicitly select compatible measurements, preserve unknown gates and source provenance, and be qualified on both sides. The experiment's record shapes identify questions that adapter must answer; they are not permission to infer missing answers.

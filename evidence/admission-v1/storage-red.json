@@ -1,0 +1,20 @@
+{
+  "at": "2026-10-15T00:02:32.195166+00:00",
+  "command": [
+    "/Users/jkershaw/Documents/cascade-compression/.venv/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_admission_storage.py",
+    "-v"
+  ],
+  "exit_code": 1,
+  "source_sha256": {
+    "sdavl/admission.py": "a257c620a14b0510d83098a7b08c8bdea7050eab035e81d8cb3f4aad50734f11",
+    "tests/test_admission_storage.py": "859175d2b6e2f71876a3ac9a20193287dc611fbcd5cb563b9bb3379f39753491"
+  },
+  "failure_scope": "Runtime storage boundary failures: valid oversized integer is lost; missing version metadata raises unexpected exception."
+}

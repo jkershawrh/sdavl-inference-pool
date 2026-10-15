@@ -1,0 +1,22 @@
+{
+  "started_at": "2026-10-15T00:00:43.093938+00:00",
+  "baseline_revision": "6df38c01d52ad1ab4545f51252af34324adbcd42",
+  "command": [
+    "/Users/jkershaw/Documents/cascade-compression/.venv/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_admission.py",
+    "-v"
+  ],
+  "exit_code": 1,
+  "failure_scope": "Missing sdavl.admission module before implementation; not an observed runtime safety failure.",
+  "file_sha256": {
+    "tests/test_admission.py": "b403031f399eac2dcd081dbbc499dc10e4f4390fd649ef707e43b53ea0a4e032",
+    "docs/admission-protocol-v1.md": "553db41088b8aa23f18e3fefe238e5c40c2b63973987a39f858aae3a3f73fe96"
+  },
+  "output_sha256": "236c20a91d0201d23100a9c68a13a103772229fd2426b724c109750b5236fe9d"
+}

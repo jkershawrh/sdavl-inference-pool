@@ -69,7 +69,7 @@ def schema_matches(published, model_schema):
 
 def snapshot():
     paths = [ROOT / 'requirements.txt', ROOT / 'CONTRIBUTING.md', ROOT / 'docs/engineering-validation.md',
-             ROOT / 'docs/document-experiment-protocol.md']
+             ROOT / 'docs/document-experiment-protocol.md', ROOT / 'docs/admission-protocol-v1.md']
     for folder in ('sdavl', 'tests', 'contracts', 'fixtures', 'vendor', '.github'):
         paths.extend(p for p in (ROOT / folder).rglob('*')
                      if p.is_file() and '__pycache__' not in p.parts and p.suffix != '.pyc')

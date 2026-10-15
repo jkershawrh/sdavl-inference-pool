@@ -44,6 +44,10 @@
     "schema_contract_tests": {
       "prefix": "test_schema_sync.PublishedSchemaChecks.",
       "minimum": 3
+    },
+    "admission_tests": {
+      "prefix": "test_admission",
+      "minimum": 23
     }
   },
   "gates": [
@@ -154,6 +158,20 @@
       "scope": "Scoped RED/GREEN/AMBER aggregation and retained-output protection",
       "required_checks": [
         "matrix_tests"
+      ]
+    },
+    {
+      "id": "local-admission",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Single-host dedicated SQLite budget, synthetic scope checks, competing processes, dispatch-intent/cancellation/recovery boundaries; no live scale claim",
+      "required_checks": [
+        "admission_tests"
       ]
     },
     {

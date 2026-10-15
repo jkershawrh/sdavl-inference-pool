@@ -24,7 +24,9 @@ The [all-case source audit](https://github.com/jkershawrh/governed-agent-fabric/
 
 The existing MaaS proxy now provides a reachable live model endpoint, using the user's existing credential. This resolves inference access for the bounded public-data comparison; it does not restore cluster inspection access or supply physical CPU, admission, load or recovery evidence.
 
-The consumer currently selects proposals without dispatch or atomic capacity admission. Close this gap by implementing bounded execution/admission, cancellation and recovery behavior through an optional runtime adapter, then exercising actual quality under declared mixed loads. Freeze the workload mix, input/output sizes, concurrency points and deadlines; measure accepted work, queueing, tail latency, admission races, fairness and interruptions. A local serial model screen is not this evidence. The cluster status check also currently reports that login is required; local results cannot qualify the unavailable cluster.
+The optional [local admission ledger](admission-protocol-v1.md) now reserves a dedicated experiment budget across cooperating processes, permits one dispatch-intent claim and retains uncertain in-flight work after cancellation, timeout or restart. Its [23 component checks](admission-results-v1.md) pass, including actual local process contention. It uses synthetic qualification records, has no model transport or execution authority, and does not establish provider capacity, mixed-load quality or distributed recovery.
+
+The next connection needs actual compatible qualification evidence, independently authorized dispatch and terminal-receipt handling through an optional runtime adapter, followed by actual quality under declared mixed loads. Freeze the workload mix, input/output sizes, concurrency points and deadlines; measure accepted work, queueing, tail latency, admission races, fairness and interruptions. A local serial model screen or local ledger check is not this evidence. The cluster status check also currently reports that login is required; local results cannot qualify the unavailable cluster.
 
 ## Business value
 

@@ -18,6 +18,7 @@ Test these rules before implementation: all three colors, failed-check veto, emp
 - CDD checks cover strict request/capability/availability boundaries and published-schema consistency. They do not establish compatibility with a live external producer.
 - BDD checks exercise the frozen 20 scenarios and three policies. For example: given private work with only a public pool available, when selecting, then defer; given an unsupported answer, when verifying, then reject it. `fixtures/document-review/cases.json` and `expected.json` bind these assertions. An expected rejection is a successful guardrail check, not successful task completion.
 - CBT reports selector, verifier, operational-contract and memory tests separately. Components remain in this repository; no service integration is introduced.
+- The [local admission protocol](admission-protocol-v1.md) adds its own engineering gate and retained test-first evidence. It checks a dedicated single-host budget with synthetic qualification records, including actual competing local processes. It neither collects model-serving scale measurements nor promotes the connected-scale product gate.
 - EDD compares adaptive, fixed CPU and fixed GPU on the same authored cases. The fixed GPU's stronger result stays visible. It is development evaluation, not independent model-quality evidence.
 - Measured model quality, business value, connected scale and learning transfer remain **AMBER**. There is no new live inference, deployment, model training or automatic promotion in this change.
 

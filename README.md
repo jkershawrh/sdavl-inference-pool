@@ -6,7 +6,7 @@ Workload-Side Inference starts with the business task: the result needed, the av
 
 This repository, `sdavl-inference-pool`, develops that approach through **SDAVL: Sense → Decide → Act → Verify → Learn**. The inference pool is logical: existing capabilities can serve workloads without physically moving models to each application.
 
-**Current status:** an executable offline prototype. Capability selection, task-specific verification and bounded candidate memory are implemented as experiments. The [validation rubric](docs/engineering-validation.md) reports engineering checks separately from unproven product claims. Live dispatch, production admission, broad scalability and measurable business benefit remain to be validated.
+**Current status:** an executable offline prototype. Capability selection, task-specific verification, bounded candidate memory and a local capacity-reservation ledger are implemented as experiments. The [validation rubric](docs/engineering-validation.md) reports engineering checks separately from unproven product claims. Live dispatch, production admission, broad scalability and measurable business benefit remain to be validated.
 
 ## The business problem
 
@@ -80,7 +80,9 @@ The selector checks exact scope and configuration matches, qualification freshne
 
 Selections include rejection reasons and always retain `authorizes_execution=false`. A deferral does not enqueue work, and a capacity snapshot does not reserve it. The current records and observations are synthetic, trusted development inputs; their digests do not authenticate producers or establish truth.
 
-Production scale requires further work: atomic admission, bounded fan-out, tenant fairness, backpressure, durable queues, cancellation, recovery and task quality under load. Serving and orchestration systems should provide execution and capacity management. This repository develops the task-facing decision and verification behavior that must operate within those limits.
+An optional [local admission ledger](docs/admission-protocol-v1.md) now reserves a dedicated experiment budget atomically across cooperating processes. It permits one dispatch-intent claim per request, retains deferrals, and keeps uncertain calls counted after cancellation, timeout or restart. It remains provider and workload agnostic and makes no model calls. Its synthetic qualification records and local budget do not establish real server capacity or authorize execution.
+
+Production scale still requires measured capacity, authorized dispatch, bounded fan-out, tenant fairness, backpressure, durable queues, provider-confirmed cancellation/recovery and task quality under load. Serving and orchestration systems should provide execution and capacity management. This repository develops the task-facing decision and verification behavior that must operate within those limits.
 
 See the [draft capability contract](docs/capability-record-draft.md) for exact semantics and limitations.
 
@@ -120,6 +122,7 @@ Run the original operations and candidate-memory examples with `.venv/bin/python
 ## Repository guide
 
 - `sdavl/capability_selection.py`: workload-neutral capability and capacity selection.
+- `sdavl/admission.py`: optional single-host reservation, dispatch-intent and recovery experiment.
 - `sdavl/document_workload.py`: document request adapter and reference-based answer verifier.
 - `sdavl/document_experiment.py`: frozen comparison of adaptive and fixed policies.
 - `contracts/`, `fixtures/document-review/`: draft schemas, fictional inputs, responses and reference labels.
