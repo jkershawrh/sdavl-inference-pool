@@ -149,6 +149,8 @@ We use **TDD** (test-driven development), **EDD** (evaluation-driven development
 
 The [machine-readable rubric](contracts/engineering-rubric.json) reports **GREEN** for complete scoped evidence, **RED** for a demonstrated required failure and **AMBER** for missing or insufficient evidence. Failures cannot be averaged away. Passing synthetic software checks does not establish model quality, business value, scale or learning transfer, and no grade grants execution authority.
 
-Run `.venv/bin/python -m sdavl.validation --output-dir runs/NEW-RUN --require engineering` to retain the complete test output, frozen evaluation and matrix. CI gates engineering checks and retains the product gaps. The [validation protocol](docs/engineering-validation.md) explains scope, exit codes and the original selector's unresolved TDD provenance. Approved changes go directly to main after checks.
+Run `.venv/bin/python -m sdavl.validation --output-dir runs/NEW-RUN --require engineering` to retain the complete test output, frozen evaluation and matrix. CI gates engineering checks and retains the product gaps. The [validation protocol](docs/engineering-validation.md) explains scope, exit codes and the original selector's recovered TDD history. Approved changes go directly to main after checks.
+
+The [recovered original selector history](docs/selector-history-audit.md) now establishes implementation before tests, predating the explicit TDD request. Its historical process gate is RED; current engineering checks can still be GREEN and product gates remain AMBER. A legacy exception would require an explicit owner decision and would not establish historical test-first compliance.
 
 Keep operational captures, credentials and runtime memory out of Git. Preserve the hashes and attribution of the vendored snapshot.

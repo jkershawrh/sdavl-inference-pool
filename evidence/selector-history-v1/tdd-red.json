@@ -1,0 +1,21 @@
+{
+  "at": "2026-10-15T00:21:10.454788+00:00",
+  "baseline_revision": "60f7b86b262039038f8f0f40bfb574256c7c436c",
+  "command": [
+    "/Users/jkershaw/Documents/cascade-compression/.venv/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_historical_process.py",
+    "-v"
+  ],
+  "exit_code": 1,
+  "source_sha256": {
+    "tests/test_historical_process.py": "d6907534f422f2e239942ccedad824701a0afa0223d61ad2bc8d4d20f6a7a307",
+    "evidence/selector-history-v1/audit.json": "d8adcd7e13fb5f5a2ddc5814879c4069c7fef36c8304544a31905fb0d6e0e219"
+  },
+  "scope": "New history-observation collector absent; this does not reconstruct original selector TDD."
+}

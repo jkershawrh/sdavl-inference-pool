@@ -1,0 +1,41 @@
+test_a_changed_pin_is_not_a_route_to_retroactive_green (test_historical_process.HistoricalProcessTests) ... ERROR
+test_missing_or_changed_audit_cannot_claim_verified_history (test_historical_process.HistoricalProcessTests) ... ERROR
+test_process_failure_leaves_engineering_scope_distinct (test_historical_process.HistoricalProcessTests) ... ERROR
+test_recovered_contrary_history_is_false_not_unknown_or_passed (test_historical_process.HistoricalProcessTests) ... ERROR
+
+======================================================================
+ERROR: test_a_changed_pin_is_not_a_route_to_retroactive_green (test_historical_process.HistoricalProcessTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_historical_process.py", line 29, in test_a_changed_pin_is_not_a_route_to_retroactive_green
+    record = json.loads(validation.SELECTOR_HISTORY_PATH.read_text())
+AttributeError: module 'sdavl.validation' has no attribute 'SELECTOR_HISTORY_PATH'
+
+======================================================================
+ERROR: test_missing_or_changed_audit_cannot_claim_verified_history (test_historical_process.HistoricalProcessTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_historical_process.py", line 18, in test_missing_or_changed_audit_cannot_claim_verified_history
+    self.assertIsNone(validation.selector_tdd_observation(path))
+AttributeError: module 'sdavl.validation' has no attribute 'selector_tdd_observation'
+
+======================================================================
+ERROR: test_process_failure_leaves_engineering_scope_distinct (test_historical_process.HistoricalProcessTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_historical_process.py", line 44, in test_process_failure_leaves_engineering_scope_distinct
+    'prior_selector_red_green_retained': validation.selector_tdd_observation()})
+AttributeError: module 'sdavl.validation' has no attribute 'selector_tdd_observation'
+
+======================================================================
+ERROR: test_recovered_contrary_history_is_false_not_unknown_or_passed (test_historical_process.HistoricalProcessTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_historical_process.py", line 13, in test_recovered_contrary_history_is_false_not_unknown_or_passed
+    self.assertIs(False, validation.selector_tdd_observation())
+AttributeError: module 'sdavl.validation' has no attribute 'selector_tdd_observation'
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+FAILED (errors=4)

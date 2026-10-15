@@ -10,6 +10,23 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
+SELECTOR_HISTORY_PATH = ROOT / 'evidence/selector-history-v1/audit.json'
+SELECTOR_HISTORY_SHA256 = 'd8adcd7e13fb5f5a2ddc5814879c4069c7fef36c8304544a31905fb0d6e0e219'
+
+
+def selector_tdd_observation(path=SELECTOR_HISTORY_PATH):
+    """Recognize the retained contrary history; never invent a historical pass."""
+    try:
+        raw = Path(path).read_bytes()
+        if hashlib.sha256(raw).hexdigest() != SELECTOR_HISTORY_SHA256:
+            return None
+        record = json.loads(raw)
+    except (OSError, ValueError):
+        return None
+    if (isinstance(record, dict) and record.get('conclusion') == 'implementation_preceded_tests'
+            and record.get('prior_selector_red_green_retained') is False):
+        return False
+    return None
 
 
 def grade_checks(required, observations):
@@ -70,6 +87,8 @@ def schema_matches(published, model_schema):
 def snapshot():
     paths = [ROOT / 'requirements.txt', ROOT / 'CONTRIBUTING.md', ROOT / 'docs/engineering-validation.md',
              ROOT / 'docs/document-experiment-protocol.md', ROOT / 'docs/admission-protocol-v1.md']
+    if SELECTOR_HISTORY_PATH.is_file():
+        paths.append(SELECTOR_HISTORY_PATH)
     for folder in ('sdavl', 'tests', 'contracts', 'fixtures', 'vendor', '.github'):
         paths.extend(p for p in (ROOT / folder).rglob('*')
                      if p.is_file() and '__pycache__' not in p.parts and p.suffix != '.pyc')
@@ -94,7 +113,7 @@ def collect(output):
     started = datetime.now(timezone.utc).isoformat()
     before = snapshot()
     rubric = json.loads((ROOT / 'contracts/engineering-rubric.json').read_text())
-    observations = {}
+    observations = {'prior_selector_red_green_retained': selector_tdd_observation()}
     suite = unittest.defaultTestLoader.discover(str(ROOT / 'tests'))
     planned = list(test_ids(suite))
     with (output / 'tests.txt').open('x') as stream:

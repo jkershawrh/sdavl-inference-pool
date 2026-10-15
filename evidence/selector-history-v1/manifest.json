@@ -1,0 +1,21 @@
+{
+  "schema_version": "sdavl.selector-history-evidence/v1",
+  "source_bindings_verified": true,
+  "test_count": 96,
+  "categories": {
+    "engineering": "GREEN",
+    "process": "RED",
+    "product": "AMBER"
+  },
+  "overall": "RED",
+  "authorizes_execution": false,
+  "artifact_sha256": {
+    "README.md": "5abe632c21bb18072224ad4f50811f579dfcfea44a63cbd980b88cf5ab461e2e",
+    "audit.json": "d8adcd7e13fb5f5a2ddc5814879c4069c7fef36c8304544a31905fb0d6e0e219",
+    "current/document-experiment.json": "009680836e10e258252de139ac355e912e0076ce89f14681f4eb4762d06a5c52",
+    "current/matrix.json": "55b513df3b8743401692dd6de8d7b42d4d3b6c70ce96eb9201816e0157467d74",
+    "current/tests.txt": "e4fde9bedad3fc0f04a38278bcc0e757f73e710e3364f451f96bbd5dd2105a2a",
+    "tdd-red.json": "32e2fedaa321de11a4877a335ef53866119127a5bfb66b1ad184279246ae507d",
+    "tdd-red.txt": "2fe1d98651a939fc5d3ffeeea47304bb676a45d2fbc311ccd7d47be958ffd4b2"
+  }
+}

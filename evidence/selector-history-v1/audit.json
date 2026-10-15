@@ -1,0 +1,70 @@
+{
+  "schema_version": "sdavl.selector-history-audit/v1",
+  "collected_at": "2026-10-15T00:21:09.927Z",
+  "source": {
+    "provider": "Codex read_thread",
+    "thread_id": "01a13bca-23dd-7732-a2f9-1e266497f7e9",
+    "turn_id": "01a13c8d-a2b9-7100-9d0f-4f371157c5a8",
+    "turn_started_at": "2026-10-14T22:34:37.000Z",
+    "turn_completed_at": "2026-10-14T22:44:55.000Z",
+    "ordering": "source item indices increase chronologically within this completed turn",
+    "scope": "Selected visible file-change and command events; no reasoning, credentials or unrelated messages retained."
+  },
+  "original_commit": "4b516a2a9cd321097c96edbecb8444f87c285b45",
+  "events": [
+    {
+      "source_item_index": 18,
+      "source_item_id": "exec-5047bce0-1ee8-40cf-8da6-e91dcf30f939",
+      "type": "fileChange",
+      "status": "completed",
+      "changes": [
+        {
+          "path": "sdavl/capability_selection.py",
+          "kind": "add"
+        },
+        {
+          "path": "sdavl/document_workload.py",
+          "kind": "add"
+        }
+      ]
+    },
+    {
+      "source_item_index": 25,
+      "source_item_id": "exec-aa6eb272-4909-4b5d-869b-2964e99235a2",
+      "type": "fileChange",
+      "status": "completed",
+      "changes": [
+        {
+          "path": "sdavl/document_workload.py",
+          "kind": "update"
+        },
+        {
+          "path": "tests/test_document_experiment.py",
+          "kind": "add"
+        }
+      ]
+    },
+    {
+      "source_item_index": 26,
+      "source_item_id": "exec-1ae9e2d1-71da-4ed2-a931-7c5975dfdda1",
+      "type": "commandExecution",
+      "status": "completed",
+      "command": "/bin/zsh -lc '/Users/jkershaw/Documents/cascade-compression/.venv/bin/python -m unittest discover -s tests -v && /Users/jkershaw/Documents/cascade-compression/.venv/bin/python -m sdavl.document_experiment'",
+      "exit_code": 0
+    },
+    {
+      "source_item_index": 50,
+      "source_item_id": "exec-958e8311-5d54-426c-9bc8-f792e96ca1b7",
+      "type": "commandExecution",
+      "status": "completed",
+      "command": "git commit -m \"Define workload-side inference and validate a generic capability selector\"",
+      "exit_code": 0
+    }
+  ],
+  "conclusion": "implementation_preceded_tests",
+  "prior_selector_red_green_retained": false,
+  "explicit_tdd_request_turn_started_at": "2026-10-14T22:52:34.000Z",
+  "interpretation": "The new selector file was added before its test file; the first recorded test command completed successfully. This precedes the later explicit TDD request. It contradicts the existing historical test-first claim; it does not establish a current runtime defect.",
+  "limitations": "This is a locally retained extract from host-reported task history, not independently authenticated attestation. The commit event is summarized; exact source event IDs and item order are retained.",
+  "authorizes_execution": false
+}

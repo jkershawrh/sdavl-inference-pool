@@ -4,7 +4,7 @@ The active objective is to close the gaps in the RED/GREEN/AMBER rubric. Existin
 
 ## Historical TDD provenance
 
-The original selector and its tests first appear together in commit `4b516a2`. The repository history and retained document-experiment work files contain no initial failing-test log. A new test run cannot prove the earlier sequence. Original retained evidence is needed to make that historical claim; otherwise it remains a disclosed exception requiring an explicit owner decision. New changes retain their actual RED/GREEN sequence. No historical gate has been silently removed or marked GREEN.
+The [recovered task-history audit](selector-history-audit.md) shows the original selector was implemented before its test file, and the first recorded test command passed. Both files then entered commit `4b516a2`. This predates the user's explicit TDD request, but contradicts the rubric's historical test-first claim; that process gate is now **RED**, rather than merely unknown. Rerunning tests cannot change the sequence. An explicit owner decision is needed to treat the earlier work as a disclosed legacy exception and apply TDD prospectively; this would be a visible scope decision, not recovered historical proof. New changes retain their actual RED/GREEN sequence. No historical gate has been silently removed or marked GREEN.
 
 ## Measured workload quality
 
