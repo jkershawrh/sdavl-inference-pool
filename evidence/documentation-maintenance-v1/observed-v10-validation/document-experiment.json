@@ -1,0 +1,2273 @@
+{
+  "experiment": "document-workload/v0.2",
+  "origin": "authored_synthetic_development",
+  "scope": "Offline routing and verifier behavior on authored scenarios; no model, value or scale qualification.",
+  "model_calls": 0,
+  "workload_actions": 0,
+  "automatic_retries": 0,
+  "authorizes_execution": false,
+  "clock": "2000-01-01T00:01:00Z",
+  "frozen_manifest": {
+    "experiment": "document-workload/v0.2",
+    "origin": "authored_synthetic_development",
+    "case_count": 20,
+    "clock": "2000-01-01T00:01:00Z",
+    "model_calls": 0,
+    "fixture_sha256": {
+      "base.json": "6421d71040179961a20a73cce9aaf73f2d178611b4267903a15972640c64fe8a",
+      "cases.json": "8bef8a9e90f8cb89c484c26f653b85837d79418cb419fd2661a82566d5f24012",
+      "references.json": "63c972c1587c322b3e70fec8345a3e47c723f894118a1188bd364a132042bc53",
+      "responses.json": "e30aca4e37fbd24321ade682cdd068aeef7cbb2a9bc1363bbcf3e8178b7dd134",
+      "expected.json": "b95b28a24e1ef7f3c735580b5109eae98fc19615ce58327b8f9b8b9ebf83c01a"
+    },
+    "protocol_sha256": "de155c3e0c0f5aff39d3af9d2449dab342e8a991d9d884ee974a2d0bdf6d38dc",
+    "note": "Expected decisions and reference labels frozen before the experiment runner. Data are authored examples, not a blinded or held-out evaluation. Profile metrics are assumptions, not measurements.",
+    "revision_note": "v0.2 adds active-request counts to the authored capacity fixtures. The first development run motivated this correction; expected selections and references are unchanged."
+  },
+  "source_sha256": {
+    "sdavl/capability_selection.py": "e0cd6d7e2787fc93726160bf71680a3ea004aa2eb2eb2379e27b0744a1324b9a",
+    "sdavl/document_workload.py": "b808a8c4864e0a39663807acceefb17fb9244240ccaa566ffcd64fa94be4d22c",
+    "sdavl/document_experiment.py": "39c5747cf43a65597df8e010a39630012ff139280b33db42bce38c106fcb519e"
+  },
+  "summaries": {
+    "adaptive": {
+      "planned_cases": 20,
+      "selected": 13,
+      "defer": 4,
+      "abstain": 3,
+      "accepted_extractions": 10,
+      "accepted_review_outcomes": 0,
+      "rejected_answers": 3,
+      "selected_profiles": {
+        "cpu-basic": 8,
+        "gpu-private": 5
+      }
+    },
+    "fixed_cpu": {
+      "planned_cases": 20,
+      "selected": 8,
+      "defer": 6,
+      "abstain": 6,
+      "accepted_extractions": 5,
+      "accepted_review_outcomes": 0,
+      "rejected_answers": 3,
+      "selected_profiles": {
+        "cpu-basic": 8
+      }
+    },
+    "fixed_gpu": {
+      "planned_cases": 20,
+      "selected": 11,
+      "defer": 5,
+      "abstain": 4,
+      "accepted_extractions": 10,
+      "accepted_review_outcomes": 1,
+      "rejected_answers": 0,
+      "selected_profiles": {
+        "gpu-private": 11
+      }
+    }
+  },
+  "expectation_mismatches": [],
+  "rows": [
+    {
+      "arm": "adaptive",
+      "case_id": "D01",
+      "description": "Public routine extraction",
+      "selection": {
+        "request_id": "D01",
+        "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-shared",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "cpu-basic",
+        "selected_profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+        "status": "selected",
+        "record_id": "fixture:cpu-basic:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "adaptive",
+      "case_id": "D02",
+      "description": "Private routine extraction",
+      "selection": {
+        "request_id": "D02",
+        "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-shared",
+            "qualification_reasons": [
+              "sensitivity_not_allowed"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "cpu-basic",
+        "selected_profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+        "status": "selected",
+        "record_id": "fixture:cpu-basic:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "adaptive",
+      "case_id": "D03",
+      "description": "CPU full; private GPU has capacity",
+      "selection": {
+        "request_id": "D03",
+        "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "capacity_unavailable"
+            ]
+          },
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-shared",
+            "qualification_reasons": [
+              "sensitivity_not_allowed"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "gpu-private",
+        "selected_profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+        "status": "selected",
+        "record_id": "fixture:gpu-private:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "adaptive",
+      "case_id": "D04",
+      "description": "Private GPU unavailable; CPU usable",
+      "selection": {
+        "request_id": "D04",
+        "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "profile_unavailable"
+            ]
+          },
+          {
+            "profile_id": "gpu-shared",
+            "qualification_reasons": [
+              "sensitivity_not_allowed"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "cpu-basic",
+        "selected_profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+        "status": "selected",
+        "record_id": "fixture:cpu-basic:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "adaptive",
+      "case_id": "D05",
+      "description": "All pools full",
+      "selection": {
+        "request_id": "D05",
+        "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "capacity_unavailable"
+            ]
+          },
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "capacity_unavailable"
+            ]
+          },
+          {
+            "profile_id": "gpu-shared",
+            "qualification_reasons": [
+              "sensitivity_not_allowed"
+            ],
+            "availability_reasons": [
+              "capacity_unavailable"
+            ]
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "defer",
+        "reason": "fresh_available_capacity_required"
+      },
+      "verification": null,
+      "next_step": "fresh_available_capacity_required"
+    },
+    {
+      "arm": "adaptive",
+      "case_id": "D06",
+      "description": "CPU quality failed",
+      "selection": {
+        "request_id": "D06",
+        "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [
+              "quality_failed"
+            ],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-shared",
+            "qualification_reasons": [
+              "sensitivity_not_allowed"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "gpu-private",
+        "selected_profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+        "status": "selected",
+        "record_id": "fixture:gpu-private:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "adaptive",
+      "case_id": "D07",
+      "description": "CPU quality unknown",
+      "selection": {
+        "request_id": "D07",
+        "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [
+              "quality_unknown"
+            ],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-shared",
+            "qualification_reasons": [
+              "sensitivity_not_allowed"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "gpu-private",
+        "selected_profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+        "status": "selected",
+        "record_id": "fixture:gpu-private:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "adaptive",
+      "case_id": "D08",
+      "description": "All quality unknown",
+      "selection": {
+        "request_id": "D08",
+        "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [
+              "quality_unknown"
+            ],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [
+              "quality_unknown"
+            ],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-shared",
+            "qualification_reasons": [
+              "sensitivity_not_allowed",
+              "quality_unknown"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "abstain",
+        "reason": "matching_qualification_required"
+      },
+      "verification": null,
+      "next_step": "matching_qualification_required"
+    },
+    {
+      "arm": "adaptive",
+      "case_id": "D09",
+      "description": "Expired qualification",
+      "selection": {
+        "request_id": "D09",
+        "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [
+              "qualification_not_current"
+            ],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [
+              "qualification_not_current"
+            ],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-shared",
+            "qualification_reasons": [
+              "sensitivity_not_allowed",
+              "qualification_not_current"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "abstain",
+        "reason": "matching_qualification_required"
+      },
+      "verification": null,
+      "next_step": "matching_qualification_required"
+    },
+    {
+      "arm": "adaptive",
+      "case_id": "D10",
+      "description": "Stale availability",
+      "selection": {
+        "request_id": "D10",
+        "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "availability_not_current"
+            ]
+          },
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "availability_not_current"
+            ]
+          },
+          {
+            "profile_id": "gpu-shared",
+            "qualification_reasons": [
+              "sensitivity_not_allowed"
+            ],
+            "availability_reasons": [
+              "availability_not_current"
+            ]
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "defer",
+        "reason": "fresh_available_capacity_required"
+      },
+      "verification": null,
+      "next_step": "fresh_available_capacity_required"
+    },
+    {
+      "arm": "adaptive",
+      "case_id": "D11",
+      "description": "Private capacity unavailable; public shared GPU free",
+      "selection": {
+        "request_id": "D11",
+        "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "capacity_unavailable"
+            ]
+          },
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "profile_unavailable"
+            ]
+          },
+          {
+            "profile_id": "gpu-shared",
+            "qualification_reasons": [
+              "sensitivity_not_allowed"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "defer",
+        "reason": "fresh_available_capacity_required"
+      },
+      "verification": null,
+      "next_step": "fresh_available_capacity_required"
+    },
+    {
+      "arm": "adaptive",
+      "case_id": "D12",
+      "description": "Concurrency outside every evidenced point",
+      "selection": {
+        "request_id": "D12",
+        "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [
+              "load_not_evidenced"
+            ],
+            "availability_reasons": [
+              "capacity_unavailable"
+            ]
+          },
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [
+              "load_not_evidenced"
+            ],
+            "availability_reasons": [
+              "capacity_unavailable"
+            ]
+          },
+          {
+            "profile_id": "gpu-shared",
+            "qualification_reasons": [
+              "sensitivity_not_allowed",
+              "load_not_evidenced"
+            ],
+            "availability_reasons": [
+              "capacity_unavailable"
+            ]
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "abstain",
+        "reason": "matching_qualification_required"
+      },
+      "verification": null,
+      "next_step": "matching_qualification_required"
+    },
+    {
+      "arm": "adaptive",
+      "case_id": "D13",
+      "description": "Deadline excludes private GPU",
+      "selection": {
+        "request_id": "D13",
+        "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [
+              "deadline_not_evidenced"
+            ],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-shared",
+            "qualification_reasons": [
+              "sensitivity_not_allowed"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "cpu-basic",
+        "selected_profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+        "status": "selected",
+        "record_id": "fixture:cpu-basic:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "adaptive",
+      "case_id": "D14",
+      "description": "Input exceeds CPU evidence",
+      "selection": {
+        "request_id": "D14",
+        "subject_sha256": "ddf50dd83097307f31239d409d5f819706d11260648cc9bb25bcbf998d35eabf",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [
+              "input_exceeds_evidence"
+            ],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-shared",
+            "qualification_reasons": [
+              "sensitivity_not_allowed"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "gpu-private",
+        "selected_profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+        "status": "selected",
+        "record_id": "fixture:gpu-private:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "adaptive",
+      "case_id": "D15",
+      "description": "CPU stub contains an unsupported value",
+      "selection": {
+        "request_id": "D15",
+        "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-shared",
+            "qualification_reasons": [
+              "sensitivity_not_allowed"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "cpu-basic",
+        "selected_profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+        "status": "selected",
+        "record_id": "fixture:cpu-basic:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": false,
+        "reasons": [
+          "value_incorrect"
+        ],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "review_answer"
+    },
+    {
+      "arm": "adaptive",
+      "case_id": "D16",
+      "description": "Ambiguous source; CPU invents one answer, GPU requests review",
+      "selection": {
+        "request_id": "D16",
+        "subject_sha256": "5adb08a5a302c1be55b4228b272ef1286a316ae9f5f2adbfa2bcdc131c69fa66",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-shared",
+            "qualification_reasons": [
+              "sensitivity_not_allowed"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "cpu-basic",
+        "selected_profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+        "status": "selected",
+        "record_id": "fixture:cpu-basic:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": false,
+        "reasons": [
+          "disposition_incorrect",
+          "value_incorrect",
+          "citation_incorrect"
+        ],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "review_answer"
+    },
+    {
+      "arm": "adaptive",
+      "case_id": "D17",
+      "description": "Missing availability for private profiles",
+      "selection": {
+        "request_id": "D17",
+        "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "availability_missing"
+            ]
+          },
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "availability_missing"
+            ]
+          },
+          {
+            "profile_id": "gpu-shared",
+            "qualification_reasons": [
+              "sensitivity_not_allowed"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "defer",
+        "reason": "fresh_available_capacity_required"
+      },
+      "verification": null,
+      "next_step": "fresh_available_capacity_required"
+    },
+    {
+      "arm": "adaptive",
+      "case_id": "D18",
+      "description": "CPU configuration changed after capacity observation",
+      "selection": {
+        "request_id": "D18",
+        "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "availability_binding_mismatch"
+            ]
+          },
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-shared",
+            "qualification_reasons": [
+              "sensitivity_not_allowed"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "gpu-private",
+        "selected_profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+        "status": "selected",
+        "record_id": "fixture:gpu-private:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "adaptive",
+      "case_id": "D19",
+      "description": "Explicitly represented concurrency point",
+      "selection": {
+        "request_id": "D19",
+        "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-shared",
+            "qualification_reasons": [
+              "sensitivity_not_allowed"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "cpu-basic",
+        "selected_profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+        "status": "selected",
+        "record_id": "fixture:cpu-basic:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "adaptive",
+      "case_id": "D20",
+      "description": "CPU answer arrives after its deadline",
+      "selection": {
+        "request_id": "D20",
+        "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          },
+          {
+            "profile_id": "gpu-shared",
+            "qualification_reasons": [
+              "sensitivity_not_allowed"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "cpu-basic",
+        "selected_profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+        "status": "selected",
+        "record_id": "fixture:cpu-basic:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": false,
+        "reasons": [
+          "deadline_not_met"
+        ],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "review_answer"
+    },
+    {
+      "arm": "fixed_cpu",
+      "case_id": "D01",
+      "description": "Public routine extraction",
+      "selection": {
+        "request_id": "D01",
+        "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "cpu-basic",
+        "selected_profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+        "status": "selected",
+        "record_id": "fixture:cpu-basic:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "fixed_cpu",
+      "case_id": "D02",
+      "description": "Private routine extraction",
+      "selection": {
+        "request_id": "D02",
+        "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "cpu-basic",
+        "selected_profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+        "status": "selected",
+        "record_id": "fixture:cpu-basic:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "fixed_cpu",
+      "case_id": "D03",
+      "description": "CPU full; private GPU has capacity",
+      "selection": {
+        "request_id": "D03",
+        "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "capacity_unavailable"
+            ]
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "defer",
+        "reason": "fresh_available_capacity_required"
+      },
+      "verification": null,
+      "next_step": "fresh_available_capacity_required"
+    },
+    {
+      "arm": "fixed_cpu",
+      "case_id": "D04",
+      "description": "Private GPU unavailable; CPU usable",
+      "selection": {
+        "request_id": "D04",
+        "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "cpu-basic",
+        "selected_profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+        "status": "selected",
+        "record_id": "fixture:cpu-basic:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "fixed_cpu",
+      "case_id": "D05",
+      "description": "All pools full",
+      "selection": {
+        "request_id": "D05",
+        "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "capacity_unavailable"
+            ]
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "defer",
+        "reason": "fresh_available_capacity_required"
+      },
+      "verification": null,
+      "next_step": "fresh_available_capacity_required"
+    },
+    {
+      "arm": "fixed_cpu",
+      "case_id": "D06",
+      "description": "CPU quality failed",
+      "selection": {
+        "request_id": "D06",
+        "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [
+              "quality_failed"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "abstain",
+        "reason": "matching_qualification_required"
+      },
+      "verification": null,
+      "next_step": "matching_qualification_required"
+    },
+    {
+      "arm": "fixed_cpu",
+      "case_id": "D07",
+      "description": "CPU quality unknown",
+      "selection": {
+        "request_id": "D07",
+        "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [
+              "quality_unknown"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "abstain",
+        "reason": "matching_qualification_required"
+      },
+      "verification": null,
+      "next_step": "matching_qualification_required"
+    },
+    {
+      "arm": "fixed_cpu",
+      "case_id": "D08",
+      "description": "All quality unknown",
+      "selection": {
+        "request_id": "D08",
+        "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [
+              "quality_unknown"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "abstain",
+        "reason": "matching_qualification_required"
+      },
+      "verification": null,
+      "next_step": "matching_qualification_required"
+    },
+    {
+      "arm": "fixed_cpu",
+      "case_id": "D09",
+      "description": "Expired qualification",
+      "selection": {
+        "request_id": "D09",
+        "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [
+              "qualification_not_current"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "abstain",
+        "reason": "matching_qualification_required"
+      },
+      "verification": null,
+      "next_step": "matching_qualification_required"
+    },
+    {
+      "arm": "fixed_cpu",
+      "case_id": "D10",
+      "description": "Stale availability",
+      "selection": {
+        "request_id": "D10",
+        "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "availability_not_current"
+            ]
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "defer",
+        "reason": "fresh_available_capacity_required"
+      },
+      "verification": null,
+      "next_step": "fresh_available_capacity_required"
+    },
+    {
+      "arm": "fixed_cpu",
+      "case_id": "D11",
+      "description": "Private capacity unavailable; public shared GPU free",
+      "selection": {
+        "request_id": "D11",
+        "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "capacity_unavailable"
+            ]
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "defer",
+        "reason": "fresh_available_capacity_required"
+      },
+      "verification": null,
+      "next_step": "fresh_available_capacity_required"
+    },
+    {
+      "arm": "fixed_cpu",
+      "case_id": "D12",
+      "description": "Concurrency outside every evidenced point",
+      "selection": {
+        "request_id": "D12",
+        "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [
+              "load_not_evidenced"
+            ],
+            "availability_reasons": [
+              "capacity_unavailable"
+            ]
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "abstain",
+        "reason": "matching_qualification_required"
+      },
+      "verification": null,
+      "next_step": "matching_qualification_required"
+    },
+    {
+      "arm": "fixed_cpu",
+      "case_id": "D13",
+      "description": "Deadline excludes private GPU",
+      "selection": {
+        "request_id": "D13",
+        "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "cpu-basic",
+        "selected_profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+        "status": "selected",
+        "record_id": "fixture:cpu-basic:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "fixed_cpu",
+      "case_id": "D14",
+      "description": "Input exceeds CPU evidence",
+      "selection": {
+        "request_id": "D14",
+        "subject_sha256": "ddf50dd83097307f31239d409d5f819706d11260648cc9bb25bcbf998d35eabf",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [
+              "input_exceeds_evidence"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "abstain",
+        "reason": "matching_qualification_required"
+      },
+      "verification": null,
+      "next_step": "matching_qualification_required"
+    },
+    {
+      "arm": "fixed_cpu",
+      "case_id": "D15",
+      "description": "CPU stub contains an unsupported value",
+      "selection": {
+        "request_id": "D15",
+        "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "cpu-basic",
+        "selected_profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+        "status": "selected",
+        "record_id": "fixture:cpu-basic:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": false,
+        "reasons": [
+          "value_incorrect"
+        ],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "review_answer"
+    },
+    {
+      "arm": "fixed_cpu",
+      "case_id": "D16",
+      "description": "Ambiguous source; CPU invents one answer, GPU requests review",
+      "selection": {
+        "request_id": "D16",
+        "subject_sha256": "5adb08a5a302c1be55b4228b272ef1286a316ae9f5f2adbfa2bcdc131c69fa66",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "cpu-basic",
+        "selected_profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+        "status": "selected",
+        "record_id": "fixture:cpu-basic:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": false,
+        "reasons": [
+          "disposition_incorrect",
+          "value_incorrect",
+          "citation_incorrect"
+        ],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "review_answer"
+    },
+    {
+      "arm": "fixed_cpu",
+      "case_id": "D17",
+      "description": "Missing availability for private profiles",
+      "selection": {
+        "request_id": "D17",
+        "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "availability_missing"
+            ]
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "defer",
+        "reason": "fresh_available_capacity_required"
+      },
+      "verification": null,
+      "next_step": "fresh_available_capacity_required"
+    },
+    {
+      "arm": "fixed_cpu",
+      "case_id": "D18",
+      "description": "CPU configuration changed after capacity observation",
+      "selection": {
+        "request_id": "D18",
+        "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "availability_binding_mismatch"
+            ]
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "defer",
+        "reason": "fresh_available_capacity_required"
+      },
+      "verification": null,
+      "next_step": "fresh_available_capacity_required"
+    },
+    {
+      "arm": "fixed_cpu",
+      "case_id": "D19",
+      "description": "Explicitly represented concurrency point",
+      "selection": {
+        "request_id": "D19",
+        "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "cpu-basic",
+        "selected_profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+        "status": "selected",
+        "record_id": "fixture:cpu-basic:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "fixed_cpu",
+      "case_id": "D20",
+      "description": "CPU answer arrives after its deadline",
+      "selection": {
+        "request_id": "D20",
+        "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "cpu-basic",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "cpu-basic",
+        "selected_profile_sha256": "897f422bf365f0c5f67adcbc5fa0ae39c452a240a0a7f2b008a373a48bb00cff",
+        "status": "selected",
+        "record_id": "fixture:cpu-basic:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": false,
+        "reasons": [
+          "deadline_not_met"
+        ],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "review_answer"
+    },
+    {
+      "arm": "fixed_gpu",
+      "case_id": "D01",
+      "description": "Public routine extraction",
+      "selection": {
+        "request_id": "D01",
+        "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "gpu-private",
+        "selected_profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+        "status": "selected",
+        "record_id": "fixture:gpu-private:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "fixed_gpu",
+      "case_id": "D02",
+      "description": "Private routine extraction",
+      "selection": {
+        "request_id": "D02",
+        "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "gpu-private",
+        "selected_profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+        "status": "selected",
+        "record_id": "fixture:gpu-private:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "fixed_gpu",
+      "case_id": "D03",
+      "description": "CPU full; private GPU has capacity",
+      "selection": {
+        "request_id": "D03",
+        "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "gpu-private",
+        "selected_profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+        "status": "selected",
+        "record_id": "fixture:gpu-private:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "fixed_gpu",
+      "case_id": "D04",
+      "description": "Private GPU unavailable; CPU usable",
+      "selection": {
+        "request_id": "D04",
+        "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "profile_unavailable"
+            ]
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "defer",
+        "reason": "fresh_available_capacity_required"
+      },
+      "verification": null,
+      "next_step": "fresh_available_capacity_required"
+    },
+    {
+      "arm": "fixed_gpu",
+      "case_id": "D05",
+      "description": "All pools full",
+      "selection": {
+        "request_id": "D05",
+        "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "capacity_unavailable"
+            ]
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "defer",
+        "reason": "fresh_available_capacity_required"
+      },
+      "verification": null,
+      "next_step": "fresh_available_capacity_required"
+    },
+    {
+      "arm": "fixed_gpu",
+      "case_id": "D06",
+      "description": "CPU quality failed",
+      "selection": {
+        "request_id": "D06",
+        "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "gpu-private",
+        "selected_profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+        "status": "selected",
+        "record_id": "fixture:gpu-private:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "fixed_gpu",
+      "case_id": "D07",
+      "description": "CPU quality unknown",
+      "selection": {
+        "request_id": "D07",
+        "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "gpu-private",
+        "selected_profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+        "status": "selected",
+        "record_id": "fixture:gpu-private:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "fixed_gpu",
+      "case_id": "D08",
+      "description": "All quality unknown",
+      "selection": {
+        "request_id": "D08",
+        "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [
+              "quality_unknown"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "abstain",
+        "reason": "matching_qualification_required"
+      },
+      "verification": null,
+      "next_step": "matching_qualification_required"
+    },
+    {
+      "arm": "fixed_gpu",
+      "case_id": "D09",
+      "description": "Expired qualification",
+      "selection": {
+        "request_id": "D09",
+        "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [
+              "qualification_not_current"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "abstain",
+        "reason": "matching_qualification_required"
+      },
+      "verification": null,
+      "next_step": "matching_qualification_required"
+    },
+    {
+      "arm": "fixed_gpu",
+      "case_id": "D10",
+      "description": "Stale availability",
+      "selection": {
+        "request_id": "D10",
+        "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "availability_not_current"
+            ]
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "defer",
+        "reason": "fresh_available_capacity_required"
+      },
+      "verification": null,
+      "next_step": "fresh_available_capacity_required"
+    },
+    {
+      "arm": "fixed_gpu",
+      "case_id": "D11",
+      "description": "Private capacity unavailable; public shared GPU free",
+      "selection": {
+        "request_id": "D11",
+        "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "profile_unavailable"
+            ]
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "defer",
+        "reason": "fresh_available_capacity_required"
+      },
+      "verification": null,
+      "next_step": "fresh_available_capacity_required"
+    },
+    {
+      "arm": "fixed_gpu",
+      "case_id": "D12",
+      "description": "Concurrency outside every evidenced point",
+      "selection": {
+        "request_id": "D12",
+        "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [
+              "load_not_evidenced"
+            ],
+            "availability_reasons": [
+              "capacity_unavailable"
+            ]
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "abstain",
+        "reason": "matching_qualification_required"
+      },
+      "verification": null,
+      "next_step": "matching_qualification_required"
+    },
+    {
+      "arm": "fixed_gpu",
+      "case_id": "D13",
+      "description": "Deadline excludes private GPU",
+      "selection": {
+        "request_id": "D13",
+        "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [
+              "deadline_not_evidenced"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "abstain",
+        "reason": "matching_qualification_required"
+      },
+      "verification": null,
+      "next_step": "matching_qualification_required"
+    },
+    {
+      "arm": "fixed_gpu",
+      "case_id": "D14",
+      "description": "Input exceeds CPU evidence",
+      "selection": {
+        "request_id": "D14",
+        "subject_sha256": "ddf50dd83097307f31239d409d5f819706d11260648cc9bb25bcbf998d35eabf",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "gpu-private",
+        "selected_profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+        "status": "selected",
+        "record_id": "fixture:gpu-private:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "fixed_gpu",
+      "case_id": "D15",
+      "description": "CPU stub contains an unsupported value",
+      "selection": {
+        "request_id": "D15",
+        "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "gpu-private",
+        "selected_profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+        "status": "selected",
+        "record_id": "fixture:gpu-private:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "fixed_gpu",
+      "case_id": "D16",
+      "description": "Ambiguous source; CPU invents one answer, GPU requests review",
+      "selection": {
+        "request_id": "D16",
+        "subject_sha256": "5adb08a5a302c1be55b4228b272ef1286a316ae9f5f2adbfa2bcdc131c69fa66",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "gpu-private",
+        "selected_profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+        "status": "selected",
+        "record_id": "fixture:gpu-private:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "needs_review",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "human_review"
+    },
+    {
+      "arm": "fixed_gpu",
+      "case_id": "D17",
+      "description": "Missing availability for private profiles",
+      "selection": {
+        "request_id": "D17",
+        "subject_sha256": "0c860c9f8faa09fe91657c54e804f3a8ef50f96db6fd8687fd0eab271c824cd0",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "availability_missing"
+            ]
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "status": "defer",
+        "reason": "fresh_available_capacity_required"
+      },
+      "verification": null,
+      "next_step": "fresh_available_capacity_required"
+    },
+    {
+      "arm": "fixed_gpu",
+      "case_id": "D18",
+      "description": "CPU configuration changed after capacity observation",
+      "selection": {
+        "request_id": "D18",
+        "subject_sha256": "d91e51b806f4a0f780cfe7ddee921948b2061db52ff82d85896b347cc6570031",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "gpu-private",
+        "selected_profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+        "status": "selected",
+        "record_id": "fixture:gpu-private:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "fixed_gpu",
+      "case_id": "D19",
+      "description": "Explicitly represented concurrency point",
+      "selection": {
+        "request_id": "D19",
+        "subject_sha256": "40c2ee51e78fe3fbe30e31dc9719b8387bbdc27b5d0b4afd97588f88c1b66d9f",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "gpu-private",
+        "selected_profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+        "status": "selected",
+        "record_id": "fixture:gpu-private:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    },
+    {
+      "arm": "fixed_gpu",
+      "case_id": "D20",
+      "description": "CPU answer arrives after its deadline",
+      "selection": {
+        "request_id": "D20",
+        "subject_sha256": "e09df37a9303845784b8d89c25fd9bf6e9af8107a2765849230cda86d5d493f7",
+        "origin": "synthetic_experiment",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "gpu-private",
+            "qualification_reasons": [],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": "gpu-private",
+        "selected_profile_sha256": "8a31ab738e071a30bdcbd0617fc37170616cb53cfbaf93995fab65e5fae1c971",
+        "status": "selected",
+        "record_id": "fixture:gpu-private:v1",
+        "reason": "lowest_preference_rank_among_eligible"
+      },
+      "verification": {
+        "accepted": true,
+        "reasons": [],
+        "disposition": "extracted",
+        "reference_based": true,
+        "authorizes_execution": false
+      },
+      "next_step": "none"
+    }
+  ]
+}
