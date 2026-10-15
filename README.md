@@ -96,6 +96,8 @@ The [Fabric reference review](https://github.com/jkershawrh/governed-agent-fabri
 
 The included Cascade adapter supports scoped advisory memory with evidence-revision checks, expiry and revocation. Retrieval strength is not confidence or authority. The vendored engine is a frozen proof snapshot with [license and provenance](vendor/README.md), not qualification of the current upstream release.
 
+Fabric's subsequent [source-alignment revision](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/clause-evidence-results-v5.md) passed its live 9/9 diagnostic prerequisite after test-first repairs and a complete 49-response replay. The frozen forty-case phase is now running. This is progress toward qualification, not a completed quality pass; confirmation remains unused and the earlier RED results stay visible.
+
 ## What the current evidence shows
 
 The document experiment evaluates **20 authored scenarios under three policies**: adaptive selection, fixed CPU and fixed private GPU. All three use the same eligibility gates and answer verifier. The scenarios cover unavailable capacity, missing qualification, privacy boundaries, configuration changes, unsupported answers and deadlines.
