@@ -64,6 +64,14 @@
     "scale_experiment_tests": {
       "prefix": "test_scale_experiment.",
       "minimum": 10
+    },
+    "admission_fairness_tests": {
+      "prefix": "test_fairness_policy",
+      "minimum": 14
+    },
+    "fairness_experiment_tests": {
+      "prefix": "test_fairness_experiment.",
+      "minimum": 11
     }
   },
   "gates": [
@@ -218,6 +226,22 @@
       "scope": "Frozen single-host multi-process scale-and-recovery harness for the local admission ledger: contention, deferral, tail latency, fairness, claim races, interruption and restart scenarios with retained evidence; not a provider-capacity, distributed-recovery or product-scale claim",
       "required_checks": [
         "scale_experiment_tests"
+      ]
+    },
+    {
+      "id": "local-admission-fairness",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "EDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Versioned opt-in wide-request fairness floor for the local admission ledger inside its no-queue contract (v1 semantics preserved by default and on v1 databases), with a frozen re-measurement of the identical v1 scale workload under the declared policy and per-size-class thresholds; the retained v1 AMBER evidence stays unchanged; not a provider-capacity, distributed-recovery, tenant-fairness or product-scale claim",
+      "required_checks": [
+        "admission_fairness_tests",
+        "fairness_experiment_tests"
       ]
     },
     {
