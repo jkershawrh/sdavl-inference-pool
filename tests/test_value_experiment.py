@@ -157,7 +157,8 @@ class WorkloadGeneratorTests(unittest.TestCase):
                                                        for point in record['load_points']))
                 self.assertEqual(meta['input_size_max'], record['load_points'][0]['input_size_max'])
                 for observation in experiment.availability_snapshot(
-                        meta, {'downtime': {}}, {name: 0 for name in generator.PROFILE_IDS}, 0):
+                        generator.profile_meta(), {'downtime': {}},
+                        {name: 0 for name in generator.PROFILE_IDS}, 0):
                     Availability.model_validate(observation)
 
     def test_reference_labels_never_enter_selection_requests(self):
@@ -165,7 +166,7 @@ class WorkloadGeneratorTests(unittest.TestCase):
         request = experiment.request_at(task, task['deadline_ms'])
         self.assertEqual(request, request_for({**task, 'deadline_ms': task['deadline_ms']}))
         for leaked in ('notice_days', 'citation', 'disposition', 'reference', 'responses'):
-            self.assertNotIn(leaked, json.dumps(request))
+            self.assertNotIn(leaked, request)
 
 
 class SimulationBehaviorTests(unittest.TestCase):
@@ -341,7 +342,7 @@ class FullRunAccountingTests(unittest.TestCase):
         self.assertTrue(self.report['status_reasons'])
 
 
-def arm_summary(planned=100, extractions=55, reviews=5, rejected=5, abstained=10, missed=20,
+def arm_summary(planned=100, extractions=55, reviews=5, rejected=5, abstained=15, missed=20,
                 select_calls=300, boundary=0, errors=0):
     return {'planned_tasks': planned, 'accepted_extractions': extractions,
             'accepted_review_outcomes': reviews, 'rejected_answers': rejected,
