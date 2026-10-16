@@ -18,12 +18,18 @@ Frozen source-bound documents and raw evidence remain unchanged. Later decisions
 - [Optional three-way clause adapter: engineering protocol v1](clause-adapter-protocol-v1.md)
 - [Document-workload experiment v0.2](document-experiment-protocol.md)
 - [Engineering validation rubric v2](engineering-validation.md)
+- [Single-host scale-and-recovery evaluation protocol v1](scale-recovery-protocol-v1.md)
+- [Business-value evaluation protocol v1](business-value-protocol-v1.md)
+- [Learning-transfer evaluation protocol v1](learning-transfer-protocol-v1.md)
 
 ## Historical results and provenance
 
 - [Local admission results v1](admission-results-v1.md)
 - [Business use case](business-use-case.md)
 - [Document-workload experiment: development results](document-experiment-results.md)
+- [Single-host scale-and-recovery results v1: local stage AMBER](scale-recovery-results-v1.md)
+- [Business-value results v1: synthetic stage RED](business-value-results-v1.md)
+- [Learning-transfer results v1: synthetic stage GREEN, authored set](learning-transfer-results-v1.md)
 - [Original selector history: a resolved provenance question](selector-history-audit.md)
 - [Validation and provenance](validation.md)
 
