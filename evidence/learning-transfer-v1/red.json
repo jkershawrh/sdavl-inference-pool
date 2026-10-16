@@ -1,0 +1,26 @@
+{
+  "started_at": "2026-10-16T14:54:26.807878+00:00",
+  "baseline_revision": "b2067db723c0e7dca6d4836de474d26c1ab1b436",
+  "command": [
+    "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/.venv/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_transfer_experiment.py",
+    "-v"
+  ],
+  "exit_code": 1,
+  "failure_scope": "Missing sdavl.transfer_experiment module before implementation; not an observed runtime safety failure.",
+  "file_sha256": {
+    "tests/test_transfer_experiment.py": "75960f156033ecfa3321b85ff03b4d00d55ab636702ad53059401bf591b5659e",
+    "docs/learning-transfer-protocol-v1.md": "d3308de054857267fea6ea7432688911df51f02ac4d3f70e59895dfd6d469999",
+    "fixtures/learning-transfer/lessons.json": "39ab14fbd6c7d1714240eb1c95b68512956dbd06f2dde9a036abcce39021ebaa",
+    "fixtures/learning-transfer/evidence.json": "856055f75f9a68c981fb911d9f6a3a3701d57606d7050703994ddc492c41fc4e",
+    "fixtures/learning-transfer/baseline.json": "6fa9434c8b376d8f6e0b56a52a5c45fdd750c75edcabf6cf5c07876760b4b20e",
+    "fixtures/learning-transfer/cases.json": "96b66aff10b044745a32919f0ea80c7b7515cd34a1ae2dfd87682fcc050053d2"
+  },
+  "output_sha256": "19489b867168497afd3d56939ed98d2eed8bf8d5cb08b6aca3b834c050023df1"
+}
