@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-10-16T15:39:45.099810+00:00",
+  "baseline_revision": "b17358de470f988d59e3034971ad35529b5b971d",
+  "command": [
+    "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/.venv/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_fairness_*.py",
+    "-v"
+  ],
+  "exit_code": 1,
+  "failure_scope": "Missing sdavl.fairness_experiment module and missing fairness policy surface (FAIRNESS_POLICY/FAIRNESS_DEFERRED) in sdavl.admission before implementation; not observed runtime safety failures.",
+  "file_sha256": {
+    "tests/test_fairness_policy.py": "d41c7076eb49ab329f55c6b5ed247558e5c7ef3db8a95118a40cb068649f045c",
+    "tests/test_fairness_experiment.py": "90dfa0a3d3fe2f6a9caa40568fd792ffb9aa4c77754cfe012121259366851137",
+    "docs/admission-fairness-protocol-v2.md": "da3dcfffa6b952d332e4586d020e742280395baf562762d275196e71140fff9e"
+  },
+  "output_sha256": "2adec11882975300aefae36fd4372db20c60d0e7d43175596649ac9c23660ee7"
+}
