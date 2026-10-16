@@ -1,0 +1,22 @@
+{
+  "started_at": "2026-10-16T14:58:06.604461+00:00",
+  "baseline_revision": "31e2db8ba3bda9b53d8639d686e8108ea2657d2c",
+  "command": [
+    "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/.venv/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_scale_experiment.py",
+    "-v"
+  ],
+  "exit_code": 1,
+  "failure_scope": "Missing sdavl.scale_experiment module before implementation; not an observed runtime safety failure.",
+  "file_sha256": {
+    "tests/test_scale_experiment.py": "fe948d2158e1b29f962461307ca3d42e7606532531c2869211d204f367b739d5",
+    "docs/scale-recovery-protocol-v1.md": "cf80280fb02a78cf129629352d01772dc503f30c894c1a4c8293c593bec9c8b5"
+  },
+  "output_sha256": "2e6910d646877cb4083b40662170e797ad140fe18cf7727ca5c49af69820a7bc"
+}
