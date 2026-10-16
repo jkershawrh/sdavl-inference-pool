@@ -69,12 +69,18 @@ def availability_snapshot(meta, level, occupied, sim_ms):
     return observations
 
 
-def run_arm(workload, level, arm):
+def run_arm(workload, level, arm, policies=None):
     """Simulate one arm on one level. Every planned task is retained in the
     denominator; every deferral event, review-needing outcome, selection
     call, assessed profile, verifier call, slot-millisecond and error is
-    counted."""
-    policy = dict(ARMS)[arm]
+    counted.
+
+    policies optionally supplies a versioned arm table (arm name to policy
+    spec) for later protocols; the default keeps the frozen v1 arms and
+    behavior unchanged. A dict spec names a select() selection_policy (and
+    optional fixed_profile); tuple specs are sequential fixed-profile
+    ladders; string specs are fixed arms; None is the full v1 candidate set."""
+    policy = dict(policies if policies is not None else ARMS)[arm]
     records = workload['records']
     meta = workload['profiles']
     cadence = workload['retry_cadence_ms']
@@ -124,6 +130,13 @@ def run_arm(workload, level, arm):
                     'request_id': request['request_id'],
                     'subject_sha256': request['subject_sha256'],
                     'authorizes_execution': False, 'assessment': []}
+        if isinstance(policy, dict):
+            result = select(request, records, observations, now,
+                            fixed_profile=policy.get('fixed_profile'),
+                            selection_policy=policy.get('selection_policy', 'preference-v1'))
+            counters['select_calls'] += 1
+            counters['profiles_assessed'] += len(result['assessment'])
+            return result
         result = select(request, records, observations, now,
                         fixed_profile=policy if isinstance(policy, str) else None)
         counters['select_calls'] += 1

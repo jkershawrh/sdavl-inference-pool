@@ -11,6 +11,24 @@ from pydantic import BaseModel, ConfigDict, Field, StrictInt, model_validator
 
 VERSION = 'capability-record/v0alpha1-synthetic'
 SHA256 = r'^[0-9a-f]{64}$'
+# Versioned orderings among eligible records; gates, assessments and
+# defer/abstain semantics are identical for every policy. 'preference-v1'
+# is the frozen default (lowest declared preference rank first).
+# 'evidence-ranked-v2' (docs/business-value-protocol-v2.md) prefers the
+# least evidenced p95 headroom against the request's deadline, with
+# preference_rank and profile_id as tiebreakers.
+SELECTION_POLICIES = ('preference-v1', 'evidence-ranked-v2')
+
+
+def evidence_headroom(record, request, observation):
+    """Remaining deadline budget minus the evidenced response p95 at the
+    exact total load (active + requested) — the same load point the
+    admission rule uses under fresh capacity. Only meaningful for records
+    already eligible under that rule; smaller headroom marks a deeper
+    evidenced service tier that still fits the budget."""
+    total = observation.active_requests + request.requested_concurrency
+    point = next(p for p in record.load_points if p.concurrency == total)
+    return request.deadline_ms - point.response_p95_ms
 
 
 def stamp(value):
@@ -137,8 +155,19 @@ def availability_reasons(record, request, observation, now):
     return reasons
 
 
-def select(request, records, observations, as_of, fixed_profile=None):
-    """Return a synthetic proposed selection, defer or abstain; never execute."""
+def select(request, records, observations, as_of, fixed_profile=None,
+           selection_policy='preference-v1'):
+    """Return a synthetic proposed selection, defer or abstain; never execute.
+
+    selection_policy versions only the ordering among eligible records:
+    'preference-v1' (default, unchanged frozen behavior) picks the lowest
+    preference_rank; 'evidence-ranked-v2' picks the least evidenced p95
+    headroom against the request's deadline, tie-broken by preference_rank
+    (cost preference is retained for evidence ties) and then profile_id.
+    The capability-record contract and preference_rank semantics are
+    unchanged; an unknown policy is rejected before any decision."""
+    if selection_policy not in SELECTION_POLICIES:
+        raise ValueError('Unknown selection policy: ' + str(selection_policy))
     request = TaskRequest.model_validate(request)
     records = [CapabilityRecord.model_validate(r) for r in records]
     observations = [Availability.model_validate(s) for s in observations]
@@ -161,12 +190,19 @@ def select(request, records, observations, as_of, fixed_profile=None):
     base = {'request_id': request.request_id, 'subject_sha256': request.subject_sha256,
             'origin': 'synthetic_experiment', 'authorizes_execution': False,
             'profile_executed': False, 'capacity_reserved': False, 'queued': False,
-            'assessment': assessed, 'selected_profile': None, 'selected_profile_sha256': None}
+            'assessment': assessed, 'selected_profile': None, 'selected_profile_sha256': None,
+            'selection_policy': selection_policy}
     if eligible:
-        chosen = min(eligible, key=lambda r: (r.preference_rank, r.profile_id))
+        if selection_policy == 'evidence-ranked-v2':
+            chosen = min(eligible, key=lambda r: (evidence_headroom(r, request, available[r.profile_id]),
+                                                  r.preference_rank, r.profile_id))
+            reason = 'least_evidenced_p95_headroom_among_eligible'
+        else:
+            chosen = min(eligible, key=lambda r: (r.preference_rank, r.profile_id))
+            reason = 'lowest_preference_rank_among_eligible'
         return {**base, 'status': 'selected', 'selected_profile': chosen.profile_id,
                 'selected_profile_sha256': chosen.profile_sha256, 'record_id': chosen.record_id,
-                'reason': 'lowest_preference_rank_among_eligible'}
+                'reason': reason}
     if any(not row['qualification_reasons'] for row in assessed):
         return {**base, 'status': 'defer', 'reason': 'fresh_available_capacity_required'}
     return {**base, 'status': 'abstain', 'reason': 'matching_qualification_required'}

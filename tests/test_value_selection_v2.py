@@ -142,14 +142,14 @@ class SelectionPolicyV2Tests(unittest.TestCase):
 
     def test_v2_ties_fall_back_to_preference_rank_then_profile_id(self):
         first = record('r-first', 'pool-b', 2, [(1, 300)])
-        second = record('r-second', 'pool-a', 1, [(1, 300)])
-        observations = [observation('pool-b'), observation('pool-a')]
+        second = record('r-second', 'pool-c', 1, [(1, 300)])
+        observations = [observation('pool-b'), observation('pool-c')]
         self.assertEqual(select(self.request, [first, second], observations, NOW,
-                                selection_policy=V2)['selected_profile'], 'pool-a')
-        twin = record('r-twin', 'pool-c', 1, [(1, 300)])
-        observations.append(observation('pool-c'))
-        self.assertEqual(select(self.request, [second, twin], observations, NOW,
                                 selection_policy=V2)['selected_profile'], 'pool-c')
+        twin = record('r-twin', 'pool-a', 1, [(1, 300)])
+        observations.append(observation('pool-a'))
+        self.assertEqual(select(self.request, [second, twin], observations, NOW,
+                                selection_policy=V2)['selected_profile'], 'pool-a')
 
     def test_v2_headroom_uses_the_exact_total_load_point(self):
         flat = record('r-flat', 'flat-pool', 0, [(1, 300), (2, 300), (3, 300), (4, 300)])
@@ -168,11 +168,12 @@ class SelectionPolicyV2Tests(unittest.TestCase):
         self.assertEqual(result['selected_profile'], 'cpu-basic')
 
     def test_v2_policy_keeps_gates_assessments_and_defer_abstain_semantics(self):
-        busy = value_observations(occupied={'cpu-basic': 4, 'gpu-shared': 4, 'gpu-private': 3},
-                                  ready={})
-        for observations in (busy, [observation('cpu-basic', available_slots=0),
-                                    observation('gpu-shared', available_slots=0),
-                                    observation('gpu-private', available_slots=0)]):
+        full = [observation(profile, active_requests=4, available_slots=0)
+                for profile in generator.PROFILE_IDS]
+        exhausted = [observation('cpu-basic', available_slots=0),
+                     observation('gpu-shared', available_slots=0),
+                     observation('gpu-private', available_slots=0)]
+        for observations in (full, exhausted):
             v1 = select(self.request, self.records, observations, NOW)
             v2 = select(self.request, self.records, observations, NOW, selection_policy=V2)
             self.assertEqual(v1['status'], 'defer')
@@ -385,13 +386,13 @@ class V2ThresholdRuleTests(unittest.TestCase):
             self.assertTrue(self.checks(result)[check_id]['passed'], check_id)
 
     def test_primary_benefit_missed_without_harm_is_amber(self):
-        levels = clean_levels(high=('adaptive_v2', arm_summary(extractions=49)))
+        levels = clean_levels(high=('adaptive_v2', arm_summary(extractions=49, abstained=21)))
         result = self.evaluate(levels)
         self.assertEqual(result['status'], 'AMBER')
         self.assertFalse(self.checks(result)['T1a']['passed'])
 
     def test_level_wise_loss_without_harm_is_amber(self):
-        levels = clean_levels(low=('adaptive_v2', arm_summary(extractions=49)))
+        levels = clean_levels(low=('adaptive_v2', arm_summary(extractions=49, abstained=21)))
         result = self.evaluate(levels)
         self.assertEqual(result['status'], 'AMBER')
         self.assertFalse(self.checks(result)['T1b']['passed'])
@@ -403,7 +404,7 @@ class V2ThresholdRuleTests(unittest.TestCase):
         self.assertFalse(self.checks(result)['T1c']['passed'])
 
     def test_primary_harm_on_the_primary_metric_is_red(self):
-        levels = clean_levels(high=('adaptive_v2', arm_summary(extractions=39)))
+        levels = clean_levels(high=('adaptive_v2', arm_summary(extractions=39, abstained=26)))
         result = self.evaluate(levels)
         self.assertEqual(result['status'], 'RED')
         self.assertFalse(self.checks(result)['T2']['passed'])
@@ -415,15 +416,14 @@ class V2ThresholdRuleTests(unittest.TestCase):
         self.assertFalse(self.checks(result)['T4']['passed'])
 
     def test_effort_against_a_low_engagement_baseline_is_reported_not_gating(self):
-        levels = clean_levels(low=('adaptive_v2', arm_summary(extractions=51, reviews=9)),
-                              fixed_cpu=None)
+        levels = clean_levels(low=('adaptive_v2', arm_summary(extractions=51, reviews=9)))
         levels['low']['fixed_cpu'] = arm_summary(extractions=30, reviews=0, rejected=0,
                                                  abstained=50)
         result = self.evaluate(levels)
         self.assertTrue(self.checks(result)['T4']['passed'])
         low_detail = self.checks(result)['T4']['detail']['levels']['low']
-        self.assertGreater(low_detail['baseline_rates']['fixed_cpu'] + 0.05,
-                           low_detail['candidate_rate'])
+        self.assertGreater(low_detail['candidate_rate'],
+                           low_detail['baseline_rates']['fixed_cpu'] + 0.05)
 
     def test_unresolved_breach_versus_any_baseline_is_red(self):
         levels = clean_levels(saturated=('adaptive_v2', arm_summary(extractions=40, reviews=0,
