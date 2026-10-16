@@ -1,0 +1,21 @@
+{
+  "experiment": "learning-transfer-v1",
+  "contract": "sdavl.learning-transfer/v1-synthetic",
+  "origin": "Authored synthetic fixtures for the offline gate-4 learning-transfer evaluation; zero model calls; not operational data.",
+  "freeze_order": "Protocol first, then set A (lessons.json, evidence.json, baseline.json), then set B (cases.json). Set B was authored and committed after set A; this manifest was written with set B and pins set A's exact hashes so the frozen lesson set cannot be silently substituted.",
+  "frozen_before_cases": ["lessons.json", "evidence.json", "baseline.json"],
+  "frozen_with_cases": ["cases.json"],
+  "protocol_path": "docs/learning-transfer-protocol-v1.md",
+  "protocol_sha256": "d3308de054857267fea6ea7432688911df51f02ac4d3f70e59895dfd6d469999",
+  "fixture_sha256": {
+    "lessons.json": "39ab14fbd6c7d1714240eb1c95b68512956dbd06f2dde9a036abcce39021ebaa",
+    "evidence.json": "856055f75f9a68c981fb911d9f6a3a3701d57606d7050703994ddc492c41fc4e",
+    "baseline.json": "6fa9434c8b376d8f6e0b56a52a5c45fdd750c75edcabf6cf5c07876760b4b20e",
+    "cases.json": "96b66aff10b044745a32919f0ea80c7b7515cd34a1ae2dfd87682fcc050053d2"
+  },
+  "lesson_count": 7,
+  "case_count": 21,
+  "case_composition": {"complete_evidence": 5, "partial_evidence": 13, "gate_deferral": 2, "authorization_refusal": 1},
+  "revoked_lesson_ids": ["workflow-transition-error-first-v1"],
+  "authorizes_execution": false
+}
