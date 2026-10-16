@@ -24,6 +24,7 @@ Frozen source-bound documents and raw evidence remain unchanged. Later decisions
 - [Learning-transfer evaluation protocol v1](learning-transfer-protocol-v1.md)
 - [Admission fairness protocol v2: wide-request floor](admission-fairness-protocol-v2.md)
 - [Admission fairness protocol v2.1: patience-bounded floor](admission-fairness-protocol-v2.1.md)
+- [arf! application integration protocol v1](arf-integration-protocol-v1.md)
 
 ## Historical results and provenance
 
