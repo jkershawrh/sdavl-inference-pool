@@ -60,6 +60,10 @@
     "clause_adapter_tests": {
       "prefix": "test_clause_workload.ClauseAdapterTests.",
       "minimum": 10
+    },
+    "scale_experiment_tests": {
+      "prefix": "test_scale_experiment.",
+      "minimum": 10
     }
   },
   "gates": [
@@ -199,6 +203,21 @@
       "scope": "Optional three-way clause requests and offline pinned-reference verification on authored fixtures; unchanged selector; no live inference or producer compatibility claim",
       "required_checks": [
         "clause_adapter_tests"
+      ]
+    },
+    {
+      "id": "local-scale-recovery-harness",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "EDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Frozen single-host multi-process scale-and-recovery harness for the local admission ledger: contention, deferral, tail latency, fairness, claim races, interruption and restart scenarios with retained evidence; not a provider-capacity, distributed-recovery or product-scale claim",
+      "required_checks": [
+        "scale_experiment_tests"
       ]
     },
     {
