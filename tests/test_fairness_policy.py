@@ -11,7 +11,8 @@ import sqlite3
 import tempfile
 import unittest
 
-from sdavl.admission import AdmissionLedger, FAIRNESS_DEFERRED, FAIRNESS_POLICY
+from sdavl.admission import (AdmissionLedger, FAIRNESS_DEFERRED, FAIRNESS_PATIENCE,
+                             FAIRNESS_POLICY)
 from sdavl.capability_selection import select
 from test_admission import NOW, later
 
@@ -58,12 +59,15 @@ def inputs(request_id='r', slots=1, capacity=8, profile='worker', digest='b' * 6
 
 class FairnessProtocolDeclarationTests(unittest.TestCase):
     def test_protocol_declares_the_policy_and_thresholds_before_implementation(self):
-        text = (ROOT / 'docs/admission-fairness-protocol-v2.md').read_text()
-        for phrase in ('Declared before implementation', 'sdavl.admission-fairness/v2',
-                       'sdavl.local-admission/v2-fairness', 'fairness_wider_request_waiting',
-                       'min_per_class_acceptance', 'no queue', 'does not establish',
+        text = (ROOT / 'docs/admission-fairness-protocol-v2.1.md').read_text()
+        for phrase in ('Declared before implementation', 'sdavl.admission-fairness/v2.1',
+                       'fairness_patience', 'patience', 'sdavl.local-admission/v2-fairness',
+                       'fairness_wider_request_waiting', 'min_per_class_acceptance',
+                       'No queue, no preemption', 'remain unestablished',
                        'does not enqueue work', 'AMBER'):
             self.assertIn(phrase, text)
+        # The falsified v2 declaration stays frozen beside its retained run.
+        self.assertTrue((ROOT / 'docs/admission-fairness-protocol-v2.md').is_file())
 
 
 class FairnessPolicyTests(unittest.TestCase):
@@ -99,6 +103,27 @@ class FairnessPolicyTests(unittest.TestCase):
         # request still takes the capacity a waiting four-slot request needs.
         self.assertEqual('reserved', self.reserve(ledger, 'n5')['state'])
         self.assertEqual(6, ledger.snapshot('worker')['held_slots'])
+
+    def test_yielding_is_bounded_by_the_declared_patience(self):
+        ledger = self.configured()
+        for index in range(8):  # held 8: the budget is full
+            self.assertEqual('reserved', self.reserve(ledger, 'n%d' % index)['state'])
+        aged = 'aged'
+        for _ in range(FAIRNESS_PATIENCE):  # ten budget-full deferrals age the request
+            view = self.reserve(ledger, aged)
+            self.assertEqual('deferred', view['state'])
+            self.assertEqual(['local_budget_full'], view['reasons'])
+        for index in range(3):  # held 5: a wide request now waits
+            ledger.cancel('n%d' % index, as_of=NOW)
+        self.assertEqual('deferred', self.reserve(ledger, 'wide', slots=4)['state'])
+        # The aged request no longer yields; it admits although it would displace
+        # the waiting four-slot request, exactly as first-come-first-served v1 would.
+        admitted = self.reserve(ledger, aged)
+        self.assertEqual('reserved', admitted['state'])
+        # A fresh request at the same occupancy still yields to the wider waiter.
+        fresh = self.reserve(ledger, 'fresh')
+        self.assertEqual('deferred', fresh['state'])
+        self.assertEqual([FAIRNESS_DEFERRED], fresh['reasons'])
 
     def test_policy_declaration_is_versioned_validated_and_persisted(self):
         ledger = AdmissionLedger(self.path)

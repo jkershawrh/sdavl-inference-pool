@@ -9,6 +9,7 @@ unchanged; the v2 thresholds are declared in
 docs/admission-fairness-protocol-v2.md before the retained run.
 """
 import copy
+import hashlib
 import json
 import tempfile
 import unittest
@@ -30,13 +31,15 @@ def smoke_results():
 
 class ProtocolBindingTests(unittest.TestCase):
     def test_protocol_declares_the_same_frozen_workload_and_v2_thresholds(self):
-        text = (ROOT / 'docs/admission-fairness-protocol-v2.md').read_text()
-        for phrase in ('Declared before implementation', 'sdavl.admission-fairness-eval/v2',
-                       'identical to scale-recovery-v1', 'One run of the frozen full configuration'):
+        text = (ROOT / 'docs/admission-fairness-protocol-v2.1.md').read_text()
+        for phrase in ('Declared before implementation', 'sdavl.admission-fairness-eval/v2.1',
+                       'revision 2 of the v2 repair protocol', 'One run',
+                       'identical to scale-recovery-v1'):
             self.assertIn(phrase, text)
         binding = fairness_experiment.protocol_binding()
-        self.assertEqual('sdavl.admission-fairness-protocol/v2', binding['schema_version'])
-        self.assertEqual(FAIRNESS_POLICY, binding['fairness_policy'])
+        self.assertEqual('sdavl.admission-fairness-protocol/v2.1', binding['schema_version'])
+        self.assertEqual(fairness_experiment.FAIRNESS_POLICY, binding['fairness_policy'])
+        self.assertEqual(fairness_experiment.FAIRNESS_PATIENCE, binding['fairness_patience'])
         self.assertEqual(scale_experiment.FULL, binding['full'])
         self.assertEqual(scale_experiment.SMOKE, binding['smoke'])
         self.assertEqual(fairness_experiment.THRESHOLDS, binding['thresholds'])
@@ -145,6 +148,19 @@ class BaselineAndRetentionTests(unittest.TestCase):
         self.assertTrue(all(retained['status']['hard_checks'].values()))
         self.assertEqual(0.7833333333333333, retained['contention']['acceptance_rate'])
         self.assertEqual(0.6, retained['contention']['fairness']['spread'])
+
+    def test_falsified_v2_run_remains_retained_with_its_frozen_protocol(self):
+        retained = json.loads((ROOT / 'evidence/admission-fairness-v2/results.json').read_text())
+        self.assertEqual('sdavl.admission-fairness-eval/v2', retained['schema_version'])
+        self.assertEqual('sdavl.admission-fairness/v2', retained['fairness_policy'])
+        self.assertEqual('AMBER', retained['status']['local_stage'])
+        self.assertEqual(sorted(['acceptance_rate', 'completed_within_deadline_rate',
+                                 'fairness_spread', 'min_per_class_acceptance']),
+                         sorted(retained['status']['missed_soft']))
+        self.assertTrue(all(retained['status']['hard_checks'].values()))
+        protocol = hashlib.sha256(
+            (ROOT / 'docs/admission-fairness-protocol-v2.md').read_bytes()).hexdigest()
+        self.assertEqual(protocol, retained['protocol_sha256'])
 
     def test_results_are_written_once_and_round_trip(self):
         results = smoke_results()

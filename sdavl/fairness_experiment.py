@@ -12,7 +12,8 @@ model calls and zero network.
 This is local engineering evidence only. It does not establish provider
 capacity, distributed recovery or any product gate; the connected-scale
 product gate stays AMBER regardless of the computed local status, and no
-output authorizes execution. Protocol: docs/admission-fairness-protocol-v2.md.
+output authorizes execution. Protocol: docs/admission-fairness-protocol-v2.1.md
+(revision 2 of the v2 repair protocol; the v2 run is retained frozen).
 """
 import argparse
 from datetime import datetime, timezone
@@ -26,7 +27,7 @@ import re
 import sqlite3
 import tempfile
 
-from .admission import AdmissionLedger, FAIRNESS_DEFERRED, FAIRNESS_POLICY
+from .admission import AdmissionLedger, FAIRNESS_DEFERRED, FAIRNESS_PATIENCE, FAIRNESS_POLICY
 from .scale_experiment import (
     ENVIRONMENT,
     FULL,
@@ -44,9 +45,9 @@ from .scale_experiment import (
 )
 
 
-VERSION = 'sdavl.admission-fairness-eval/v2'
+VERSION = 'sdavl.admission-fairness-eval/v2.1'
 ROOT = Path(__file__).resolve().parents[1]
-PROTOCOL_PATH = ROOT / 'docs/admission-fairness-protocol-v2.md'
+PROTOCOL_PATH = ROOT / 'docs/admission-fairness-protocol-v2.1.md'
 
 # The v1 soft thresholds are reused unchanged and bound by identity to the v1
 # module; the single addition is the declared per-size-class floor.
@@ -201,13 +202,19 @@ def run_evaluation(scale='full', output=None):
     }
     results = {
         'schema_version': VERSION,
-        'protocol': 'docs/admission-fairness-protocol-v2.md',
+        'protocol': 'docs/admission-fairness-protocol-v2.1.md',
         'protocol_sha256': hashlib.sha256(PROTOCOL_PATH.read_bytes()).hexdigest(),
         'declared_before_implementation': True,
         'repair_of': {'results': 'docs/scale-recovery-results-v1.md',
                       'evidence': 'evidence/scale-recovery-v1/results.json',
                       'v1_local_stage': 'AMBER'},
+        'revises': {'protocol': 'docs/admission-fairness-protocol-v2.md',
+                    'results': 'evidence/admission-fairness-v2/results.json',
+                    'v2_local_stage': 'AMBER',
+                    'falsified_hypothesis': 'unbounded yielding: the finite wide demand '
+                                            'still exceeded the load phase draining capacity'},
         'fairness_policy': FAIRNESS_POLICY,
+        'fairness_patience': FAIRNESS_PATIENCE,
         'scale': scale,
         'configuration': config,
         'authorizes_execution': False,

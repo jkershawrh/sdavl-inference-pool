@@ -67,11 +67,11 @@
     },
     "admission_fairness_tests": {
       "prefix": "test_fairness_policy",
-      "minimum": 14
+      "minimum": 15
     },
     "fairness_experiment_tests": {
       "prefix": "test_fairness_experiment.",
-      "minimum": 11
+      "minimum": 12
     }
   },
   "gates": [

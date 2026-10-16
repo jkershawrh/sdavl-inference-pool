@@ -13,8 +13,9 @@ from .capability_selection import CapabilityRecord, TaskRequest, qualification_r
 
 VERSION = 'sdavl.local-admission/v2-fairness'
 LEGACY_VERSION = 'sdavl.local-admission/v1-synthetic'
-FAIRNESS_POLICY = 'sdavl.admission-fairness/v2'
+FAIRNESS_POLICY = 'sdavl.admission-fairness/v2.1'
 FAIRNESS_DEFERRED = 'fairness_wider_request_waiting'
+FAIRNESS_PATIENCE = 10
 HELD = ('reserved', 'dispatching', 'unknown')
 EPOCH = datetime(1970, 1, 1, tzinfo=timezone.utc)
 TABLES = {'metadata', 'profiles', 'requests', 'events'}
@@ -253,17 +254,24 @@ class AdmissionLedger:
             if held + request.requested_concurrency > capacity:
                 return self._transition(db, request.request_id, 'deferred', now, ['local_budget_full'])
             if self.contract != LEGACY_VERSION and profile['fairness_policy'] == FAIRNESS_POLICY:
-                # Declared wide-request floor (sdavl.admission-fairness/v2): while a
-                # strictly wider request waits, a fitting request is admitted only if it
-                # leaves enough free capacity for that waiter to still fit. The floor
-                # defers; it never enqueues, preempts or reorders equal-width requests.
-                widest = db.execute(
-                    "SELECT MAX(CAST(slots AS INTEGER)) FROM requests "
-                    "WHERE profile_id=? AND state='deferred' AND request_id!=?",
-                    (record.profile_id, request.request_id)).fetchone()[0]
-                if (widest is not None and widest > request.requested_concurrency
-                        and held + request.requested_concurrency + widest > capacity):
-                    return self._transition(db, request.request_id, 'deferred', now, [FAIRNESS_DEFERRED])
+                # Declared wide-request floor with bounded yielding
+                # (sdavl.admission-fairness/v2.1): while a request's own deferral count is
+                # below the declared patience, a fitting request is admitted only if it
+                # leaves enough free capacity for the widest other waiting request to still
+                # fit. Aged requests no longer yield; the floor defers, never enqueues,
+                # preempts or reorders equal-width requests.
+                deferrals = db.execute(
+                    "SELECT COUNT(*) FROM events WHERE request_id=? AND state='deferred'",
+                    (request.request_id,)).fetchone()[0]
+                if deferrals < FAIRNESS_PATIENCE:
+                    widest = db.execute(
+                        "SELECT MAX(CAST(slots AS INTEGER)) FROM requests "
+                        "WHERE profile_id=? AND state='deferred' AND request_id!=?",
+                        (record.profile_id, request.request_id)).fetchone()[0]
+                    if (widest is not None and widest > request.requested_concurrency
+                            and held + request.requested_concurrency + widest > capacity):
+                        return self._transition(db, request.request_id, 'deferred', now,
+                                                [FAIRNESS_DEFERRED])
             return self._transition(db, request.request_id, 'reserved', now)
 
     def begin_dispatch(self, request_id, *, as_of=None):
