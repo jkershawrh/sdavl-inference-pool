@@ -1,0 +1,22 @@
+{
+  "started_at": "2026-10-16T15:32:23.575353+00:00",
+  "baseline_revision": "48df61b090f69cbac882958ff36b631e707d7d4e",
+  "command": [
+    "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/.venv/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_value_selection_v2.py",
+    "-v"
+  ],
+  "exit_code": 1,
+  "failure_scope": "Missing sdavl.value_experiment_v2 module and versioned selection_policy parameter before implementation; the intended v2 behaviors are specified by the failing tests (import error at module load, exactly the v1 RED pattern). Protocol docs/business-value-protocol-v2.md was committed first and is bound below.",
+  "file_sha256": {
+    "tests/test_value_selection_v2.py": "63200c8d7c3a24e00ce44448e8c610f55bf294246f6724ba045db51e820c3241",
+    "docs/business-value-protocol-v2.md": "0beb7fb09d672dc3193d28e044d3384728d4313e384e2d158adc67b16c5ed555"
+  },
+  "output_sha256": "1e2f781d43969c82a49ec0e37c7ebeb8c07ee26254b6142abbb4e72b67bdb892"
+}
