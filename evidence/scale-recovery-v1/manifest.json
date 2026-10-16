@@ -1,0 +1,26 @@
+{
+  "schema_version": "sdavl.scale-recovery-evidence/v1",
+  "authorizes_execution": false,
+  "generated_at": "2026-10-16T15:01:43.504683+00:00",
+  "source_revision": "d5df43631fe2b66a286798e5107e3b3b1d31129c",
+  "source_revision_note": "HEAD of the implementation commit; the results and green artifacts were produced from these working files.",
+  "initial_red_source_bindings_match": true,
+  "test_count": 122,
+  "scale_experiment_tests": 10,
+  "categories": {
+    "engineering": "GREEN",
+    "process": "GREEN",
+    "product": "AMBER"
+  },
+  "local_stage_status": "AMBER",
+  "connected_scale_product_gate": "AMBER",
+  "artifact_sha256": {
+    "README.md": "647bda86fbc45fc2686b3e64eefd0d99a66b01858b1be19d1dbf4e39632f9dfd",
+    "red.json": "e4c07d0d0909bdb3eb7023cc1470734d25f64f9ed99f81c339db122dd1bcd242",
+    "red.txt": "2e6910d646877cb4083b40662170e797ad140fe18cf7727ca5c49af69820a7bc",
+    "results.json": "f2ed9aeef5fcc7197c514e7ffbd59abac169cdc175ee74a08e2bbc27118e4140",
+    "green/matrix.json": "4a51a2d7fc2c8f824844beb2a7dcd5770e8eb9b31b1053b82a0df5392913906c",
+    "green/tests.txt": "4f40a750256a13b543755f8ea120c5aa5894d53e5cc4f31b0ce2c008e4c12616",
+    "green/document-experiment.json": "009680836e10e258252de139ac355e912e0076ce89f14681f4eb4762d06a5c52"
+  }
+}

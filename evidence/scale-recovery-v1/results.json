@@ -1,0 +1,4329 @@
+{
+  "accounting": {
+    "authorizes_execution": false,
+    "deferred_at_end": 7,
+    "deferred_deadline_drifts": 0,
+    "drifted_deadline_ids": [],
+    "held_slots_at_end": 0,
+    "lost_ids": [],
+    "lost_request_records": 0,
+    "requests_total": 77,
+    "state_distribution_at_end": {
+      "completed": 49,
+      "deferred": 7,
+      "expired": 7,
+      "failed": 2,
+      "rejected": 12
+    },
+    "unreceipted_terminal": [],
+    "unresolved_holds": []
+  },
+  "authorizes_execution": false,
+  "configuration": {
+    "capacity": 8,
+    "case_sequence": [
+      "small",
+      "medium",
+      "large",
+      "urgent",
+      "small",
+      "oversize"
+    ],
+    "cases": {
+      "large": {
+        "deadline_ms": 20000,
+        "hold_ms": 200,
+        "input_size": 90,
+        "slots": 4
+      },
+      "medium": {
+        "deadline_ms": 15000,
+        "hold_ms": 120,
+        "input_size": 40,
+        "slots": 2
+      },
+      "oversize": {
+        "deadline_ms": 12000,
+        "expected_reason": "input_exceeds_evidence",
+        "expected_state": "rejected",
+        "hold_ms": 0,
+        "input_size": 150,
+        "slots": 1
+      },
+      "small": {
+        "deadline_ms": 12000,
+        "hold_ms": 60,
+        "input_size": 10,
+        "slots": 1
+      },
+      "urgent": {
+        "deadline_ms": 12000,
+        "hold_ms": 40,
+        "input_size": 5,
+        "slots": 1
+      }
+    },
+    "claim_racers": 8,
+    "load_evidence": {
+      "input_size_max": 100,
+      "response_p95_ms": 100
+    },
+    "monitor_interval_ms": 50,
+    "retry_rounds": 16,
+    "retry_stagger_ms": 25,
+    "workers": 12
+  },
+  "contention": {
+    "acceptance_rate": 0.7833333333333333,
+    "accepted_ever": 47,
+    "authorizes_execution": false,
+    "capacity": 8,
+    "completed": 47,
+    "completed_within_deadline": 47,
+    "completed_within_deadline_rate": 0.7833333333333333,
+    "deferral_outcomes": 566,
+    "deferred_at_end": 13,
+    "distinct_deferred_requests": 56,
+    "duplicate_claim_attempts": 0,
+    "eligible_rejection_reasons": [],
+    "eligible_requests": 60,
+    "entries": [
+      {
+        "admitted_reserve_started": 0.501962291,
+        "case": "small",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.536380+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 0,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.745
+          ],
+          "finish": [
+            1.264
+          ],
+          "reserve": [
+            2.789
+          ]
+        },
+        "receipt": "receipt:load-w0-r0-small",
+        "rejected_reasons": [],
+        "request_id": "load-w0-r0-small",
+        "reserve_calls": 1,
+        "reserve_to_claim_ms": 8.538,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.501962083,
+        "submit_to_admission_ms": 2.789,
+        "worker": 0
+      },
+      {
+        "admitted_reserve_started": 0.5047575,
+        "case": "medium",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:18.537756+00:00",
+        "deadline_met": true,
+        "deadline_ms": 15000,
+        "deferred_outcomes": 0,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 40,
+        "latency_ms": {
+          "begin_dispatch": [
+            1.397
+          ],
+          "finish": [
+            117.515
+          ],
+          "reserve": [
+            1.224
+          ]
+        },
+        "receipt": "receipt:load-w0-r1-medium",
+        "rejected_reasons": [],
+        "request_id": "load-w0-r1-medium",
+        "reserve_calls": 1,
+        "reserve_to_claim_ms": 69.501,
+        "reserved_ever": true,
+        "slots": 2,
+        "states": [
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.504757375,
+        "submit_to_admission_ms": 1.224,
+        "worker": 0
+      },
+      {
+        "admitted_reserve_started": 0.505987583,
+        "case": "large",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:23.539053+00:00",
+        "deadline_met": true,
+        "deadline_ms": 20000,
+        "deferred_outcomes": 0,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 90,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.846
+          ],
+          "finish": [
+            0.969
+          ],
+          "reserve": [
+            1.319
+          ]
+        },
+        "receipt": "receipt:load-w0-r2-large",
+        "rejected_reasons": [],
+        "request_id": "load-w0-r2-large",
+        "reserve_calls": 1,
+        "reserve_to_claim_ms": 309.813,
+        "reserved_ever": true,
+        "slots": 4,
+        "states": [
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.5059875,
+        "submit_to_admission_ms": 1.319,
+        "worker": 0
+      },
+      {
+        "admitted_reserve_started": 1.218000041,
+        "case": "urgent",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.540304+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 4,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 5,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.855
+          ],
+          "finish": [
+            0.958
+          ],
+          "reserve": [
+            0.954,
+            0.846,
+            65.044,
+            4.725,
+            1.198
+          ]
+        },
+        "receipt": "receipt:load-w0-r3-urgent",
+        "rejected_reasons": [],
+        "request_id": "load-w0-r3-urgent",
+        "reserve_calls": 5,
+        "reserve_to_claim_ms": 2.986,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.507311916,
+        "submit_to_admission_ms": 711.886,
+        "worker": 0
+      },
+      {
+        "admitted_reserve_started": 1.219203208,
+        "case": "small",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.541232+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 4,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [
+            13.074
+          ],
+          "finish": [
+            164.563
+          ],
+          "reserve": [
+            0.758,
+            1.014,
+            9.996,
+            0.856,
+            0.922
+          ]
+        },
+        "receipt": "receipt:load-w0-r4-small",
+        "rejected_reasons": [],
+        "request_id": "load-w0-r4-small",
+        "reserve_calls": 5,
+        "reserve_to_claim_ms": 60.833,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.508269791,
+        "submit_to_admission_ms": 711.855,
+        "worker": 0
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "oversize",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:15.541971+00:00",
+        "deadline_met": null,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 0,
+        "error": null,
+        "expected_reason": "input_exceeds_evidence",
+        "expected_state": "rejected",
+        "final_state": "rejected",
+        "input_size": 150,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            0.721
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [
+          "input_exceeds_evidence"
+        ],
+        "request_id": "load-w0-r5-oversize",
+        "reserve_calls": 1,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 1,
+        "states": [
+          "rejected"
+        ],
+        "submit_started": 0.509030875,
+        "submit_to_admission_ms": null,
+        "worker": 0
+      },
+      {
+        "admitted_reserve_started": 0.796012041,
+        "case": "small",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.596982+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 3,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.863
+          ],
+          "finish": [
+            2.08
+          ],
+          "reserve": [
+            63.666,
+            147.096,
+            1.235,
+            1.115
+          ]
+        },
+        "receipt": "receipt:load-w1-r0-small",
+        "rejected_reasons": [],
+        "request_id": "load-w1-r0-small",
+        "reserve_calls": 4,
+        "reserve_to_claim_ms": 5.136,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.490783208,
+        "submit_to_admission_ms": 306.344,
+        "worker": 1
+      },
+      {
+        "admitted_reserve_started": 1.279590708,
+        "case": "medium",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:18.598587+00:00",
+        "deadline_met": true,
+        "deadline_ms": 15000,
+        "deferred_outcomes": 11,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 40,
+        "latency_ms": {
+          "begin_dispatch": [
+            2.604
+          ],
+          "finish": [
+            74.531
+          ],
+          "reserve": [
+            1.17,
+            0.909,
+            0.973,
+            0.798,
+            1.34,
+            11.002,
+            4.763,
+            39.349,
+            0.971,
+            0.879,
+            3.275,
+            7.395
+          ]
+        },
+        "receipt": "receipt:load-w1-r1-medium",
+        "rejected_reasons": [],
+        "request_id": "load-w1-r1-medium",
+        "reserve_calls": 12,
+        "reserve_to_claim_ms": 50.312,
+        "reserved_ever": true,
+        "slots": 2,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.554457333,
+        "submit_to_admission_ms": 732.528,
+        "worker": 1
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "large",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:23.599636+00:00",
+        "deadline_met": null,
+        "deadline_ms": 20000,
+        "deferred_outcomes": 17,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "deferred",
+        "input_size": 90,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            2.259,
+            0.865,
+            0.754,
+            0.891,
+            0.827,
+            1.165,
+            0.85,
+            0.72,
+            4.643,
+            0.766,
+            1.28,
+            40.298,
+            1.11,
+            4.876,
+            1.724,
+            3.21,
+            1.018
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [],
+        "request_id": "load-w1-r2-large",
+        "reserve_calls": 17,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 4,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred"
+        ],
+        "submit_started": 0.555634,
+        "submit_to_admission_ms": null,
+        "worker": 1
+      },
+      {
+        "admitted_reserve_started": 1.171407833,
+        "case": "urgent",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.601893+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 9,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 5,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.855
+          ],
+          "finish": [
+            5.596
+          ],
+          "reserve": [
+            0.965,
+            0.809,
+            0.686,
+            0.706,
+            1.069,
+            0.876,
+            0.75,
+            0.647,
+            0.867,
+            2.153
+          ]
+        },
+        "receipt": "receipt:load-w1-r3-urgent",
+        "rejected_reasons": [],
+        "request_id": "load-w1-r3-urgent",
+        "reserve_calls": 10,
+        "reserve_to_claim_ms": 3.013,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.55789775,
+        "submit_to_admission_ms": 615.663,
+        "worker": 1
+      },
+      {
+        "admitted_reserve_started": 0.94113,
+        "case": "small",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.602837+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 5,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.836
+          ],
+          "finish": [
+            0.865
+          ],
+          "reserve": [
+            0.862,
+            0.671,
+            0.799,
+            0.746,
+            0.703,
+            3.385
+          ]
+        },
+        "receipt": "receipt:load-w1-r4-small",
+        "rejected_reasons": [],
+        "request_id": "load-w1-r4-small",
+        "reserve_calls": 6,
+        "reserve_to_claim_ms": 4.225,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.558866458,
+        "submit_to_admission_ms": 385.648,
+        "worker": 1
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "oversize",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:15.603685+00:00",
+        "deadline_met": null,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 0,
+        "error": null,
+        "expected_reason": "input_exceeds_evidence",
+        "expected_state": "rejected",
+        "final_state": "rejected",
+        "input_size": 150,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            0.896
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [
+          "input_exceeds_evidence"
+        ],
+        "request_id": "load-w1-r5-oversize",
+        "reserve_calls": 1,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 1,
+        "states": [
+          "rejected"
+        ],
+        "submit_started": 0.5597315,
+        "submit_to_admission_ms": null,
+        "worker": 1
+      },
+      {
+        "admitted_reserve_started": 0.820347958,
+        "case": "small",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.627193+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 3,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [
+            2.172
+          ],
+          "finish": [
+            2.156
+          ],
+          "reserve": [
+            93.49,
+            2.335,
+            23.926,
+            4.906
+          ]
+        },
+        "receipt": "receipt:load-w2-r0-small",
+        "rejected_reasons": [],
+        "request_id": "load-w2-r0-small",
+        "reserve_calls": 4,
+        "reserve_to_claim_ms": 9.705,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.508157583,
+        "submit_to_admission_ms": 317.096,
+        "worker": 2
+      },
+      {
+        "admitted_reserve_started": 1.096145583,
+        "case": "medium",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:18.628370+00:00",
+        "deadline_met": true,
+        "deadline_ms": 15000,
+        "deferred_outcomes": 7,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 40,
+        "latency_ms": {
+          "begin_dispatch": [
+            5.029
+          ],
+          "finish": [
+            6.039
+          ],
+          "reserve": [
+            0.919,
+            0.975,
+            0.826,
+            0.946,
+            0.957,
+            0.963,
+            23.3,
+            1.244
+          ]
+        },
+        "receipt": "receipt:load-w2-r1-medium",
+        "rejected_reasons": [],
+        "request_id": "load-w2-r1-medium",
+        "reserve_calls": 8,
+        "reserve_to_claim_ms": 7.033,
+        "reserved_ever": true,
+        "slots": 2,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.601653375,
+        "submit_to_admission_ms": 495.736,
+        "worker": 2
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "large",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:23.629273+00:00",
+        "deadline_met": null,
+        "deadline_ms": 20000,
+        "deferred_outcomes": 17,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "deferred",
+        "input_size": 90,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            0.91,
+            1.043,
+            0.724,
+            0.867,
+            0.876,
+            0.822,
+            0.782,
+            0.752,
+            45.479,
+            2.966,
+            3.048,
+            166.517,
+            4.641,
+            2.66,
+            6.657,
+            2.375,
+            2.192
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [],
+        "request_id": "load-w2-r2-large",
+        "reserve_calls": 17,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 4,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred"
+        ],
+        "submit_started": 0.602576458,
+        "submit_to_admission_ms": null,
+        "worker": 2
+      },
+      {
+        "admitted_reserve_started": 0.647164291,
+        "case": "urgent",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.630168+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 1,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 5,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.805
+          ],
+          "finish": [
+            40.68
+          ],
+          "reserve": [
+            0.999,
+            3.038
+          ]
+        },
+        "receipt": "receipt:load-w2-r3-urgent",
+        "rejected_reasons": [],
+        "request_id": "load-w2-r3-urgent",
+        "reserve_calls": 2,
+        "reserve_to_claim_ms": 4.733,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.603490291,
+        "submit_to_admission_ms": 46.712,
+        "worker": 2
+      },
+      {
+        "admitted_reserve_started": 0.827080666,
+        "case": "small",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.641563+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 3,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [
+            1.013
+          ],
+          "finish": [
+            2.364
+          ],
+          "reserve": [
+            11.279,
+            0.88,
+            0.811,
+            0.796
+          ]
+        },
+        "receipt": "receipt:load-w2-r4-small",
+        "rejected_reasons": [],
+        "request_id": "load-w2-r4-small",
+        "reserve_calls": 4,
+        "reserve_to_claim_ms": 66.441,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.604525875,
+        "submit_to_admission_ms": 223.351,
+        "worker": 2
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "oversize",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:15.642533+00:00",
+        "deadline_met": null,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 0,
+        "error": null,
+        "expected_reason": "input_exceeds_evidence",
+        "expected_state": "rejected",
+        "final_state": "rejected",
+        "input_size": 150,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            0.901
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [
+          "input_exceeds_evidence"
+        ],
+        "request_id": "load-w2-r5-oversize",
+        "reserve_calls": 1,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 1,
+        "states": [
+          "rejected"
+        ],
+        "submit_started": 0.615811125,
+        "submit_to_admission_ms": null,
+        "worker": 2
+      },
+      {
+        "admitted_reserve_started": 1.034294291,
+        "case": "small",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.738579+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 6,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.906
+          ],
+          "finish": [
+            4.938
+          ],
+          "reserve": [
+            205.394,
+            0.922,
+            1.051,
+            11.914,
+            119.551,
+            4.902,
+            1.072
+          ]
+        },
+        "receipt": "receipt:load-w3-r0-small",
+        "rejected_reasons": [],
+        "request_id": "load-w3-r0-small",
+        "reserve_calls": 7,
+        "reserve_to_claim_ms": 6.098,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.463499041,
+        "submit_to_admission_ms": 571.867,
+        "worker": 3
+      },
+      {
+        "admitted_reserve_started": 1.251158333,
+        "case": "medium",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:18.740079+00:00",
+        "deadline_met": true,
+        "deadline_ms": 15000,
+        "deferred_outcomes": 8,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 40,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.75
+          ],
+          "finish": [
+            51.908
+          ],
+          "reserve": [
+            1.375,
+            0.869,
+            0.913,
+            1.012,
+            0.824,
+            0.785,
+            0.873,
+            64.167,
+            13.672
+          ]
+        },
+        "receipt": "receipt:load-w3-r1-medium",
+        "rejected_reasons": [],
+        "request_id": "load-w3-r1-medium",
+        "reserve_calls": 9,
+        "reserve_to_claim_ms": 34.399,
+        "reserved_ever": true,
+        "slots": 2,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.668901333,
+        "submit_to_admission_ms": 595.929,
+        "worker": 3
+      },
+      {
+        "admitted_reserve_started": 1.849597666,
+        "case": "large",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:23.741279+00:00",
+        "deadline_met": true,
+        "deadline_ms": 20000,
+        "deferred_outcomes": 16,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 90,
+        "latency_ms": {
+          "begin_dispatch": [
+            6.889
+          ],
+          "finish": [
+            0.988
+          ],
+          "reserve": [
+            0.891,
+            0.85,
+            1.1,
+            0.793,
+            4.709,
+            0.805,
+            1.112,
+            2.153,
+            7.133,
+            4.777,
+            1.57,
+            7.213,
+            1.188,
+            3.398,
+            2.175,
+            2.594,
+            1.354
+          ]
+        },
+        "receipt": "receipt:load-w3-r2-large",
+        "rejected_reasons": [],
+        "request_id": "load-w3-r2-large",
+        "reserve_calls": 17,
+        "reserve_to_claim_ms": 8.252,
+        "reserved_ever": true,
+        "slots": 4,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.670280666,
+        "submit_to_admission_ms": 1180.671,
+        "worker": 3
+      },
+      {
+        "admitted_reserve_started": 1.49749675,
+        "case": "urgent",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.742137+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 9,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 5,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.956
+          ],
+          "finish": [
+            4.672
+          ],
+          "reserve": [
+            0.943,
+            0.753,
+            0.732,
+            0.892,
+            1.028,
+            0.814,
+            1.177,
+            0.914,
+            11.817,
+            0.897
+          ]
+        },
+        "receipt": "receipt:load-w3-r3-urgent",
+        "rejected_reasons": [],
+        "request_id": "load-w3-r3-urgent",
+        "reserve_calls": 10,
+        "reserve_to_claim_ms": 2.607,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.671174625,
+        "submit_to_admission_ms": 827.22,
+        "worker": 3
+      },
+      {
+        "admitted_reserve_started": 1.653140166,
+        "case": "small",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.743093+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 12,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.731
+          ],
+          "finish": [
+            1.472
+          ],
+          "reserve": [
+            0.942,
+            0.703,
+            38.189,
+            1.387,
+            2.019,
+            0.777,
+            0.935,
+            13.471,
+            0.978,
+            0.746,
+            1.984,
+            6.331,
+            0.933
+          ]
+        },
+        "receipt": "receipt:load-w3-r4-small",
+        "rejected_reasons": [],
+        "request_id": "load-w3-r4-small",
+        "reserve_calls": 13,
+        "reserve_to_claim_ms": 1.668,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.67212125,
+        "submit_to_admission_ms": 981.952,
+        "worker": 3
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "oversize",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:15.744027+00:00",
+        "deadline_met": null,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 0,
+        "error": null,
+        "expected_reason": "input_exceeds_evidence",
+        "expected_state": "rejected",
+        "final_state": "rejected",
+        "input_size": 150,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            0.836
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [
+          "input_exceeds_evidence"
+        ],
+        "request_id": "load-w3-r5-oversize",
+        "reserve_calls": 1,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 1,
+        "states": [
+          "rejected"
+        ],
+        "submit_started": 0.673066583,
+        "submit_to_admission_ms": null,
+        "worker": 3
+      },
+      {
+        "admitted_reserve_started": 1.318171833,
+        "case": "small",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:16.201812+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 2,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.74
+          ],
+          "finish": [
+            42.147
+          ],
+          "reserve": [
+            668.327,
+            11.05,
+            106.284
+          ]
+        },
+        "receipt": "receipt:load-w4-r0-small",
+        "rejected_reasons": [],
+        "request_id": "load-w4-r0-small",
+        "reserve_calls": 3,
+        "reserve_to_claim_ms": 179.199,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.41877475,
+        "submit_to_admission_ms": 1005.681,
+        "worker": 4
+      },
+      {
+        "admitted_reserve_started": 1.663521833,
+        "case": "medium",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:19.203009+00:00",
+        "deadline_met": true,
+        "deadline_ms": 15000,
+        "deferred_outcomes": 4,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 40,
+        "latency_ms": {
+          "begin_dispatch": [
+            1.277
+          ],
+          "finish": [
+            1.252
+          ],
+          "reserve": [
+            0.921,
+            0.805,
+            71.338,
+            3.873,
+            2.051
+          ]
+        },
+        "receipt": "receipt:load-w4-r1-medium",
+        "rejected_reasons": [],
+        "request_id": "load-w4-r1-medium",
+        "reserve_calls": 5,
+        "reserve_to_claim_ms": 5.406,
+        "reserved_ever": true,
+        "slots": 2,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 1.0871075,
+        "submit_to_admission_ms": 578.466,
+        "worker": 4
+      },
+      {
+        "admitted_reserve_started": 2.031584708,
+        "case": "large",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:24.203901+00:00",
+        "deadline_met": true,
+        "deadline_ms": 20000,
+        "deferred_outcomes": 12,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 90,
+        "latency_ms": {
+          "begin_dispatch": [
+            1.078
+          ],
+          "finish": [
+            1.315
+          ],
+          "reserve": [
+            2.127,
+            12.455,
+            0.82,
+            2.78,
+            2.053,
+            1.608,
+            1.667,
+            1.921,
+            1.844,
+            1.447,
+            1.927,
+            1.416,
+            1.338
+          ]
+        },
+        "receipt": "receipt:load-w4-r2-large",
+        "rejected_reasons": [],
+        "request_id": "load-w4-r2-large",
+        "reserve_calls": 13,
+        "reserve_to_claim_ms": 2.436,
+        "reserved_ever": true,
+        "slots": 4,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 1.08803175,
+        "submit_to_admission_ms": 944.891,
+        "worker": 4
+      },
+      {
+        "admitted_reserve_started": 1.144221375,
+        "case": "urgent",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:16.206020+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 1,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 5,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.874
+          ],
+          "finish": [
+            13.081
+          ],
+          "reserve": [
+            0.812,
+            1.555
+          ]
+        },
+        "receipt": "receipt:load-w4-r3-urgent",
+        "rejected_reasons": [],
+        "request_id": "load-w4-r3-urgent",
+        "reserve_calls": 2,
+        "reserve_to_claim_ms": 3.346,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 1.090161708,
+        "submit_to_admission_ms": 55.614,
+        "worker": 4
+      },
+      {
+        "admitted_reserve_started": 1.145781458,
+        "case": "small",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:16.206839+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 1,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [
+            13.475
+          ],
+          "finish": [
+            3.59
+          ],
+          "reserve": [
+            0.825,
+            0.907
+          ]
+        },
+        "receipt": "receipt:load-w4-r4-small",
+        "rejected_reasons": [],
+        "request_id": "load-w4-r4-small",
+        "reserve_calls": 2,
+        "reserve_to_claim_ms": 77.413,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 1.090976458,
+        "submit_to_admission_ms": 55.712,
+        "worker": 4
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "oversize",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:16.207651+00:00",
+        "deadline_met": null,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 0,
+        "error": null,
+        "expected_reason": "input_exceeds_evidence",
+        "expected_state": "rejected",
+        "final_state": "rejected",
+        "input_size": 150,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            0.752
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [
+          "input_exceeds_evidence"
+        ],
+        "request_id": "load-w4-r5-oversize",
+        "reserve_calls": 1,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 1,
+        "states": [
+          "rejected"
+        ],
+        "submit_started": 1.091803416,
+        "submit_to_admission_ms": null,
+        "worker": 4
+      },
+      {
+        "admitted_reserve_started": 0.796944041,
+        "case": "small",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.544691+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 10,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.762
+          ],
+          "finish": [
+            120.399
+          ],
+          "reserve": [
+            11.313,
+            2.916,
+            1.466,
+            1.188,
+            1.073,
+            1.177,
+            1.346,
+            11.05,
+            4.88,
+            12.905,
+            2.267
+          ]
+        },
+        "receipt": "receipt:load-w5-r0-small",
+        "rejected_reasons": [],
+        "request_id": "load-w5-r0-small",
+        "reserve_calls": 11,
+        "reserve_to_claim_ms": 6.077,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.419981208,
+        "submit_to_admission_ms": 379.23,
+        "worker": 5
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "medium",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:18.545859+00:00",
+        "deadline_met": null,
+        "deadline_ms": 15000,
+        "deferred_outcomes": 17,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "deferred",
+        "input_size": 40,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            0.958,
+            0.926,
+            0.799,
+            0.86,
+            1.356,
+            1.493,
+            1.02,
+            0.857,
+            0.842,
+            1.451,
+            0.783,
+            0.797,
+            2.717,
+            22.156,
+            99.411,
+            165.393,
+            1.223
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [],
+        "request_id": "load-w5-r1-medium",
+        "reserve_calls": 17,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 2,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred"
+        ],
+        "submit_started": 0.431301291,
+        "submit_to_admission_ms": null,
+        "worker": 5
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "large",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:23.546805+00:00",
+        "deadline_met": null,
+        "deadline_ms": 20000,
+        "deferred_outcomes": 17,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "deferred",
+        "input_size": 90,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            1.04,
+            2.185,
+            0.986,
+            0.795,
+            0.77,
+            0.977,
+            0.97,
+            1.123,
+            0.759,
+            0.947,
+            0.735,
+            0.71,
+            0.87,
+            0.881,
+            1.91,
+            0.844,
+            1.18
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [],
+        "request_id": "load-w5-r2-large",
+        "reserve_calls": 17,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 4,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred"
+        ],
+        "submit_started": 0.432264958,
+        "submit_to_admission_ms": null,
+        "worker": 5
+      },
+      {
+        "admitted_reserve_started": 1.053522875,
+        "case": "urgent",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.547820+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 12,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 5,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.84
+          ],
+          "finish": [
+            0.777
+          ],
+          "reserve": [
+            0.914,
+            1.147,
+            0.886,
+            0.858,
+            0.816,
+            0.839,
+            0.973,
+            0.944,
+            0.814,
+            0.859,
+            0.777,
+            0.82,
+            0.864
+          ]
+        },
+        "receipt": "receipt:load-w5-r3-urgent",
+        "rejected_reasons": [],
+        "request_id": "load-w5-r3-urgent",
+        "reserve_calls": 13,
+        "reserve_to_claim_ms": 2.574,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.433308458,
+        "submit_to_admission_ms": 621.079,
+        "worker": 5
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "small",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:15.548750+00:00",
+        "deadline_met": null,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 17,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "deferred",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            0.916,
+            1.007,
+            1.078,
+            2.051,
+            0.834,
+            0.731,
+            0.825,
+            0.804,
+            0.931,
+            0.723,
+            0.733,
+            1.196,
+            0.861,
+            1.078,
+            5.399,
+            0.869,
+            1.683
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [],
+        "request_id": "load-w5-r4-small",
+        "reserve_calls": 17,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred"
+        ],
+        "submit_started": 0.434226666,
+        "submit_to_admission_ms": null,
+        "worker": 5
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "oversize",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:15.549649+00:00",
+        "deadline_met": null,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 0,
+        "error": null,
+        "expected_reason": "input_exceeds_evidence",
+        "expected_state": "rejected",
+        "final_state": "rejected",
+        "input_size": 150,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            2.186
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [
+          "input_exceeds_evidence"
+        ],
+        "request_id": "load-w5-r5-oversize",
+        "reserve_calls": 1,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 1,
+        "states": [
+          "rejected"
+        ],
+        "submit_started": 0.435146125,
+        "submit_to_admission_ms": null,
+        "worker": 5
+      },
+      {
+        "admitted_reserve_started": 0.551249833,
+        "case": "small",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.571938+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 1,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.712
+          ],
+          "finish": [
+            1.847
+          ],
+          "reserve": [
+            38.942,
+            2.54
+          ]
+        },
+        "receipt": "receipt:load-w6-r0-small",
+        "rejected_reasons": [],
+        "request_id": "load-w6-r0-small",
+        "reserve_calls": 2,
+        "reserve_to_claim_ms": 6.175,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.479452,
+        "submit_to_admission_ms": 74.338,
+        "worker": 6
+      },
+      {
+        "admitted_reserve_started": 1.324461875,
+        "case": "medium",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:18.573522+00:00",
+        "deadline_met": true,
+        "deadline_ms": 15000,
+        "deferred_outcomes": 16,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 40,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.712
+          ],
+          "finish": [
+            1.737
+          ],
+          "reserve": [
+            2.277,
+            0.785,
+            2.057,
+            10.179,
+            4.683,
+            2.277,
+            22.333,
+            0.796,
+            11.439,
+            23.26,
+            64.449,
+            0.904,
+            2.541,
+            2.187,
+            2.466,
+            25.977,
+            199.041
+          ]
+        },
+        "receipt": "receipt:load-w6-r1-medium",
+        "rejected_reasons": [],
+        "request_id": "load-w6-r1-medium",
+        "reserve_calls": 17,
+        "reserve_to_claim_ms": 201.434,
+        "reserved_ever": true,
+        "slots": 2,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.518401083,
+        "submit_to_admission_ms": 1005.101,
+        "worker": 6
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "large",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:23.575793+00:00",
+        "deadline_met": null,
+        "deadline_ms": 20000,
+        "deferred_outcomes": 17,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "deferred",
+        "input_size": 90,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            0.907,
+            0.694,
+            0.859,
+            0.812,
+            0.724,
+            0.733,
+            1.223,
+            0.671,
+            0.853,
+            0.733,
+            0.822,
+            0.74,
+            0.91,
+            0.819,
+            2.346,
+            0.933,
+            0.915
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [],
+        "request_id": "load-w6-r2-large",
+        "reserve_calls": 17,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 4,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred"
+        ],
+        "submit_started": 0.520684166,
+        "submit_to_admission_ms": null,
+        "worker": 6
+      },
+      {
+        "admitted_reserve_started": 1.187152208,
+        "case": "urgent",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.576659+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 14,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 5,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.8
+          ],
+          "finish": [
+            1.414
+          ],
+          "reserve": [
+            0.841,
+            0.75,
+            0.907,
+            0.784,
+            0.861,
+            2.622,
+            1.266,
+            2.041,
+            0.83,
+            0.658,
+            0.779,
+            0.703,
+            10.382,
+            0.777,
+            1.055
+          ]
+        },
+        "receipt": "receipt:load-w6-r3-urgent",
+        "rejected_reasons": [],
+        "request_id": "load-w6-r3-urgent",
+        "reserve_calls": 15,
+        "reserve_to_claim_ms": 2.717,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.521594416,
+        "submit_to_admission_ms": 666.613,
+        "worker": 6
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "small",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:15.577510+00:00",
+        "deadline_met": null,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 17,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "deferred",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            1.357,
+            0.674,
+            0.952,
+            0.949,
+            2.02,
+            2.223,
+            1.188,
+            0.717,
+            0.724,
+            0.766,
+            0.812,
+            0.69,
+            0.887,
+            0.678,
+            0.854,
+            0.82,
+            0.753
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [],
+        "request_id": "load-w6-r4-small",
+        "reserve_calls": 17,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred"
+        ],
+        "submit_started": 0.522439208,
+        "submit_to_admission_ms": null,
+        "worker": 6
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "oversize",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:15.578904+00:00",
+        "deadline_met": null,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 0,
+        "error": null,
+        "expected_reason": "input_exceeds_evidence",
+        "expected_state": "rejected",
+        "final_state": "rejected",
+        "input_size": 150,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            0.904
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [
+          "input_exceeds_evidence"
+        ],
+        "request_id": "load-w6-r5-oversize",
+        "reserve_calls": 1,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 1,
+        "states": [
+          "rejected"
+        ],
+        "submit_started": 0.523801083,
+        "submit_to_admission_ms": null,
+        "worker": 6
+      },
+      {
+        "admitted_reserve_started": 0.445793666,
+        "case": "small",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.534645+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 0,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.761
+          ],
+          "finish": [
+            95.914
+          ],
+          "reserve": [
+            2.083
+          ]
+        },
+        "receipt": "receipt:load-w7-r0-small",
+        "rejected_reasons": [],
+        "request_id": "load-w7-r0-small",
+        "reserve_calls": 1,
+        "reserve_to_claim_ms": 468.382,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.44579325,
+        "submit_to_admission_ms": 2.083,
+        "worker": 7
+      },
+      {
+        "admitted_reserve_started": 1.467574583,
+        "case": "medium",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:18.997593+00:00",
+        "deadline_met": true,
+        "deadline_ms": 15000,
+        "deferred_outcomes": 7,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 40,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.907
+          ],
+          "finish": [
+            12.892
+          ],
+          "reserve": [
+            462.146,
+            4.732,
+            1.024,
+            23.554,
+            28.223,
+            1.099,
+            12.95,
+            1.223
+          ]
+        },
+        "receipt": "receipt:load-w7-r1-medium",
+        "rejected_reasons": [],
+        "request_id": "load-w7-r1-medium",
+        "reserve_calls": 8,
+        "reserve_to_claim_ms": 4.971,
+        "reserved_ever": true,
+        "slots": 2,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.447882666,
+        "submit_to_admission_ms": 1020.915,
+        "worker": 7
+      },
+      {
+        "admitted_reserve_started": 1.823418666,
+        "case": "large",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:23.998717+00:00",
+        "deadline_met": true,
+        "deadline_ms": 20000,
+        "deferred_outcomes": 10,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 90,
+        "latency_ms": {
+          "begin_dispatch": [
+            1.333
+          ],
+          "finish": [
+            2.334
+          ],
+          "reserve": [
+            0.848,
+            0.773,
+            0.968,
+            0.825,
+            1.301,
+            0.859,
+            47.301,
+            0.947,
+            1.433,
+            1.433,
+            1.446
+          ]
+        },
+        "receipt": "receipt:load-w7-r2-large",
+        "rejected_reasons": [],
+        "request_id": "load-w7-r2-large",
+        "reserve_calls": 11,
+        "reserve_to_claim_ms": 2.786,
+        "reserved_ever": true,
+        "slots": 4,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.910033875,
+        "submit_to_admission_ms": 914.831,
+        "worker": 7
+      },
+      {
+        "admitted_reserve_started": 1.469755541,
+        "case": "urgent",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.999532+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 7,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 5,
+        "latency_ms": {
+          "begin_dispatch": [
+            7.419
+          ],
+          "finish": [
+            5.231
+          ],
+          "reserve": [
+            0.81,
+            0.72,
+            0.875,
+            0.83,
+            10.573,
+            1.024,
+            39.913,
+            0.95
+          ]
+        },
+        "receipt": "receipt:load-w7-r3-urgent",
+        "rejected_reasons": [],
+        "request_id": "load-w7-r3-urgent",
+        "reserve_calls": 8,
+        "reserve_to_claim_ms": 146.386,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.910885208,
+        "submit_to_admission_ms": 559.821,
+        "worker": 7
+      },
+      {
+        "admitted_reserve_started": 1.470709958,
+        "case": "small",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:16.000343+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 7,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [
+            5.019
+          ],
+          "finish": [
+            2.266
+          ],
+          "reserve": [
+            0.806,
+            0.698,
+            0.829,
+            0.863,
+            0.958,
+            1.475,
+            9.543,
+            0.924
+          ]
+        },
+        "receipt": "receipt:load-w7-r4-small",
+        "rejected_reasons": [],
+        "request_id": "load-w7-r4-small",
+        "reserve_calls": 8,
+        "reserve_to_claim_ms": 200.714,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.911699708,
+        "submit_to_admission_ms": 559.934,
+        "worker": 7
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "oversize",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:16.001180+00:00",
+        "deadline_met": null,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 0,
+        "error": null,
+        "expected_reason": "input_exceeds_evidence",
+        "expected_state": "rejected",
+        "final_state": "rejected",
+        "input_size": 150,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            0.899
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [
+          "input_exceeds_evidence"
+        ],
+        "request_id": "load-w7-r5-oversize",
+        "reserve_calls": 1,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 1,
+        "states": [
+          "rejected"
+        ],
+        "submit_started": 0.912510166,
+        "submit_to_admission_ms": null,
+        "worker": 7
+      },
+      {
+        "admitted_reserve_started": 0.8264065,
+        "case": "small",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.624992+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 6,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.789
+          ],
+          "finish": [
+            1.047
+          ],
+          "reserve": [
+            91.562,
+            0.99,
+            4.724,
+            0.916,
+            93.11,
+            2.675,
+            0.966
+          ]
+        },
+        "receipt": "receipt:load-w8-r0-small",
+        "rejected_reasons": [],
+        "request_id": "load-w8-r0-small",
+        "reserve_calls": 7,
+        "reserve_to_claim_ms": 4.758,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.438705541,
+        "submit_to_admission_ms": 388.667,
+        "worker": 8
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "medium",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:18.626218+00:00",
+        "deadline_met": null,
+        "deadline_ms": 15000,
+        "deferred_outcomes": 17,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "deferred",
+        "input_size": 40,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            0.987,
+            0.714,
+            0.969,
+            0.685,
+            0.846,
+            1.013,
+            0.816,
+            1.657,
+            2.196,
+            0.89,
+            4.622,
+            0.855,
+            0.905,
+            4.868,
+            78.367,
+            1.023,
+            2.245
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [],
+        "request_id": "load-w8-r1-medium",
+        "reserve_calls": 17,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 2,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred"
+        ],
+        "submit_started": 0.530275,
+        "submit_to_admission_ms": null,
+        "worker": 8
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "large",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:23.631082+00:00",
+        "deadline_met": null,
+        "deadline_ms": 20000,
+        "deferred_outcomes": 17,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "deferred",
+        "input_size": 90,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            5.22,
+            0.875,
+            1.103,
+            0.679,
+            0.791,
+            0.876,
+            0.694,
+            0.978,
+            0.799,
+            0.82,
+            0.71,
+            0.686,
+            0.795,
+            0.948,
+            1.108,
+            0.818,
+            0.739
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [],
+        "request_id": "load-w8-r2-large",
+        "reserve_calls": 17,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 4,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred"
+        ],
+        "submit_started": 0.531266958,
+        "submit_to_admission_ms": null,
+        "worker": 8
+      },
+      {
+        "admitted_reserve_started": 1.088398958,
+        "case": "urgent",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.632408+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 12,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 5,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.776
+          ],
+          "finish": [
+            5.097
+          ],
+          "reserve": [
+            0.904,
+            0.799,
+            0.906,
+            0.702,
+            0.764,
+            0.718,
+            0.686,
+            0.991,
+            0.686,
+            0.788,
+            0.644,
+            0.996,
+            0.982
+          ]
+        },
+        "receipt": "receipt:load-w8-r3-urgent",
+        "rejected_reasons": [],
+        "request_id": "load-w8-r3-urgent",
+        "reserve_calls": 13,
+        "reserve_to_claim_ms": 6.566,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.536491666,
+        "submit_to_admission_ms": 552.889,
+        "worker": 8
+      },
+      {
+        "admitted_reserve_started": 1.284473166,
+        "case": "small",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.633431+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 14,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [
+            1.005
+          ],
+          "finish": [
+            79.73
+          ],
+          "reserve": [
+            1.366,
+            0.871,
+            0.847,
+            0.655,
+            0.733,
+            0.782,
+            0.788,
+            0.787,
+            0.688,
+            0.772,
+            0.708,
+            0.873,
+            4.798,
+            2.258,
+            0.988
+          ]
+        },
+        "receipt": "receipt:load-w8-r4-small",
+        "rejected_reasons": [],
+        "request_id": "load-w8-r4-small",
+        "reserve_calls": 15,
+        "reserve_to_claim_ms": 1.998,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.537399333,
+        "submit_to_admission_ms": 748.062,
+        "worker": 8
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "oversize",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:15.634969+00:00",
+        "deadline_met": null,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 0,
+        "error": null,
+        "expected_reason": "input_exceeds_evidence",
+        "expected_state": "rejected",
+        "final_state": "rejected",
+        "input_size": 150,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            1.463
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [
+          "input_exceeds_evidence"
+        ],
+        "request_id": "load-w8-r5-oversize",
+        "reserve_calls": 1,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 1,
+        "states": [
+          "rejected"
+        ],
+        "submit_started": 0.538777,
+        "submit_to_admission_ms": null,
+        "worker": 8
+      },
+      {
+        "admitted_reserve_started": 0.951567458,
+        "case": "small",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.680202+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 9,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.997
+          ],
+          "finish": [
+            0.857
+          ],
+          "reserve": [
+            146.887,
+            1.789,
+            4.753,
+            0.847,
+            2.291,
+            1.086,
+            4.686,
+            0.846,
+            1.197,
+            2.507
+          ]
+        },
+        "receipt": "receipt:load-w9-r0-small",
+        "rejected_reasons": [],
+        "request_id": "load-w9-r0-small",
+        "reserve_calls": 10,
+        "reserve_to_claim_ms": 6.864,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.495643708,
+        "submit_to_admission_ms": 458.431,
+        "worker": 9
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "medium",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:18.683347+00:00",
+        "deadline_met": null,
+        "deadline_ms": 15000,
+        "deferred_outcomes": 17,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "deferred",
+        "input_size": 40,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            2.732,
+            1.026,
+            0.863,
+            0.691,
+            11.242,
+            0.88,
+            0.714,
+            0.77,
+            0.83,
+            0.964,
+            23.138,
+            1.071,
+            21.398,
+            4.727,
+            4.668,
+            141.542,
+            3.937
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [],
+        "request_id": "load-w9-r1-medium",
+        "reserve_calls": 17,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 2,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred"
+        ],
+        "submit_started": 0.642537625,
+        "submit_to_admission_ms": null,
+        "worker": 9
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "large",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:23.684559+00:00",
+        "deadline_met": null,
+        "deadline_ms": 20000,
+        "deferred_outcomes": 17,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "deferred",
+        "input_size": 90,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            1.019,
+            0.893,
+            0.868,
+            2.01,
+            0.865,
+            0.737,
+            0.674,
+            0.714,
+            0.852,
+            0.826,
+            0.775,
+            0.835,
+            0.856,
+            0.749,
+            0.84,
+            0.813,
+            7.503
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [],
+        "request_id": "load-w9-r2-large",
+        "reserve_calls": 17,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 4,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred"
+        ],
+        "submit_started": 0.645275208,
+        "submit_to_admission_ms": null,
+        "worker": 9
+      },
+      {
+        "admitted_reserve_started": 1.22724075,
+        "case": "urgent",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.685549+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 14,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 5,
+        "latency_ms": {
+          "begin_dispatch": [
+            1.019
+          ],
+          "finish": [
+            91.687
+          ],
+          "reserve": [
+            0.966,
+            0.812,
+            0.947,
+            0.946,
+            0.841,
+            0.7,
+            0.638,
+            0.723,
+            0.877,
+            0.733,
+            0.827,
+            0.757,
+            0.767,
+            0.793,
+            0.865
+          ]
+        },
+        "receipt": "receipt:load-w9-r3-urgent",
+        "rejected_reasons": [],
+        "request_id": "load-w9-r3-urgent",
+        "reserve_calls": 15,
+        "reserve_to_claim_ms": 12.634,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.6462975,
+        "submit_to_admission_ms": 581.808,
+        "worker": 9
+      },
+      {
+        "admitted_reserve_started": 1.59815775,
+        "case": "small",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.686511+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 16,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [
+            5.502
+          ],
+          "finish": [
+            0.849
+          ],
+          "reserve": [
+            1.019,
+            0.823,
+            0.682,
+            1.028,
+            0.727,
+            0.716,
+            0.616,
+            0.72,
+            0.852,
+            0.818,
+            1.1,
+            0.759,
+            0.718,
+            0.818,
+            10.741,
+            0.865,
+            1.042
+          ]
+        },
+        "receipt": "receipt:load-w9-r4-small",
+        "rejected_reasons": [],
+        "request_id": "load-w9-r4-small",
+        "reserve_calls": 17,
+        "reserve_to_claim_ms": 6.551,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.6472665,
+        "submit_to_admission_ms": 951.933,
+        "worker": 9
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "oversize",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:15.687554+00:00",
+        "deadline_met": null,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 0,
+        "error": null,
+        "expected_reason": "input_exceeds_evidence",
+        "expected_state": "rejected",
+        "final_state": "rejected",
+        "input_size": 150,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            1.047
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [
+          "input_exceeds_evidence"
+        ],
+        "request_id": "load-w9-r5-oversize",
+        "reserve_calls": 1,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 1,
+        "states": [
+          "rejected"
+        ],
+        "submit_started": 0.648289916,
+        "submit_to_admission_ms": null,
+        "worker": 9
+      },
+      {
+        "admitted_reserve_started": 0.934897666,
+        "case": "small",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.790733+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 7,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.761
+          ],
+          "finish": [
+            0.735
+          ],
+          "reserve": [
+            257.211,
+            1.247,
+            10.533,
+            0.828,
+            2.398,
+            0.887,
+            11.056,
+            10.969
+          ]
+        },
+        "receipt": "receipt:load-w10-r0-small",
+        "rejected_reasons": [],
+        "request_id": "load-w10-r0-small",
+        "reserve_calls": 8,
+        "reserve_to_claim_ms": 15.351,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.429149041,
+        "submit_to_admission_ms": 516.718,
+        "worker": 10
+      },
+      {
+        "admitted_reserve_started": 0.945873166,
+        "case": "medium",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:18.792051+00:00",
+        "deadline_met": true,
+        "deadline_ms": 15000,
+        "deferred_outcomes": 7,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 40,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.889
+          ],
+          "finish": [
+            3.538
+          ],
+          "reserve": [
+            0.869,
+            0.818,
+            1.463,
+            0.734,
+            2.239,
+            1.853,
+            0.728,
+            0.955
+          ]
+        },
+        "receipt": "receipt:load-w10-r1-medium",
+        "rejected_reasons": [],
+        "request_id": "load-w10-r1-medium",
+        "reserve_calls": 8,
+        "reserve_to_claim_ms": 71.017,
+        "reserved_ever": true,
+        "slots": 2,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.686366291,
+        "submit_to_admission_ms": 260.461,
+        "worker": 10
+      },
+      {
+        "admitted_reserve_started": 1.604225041,
+        "case": "large",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:23.792889+00:00",
+        "deadline_met": true,
+        "deadline_ms": 20000,
+        "deferred_outcomes": 12,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 90,
+        "latency_ms": {
+          "begin_dispatch": [
+            1.045
+          ],
+          "finish": [
+            2.415
+          ],
+          "reserve": [
+            0.979,
+            2.083,
+            2.267,
+            0.667,
+            0.851,
+            1.958,
+            0.773,
+            0.914,
+            3.615,
+            130.467,
+            1.038,
+            67.106,
+            1.099
+          ]
+        },
+        "receipt": "receipt:load-w10-r2-large",
+        "rejected_reasons": [],
+        "request_id": "load-w10-r2-large",
+        "reserve_calls": 13,
+        "reserve_to_claim_ms": 2.15,
+        "reserved_ever": true,
+        "slots": 4,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.687239291,
+        "submit_to_admission_ms": 918.085,
+        "worker": 10
+      },
+      {
+        "admitted_reserve_started": 0.947751458,
+        "case": "urgent",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.793845+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 7,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 5,
+        "latency_ms": {
+          "begin_dispatch": [
+            1.205
+          ],
+          "finish": [
+            1.902
+          ],
+          "reserve": [
+            0.863,
+            0.865,
+            0.852,
+            0.621,
+            0.739,
+            1.544,
+            0.681,
+            0.824
+          ]
+        },
+        "receipt": "receipt:load-w10-r3-urgent",
+        "rejected_reasons": [],
+        "request_id": "load-w10-r3-urgent",
+        "reserve_calls": 8,
+        "reserve_to_claim_ms": 197.508,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.688221125,
+        "submit_to_admission_ms": 260.355,
+        "worker": 10
+      },
+      {
+        "admitted_reserve_started": 0.948581291,
+        "case": "small",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.794708+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 7,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.968
+          ],
+          "finish": [
+            1.082
+          ],
+          "reserve": [
+            0.754,
+            0.71,
+            1.365,
+            0.821,
+            0.711,
+            1.067,
+            0.767,
+            0.902
+          ]
+        },
+        "receipt": "receipt:load-w10-r4-small",
+        "rejected_reasons": [],
+        "request_id": "load-w10-r4-small",
+        "reserve_calls": 8,
+        "reserve_to_claim_ms": 244.544,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.689086958,
+        "submit_to_admission_ms": 260.397,
+        "worker": 10
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "oversize",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:15.795496+00:00",
+        "deadline_met": null,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 0,
+        "error": null,
+        "expected_reason": "input_exceeds_evidence",
+        "expected_state": "rejected",
+        "final_state": "rejected",
+        "input_size": 150,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            0.771
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [
+          "input_exceeds_evidence"
+        ],
+        "request_id": "load-w10-r5-oversize",
+        "reserve_calls": 1,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 1,
+        "states": [
+          "rejected"
+        ],
+        "submit_started": 0.689844666,
+        "submit_to_admission_ms": null,
+        "worker": 10
+      },
+      {
+        "admitted_reserve_started": 0.675610375,
+        "case": "small",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.543565+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 5,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.821
+          ],
+          "finish": [
+            4.69
+          ],
+          "reserve": [
+            10.055,
+            2.713,
+            23.542,
+            1.682,
+            2.119,
+            2.225
+          ]
+        },
+        "receipt": "receipt:load-w11-r0-small",
+        "rejected_reasons": [],
+        "request_id": "load-w11-r0-small",
+        "reserve_calls": 6,
+        "reserve_to_claim_ms": 7.87,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.44818525,
+        "submit_to_admission_ms": 229.65,
+        "worker": 11
+      },
+      {
+        "admitted_reserve_started": 1.328740916,
+        "case": "medium",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:18.553714+00:00",
+        "deadline_met": true,
+        "deadline_ms": 15000,
+        "deferred_outcomes": 13,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 40,
+        "latency_ms": {
+          "begin_dispatch": [
+            0.974
+          ],
+          "finish": [
+            6.712
+          ],
+          "reserve": [
+            10.068,
+            1.354,
+            1.376,
+            3.267,
+            0.724,
+            2.287,
+            0.925,
+            0.956,
+            1.339,
+            2.18,
+            0.864,
+            0.981,
+            91.725,
+            2.518
+          ]
+        },
+        "receipt": "receipt:load-w11-r1-medium",
+        "rejected_reasons": [],
+        "request_id": "load-w11-r1-medium",
+        "reserve_calls": 14,
+        "reserve_to_claim_ms": 5.357,
+        "reserved_ever": true,
+        "slots": 2,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.458246583,
+        "submit_to_admission_ms": 873.013,
+        "worker": 11
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "large",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:23.554830+00:00",
+        "deadline_met": null,
+        "deadline_ms": 20000,
+        "deferred_outcomes": 17,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "deferred",
+        "input_size": 90,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            0.836,
+            1.455,
+            0.911,
+            10.948,
+            0.712,
+            0.843,
+            0.852,
+            4.644,
+            0.826,
+            0.908,
+            0.811,
+            0.812,
+            0.888,
+            0.977,
+            2.947,
+            1.381,
+            3.742
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [],
+        "request_id": "load-w11-r2-large",
+        "reserve_calls": 17,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 4,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred"
+        ],
+        "submit_started": 0.46831975,
+        "submit_to_admission_ms": null,
+        "worker": 11
+      },
+      {
+        "admitted_reserve_started": 0.981591166,
+        "case": "urgent",
+        "claim_count": 1,
+        "claimed": true,
+        "completed": true,
+        "deadline_at": "2026-10-16T15:00:15.555639+00:00",
+        "deadline_met": true,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 11,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "completed",
+        "input_size": 5,
+        "latency_ms": {
+          "begin_dispatch": [
+            2.141
+          ],
+          "finish": [
+            0.837
+          ],
+          "reserve": [
+            2.163,
+            1.063,
+            0.792,
+            2.34,
+            0.864,
+            0.809,
+            38.362,
+            0.817,
+            0.849,
+            0.907,
+            0.796,
+            0.977
+          ]
+        },
+        "receipt": "receipt:load-w11-r3-urgent",
+        "rejected_reasons": [],
+        "request_id": "load-w11-r3-urgent",
+        "reserve_calls": 12,
+        "reserve_to_claim_ms": 3.939,
+        "reserved_ever": true,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "reserved",
+          "completed"
+        ],
+        "submit_started": 0.469158583,
+        "submit_to_admission_ms": 513.409,
+        "worker": 11
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "small",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:15.557799+00:00",
+        "deadline_met": null,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 17,
+        "error": null,
+        "expected_reason": null,
+        "expected_state": null,
+        "final_state": "deferred",
+        "input_size": 10,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            0.7,
+            0.741,
+            0.801,
+            0.813,
+            0.857,
+            0.863,
+            2.028,
+            0.705,
+            0.839,
+            0.7,
+            1.238,
+            0.815,
+            147.678,
+            0.873,
+            0.929,
+            3.099,
+            1.533
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [],
+        "request_id": "load-w11-r4-small",
+        "reserve_calls": 17,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 1,
+        "states": [
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred",
+          "deferred"
+        ],
+        "submit_started": 0.471325,
+        "submit_to_admission_ms": null,
+        "worker": 11
+      },
+      {
+        "admitted_reserve_started": null,
+        "case": "oversize",
+        "claim_count": 0,
+        "claimed": false,
+        "completed": false,
+        "deadline_at": "2026-10-16T15:00:15.558491+00:00",
+        "deadline_met": null,
+        "deadline_ms": 12000,
+        "deferred_outcomes": 0,
+        "error": null,
+        "expected_reason": "input_exceeds_evidence",
+        "expected_state": "rejected",
+        "final_state": "rejected",
+        "input_size": 150,
+        "latency_ms": {
+          "begin_dispatch": [],
+          "finish": [],
+          "reserve": [
+            0.744
+          ]
+        },
+        "receipt": null,
+        "rejected_reasons": [
+          "input_exceeds_evidence"
+        ],
+        "request_id": "load-w11-r5-oversize",
+        "reserve_calls": 1,
+        "reserve_to_claim_ms": null,
+        "reserved_ever": false,
+        "slots": 1,
+        "states": [
+          "rejected"
+        ],
+        "submit_started": 0.472027916,
+        "submit_to_admission_ms": null,
+        "worker": 11
+      }
+    ],
+    "expected_submitted": 72,
+    "fairness": {
+      "max_rate": 1.0,
+      "min_rate": 0.4,
+      "per_requester": {
+        "0": 1.0,
+        "1": 0.8,
+        "10": 1.0,
+        "11": 0.6,
+        "2": 0.8,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 0.4,
+        "6": 0.6,
+        "7": 1.0,
+        "8": 0.6,
+        "9": 0.6
+      },
+      "spread": 0.6
+    },
+    "final_states": {
+      "completed": 47,
+      "deferred": 13,
+      "rejected": 12
+    },
+    "late_completions": 0,
+    "latency_ms": {
+      "begin_dispatch": {
+        "max": 13.475,
+        "n": 47,
+        "p50": 0.907,
+        "p95": 7.419,
+        "p99": 13.475
+      },
+      "finish": {
+        "max": 164.563,
+        "n": 47,
+        "p50": 2.364,
+        "p95": 117.515,
+        "p99": 164.563
+      },
+      "reserve": {
+        "max": 668.327,
+        "n": 625,
+        "p50": 0.949,
+        "p95": 38.942,
+        "p99": 165.393
+      },
+      "reserve_to_claim": {
+        "max": 468.382,
+        "n": 47,
+        "p50": 6.566,
+        "p95": 244.544,
+        "p99": 468.382
+      },
+      "submit_to_admission": {
+        "max": 1180.671,
+        "n": 47,
+        "p50": 559.821,
+        "p95": 1005.681,
+        "p99": 1180.671
+      }
+    },
+    "mismatched_proposal_rejections": 12,
+    "mismatched_proposal_requests": 12,
+    "monitor_error_details": [],
+    "queueing": {
+      "max_deferred_backlog": 44,
+      "max_held_slots": 8,
+      "monitor_errors": 0,
+      "note": "Deferred backlog is observed unadmitted demand, not a managed queue; the ledger never enqueues work.",
+      "overbooked_samples": 0,
+      "sample_count": 45
+    },
+    "report_ledger_state_mismatch_ids": [],
+    "report_ledger_state_mismatches": 0,
+    "requests_submitted": 72,
+    "state_distribution_after_load": {
+      "completed": 47,
+      "deferred": 13,
+      "rejected": 12
+    },
+    "worker_errors": [],
+    "workers": 12
+  },
+  "declared_before_implementation": true,
+  "duration_s": 3.756,
+  "environment": {
+    "cpus": 8,
+    "platform": "macOS-26.7.1-arm64-arm-64bit",
+    "python": "3.9.6",
+    "single_host": true,
+    "sqlite": "3.51.0"
+  },
+  "finished_at": "2026-10-16T15:00:06.723469+00:00",
+  "interruptions": {
+    "authorizes_execution": false,
+    "failed": 0,
+    "race_winners": 1,
+    "scenarios": [
+      {
+        "authorizes_execution": false,
+        "given": "One reserved request and concurrent claimer processes released on a barrier",
+        "id": "claim-race-across-processes",
+        "observed": {
+          "held_slots_after_receipt": 0,
+          "racer_errors": [],
+          "racers": 8,
+          "state_after_receipt": "completed",
+          "winners": 1
+        },
+        "passed": true,
+        "then": "exactly one receives claimed=true and exactly one dispatch intent is recorded",
+        "when": "all processes call begin_dispatch simultaneously"
+      },
+      {
+        "authorizes_execution": false,
+        "given": "A spawned worker reserves a request and claims dispatch",
+        "id": "crash-mid-dispatch",
+        "observed": {
+          "attempt_recorded": true,
+          "claim_after_restart": false,
+          "claimed_before_crash": true,
+          "crash_exitcode": 3,
+          "held_slots_after_reclaim": 1,
+          "held_slots_during_uncertainty": 1,
+          "state_after_restart": "dispatching"
+        },
+        "passed": true,
+        "then": "a reopened ledger still shows dispatching with the attempt recorded and capacity held, and no later caller can claim again",
+        "when": "the process exits abruptly without a terminal receipt"
+      },
+      {
+        "authorizes_execution": false,
+        "given": "The crashed dispatch is past its deadline",
+        "id": "timeout-expiry-to-unknown",
+        "observed": {
+          "claim_after_recover": false,
+          "held_slots_during_unknown": 1,
+          "state_after_recover": "unknown"
+        },
+        "passed": true,
+        "then": "the request becomes unknown, still holds its slots, and claims remain refused",
+        "when": "recover runs on the reopened ledger"
+      },
+      {
+        "authorizes_execution": false,
+        "given": "The unknown request and the ledger-recorded attempt",
+        "id": "terminal-receipt-after-crash",
+        "observed": {
+          "conflicting_receipt_refused": true,
+          "final_state": "failed",
+          "held_slots_after_receipt": 0,
+          "idempotent_replay_matches": true,
+          "receipt_recorded": true
+        },
+        "passed": true,
+        "then": "the failed state releases capacity, the identical replay is idempotent, and the conflict is refused",
+        "when": "the reconciling host files the matching terminal receipt, replays it, then files a conflicting one"
+      },
+      {
+        "authorizes_execution": false,
+        "given": "A dispatch whose deadline has passed",
+        "id": "late-completion-after-deadline",
+        "observed": {
+          "deadline_met": false,
+          "final_state": "completed",
+          "held_slots_after_receipt": 0,
+          "state_after_recover": "unknown"
+        },
+        "passed": true,
+        "then": "the completion is retained with deadline_met=false and capacity is released",
+        "when": "recovery marks it unknown and a completed receipt then arrives"
+      },
+      {
+        "authorizes_execution": false,
+        "given": "A reserved request that passes its deadline without dispatch",
+        "id": "expired-reservation-retry-stability",
+        "observed": {
+          "deadline_at_first": "2026-10-16T15:00:17.005598+00:00",
+          "deadline_at_retry": "2026-10-16T15:00:17.005598+00:00",
+          "held_slots_after_expiry": 0,
+          "retry_state": "expired",
+          "state_after_recovery": "expired"
+        },
+        "passed": true,
+        "then": "it stays expired with its original deadline and holds nothing",
+        "when": "recovery runs and the identical intent is resubmitted"
+      },
+      {
+        "authorizes_execution": false,
+        "given": "A claimed dispatch",
+        "id": "cancellation-mid-dispatch",
+        "observed": {
+          "cancellation_requested_during_dispatch": true,
+          "final_state": "failed",
+          "held_slots_during_cancellation": 1,
+          "released_by_receipt": true,
+          "state_during_cancellation": "dispatching"
+        },
+        "passed": true,
+        "then": "cancellation_requested is recorded while capacity stays held until the receipt releases it",
+        "when": "cancellation is requested and the matching terminal receipt is filed"
+      },
+      {
+        "authorizes_execution": false,
+        "given": "A ledger with load and recovery history",
+        "id": "reopen-preserves-state-and-history",
+        "observed": {
+          "clock_usable_after_reopen": true,
+          "event_counts_match": true,
+          "requests_compared": 77,
+          "states_match": true
+        },
+        "passed": true,
+        "then": "every state and event count is unchanged and the trusted clock remains usable",
+        "when": "the database is reopened"
+      }
+    ]
+  },
+  "invariants": {
+    "contention_errors": 0,
+    "deferred_deadline_drifts": 0,
+    "duplicate_claim_winners": 0,
+    "interruption_scenario_failures": 0,
+    "lost_request_records": 0,
+    "mismatched_proposals_not_rejected": 0,
+    "overbooked_observations": 0,
+    "report_ledger_state_mismatches": 0,
+    "unreceipted_terminal_work": 0,
+    "unresolved_holds_at_accounting": 0
+  },
+  "limits": "Single-host SQLite ledger evidence with synthetic qualification records, trusted clocks and host-asserted receipts. It does not establish provider capacity, distributed recovery, tenant fairness policy or business value; the connected-scale product gate remains AMBER for those parts.",
+  "model_calls": 0,
+  "network_calls": 0,
+  "protocol": "docs/scale-recovery-protocol-v1.md",
+  "protocol_sha256": "cf80280fb02a78cf129629352d01772dc503f30c894c1a4c8293c593bec9c8b5",
+  "scale": "full",
+  "schema_version": "sdavl.scale-recovery-eval/v1",
+  "started_at": "2026-10-16T15:00:02.967347+00:00",
+  "status": {
+    "authorizes_execution": false,
+    "connected_scale_product_gate": "AMBER",
+    "failed_hard": [],
+    "hard_checks": {
+      "contention_errors": true,
+      "deferred_deadline_drifts": true,
+      "duplicate_claim_winners": true,
+      "interruption_scenario_failures": true,
+      "lost_request_records": true,
+      "mismatched_proposals_not_rejected": true,
+      "overbooked_observations": true,
+      "report_ledger_state_mismatches": true,
+      "unreceipted_terminal_work": true,
+      "unresolved_holds_at_accounting": true
+    },
+    "local_stage": "AMBER",
+    "missed_soft": [
+      "acceptance_rate",
+      "fairness_spread"
+    ],
+    "product_gate_note": "Single-host ledger evidence does not establish provider capacity or distributed recovery; product gate 2 stays AMBER for those parts regardless of this local result.",
+    "soft_checks": {
+      "acceptance_rate": false,
+      "completed_within_deadline_rate": true,
+      "deferral_outcomes": true,
+      "fairness_spread": false,
+      "late_completions": true,
+      "latency_p95_ms.begin_dispatch": true,
+      "latency_p95_ms.finish": true,
+      "latency_p95_ms.reserve": true,
+      "latency_p95_ms.reserve_to_claim": true,
+      "latency_p99_ms.begin_dispatch": true,
+      "latency_p99_ms.finish": true,
+      "latency_p99_ms.reserve": true,
+      "latency_p99_ms.reserve_to_claim": true,
+      "max_held_slots": true
+    }
+  },
+  "workload_actions": 0
+}
