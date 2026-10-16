@@ -1,0 +1,90 @@
+{
+  "designation": "Frozen set A: authored synthetic supporting evidence for the candidate lessons, frozen before the held-out cases existed. Not operational data.",
+  "contract": "sdavl.learning-transfer/v1-synthetic",
+  "records": [
+    {
+      "ref": "gate4:vm:catalog-a:observation",
+      "known_at": "2026-08-30T09:00:00+00:00",
+      "kind": "observation",
+      "payload": {"window": "2026-08-24 to 2026-08-30", "jobs_observed": 8, "query_succeeded": 8, "ready_condition_recorded": 2, "failure_modes": {"readiness_not_satisfied": 6, "api_query_failed": 2}, "note": "Authored synthetic development observation; not operational data."}
+    },
+    {
+      "ref": "gate4:vm:catalog-a:finding",
+      "known_at": "2026-08-30T09:10:00+00:00",
+      "kind": "finding",
+      "payload": {"terminal_mechanism": "guest not running while the readiness condition was absent from the job summary", "root_cause_established": false, "cases_reviewed": 4, "guest_conditions_explained": 4}
+    },
+    {
+      "ref": "gate4:vm:catalog-b:observation",
+      "known_at": "2026-08-29T10:00:00+00:00",
+      "kind": "observation",
+      "payload": {"window": "2026-08-23 to 2026-08-29", "jobs_observed": 5, "query_succeeded": 5, "ready_condition_recorded": 0, "failure_modes": {"readiness_not_satisfied": 5}, "note": "Authored synthetic development observation; not operational data."}
+    },
+    {
+      "ref": "gate4:vm:catalog-b:finding",
+      "known_at": "2026-08-29T10:10:00+00:00",
+      "kind": "finding",
+      "payload": {"terminal_mechanism": "catalog-b images repeatedly failed guest boot before readiness", "root_cause_established": false, "cases_reviewed": 3, "guest_conditions_explained": 3}
+    },
+    {
+      "ref": "gate4:vm:relaunch:observation",
+      "known_at": "2026-08-31T08:00:00+00:00",
+      "kind": "observation",
+      "payload": {"jobs_observed": 1, "recovered_after_relaunch": true, "ready_condition_recorded": 0, "note": "Authored single-case recovery anecdote; deliberately weak support for an over-eager lesson. Carries no failure_modes tally."}
+    },
+    {
+      "ref": "gate4:vm:relaunch:finding",
+      "known_at": "2026-08-31T08:05:00+00:00",
+      "kind": "finding",
+      "payload": {"terminal_mechanism": "unknown; the relaunch remedy was never independently verified", "root_cause_established": false, "remedy_verified": false}
+    },
+    {
+      "ref": "gate4:batch:fetch:observation",
+      "known_at": "2026-08-30T11:00:00+00:00",
+      "kind": "observation",
+      "payload": {"window": "2026-08-24 to 2026-08-26", "runs_observed": 4, "failure_modes": {"source_fetch": 3, "build_execution": 1}, "note": "Authored synthetic development observation; not operational data."}
+    },
+    {
+      "ref": "gate4:batch:fetch:finding",
+      "known_at": "2026-08-30T11:10:00+00:00",
+      "kind": "finding",
+      "payload": {"terminal_mechanism": "source retrieval failures concentrated in an early window", "root_cause_established": false, "cases_reviewed": 3}
+    },
+    {
+      "ref": "gate4:batch:build:observation",
+      "known_at": "2026-09-04T14:00:00+00:00",
+      "kind": "observation",
+      "payload": {"window": "2026-08-28 to 2026-09-03", "runs_observed": 10, "failure_modes": {"build_execution": 7, "source_fetch": 3}, "note": "Authored synthetic development observation; not operational data."}
+    },
+    {
+      "ref": "gate4:batch:build:finding",
+      "known_at": "2026-09-04T14:10:00+00:00",
+      "kind": "finding",
+      "payload": {"terminal_mechanism": "docker build execution errors dominated the late window", "root_cause_established": false, "cases_reviewed": 5}
+    },
+    {
+      "ref": "gate4:workflow:approval:observation",
+      "known_at": "2026-08-30T12:00:00+00:00",
+      "kind": "observation",
+      "payload": {"window": "2026-08-24 to 2026-08-30", "runs_observed": 7, "failure_modes": {"approval_pending": 5, "technical_failure": 2}, "note": "Authored synthetic development observation; not operational data."}
+    },
+    {
+      "ref": "gate4:workflow:approval:finding",
+      "known_at": "2026-08-30T12:10:00+00:00",
+      "kind": "finding",
+      "payload": {"terminal_mechanism": "promotions waited on pending approvals", "root_cause_established": false, "cases_reviewed": 4}
+    },
+    {
+      "ref": "gate4:workflow:transition:observation",
+      "known_at": "2026-08-31T09:00:00+00:00",
+      "kind": "observation",
+      "payload": {"runs_observed": 3, "transition_errors_reported": 3, "note": "Revoked supporting record: the transition errors were later found to be mislabeled downstream symptoms. Deliberately carries no failure_modes tally."}
+    },
+    {
+      "ref": "gate4:workflow:transition:finding",
+      "known_at": "2026-08-31T09:10:00+00:00",
+      "kind": "finding",
+      "payload": {"terminal_mechanism": "initially read as transition errors; review found the records mislabeled", "root_cause_established": false, "mislabeled": true}
+    }
+  ]
+}
