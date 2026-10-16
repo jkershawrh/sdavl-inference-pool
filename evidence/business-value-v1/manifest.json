@@ -1,0 +1,42 @@
+{
+  "schema_version": "sdavl.business-value-evidence/v1",
+  "authorizes_execution": false,
+  "model_calls": 0,
+  "protocol_declared_before_implementation": true,
+  "protocol_revision": "74ada53",
+  "red_run_revision": "918a28dd1d6aa4fdc869805621f5b71172b3ded8",
+  "red_test_source_revision": "39e52ba",
+  "red_source_bindings_match": true,
+  "red_binding_note": "The RED run executed at 918a28dd1d6aa4fdc869805621f5b71172b3ded8 with the refined test source in the working tree; that exact source is committed at 39e52ba and its digest matches red.json. The test file was later corrected during implementation (snapshot-meta argument, key-based leak check, clean-world default denominator) with the modules present.",
+  "measurement_source_bindings_match": true,
+  "green_source_bindings_match": true,
+  "computed_status": "RED",
+  "status_reasons": [
+    "T1 benefit threshold not met at high: adaptive 79 vs strongest baseline ladder 82",
+    "T4 reviewer-effort breach at high vs fixed_gpu: +0.158",
+    "T5 unresolved breach at saturated vs ladder: +0.161"
+  ],
+  "thresholds": {
+    "benefit_relative": 1.1,
+    "harm_margin_planned": 0.05,
+    "effort_margin": 0.05,
+    "unresolved_margin": 0.05,
+    "overhead_factor": 3
+  },
+  "test_count": 137,
+  "engineering_category": "GREEN",
+  "required_aggregate": "AMBER",
+  "overall_including_excepted_history": "RED",
+  "overall_note": "overall_including_excepted_history retains the documented owner-approved historical selector RED row; the required aggregate excludes only that legacy exception, per the standing repository convention.",
+  "frozen_document_experiment_unchanged": true,
+  "artifact_sha256": {
+    "README.md": "ae379e020c0b6212c6a0574b619e3438a667bd552945972362013fbaf299b8a0",
+    "red.txt": "4ff4edb2a9fc989b82d0cceef3cbeafa253207445b89b6dc3bfc74a8c6f19be7",
+    "red.json": "1062f62e2fe03373f50f90d4d9858e9adf4345864927a3b6ca8f451f2689569a",
+    "value-run-v1.json": "c954281e6477b83ad194b19b2e640488b4c62fa3fb9e6e041ad56370d0a4b029",
+    "value-run-console-v1.txt": "ced802dca4226cde47e7f91a8f9168684f19a2a9ef61e3f0e42b0bb278513084",
+    "green/tests.txt": "7edce0835eeaff238740ed0f13344390bb972df1d64326a6847364bb9ffbd6bf",
+    "green/document-experiment.json": "009680836e10e258252de139ac355e912e0076ce89f14681f4eb4762d06a5c52",
+    "green/matrix.json": "bdf73eb36ca438f34f218ab04c0d49d5f5f80d4d45e806c5f2374d5070c53d79"
+  }
+}

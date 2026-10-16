@@ -1,0 +1,22 @@
+{
+  "started_at": "2026-10-16T14:53:31.478320+00:00",
+  "baseline_revision": "918a28dd1d6aa4fdc869805621f5b71172b3ded8",
+  "command": [
+    "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/.venv/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_value_experiment.py",
+    "-v"
+  ],
+  "exit_code": 1,
+  "failure_scope": "Missing sdavl.value_workload and sdavl.value_experiment modules before implementation; the intended behaviors are specified by the failing tests. Refines the first RED capture: corrected filler deadlines, ladder filler stub coverage and threshold-isolation denominators before any implementation existed.",
+  "file_sha256": {
+    "tests/test_value_experiment.py": "cfc1277217c87075d280f51375d3998c63b2ecdd608410056330c785d60eb4ee",
+    "docs/business-value-protocol-v1.md": "dec5e18642d0a9895281119f42a9c56fe6799f72c03337728640fc7421551e45"
+  },
+  "output_sha256": "4ff4edb2a9fc989b82d0cceef3cbeafa253207445b89b6dc3bfc74a8c6f19be7"
+}

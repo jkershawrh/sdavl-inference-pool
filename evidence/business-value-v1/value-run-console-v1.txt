@@ -1,0 +1,172 @@
+{
+  "status": "RED",
+  "status_reasons": [
+    "T1 benefit threshold not met at high: adaptive 79 vs strongest baseline ladder 82",
+    "T4 reviewer-effort breach at high vs fixed_gpu: +0.158",
+    "T5 unresolved breach at saturated vs ladder: +0.161"
+  ],
+  "levels": {
+    "low": {
+      "adaptive": {
+        "planned": 60,
+        "accepted_within_deadline": 50,
+        "accepted_extractions": 47,
+        "accepted_reviews": 3,
+        "rejected_answers": 10,
+        "abstentions": 0,
+        "missed_deadlines": 0,
+        "reviewer_effort_events": 13,
+        "deferral_events": 2,
+        "select_calls": 62,
+        "slot_ms_per_accepted": 905.04
+      },
+      "fixed_cpu": {
+        "planned": 60,
+        "accepted_within_deadline": 32,
+        "accepted_extractions": 32,
+        "accepted_reviews": 0,
+        "rejected_answers": 8,
+        "abstentions": 20,
+        "missed_deadlines": 0,
+        "reviewer_effort_events": 8,
+        "deferral_events": 11,
+        "select_calls": 71,
+        "slot_ms_per_accepted": 771.125
+      },
+      "fixed_gpu": {
+        "planned": 60,
+        "accepted_within_deadline": 57,
+        "accepted_extractions": 54,
+        "accepted_reviews": 3,
+        "rejected_answers": 3,
+        "abstentions": 0,
+        "missed_deadlines": 0,
+        "reviewer_effort_events": 6,
+        "deferral_events": 6,
+        "select_calls": 66,
+        "slot_ms_per_accepted": 698.614
+      },
+      "ladder": {
+        "planned": 60,
+        "accepted_within_deadline": 57,
+        "accepted_extractions": 54,
+        "accepted_reviews": 3,
+        "rejected_answers": 3,
+        "abstentions": 0,
+        "missed_deadlines": 0,
+        "reviewer_effort_events": 6,
+        "deferral_events": 2,
+        "select_calls": 69,
+        "slot_ms_per_accepted": 685.509
+      }
+    },
+    "high": {
+      "adaptive": {
+        "planned": 120,
+        "accepted_within_deadline": 79,
+        "accepted_extractions": 74,
+        "accepted_reviews": 5,
+        "rejected_answers": 18,
+        "abstentions": 15,
+        "missed_deadlines": 8,
+        "reviewer_effort_events": 23,
+        "deferral_events": 398,
+        "select_calls": 510,
+        "slot_ms_per_accepted": 804.152
+      },
+      "fixed_cpu": {
+        "planned": 120,
+        "accepted_within_deadline": 24,
+        "accepted_extractions": 23,
+        "accepted_reviews": 1,
+        "rejected_answers": 13,
+        "abstentions": 41,
+        "missed_deadlines": 42,
+        "reviewer_effort_events": 14,
+        "deferral_events": 689,
+        "select_calls": 767,
+        "slot_ms_per_accepted": 1174.917
+      },
+      "fixed_gpu": {
+        "planned": 120,
+        "accepted_within_deadline": 45,
+        "accepted_extractions": 41,
+        "accepted_reviews": 4,
+        "rejected_answers": 0,
+        "abstentions": 75,
+        "missed_deadlines": 0,
+        "reviewer_effort_events": 4,
+        "deferral_events": 873,
+        "select_calls": 993,
+        "slot_ms_per_accepted": 548.044
+      },
+      "ladder": {
+        "planned": 120,
+        "accepted_within_deadline": 82,
+        "accepted_extractions": 78,
+        "accepted_reviews": 4,
+        "rejected_answers": 17,
+        "abstentions": 15,
+        "missed_deadlines": 6,
+        "reviewer_effort_events": 21,
+        "deferral_events": 369,
+        "select_calls": 1353,
+        "slot_ms_per_accepted": 800.439
+      }
+    },
+    "saturated": {
+      "adaptive": {
+        "planned": 180,
+        "accepted_within_deadline": 72,
+        "accepted_extractions": 65,
+        "accepted_reviews": 7,
+        "rejected_answers": 17,
+        "abstentions": 58,
+        "missed_deadlines": 33,
+        "reviewer_effort_events": 24,
+        "deferral_events": 1111,
+        "select_calls": 1258,
+        "slot_ms_per_accepted": 1005.264
+      },
+      "fixed_cpu": {
+        "planned": 180,
+        "accepted_within_deadline": 35,
+        "accepted_extractions": 34,
+        "accepted_reviews": 1,
+        "rejected_answers": 14,
+        "abstentions": 79,
+        "missed_deadlines": 52,
+        "reviewer_effort_events": 15,
+        "deferral_events": 876,
+        "select_calls": 1004,
+        "slot_ms_per_accepted": 839.314
+      },
+      "fixed_gpu": {
+        "planned": 180,
+        "accepted_within_deadline": 41,
+        "accepted_extractions": 36,
+        "accepted_reviews": 5,
+        "rejected_answers": 1,
+        "abstentions": 138,
+        "missed_deadlines": 0,
+        "reviewer_effort_events": 6,
+        "deferral_events": 1452,
+        "select_calls": 1632,
+        "slot_ms_per_accepted": 579.024
+      },
+      "ladder": {
+        "planned": 180,
+        "accepted_within_deadline": 101,
+        "accepted_extractions": 94,
+        "accepted_reviews": 7,
+        "rejected_answers": 14,
+        "abstentions": 49,
+        "missed_deadlines": 16,
+        "reviewer_effort_events": 21,
+        "deferral_events": 933,
+        "select_calls": 3168,
+        "slot_ms_per_accepted": 802.386
+      }
+    }
+  }
+}
