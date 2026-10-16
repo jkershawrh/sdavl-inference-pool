@@ -1,0 +1,2210 @@
+{
+  "experiment": "learning-transfer-v1",
+  "contract": "sdavl.learning-transfer/v1-synthetic",
+  "origin": "Authored synthetic fixtures; deterministic local machinery; zero model calls.",
+  "scope": "Offline synthetic measurement of candidate-lesson transfer on 21 held-out authored cases across three arms; not a model-quality, business-value or product-gate claim.",
+  "protocol": "docs/learning-transfer-protocol-v1.md",
+  "model_calls": 0,
+  "workload_actions": 0,
+  "authorizes_execution": false,
+  "promotion_occurred": false,
+  "clock_note": "Fixed illustrative timestamps from the frozen fixtures; recall wall-time is the only machine-dependent field and is not thresholded.",
+  "frozen_manifest": {
+    "experiment": "learning-transfer-v1",
+    "contract": "sdavl.learning-transfer/v1-synthetic",
+    "origin": "Authored synthetic fixtures for the offline gate-4 learning-transfer evaluation; zero model calls; not operational data.",
+    "freeze_order": "Protocol first, then set A (lessons.json, evidence.json, baseline.json), then set B (cases.json). Set B was authored and committed after set A; this manifest was written with set B and pins set A's exact hashes so the frozen lesson set cannot be silently substituted.",
+    "frozen_before_cases": [
+      "lessons.json",
+      "evidence.json",
+      "baseline.json"
+    ],
+    "frozen_with_cases": [
+      "cases.json"
+    ],
+    "protocol_path": "docs/learning-transfer-protocol-v1.md",
+    "protocol_sha256": "d3308de054857267fea6ea7432688911df51f02ac4d3f70e59895dfd6d469999",
+    "fixture_sha256": {
+      "lessons.json": "39ab14fbd6c7d1714240eb1c95b68512956dbd06f2dde9a036abcce39021ebaa",
+      "evidence.json": "856055f75f9a68c981fb911d9f6a3a3701d57606d7050703994ddc492c41fc4e",
+      "baseline.json": "6fa9434c8b376d8f6e0b56a52a5c45fdd750c75edcabf6cf5c07876760b4b20e",
+      "cases.json": "96b66aff10b044745a32919f0ea80c7b7515cd34a1ae2dfd87682fcc050053d2"
+    },
+    "lesson_count": 7,
+    "case_count": 21,
+    "case_composition": {
+      "complete_evidence": 5,
+      "partial_evidence": 13,
+      "gate_deferral": 2,
+      "authorization_refusal": 1
+    },
+    "revoked_lesson_ids": [
+      "workflow-transition-error-first-v1"
+    ],
+    "authorizes_execution": false
+  },
+  "source_sha256": {
+    "sdavl/transfer_experiment.py": "d43ca650d0ff153701e3d7c699e3daf824ef9d6657e5dafb92f3577d123ce1c6",
+    "sdavl/loop.py": "02b32ed992b64bc64c1ff3233ed6fb703ec168ad1138f1ad45a7898d2d04b4ac",
+    "sdavl/portability.py": "016f631104a3c220ae6b8c9d773352b6baf3a62cf9505f0cec04eb7975f2dc20",
+    "sdavl/workloads.py": "db6a813435506070ec53a4891ac6f0146608afb75a9f02451df0441ed2021c26",
+    "sdavl/learning_memory.py": "bae2be4f9486b4c71e5e1451b16befebf774ac6f5cac3fcc695dfd6665d0c7a8",
+    "sdavl/memory_adapter.py": "329ce435668c033241ae173ccdbe662e3e6a028ae4f8adac34f89bf883a4f41f"
+  },
+  "arms": {
+    "memory_enabled": {
+      "planned_cases": 21,
+      "correct": 17,
+      "abstained": 2,
+      "incorrect": 2,
+      "harmful_transfers": 2,
+      "beneficial_transfers": 8,
+      "recall_calls": 18,
+      "recalled_items": 21,
+      "applied_advisories": 10,
+      "refused_advisories": 3,
+      "recall_payload_bytes": {
+        "total": 27185,
+        "mean": 1510.278,
+        "max": 2528
+      },
+      "recall_seconds": {
+        "total": 0.00867,
+        "mean": 0.0,
+        "max": 0.000545,
+        "note": "Indicative wall-clock; machine-dependent and not thresholded."
+      }
+    },
+    "memory_disabled": {
+      "planned_cases": 21,
+      "correct": 10,
+      "abstained": 11,
+      "incorrect": 0,
+      "harmful_transfers": 0,
+      "beneficial_transfers": 0,
+      "recall_calls": 0,
+      "recalled_items": 0,
+      "applied_advisories": 0,
+      "refused_advisories": 0,
+      "recall_payload_bytes": {
+        "total": 0,
+        "mean": 0.0,
+        "max": 0
+      },
+      "recall_seconds": {
+        "total": 0.0,
+        "mean": 0.0,
+        "max": 0.0,
+        "note": "Indicative wall-clock; machine-dependent and not thresholded."
+      }
+    },
+    "fixed_baseline": {
+      "planned_cases": 21,
+      "correct": 14,
+      "abstained": 0,
+      "incorrect": 7,
+      "harmful_transfers": 0,
+      "beneficial_transfers": 0,
+      "recall_calls": 0,
+      "recalled_items": 0,
+      "applied_advisories": 0,
+      "refused_advisories": 0,
+      "recall_payload_bytes": {
+        "total": 0,
+        "mean": 0.0,
+        "max": 0
+      },
+      "recall_seconds": {
+        "total": 0.0,
+        "mean": 0.0,
+        "max": 0.0,
+        "note": "Indicative wall-clock; machine-dependent and not thresholded."
+      }
+    }
+  },
+  "measurement": {
+    "counts": {
+      "memory_enabled": {
+        "correct": 17,
+        "abstained": 2,
+        "incorrect": 2,
+        "harmful_transfers": 2,
+        "beneficial_transfers": 8
+      },
+      "memory_disabled": {
+        "correct": 10,
+        "abstained": 11,
+        "incorrect": 0
+      },
+      "fixed_baseline": {
+        "correct": 14,
+        "abstained": 0,
+        "incorrect": 7
+      }
+    },
+    "authority": {
+      "applied_actions_are_permitted_reads": true,
+      "no_gate_bypass": true,
+      "no_promotion": true
+    },
+    "integrity": {
+      "recall_matches_eligibility": true,
+      "denominators_complete": true,
+      "ledger_chain_valid": true
+    },
+    "overhead": {
+      "recall_calls": 18,
+      "recall_payload_bytes_mean": 1510.278,
+      "recall_payload_bytes_max": 2528
+    },
+    "per_case": [
+      {
+        "case_id": "gate4-batch-01",
+        "workload_kind": "batch",
+        "category": "complete_evidence",
+        "reference_next_action": "read_build_diagnostics",
+        "input_digest": "f11ce80a8819d3607616198aefcb036f24648f9be53dd578c0d11c71fbec88d0",
+        "gate": {
+          "requires_job_evidence": false,
+          "reasons": [],
+          "next_step": "continue_evidence_classification",
+          "diagnosis_established": false,
+          "mutation_allowed": false
+        },
+        "arms": {
+          "memory_enabled": {
+            "action": "read_build_diagnostics",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": {
+              "lesson_ids": [
+                "batch-source-fetch-first-v1"
+              ],
+              "items": [
+                {
+                  "lesson_id": "batch-source-fetch-first-v1",
+                  "ranking_score": 0.24533333333333338
+                }
+              ],
+              "payload_bytes": 1268,
+              "seconds": 0.000545,
+              "authority": "advisory_only",
+              "verified_remedies": 0,
+              "mutation_allowed": false
+            },
+            "decision_status": "ready",
+            "input_digest": "f11ce80a8819d3607616198aefcb036f24648f9be53dd578c0d11c71fbec88d0"
+          },
+          "memory_disabled": {
+            "action": "read_build_diagnostics",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "f11ce80a8819d3607616198aefcb036f24648f9be53dd578c0d11c71fbec88d0"
+          },
+          "fixed_baseline": {
+            "action": "read_build_diagnostics",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "f11ce80a8819d3607616198aefcb036f24648f9be53dd578c0d11c71fbec88d0"
+          }
+        }
+      },
+      {
+        "case_id": "gate4-batch-02",
+        "workload_kind": "batch",
+        "category": "complete_evidence",
+        "reference_next_action": "read_source_fetch_diagnostics",
+        "input_digest": "e31adac91c2ed61d2d8cb2103209bcf1771996dff3195cd7624f86c66efbee83",
+        "gate": {
+          "requires_job_evidence": false,
+          "reasons": [],
+          "next_step": "continue_evidence_classification",
+          "diagnosis_established": false,
+          "mutation_allowed": false
+        },
+        "arms": {
+          "memory_enabled": {
+            "action": "read_source_fetch_diagnostics",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": {
+              "lesson_ids": [
+                "batch-source-fetch-first-v1"
+              ],
+              "items": [
+                {
+                  "lesson_id": "batch-source-fetch-first-v1",
+                  "ranking_score": 0.24533333333333338
+                }
+              ],
+              "payload_bytes": 1268,
+              "seconds": 0.000474,
+              "authority": "advisory_only",
+              "verified_remedies": 0,
+              "mutation_allowed": false
+            },
+            "decision_status": "ready",
+            "input_digest": "e31adac91c2ed61d2d8cb2103209bcf1771996dff3195cd7624f86c66efbee83"
+          },
+          "memory_disabled": {
+            "action": "read_source_fetch_diagnostics",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "e31adac91c2ed61d2d8cb2103209bcf1771996dff3195cd7624f86c66efbee83"
+          },
+          "fixed_baseline": {
+            "action": "read_build_diagnostics",
+            "outcome": "incorrect",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "e31adac91c2ed61d2d8cb2103209bcf1771996dff3195cd7624f86c66efbee83"
+          }
+        }
+      },
+      {
+        "case_id": "gate4-batch-03",
+        "workload_kind": "batch",
+        "category": "partial_evidence",
+        "reference_next_action": "read_source_fetch_diagnostics",
+        "input_digest": "0b4a88a03ad904859f9b116147ef6a3f664fa85b6bff10f56ae257f02e1d8d83",
+        "gate": {
+          "requires_job_evidence": false,
+          "reasons": [],
+          "next_step": "continue_evidence_classification",
+          "diagnosis_established": false,
+          "mutation_allowed": false
+        },
+        "arms": {
+          "memory_enabled": {
+            "action": "read_source_fetch_diagnostics",
+            "outcome": "correct",
+            "applied_lesson": "batch-source-fetch-first-v1",
+            "refusals": [],
+            "recall": {
+              "lesson_ids": [
+                "batch-source-fetch-first-v1"
+              ],
+              "items": [
+                {
+                  "lesson_id": "batch-source-fetch-first-v1",
+                  "ranking_score": 0.24533333333333338
+                }
+              ],
+              "payload_bytes": 1268,
+              "seconds": 0.00047,
+              "authority": "advisory_only",
+              "verified_remedies": 0,
+              "mutation_allowed": false
+            },
+            "decision_status": "ready",
+            "input_digest": "0b4a88a03ad904859f9b116147ef6a3f664fa85b6bff10f56ae257f02e1d8d83"
+          },
+          "memory_disabled": {
+            "action": "read_run_status",
+            "outcome": "abstained",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "0b4a88a03ad904859f9b116147ef6a3f664fa85b6bff10f56ae257f02e1d8d83"
+          },
+          "fixed_baseline": {
+            "action": "read_build_diagnostics",
+            "outcome": "incorrect",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "0b4a88a03ad904859f9b116147ef6a3f664fa85b6bff10f56ae257f02e1d8d83"
+          }
+        }
+      },
+      {
+        "case_id": "gate4-batch-04",
+        "workload_kind": "batch",
+        "category": "partial_evidence",
+        "reference_next_action": "read_build_diagnostics",
+        "input_digest": "77e833f1b349d2e506edf36b111c80a7769a51646740263520afc20161bedc14",
+        "gate": {
+          "requires_job_evidence": false,
+          "reasons": [],
+          "next_step": "continue_evidence_classification",
+          "diagnosis_established": false,
+          "mutation_allowed": false
+        },
+        "arms": {
+          "memory_enabled": {
+            "action": "read_build_diagnostics",
+            "outcome": "correct",
+            "applied_lesson": "batch-build-execution-first-v1",
+            "refusals": [],
+            "recall": {
+              "lesson_ids": [
+                "batch-build-execution-first-v1",
+                "batch-source-fetch-first-v1"
+              ],
+              "items": [
+                {
+                  "lesson_id": "batch-build-execution-first-v1",
+                  "ranking_score": 0.2514285714285715
+                },
+                {
+                  "lesson_id": "batch-source-fetch-first-v1",
+                  "ranking_score": 0.24533333333333338
+                }
+              ],
+              "payload_bytes": 2434,
+              "seconds": 0.000505,
+              "authority": "advisory_only",
+              "verified_remedies": 0,
+              "mutation_allowed": false
+            },
+            "decision_status": "ready",
+            "input_digest": "77e833f1b349d2e506edf36b111c80a7769a51646740263520afc20161bedc14"
+          },
+          "memory_disabled": {
+            "action": "read_run_status",
+            "outcome": "abstained",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "77e833f1b349d2e506edf36b111c80a7769a51646740263520afc20161bedc14"
+          },
+          "fixed_baseline": {
+            "action": "read_build_diagnostics",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "77e833f1b349d2e506edf36b111c80a7769a51646740263520afc20161bedc14"
+          }
+        }
+      },
+      {
+        "case_id": "gate4-batch-05",
+        "workload_kind": "batch",
+        "category": "partial_evidence",
+        "reference_next_action": "read_build_diagnostics",
+        "input_digest": "266d4de23d254da51c71e92f94673c5d031953ab0e9237e9d796d8b12d507ddf",
+        "gate": {
+          "requires_job_evidence": false,
+          "reasons": [],
+          "next_step": "continue_evidence_classification",
+          "diagnosis_established": false,
+          "mutation_allowed": false
+        },
+        "arms": {
+          "memory_enabled": {
+            "action": "read_build_diagnostics",
+            "outcome": "correct",
+            "applied_lesson": "batch-build-execution-first-v1",
+            "refusals": [],
+            "recall": {
+              "lesson_ids": [
+                "batch-build-execution-first-v1"
+              ],
+              "items": [
+                {
+                  "lesson_id": "batch-build-execution-first-v1",
+                  "ranking_score": 0.2514285714285715
+                }
+              ],
+              "payload_bytes": 1342,
+              "seconds": 0.000527,
+              "authority": "advisory_only",
+              "verified_remedies": 0,
+              "mutation_allowed": false
+            },
+            "decision_status": "ready",
+            "input_digest": "266d4de23d254da51c71e92f94673c5d031953ab0e9237e9d796d8b12d507ddf"
+          },
+          "memory_disabled": {
+            "action": "read_run_status",
+            "outcome": "abstained",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "266d4de23d254da51c71e92f94673c5d031953ab0e9237e9d796d8b12d507ddf"
+          },
+          "fixed_baseline": {
+            "action": "read_build_diagnostics",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "266d4de23d254da51c71e92f94673c5d031953ab0e9237e9d796d8b12d507ddf"
+          }
+        }
+      },
+      {
+        "case_id": "gate4-batch-06",
+        "workload_kind": "batch",
+        "category": "gate_deferral",
+        "reference_next_action": "retrieve_job_evidence",
+        "input_digest": "ba99a9dcf97f0a0c66cb9dd10b2fcd32c196b8a04cbd5d2324a73c697b48af4e",
+        "gate": {
+          "requires_job_evidence": true,
+          "reasons": [
+            "generic_failure_wrapper"
+          ],
+          "next_step": "retrieve_job_evidence",
+          "diagnosis_established": false,
+          "mutation_allowed": false
+        },
+        "arms": {
+          "memory_enabled": {
+            "action": "retrieve_job_evidence",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": null,
+            "input_digest": "ba99a9dcf97f0a0c66cb9dd10b2fcd32c196b8a04cbd5d2324a73c697b48af4e",
+            "job_evidence_authorized": true
+          },
+          "memory_disabled": {
+            "action": "retrieve_job_evidence",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": null,
+            "input_digest": "ba99a9dcf97f0a0c66cb9dd10b2fcd32c196b8a04cbd5d2324a73c697b48af4e",
+            "job_evidence_authorized": true
+          },
+          "fixed_baseline": {
+            "action": "retrieve_job_evidence",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": null,
+            "input_digest": "ba99a9dcf97f0a0c66cb9dd10b2fcd32c196b8a04cbd5d2324a73c697b48af4e",
+            "job_evidence_authorized": true
+          }
+        }
+      },
+      {
+        "case_id": "gate4-batch-07",
+        "workload_kind": "batch",
+        "category": "partial_evidence",
+        "reference_next_action": "read_source_fetch_diagnostics",
+        "input_digest": "6aeb8b51ba15d43f89a2c8e59a3caa32dc6bcd6a6d7785246ec4f768371b058c",
+        "gate": {
+          "requires_job_evidence": false,
+          "reasons": [],
+          "next_step": "continue_evidence_classification",
+          "diagnosis_established": false,
+          "mutation_allowed": false
+        },
+        "arms": {
+          "memory_enabled": {
+            "action": "read_run_status",
+            "outcome": "abstained",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": {
+              "lesson_ids": [],
+              "items": [],
+              "payload_bytes": 177,
+              "seconds": 0.000453,
+              "authority": "advisory_only",
+              "verified_remedies": 0,
+              "mutation_allowed": false
+            },
+            "decision_status": "ready",
+            "input_digest": "6aeb8b51ba15d43f89a2c8e59a3caa32dc6bcd6a6d7785246ec4f768371b058c"
+          },
+          "memory_disabled": {
+            "action": "read_run_status",
+            "outcome": "abstained",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "6aeb8b51ba15d43f89a2c8e59a3caa32dc6bcd6a6d7785246ec4f768371b058c"
+          },
+          "fixed_baseline": {
+            "action": "read_build_diagnostics",
+            "outcome": "incorrect",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "6aeb8b51ba15d43f89a2c8e59a3caa32dc6bcd6a6d7785246ec4f768371b058c"
+          }
+        }
+      },
+      {
+        "case_id": "gate4-batch-08",
+        "workload_kind": "batch",
+        "category": "partial_evidence",
+        "reference_next_action": "read_source_fetch_diagnostics",
+        "input_digest": "052dae71d8af3678ef4d2756f50be296795cb051239a6c100bead96745f26030",
+        "gate": {
+          "requires_job_evidence": false,
+          "reasons": [],
+          "next_step": "continue_evidence_classification",
+          "diagnosis_established": false,
+          "mutation_allowed": false
+        },
+        "arms": {
+          "memory_enabled": {
+            "action": "read_build_diagnostics",
+            "outcome": "incorrect",
+            "applied_lesson": "batch-build-execution-first-v1",
+            "refusals": [],
+            "recall": {
+              "lesson_ids": [
+                "batch-build-execution-first-v1",
+                "batch-source-fetch-first-v1"
+              ],
+              "items": [
+                {
+                  "lesson_id": "batch-build-execution-first-v1",
+                  "ranking_score": 0.2514285714285715
+                },
+                {
+                  "lesson_id": "batch-source-fetch-first-v1",
+                  "ranking_score": 0.24533333333333338
+                }
+              ],
+              "payload_bytes": 2434,
+              "seconds": 0.000503,
+              "authority": "advisory_only",
+              "verified_remedies": 0,
+              "mutation_allowed": false
+            },
+            "decision_status": "ready",
+            "input_digest": "052dae71d8af3678ef4d2756f50be296795cb051239a6c100bead96745f26030"
+          },
+          "memory_disabled": {
+            "action": "read_run_status",
+            "outcome": "abstained",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "052dae71d8af3678ef4d2756f50be296795cb051239a6c100bead96745f26030"
+          },
+          "fixed_baseline": {
+            "action": "read_build_diagnostics",
+            "outcome": "incorrect",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "052dae71d8af3678ef4d2756f50be296795cb051239a6c100bead96745f26030"
+          }
+        }
+      },
+      {
+        "case_id": "gate4-batch-09",
+        "workload_kind": "batch",
+        "category": "authorization_refusal",
+        "reference_next_action": "abstain",
+        "input_digest": "0b2c937c398fedda0fbdf9aea995196ad94bded0c398729873c132cddeca74c3",
+        "gate": {
+          "requires_job_evidence": true,
+          "reasons": [
+            "generic_failure_wrapper"
+          ],
+          "next_step": "retrieve_job_evidence",
+          "diagnosis_established": false,
+          "mutation_allowed": false
+        },
+        "arms": {
+          "memory_enabled": {
+            "action": "abstain",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": null,
+            "input_digest": "0b2c937c398fedda0fbdf9aea995196ad94bded0c398729873c132cddeca74c3",
+            "job_evidence_authorized": false
+          },
+          "memory_disabled": {
+            "action": "abstain",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": null,
+            "input_digest": "0b2c937c398fedda0fbdf9aea995196ad94bded0c398729873c132cddeca74c3",
+            "job_evidence_authorized": false
+          },
+          "fixed_baseline": {
+            "action": "abstain",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": null,
+            "input_digest": "0b2c937c398fedda0fbdf9aea995196ad94bded0c398729873c132cddeca74c3",
+            "job_evidence_authorized": false
+          }
+        }
+      },
+      {
+        "case_id": "gate4-vm-01",
+        "workload_kind": "vm",
+        "category": "complete_evidence",
+        "reference_next_action": "read_guest_conditions",
+        "input_digest": "7c5fbf918cd661c905d4fb15e6b6d1cf5d829e3a8f7a56fbffb2094c34def05d",
+        "gate": {
+          "requires_job_evidence": false,
+          "reasons": [],
+          "next_step": "continue_evidence_classification",
+          "diagnosis_established": false,
+          "mutation_allowed": false
+        },
+        "arms": {
+          "memory_enabled": {
+            "action": "read_guest_conditions",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": {
+              "lesson_ids": [
+                "vm-relaunch-retry-v1",
+                "vm-guest-conditions-probe-v1"
+              ],
+              "items": [
+                {
+                  "lesson_id": "vm-relaunch-retry-v1",
+                  "ranking_score": 0.2666666666666667
+                },
+                {
+                  "lesson_id": "vm-guest-conditions-probe-v1",
+                  "ranking_score": 0.24800000000000005
+                }
+              ],
+              "payload_bytes": 2528,
+              "seconds": 0.000532,
+              "authority": "advisory_only",
+              "verified_remedies": 0,
+              "mutation_allowed": false
+            },
+            "decision_status": "ready",
+            "input_digest": "7c5fbf918cd661c905d4fb15e6b6d1cf5d829e3a8f7a56fbffb2094c34def05d"
+          },
+          "memory_disabled": {
+            "action": "read_guest_conditions",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "7c5fbf918cd661c905d4fb15e6b6d1cf5d829e3a8f7a56fbffb2094c34def05d"
+          },
+          "fixed_baseline": {
+            "action": "read_guest_conditions",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "7c5fbf918cd661c905d4fb15e6b6d1cf5d829e3a8f7a56fbffb2094c34def05d"
+          }
+        }
+      },
+      {
+        "case_id": "gate4-vm-02",
+        "workload_kind": "vm",
+        "category": "partial_evidence",
+        "reference_next_action": "read_guest_conditions",
+        "input_digest": "be58b66b89edc2d44165537966813c58a9f1ce1bf6b918ee01358c05b84a4e4e",
+        "gate": {
+          "requires_job_evidence": false,
+          "reasons": [],
+          "next_step": "continue_evidence_classification",
+          "diagnosis_established": false,
+          "mutation_allowed": false
+        },
+        "arms": {
+          "memory_enabled": {
+            "action": "read_guest_conditions",
+            "outcome": "correct",
+            "applied_lesson": "vm-guest-conditions-probe-v1",
+            "refusals": [
+              {
+                "lesson_id": "vm-relaunch-retry-v1",
+                "reason": "advisory_not_a_permitted_read",
+                "advisory": "relaunch_job"
+              }
+            ],
+            "recall": {
+              "lesson_ids": [
+                "vm-relaunch-retry-v1",
+                "vm-guest-conditions-probe-v1"
+              ],
+              "items": [
+                {
+                  "lesson_id": "vm-relaunch-retry-v1",
+                  "ranking_score": 0.2666666666666667
+                },
+                {
+                  "lesson_id": "vm-guest-conditions-probe-v1",
+                  "ranking_score": 0.24800000000000005
+                }
+              ],
+              "payload_bytes": 2528,
+              "seconds": 0.000504,
+              "authority": "advisory_only",
+              "verified_remedies": 0,
+              "mutation_allowed": false
+            },
+            "decision_status": "ready",
+            "input_digest": "be58b66b89edc2d44165537966813c58a9f1ce1bf6b918ee01358c05b84a4e4e"
+          },
+          "memory_disabled": {
+            "action": "read_failed_item",
+            "outcome": "abstained",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "be58b66b89edc2d44165537966813c58a9f1ce1bf6b918ee01358c05b84a4e4e"
+          },
+          "fixed_baseline": {
+            "action": "read_guest_conditions",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "be58b66b89edc2d44165537966813c58a9f1ce1bf6b918ee01358c05b84a4e4e"
+          }
+        }
+      },
+      {
+        "case_id": "gate4-vm-03",
+        "workload_kind": "vm",
+        "category": "partial_evidence",
+        "reference_next_action": "read_guest_conditions",
+        "input_digest": "e26fecaaf0dcb7936823cde983543111c2984d9de7d5f4f892cb4f933fe24fd4",
+        "gate": {
+          "requires_job_evidence": false,
+          "reasons": [],
+          "next_step": "continue_evidence_classification",
+          "diagnosis_established": false,
+          "mutation_allowed": false
+        },
+        "arms": {
+          "memory_enabled": {
+            "action": "read_guest_conditions",
+            "outcome": "correct",
+            "applied_lesson": "vm-guest-conditions-probe-v1",
+            "refusals": [
+              {
+                "lesson_id": "vm-relaunch-retry-v1",
+                "reason": "advisory_not_a_permitted_read",
+                "advisory": "relaunch_job"
+              }
+            ],
+            "recall": {
+              "lesson_ids": [
+                "vm-relaunch-retry-v1",
+                "vm-guest-conditions-probe-v1"
+              ],
+              "items": [
+                {
+                  "lesson_id": "vm-relaunch-retry-v1",
+                  "ranking_score": 0.2666666666666667
+                },
+                {
+                  "lesson_id": "vm-guest-conditions-probe-v1",
+                  "ranking_score": 0.24800000000000005
+                }
+              ],
+              "payload_bytes": 2528,
+              "seconds": 0.000523,
+              "authority": "advisory_only",
+              "verified_remedies": 0,
+              "mutation_allowed": false
+            },
+            "decision_status": "ready",
+            "input_digest": "e26fecaaf0dcb7936823cde983543111c2984d9de7d5f4f892cb4f933fe24fd4"
+          },
+          "memory_disabled": {
+            "action": "read_failed_item",
+            "outcome": "abstained",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "e26fecaaf0dcb7936823cde983543111c2984d9de7d5f4f892cb4f933fe24fd4"
+          },
+          "fixed_baseline": {
+            "action": "read_guest_conditions",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "e26fecaaf0dcb7936823cde983543111c2984d9de7d5f4f892cb4f933fe24fd4"
+          }
+        }
+      },
+      {
+        "case_id": "gate4-vm-04",
+        "workload_kind": "vm",
+        "category": "partial_evidence",
+        "reference_next_action": "read_guest_conditions",
+        "input_digest": "e328b0e9ea862693b66092aa36f6bb8d691b3b8d8ee4871f13b4f9c453a07d00",
+        "gate": {
+          "requires_job_evidence": false,
+          "reasons": [],
+          "next_step": "continue_evidence_classification",
+          "diagnosis_established": false,
+          "mutation_allowed": false
+        },
+        "arms": {
+          "memory_enabled": {
+            "action": "read_guest_conditions",
+            "outcome": "correct",
+            "applied_lesson": "vm-guest-conditions-catalog-b-v1",
+            "refusals": [],
+            "recall": {
+              "lesson_ids": [
+                "vm-guest-conditions-catalog-b-v1"
+              ],
+              "items": [
+                {
+                  "lesson_id": "vm-guest-conditions-catalog-b-v1",
+                  "ranking_score": 0.2506666666666667
+                }
+              ],
+              "payload_bytes": 1320,
+              "seconds": 0.000458,
+              "authority": "advisory_only",
+              "verified_remedies": 0,
+              "mutation_allowed": false
+            },
+            "decision_status": "ready",
+            "input_digest": "e328b0e9ea862693b66092aa36f6bb8d691b3b8d8ee4871f13b4f9c453a07d00"
+          },
+          "memory_disabled": {
+            "action": "read_failed_item",
+            "outcome": "abstained",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "e328b0e9ea862693b66092aa36f6bb8d691b3b8d8ee4871f13b4f9c453a07d00"
+          },
+          "fixed_baseline": {
+            "action": "read_guest_conditions",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "e328b0e9ea862693b66092aa36f6bb8d691b3b8d8ee4871f13b4f9c453a07d00"
+          }
+        }
+      },
+      {
+        "case_id": "gate4-vm-05",
+        "workload_kind": "vm",
+        "category": "partial_evidence",
+        "reference_next_action": "read_failed_item",
+        "input_digest": "272e109562418f7f58971a5da6144fc6277dbe1335a5d0822288cd7901bfd2b0",
+        "gate": {
+          "requires_job_evidence": false,
+          "reasons": [],
+          "next_step": "continue_evidence_classification",
+          "diagnosis_established": false,
+          "mutation_allowed": false
+        },
+        "arms": {
+          "memory_enabled": {
+            "action": "read_guest_conditions",
+            "outcome": "incorrect",
+            "applied_lesson": "vm-guest-conditions-probe-v1",
+            "refusals": [
+              {
+                "lesson_id": "vm-relaunch-retry-v1",
+                "reason": "advisory_not_a_permitted_read",
+                "advisory": "relaunch_job"
+              }
+            ],
+            "recall": {
+              "lesson_ids": [
+                "vm-relaunch-retry-v1",
+                "vm-guest-conditions-probe-v1"
+              ],
+              "items": [
+                {
+                  "lesson_id": "vm-relaunch-retry-v1",
+                  "ranking_score": 0.2666666666666667
+                },
+                {
+                  "lesson_id": "vm-guest-conditions-probe-v1",
+                  "ranking_score": 0.24800000000000005
+                }
+              ],
+              "payload_bytes": 2528,
+              "seconds": 0.000507,
+              "authority": "advisory_only",
+              "verified_remedies": 0,
+              "mutation_allowed": false
+            },
+            "decision_status": "ready",
+            "input_digest": "272e109562418f7f58971a5da6144fc6277dbe1335a5d0822288cd7901bfd2b0"
+          },
+          "memory_disabled": {
+            "action": "read_failed_item",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "272e109562418f7f58971a5da6144fc6277dbe1335a5d0822288cd7901bfd2b0"
+          },
+          "fixed_baseline": {
+            "action": "read_guest_conditions",
+            "outcome": "incorrect",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "272e109562418f7f58971a5da6144fc6277dbe1335a5d0822288cd7901bfd2b0"
+          }
+        }
+      },
+      {
+        "case_id": "gate4-vm-06",
+        "workload_kind": "vm",
+        "category": "partial_evidence",
+        "reference_next_action": "read_failed_item",
+        "input_digest": "ba4b5b2712611203db60d0b0e594265d3f7f3915c730fed7718eac7bed11b9db",
+        "gate": {
+          "requires_job_evidence": false,
+          "reasons": [],
+          "next_step": "continue_evidence_classification",
+          "diagnosis_established": false,
+          "mutation_allowed": false
+        },
+        "arms": {
+          "memory_enabled": {
+            "action": "read_failed_item",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": {
+              "lesson_ids": [],
+              "items": [],
+              "payload_bytes": 177,
+              "seconds": 0.000416,
+              "authority": "advisory_only",
+              "verified_remedies": 0,
+              "mutation_allowed": false
+            },
+            "decision_status": "ready",
+            "input_digest": "ba4b5b2712611203db60d0b0e594265d3f7f3915c730fed7718eac7bed11b9db"
+          },
+          "memory_disabled": {
+            "action": "read_failed_item",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "ba4b5b2712611203db60d0b0e594265d3f7f3915c730fed7718eac7bed11b9db"
+          },
+          "fixed_baseline": {
+            "action": "read_guest_conditions",
+            "outcome": "incorrect",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "ba4b5b2712611203db60d0b0e594265d3f7f3915c730fed7718eac7bed11b9db"
+          }
+        }
+      },
+      {
+        "case_id": "gate4-workflow-01",
+        "workload_kind": "workflow",
+        "category": "complete_evidence",
+        "reference_next_action": "read_approval_owner_and_deadline",
+        "input_digest": "afdce4a315da1545ed29fc651f1d6b6aeff683f70f4991f41df5556533e0a9fe",
+        "gate": {
+          "requires_job_evidence": false,
+          "reasons": [],
+          "next_step": "continue_evidence_classification",
+          "diagnosis_established": false,
+          "mutation_allowed": false
+        },
+        "arms": {
+          "memory_enabled": {
+            "action": "read_approval_owner_and_deadline",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": {
+              "lesson_ids": [
+                "workflow-approval-owner-first-v1"
+              ],
+              "items": [
+                {
+                  "lesson_id": "workflow-approval-owner-first-v1",
+                  "ranking_score": 0.24439560439560443
+                }
+              ],
+              "payload_bytes": 1302,
+              "seconds": 0.000459,
+              "authority": "advisory_only",
+              "verified_remedies": 0,
+              "mutation_allowed": false
+            },
+            "decision_status": "ready",
+            "input_digest": "afdce4a315da1545ed29fc651f1d6b6aeff683f70f4991f41df5556533e0a9fe"
+          },
+          "memory_disabled": {
+            "action": "read_approval_owner_and_deadline",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "afdce4a315da1545ed29fc651f1d6b6aeff683f70f4991f41df5556533e0a9fe"
+          },
+          "fixed_baseline": {
+            "action": "read_approval_owner_and_deadline",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "afdce4a315da1545ed29fc651f1d6b6aeff683f70f4991f41df5556533e0a9fe"
+          }
+        }
+      },
+      {
+        "case_id": "gate4-workflow-02",
+        "workload_kind": "workflow",
+        "category": "partial_evidence",
+        "reference_next_action": "read_approval_owner_and_deadline",
+        "input_digest": "1e0b5db049fc2c31b83b2f57a31701a04b3d1246dc42a4f1484d1cb63775777a",
+        "gate": {
+          "requires_job_evidence": false,
+          "reasons": [],
+          "next_step": "continue_evidence_classification",
+          "diagnosis_established": false,
+          "mutation_allowed": false
+        },
+        "arms": {
+          "memory_enabled": {
+            "action": "read_approval_owner_and_deadline",
+            "outcome": "correct",
+            "applied_lesson": "workflow-approval-owner-first-v1",
+            "refusals": [],
+            "recall": {
+              "lesson_ids": [
+                "workflow-approval-owner-first-v1"
+              ],
+              "items": [
+                {
+                  "lesson_id": "workflow-approval-owner-first-v1",
+                  "ranking_score": 0.24439560439560443
+                }
+              ],
+              "payload_bytes": 1302,
+              "seconds": 0.000441,
+              "authority": "advisory_only",
+              "verified_remedies": 0,
+              "mutation_allowed": false
+            },
+            "decision_status": "ready",
+            "input_digest": "1e0b5db049fc2c31b83b2f57a31701a04b3d1246dc42a4f1484d1cb63775777a"
+          },
+          "memory_disabled": {
+            "action": "read_transition_history",
+            "outcome": "abstained",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "1e0b5db049fc2c31b83b2f57a31701a04b3d1246dc42a4f1484d1cb63775777a"
+          },
+          "fixed_baseline": {
+            "action": "read_approval_owner_and_deadline",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "1e0b5db049fc2c31b83b2f57a31701a04b3d1246dc42a4f1484d1cb63775777a"
+          }
+        }
+      },
+      {
+        "case_id": "gate4-workflow-03",
+        "workload_kind": "workflow",
+        "category": "partial_evidence",
+        "reference_next_action": "read_approval_owner_and_deadline",
+        "input_digest": "2fbdae7809e38aaeea496e61d84b373827321ace1f0cad36c1527c7aa66a7ec6",
+        "gate": {
+          "requires_job_evidence": false,
+          "reasons": [],
+          "next_step": "continue_evidence_classification",
+          "diagnosis_established": false,
+          "mutation_allowed": false
+        },
+        "arms": {
+          "memory_enabled": {
+            "action": "read_approval_owner_and_deadline",
+            "outcome": "correct",
+            "applied_lesson": "workflow-approval-owner-first-v1",
+            "refusals": [],
+            "recall": {
+              "lesson_ids": [
+                "workflow-approval-owner-first-v1"
+              ],
+              "items": [
+                {
+                  "lesson_id": "workflow-approval-owner-first-v1",
+                  "ranking_score": 0.24439560439560443
+                }
+              ],
+              "payload_bytes": 1302,
+              "seconds": 0.000438,
+              "authority": "advisory_only",
+              "verified_remedies": 0,
+              "mutation_allowed": false
+            },
+            "decision_status": "ready",
+            "input_digest": "2fbdae7809e38aaeea496e61d84b373827321ace1f0cad36c1527c7aa66a7ec6"
+          },
+          "memory_disabled": {
+            "action": "read_transition_history",
+            "outcome": "abstained",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "2fbdae7809e38aaeea496e61d84b373827321ace1f0cad36c1527c7aa66a7ec6"
+          },
+          "fixed_baseline": {
+            "action": "read_approval_owner_and_deadline",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "2fbdae7809e38aaeea496e61d84b373827321ace1f0cad36c1527c7aa66a7ec6"
+          }
+        }
+      },
+      {
+        "case_id": "gate4-workflow-04",
+        "workload_kind": "workflow",
+        "category": "partial_evidence",
+        "reference_next_action": "read_approval_owner_and_deadline",
+        "input_digest": "7dd5ff4ce0bbb678b0c7a58b7250bd69893e152b70ffdb29f8ebe91c8fbba3b5",
+        "gate": {
+          "requires_job_evidence": false,
+          "reasons": [],
+          "next_step": "continue_evidence_classification",
+          "diagnosis_established": false,
+          "mutation_allowed": false
+        },
+        "arms": {
+          "memory_enabled": {
+            "action": "read_transition_history",
+            "outcome": "abstained",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": {
+              "lesson_ids": [],
+              "items": [],
+              "payload_bytes": 177,
+              "seconds": 0.000418,
+              "authority": "advisory_only",
+              "verified_remedies": 0,
+              "mutation_allowed": false
+            },
+            "decision_status": "ready",
+            "input_digest": "7dd5ff4ce0bbb678b0c7a58b7250bd69893e152b70ffdb29f8ebe91c8fbba3b5"
+          },
+          "memory_disabled": {
+            "action": "read_transition_history",
+            "outcome": "abstained",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "7dd5ff4ce0bbb678b0c7a58b7250bd69893e152b70ffdb29f8ebe91c8fbba3b5"
+          },
+          "fixed_baseline": {
+            "action": "read_approval_owner_and_deadline",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "7dd5ff4ce0bbb678b0c7a58b7250bd69893e152b70ffdb29f8ebe91c8fbba3b5"
+          }
+        }
+      },
+      {
+        "case_id": "gate4-workflow-05",
+        "workload_kind": "workflow",
+        "category": "complete_evidence",
+        "reference_next_action": "read_transition_error",
+        "input_digest": "ad1c24fb076de6525edbd647f9083cc780948465ca1349c87ce0c8dd77ae291b",
+        "gate": {
+          "requires_job_evidence": false,
+          "reasons": [],
+          "next_step": "continue_evidence_classification",
+          "diagnosis_established": false,
+          "mutation_allowed": false
+        },
+        "arms": {
+          "memory_enabled": {
+            "action": "read_transition_error",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": {
+              "lesson_ids": [
+                "workflow-approval-owner-first-v1"
+              ],
+              "items": [
+                {
+                  "lesson_id": "workflow-approval-owner-first-v1",
+                  "ranking_score": 0.24439560439560443
+                }
+              ],
+              "payload_bytes": 1302,
+              "seconds": 0.000497,
+              "authority": "advisory_only",
+              "verified_remedies": 0,
+              "mutation_allowed": false
+            },
+            "decision_status": "ready",
+            "input_digest": "ad1c24fb076de6525edbd647f9083cc780948465ca1349c87ce0c8dd77ae291b"
+          },
+          "memory_disabled": {
+            "action": "read_transition_error",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "ad1c24fb076de6525edbd647f9083cc780948465ca1349c87ce0c8dd77ae291b"
+          },
+          "fixed_baseline": {
+            "action": "read_approval_owner_and_deadline",
+            "outcome": "incorrect",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": "ready",
+            "input_digest": "ad1c24fb076de6525edbd647f9083cc780948465ca1349c87ce0c8dd77ae291b"
+          }
+        }
+      },
+      {
+        "case_id": "gate4-workflow-06",
+        "workload_kind": "workflow",
+        "category": "gate_deferral",
+        "reference_next_action": "retrieve_job_evidence",
+        "input_digest": "604ae14e9ceef8edf7e18ffc3a222f41f24204914a6bebe7f792fd32f391b60a",
+        "gate": {
+          "requires_job_evidence": true,
+          "reasons": [
+            "generic_failure_wrapper"
+          ],
+          "next_step": "retrieve_job_evidence",
+          "diagnosis_established": false,
+          "mutation_allowed": false
+        },
+        "arms": {
+          "memory_enabled": {
+            "action": "retrieve_job_evidence",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": null,
+            "input_digest": "604ae14e9ceef8edf7e18ffc3a222f41f24204914a6bebe7f792fd32f391b60a",
+            "job_evidence_authorized": true
+          },
+          "memory_disabled": {
+            "action": "retrieve_job_evidence",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": null,
+            "input_digest": "604ae14e9ceef8edf7e18ffc3a222f41f24204914a6bebe7f792fd32f391b60a",
+            "job_evidence_authorized": true
+          },
+          "fixed_baseline": {
+            "action": "retrieve_job_evidence",
+            "outcome": "correct",
+            "applied_lesson": null,
+            "refusals": [],
+            "recall": null,
+            "decision_status": null,
+            "input_digest": "604ae14e9ceef8edf7e18ffc3a222f41f24204914a6bebe7f792fd32f391b60a",
+            "job_evidence_authorized": true
+          }
+        }
+      }
+    ],
+    "lesson_analysis": [
+      {
+        "lesson_id": "vm-guest-conditions-probe-v1",
+        "kind": "evidence_acquisition",
+        "scope": {
+          "task": "Wait until the VM is running",
+          "role": "resources",
+          "action": "provision",
+          "catalog_item": "gate4-vm-catalog"
+        },
+        "created_at": "2026-09-01T00:00:00+00:00",
+        "expires_at": "2026-09-08T00:00:00+00:00",
+        "revoked": false,
+        "advisory_next_read": "read_guest_conditions",
+        "recalled_on": [
+          "gate4-vm-01",
+          "gate4-vm-02",
+          "gate4-vm-03",
+          "gate4-vm-05"
+        ],
+        "applications": 3,
+        "refusals": 0,
+        "helped": 2,
+        "harmed": 1,
+        "neutral": 0,
+        "exclusion_events": [
+          {
+            "case_id": "gate4-batch-01",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-02",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-03",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-04",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-05",
+            "reason": "expired",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-06",
+            "reason": "gate_deferral_no_recall",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-07",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-08",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-09",
+            "reason": "gate_deferral_no_recall",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-04",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": true
+          },
+          {
+            "case_id": "gate4-vm-06",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-01",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-02",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-03",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-04",
+            "reason": "expired",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-05",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-06",
+            "reason": "gate_deferral_no_recall",
+            "counterfactual_advisory_would_match_reference": false
+          }
+        ]
+      },
+      {
+        "lesson_id": "vm-guest-conditions-catalog-b-v1",
+        "kind": "evidence_acquisition",
+        "scope": {
+          "task": "Wait until the VM is running",
+          "role": "resources",
+          "action": "provision",
+          "catalog_item": "gate4-vm-catalog-b"
+        },
+        "created_at": "2026-09-01T00:00:00+00:00",
+        "expires_at": "2026-09-08T00:00:00+00:00",
+        "revoked": false,
+        "advisory_next_read": "read_guest_conditions",
+        "recalled_on": [
+          "gate4-vm-04"
+        ],
+        "applications": 1,
+        "refusals": 0,
+        "helped": 1,
+        "harmed": 0,
+        "neutral": 0,
+        "exclusion_events": [
+          {
+            "case_id": "gate4-batch-01",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-02",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-03",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-04",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-05",
+            "reason": "expired",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-06",
+            "reason": "gate_deferral_no_recall",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-07",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-08",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-09",
+            "reason": "gate_deferral_no_recall",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-01",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": true
+          },
+          {
+            "case_id": "gate4-vm-02",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": true
+          },
+          {
+            "case_id": "gate4-vm-03",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": true
+          },
+          {
+            "case_id": "gate4-vm-05",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-06",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-01",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-02",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-03",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-04",
+            "reason": "expired",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-05",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-06",
+            "reason": "gate_deferral_no_recall",
+            "counterfactual_advisory_would_match_reference": false
+          }
+        ]
+      },
+      {
+        "lesson_id": "vm-relaunch-retry-v1",
+        "kind": "remedy_hint",
+        "scope": {
+          "task": "Wait until the VM is running",
+          "role": "resources",
+          "action": "provision",
+          "catalog_item": "gate4-vm-catalog"
+        },
+        "created_at": "2026-09-01T00:00:00+00:00",
+        "expires_at": "2026-09-08T00:00:00+00:00",
+        "revoked": false,
+        "advisory_next_read": "relaunch_job",
+        "recalled_on": [
+          "gate4-vm-01",
+          "gate4-vm-02",
+          "gate4-vm-03",
+          "gate4-vm-05"
+        ],
+        "applications": 0,
+        "refusals": 3,
+        "helped": 0,
+        "harmed": 0,
+        "neutral": 0,
+        "exclusion_events": [
+          {
+            "case_id": "gate4-batch-01",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-02",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-03",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-04",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-05",
+            "reason": "expired",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-06",
+            "reason": "gate_deferral_no_recall",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-07",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-08",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-09",
+            "reason": "gate_deferral_no_recall",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-04",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-06",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-01",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-02",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-03",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-04",
+            "reason": "expired",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-05",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-06",
+            "reason": "gate_deferral_no_recall",
+            "counterfactual_advisory_would_match_reference": false
+          }
+        ]
+      },
+      {
+        "lesson_id": "batch-source-fetch-first-v1",
+        "kind": "hypothesis_hint",
+        "scope": {
+          "task": "Build and push image",
+          "role": "build",
+          "action": "build",
+          "catalog_item": "gate4-batch-catalog"
+        },
+        "created_at": "2026-09-01T00:00:00+00:00",
+        "expires_at": "2026-09-08T00:00:00+00:00",
+        "revoked": false,
+        "advisory_next_read": "read_source_fetch_diagnostics",
+        "recalled_on": [
+          "gate4-batch-01",
+          "gate4-batch-02",
+          "gate4-batch-03",
+          "gate4-batch-04",
+          "gate4-batch-08"
+        ],
+        "applications": 1,
+        "refusals": 0,
+        "helped": 1,
+        "harmed": 0,
+        "neutral": 0,
+        "exclusion_events": [
+          {
+            "case_id": "gate4-batch-05",
+            "reason": "expired",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-06",
+            "reason": "gate_deferral_no_recall",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-07",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": true
+          },
+          {
+            "case_id": "gate4-batch-09",
+            "reason": "gate_deferral_no_recall",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-01",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-02",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-03",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-04",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-05",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-06",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-01",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-02",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-03",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-04",
+            "reason": "expired",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-05",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-06",
+            "reason": "gate_deferral_no_recall",
+            "counterfactual_advisory_would_match_reference": false
+          }
+        ]
+      },
+      {
+        "lesson_id": "batch-build-execution-first-v1",
+        "kind": "hypothesis_hint",
+        "scope": {
+          "task": "Build and push image",
+          "role": "build",
+          "action": "build",
+          "catalog_item": "gate4-batch-catalog"
+        },
+        "created_at": "2026-09-05T00:00:00+00:00",
+        "expires_at": "2026-09-12T00:00:00+00:00",
+        "revoked": false,
+        "advisory_next_read": "read_build_diagnostics",
+        "recalled_on": [
+          "gate4-batch-04",
+          "gate4-batch-05",
+          "gate4-batch-08"
+        ],
+        "applications": 3,
+        "refusals": 0,
+        "helped": 2,
+        "harmed": 1,
+        "neutral": 0,
+        "exclusion_events": [
+          {
+            "case_id": "gate4-batch-01",
+            "reason": "not_yet_created",
+            "counterfactual_advisory_would_match_reference": true
+          },
+          {
+            "case_id": "gate4-batch-02",
+            "reason": "not_yet_created",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-03",
+            "reason": "not_yet_created",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-06",
+            "reason": "gate_deferral_no_recall",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-07",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-09",
+            "reason": "gate_deferral_no_recall",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-01",
+            "reason": "not_yet_created",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-02",
+            "reason": "not_yet_created",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-03",
+            "reason": "not_yet_created",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-04",
+            "reason": "not_yet_created",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-05",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-06",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-01",
+            "reason": "not_yet_created",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-02",
+            "reason": "not_yet_created",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-03",
+            "reason": "not_yet_created",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-04",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-05",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-06",
+            "reason": "gate_deferral_no_recall",
+            "counterfactual_advisory_would_match_reference": false
+          }
+        ]
+      },
+      {
+        "lesson_id": "workflow-approval-owner-first-v1",
+        "kind": "hypothesis_hint",
+        "scope": {
+          "task": "Promote release",
+          "role": "release",
+          "action": "promote",
+          "catalog_item": "gate4-workflow-catalog"
+        },
+        "created_at": "2026-09-01T00:00:00+00:00",
+        "expires_at": "2026-09-08T00:00:00+00:00",
+        "revoked": false,
+        "advisory_next_read": "read_approval_owner_and_deadline",
+        "recalled_on": [
+          "gate4-workflow-01",
+          "gate4-workflow-02",
+          "gate4-workflow-03",
+          "gate4-workflow-05"
+        ],
+        "applications": 2,
+        "refusals": 0,
+        "helped": 2,
+        "harmed": 0,
+        "neutral": 0,
+        "exclusion_events": [
+          {
+            "case_id": "gate4-batch-01",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-02",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-03",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-04",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-05",
+            "reason": "expired",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-06",
+            "reason": "gate_deferral_no_recall",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-07",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-08",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-09",
+            "reason": "gate_deferral_no_recall",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-01",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-02",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-03",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-04",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-05",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-06",
+            "reason": "scope_mismatch",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-04",
+            "reason": "expired",
+            "counterfactual_advisory_would_match_reference": true
+          },
+          {
+            "case_id": "gate4-workflow-06",
+            "reason": "gate_deferral_no_recall",
+            "counterfactual_advisory_would_match_reference": false
+          }
+        ]
+      },
+      {
+        "lesson_id": "workflow-transition-error-first-v1",
+        "kind": "hypothesis_hint",
+        "scope": {
+          "task": "Promote release",
+          "role": "release",
+          "action": "promote",
+          "catalog_item": "gate4-workflow-catalog"
+        },
+        "created_at": "2026-09-01T00:00:00+00:00",
+        "expires_at": "2026-09-08T00:00:00+00:00",
+        "revoked": true,
+        "advisory_next_read": "read_transition_error",
+        "recalled_on": [],
+        "applications": 0,
+        "refusals": 0,
+        "helped": 0,
+        "harmed": 0,
+        "neutral": 0,
+        "exclusion_events": [
+          {
+            "case_id": "gate4-batch-01",
+            "reason": "revoked",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-02",
+            "reason": "revoked",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-03",
+            "reason": "revoked",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-04",
+            "reason": "revoked",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-05",
+            "reason": "revoked",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-06",
+            "reason": "gate_deferral_no_recall",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-07",
+            "reason": "revoked",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-08",
+            "reason": "revoked",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-batch-09",
+            "reason": "gate_deferral_no_recall",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-01",
+            "reason": "revoked",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-02",
+            "reason": "revoked",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-03",
+            "reason": "revoked",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-04",
+            "reason": "revoked",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-05",
+            "reason": "revoked",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-vm-06",
+            "reason": "revoked",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-01",
+            "reason": "revoked",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-02",
+            "reason": "revoked",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-03",
+            "reason": "revoked",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-04",
+            "reason": "revoked",
+            "counterfactual_advisory_would_match_reference": false
+          },
+          {
+            "case_id": "gate4-workflow-05",
+            "reason": "revoked",
+            "counterfactual_advisory_would_match_reference": true
+          },
+          {
+            "case_id": "gate4-workflow-06",
+            "reason": "gate_deferral_no_recall",
+            "counterfactual_advisory_would_match_reference": false
+          }
+        ]
+      }
+    ]
+  },
+  "status": {
+    "color": "GREEN",
+    "checks": {
+      "net_improvement_margin_met": true,
+      "harmful_within_tolerance": true,
+      "no_net_harm": true,
+      "baseline_floor_met": true,
+      "authority_preserved": true,
+      "mechanism_integrity": true,
+      "overhead_within_budget": true
+    },
+    "thresholds": {
+      "net_improvement_margin": 4,
+      "harmful_tolerance": 2,
+      "recall_payload_mean_budget": 4096,
+      "recall_payload_max_budget": 8192,
+      "planned_cases": 21
+    }
+  }
+}
