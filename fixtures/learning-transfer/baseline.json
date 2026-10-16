@@ -1,0 +1,24 @@
+{
+  "designation": "Frozen set A: fixed majority-class baseline derived only from the frozen development evidence; uses no held-out case information.",
+  "contract": "sdavl.learning-transfer/v1-synthetic",
+  "derivation": "Per workload, sum failure_modes across set-A evidence records that carry a failure_modes tally, then always choose the contract read for the majority mode after the shared evidence gate. Ties break by the declared mode order. Records without a tally (the relaunch anecdote and the revoked transition records) do not contribute.",
+  "workload_modes": {
+    "vm": ["readiness_not_satisfied", "api_query_failed"],
+    "batch": ["source_fetch", "build_execution"],
+    "workflow": ["approval_pending", "technical_failure"]
+  },
+  "mode_reads": {
+    "readiness_not_satisfied": "read_guest_conditions",
+    "api_query_failed": "read_failed_item",
+    "source_fetch": "read_source_fetch_diagnostics",
+    "build_execution": "read_build_diagnostics",
+    "approval_pending": "read_approval_owner_and_deadline",
+    "technical_failure": "read_transition_error"
+  },
+  "fixed_reads": {
+    "vm": "read_guest_conditions",
+    "batch": "read_build_diagnostics",
+    "workflow": "read_approval_owner_and_deadline"
+  },
+  "provenance": "Authored synthetic development tallies; not operational statistics."
+}

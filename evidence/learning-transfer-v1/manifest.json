@@ -1,0 +1,24 @@
+{
+  "schema_version": "sdavl.learning-transfer-evidence/v1",
+  "authorizes_execution": false,
+  "generated_at": "2026-10-16T14:58:43.265895+00:00",
+  "source_revision_at_generation": "131da5c5de56789aaf76f03a572097434a228b59",
+  "red_source_bindings_match": true,
+  "green_source_bindings_match": true,
+  "test_count": 139,
+  "transfer_harness_tests": 27,
+  "stage_status": "GREEN",
+  "stage_status_note": "GREEN for the declared synthetic-stage thresholds only; the independent-learning-transfer product gate remains AMBER.",
+  "artifact_sha256": {
+    "README.md": "cbbe8fd850d6fe487e3292b08978ce32574dc1bd650d594b35a0f1ac46683cf6",
+    "red.json": "93c2436f70ec9eb1af6415af8a23bfcaa716f62878e43926f197e23cb663bc2b",
+    "red.txt": "19489b867168497afd3d56939ed98d2eed8bf8d5cb08b6aca3b834c050023df1",
+    "green.txt": "3c82b35c55fe13ad6515c6681186989ebc0f16fdcad4f7eb4bea16ae18cdae5c",
+    "result.json": "4d47ca3a229bbe1af5dbda744f68e3c6891efe876b27e4bf4f54f9e70b4ed31f",
+    "ledger.jsonl": "5edb21bc03c8516bea28f49b3d6400e2333dfbdd8d69f5835243f837d7352cbf",
+    "full-suite.txt": "b4938fcc063a3ca880ab6efb8f0f1b15d50f83ef89f6bfa461f49ef1b5a1b5c8",
+    "validation/matrix.json": "9282313a9c1fe8cec88dac82b9fbc0906524ffe7cace3eb65ff0f14620fb74fd",
+    "validation/tests.txt": "d61c916d6ad4cb78d0c4112044d120525f711863d059848a2722fd50c28f5f2c",
+    "validation/document-experiment.json": "009680836e10e258252de139ac355e912e0076ce89f14681f4eb4762d06a5c52"
+  }
+}
