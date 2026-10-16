@@ -1,0 +1,54 @@
+{
+  "schema_version": "sdavl.business-value-evidence/v2",
+  "authorizes_execution": false,
+  "model_calls": 0,
+  "protocol_declared_before_implementation": true,
+  "protocol_revision": "48df61b",
+  "red_run_revision": "48df61b090f69cbac882958ff36b631e707d7d4e",
+  "red_test_source_revision": "5af8dd3",
+  "red_source_bindings_match": true,
+  "red_binding_note": "The RED run executed at 48df61b090f69cbac882958ff36b631e707d7d4e with the failing test source in the working tree; that exact source is committed at 5af8dd3 and its digest matches red.json. The test file was later corrected during implementation (synthetic denominator arithmetic in threshold-rule summaries, a tie expectation, defer fixtures, an inverted assertion) with the modules present; no existing test was weakened.",
+  "measurement_source_bindings_match": true,
+  "green_source_bindings_match": true,
+  "measurement_revision": "e71976d7a924fbcc51d28a55234abe1ed50a44d6",
+  "computed_status": "RED",
+  "status_reasons": [
+    "T1b level-wise loss at saturated: candidate 84 vs ladder 101",
+    "T5 unresolved breach at saturated vs ladder: +0.094"
+  ],
+  "thresholds": {
+    "benefit_floor_relative": 1.0,
+    "harm_margin_planned": 0.05,
+    "effort_margin": 0.05,
+    "unresolved_margin": 0.05,
+    "overhead_factor": 3
+  },
+  "checks": {
+    "R1": true,
+    "T3": true,
+    "T1a": true,
+    "T2": true,
+    "T1b": false,
+    "T1c": true,
+    "T4": true,
+    "T5": false,
+    "T6": true
+  },
+  "test_count": 206,
+  "engineering_category": "GREEN",
+  "required_aggregate": "AMBER",
+  "overall_including_excepted_history": "RED",
+  "overall_note": "overall_including_excepted_history retains the documented owner-approved historical selector RED row; the required aggregate excludes only that legacy exception, per the standing repository convention.",
+  "frozen_document_experiment_unchanged": true,
+  "v1_result_untouched": true,
+  "artifact_sha256": {
+    "README.md": "389e410ac160f72adde2359f329dd3421ecd667ca0f6f4ce4e026d56b526ee37",
+    "red.txt": "1e2f781d43969c82a49ec0e37c7ebeb8c07ee26254b6142abbb4e72b67bdb892",
+    "red.json": "a4eb389764925a3f51a4cd809b3bfacc81af9c01f9807920a68f13cfc79240ca",
+    "value-run-v2.json": "f40043a7d36b471f82cae87da845d2b995d19ba5a6617418a728831b74466773",
+    "value-run-console-v2.txt": "b3ca9a88a5601e562e199b232e8585d654dc1032b6e2f65b976320a5f12c4d05",
+    "green/tests.txt": "a08b1540d2008068e9e0358fcc9fd7cdde69422c6ba14ccace073209868cda77",
+    "green/document-experiment.json": "b76c0298b848d4b6a994df1e2249c402276091ade377ab66ef2f244f969a5c49",
+    "green/matrix.json": "7c33f9afe4cd49ae8c0485d665be04963546c9f6b0e9a16891e351a06d59d8ff"
+  }
+}
