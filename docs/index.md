@@ -20,7 +20,10 @@ Frozen source-bound documents and raw evidence remain unchanged. Later decisions
 - [Engineering validation rubric v2](engineering-validation.md)
 - [Single-host scale-and-recovery evaluation protocol v1](scale-recovery-protocol-v1.md)
 - [Business-value evaluation protocol v1](business-value-protocol-v1.md)
+- [Business-value evaluation protocol v2: evidence-ranked ordering repair](business-value-protocol-v2.md)
 - [Learning-transfer evaluation protocol v1](learning-transfer-protocol-v1.md)
+- [Admission fairness protocol v2: wide-request floor](admission-fairness-protocol-v2.md)
+- [Admission fairness protocol v2.1: patience-bounded floor](admission-fairness-protocol-v2.1.md)
 
 ## Historical results and provenance
 
@@ -29,7 +32,9 @@ Frozen source-bound documents and raw evidence remain unchanged. Later decisions
 - [Document-workload experiment: development results](document-experiment-results.md)
 - [Single-host scale-and-recovery results v1: local stage AMBER](scale-recovery-results-v1.md)
 - [Business-value results v1: synthetic stage RED](business-value-results-v1.md)
+- [Business-value results v2: primary repaired, saturation RED retained](business-value-results-v2.md)
 - [Learning-transfer results v1: synthetic stage GREEN, authored set](learning-transfer-results-v1.md)
+- [Admission fairness results v2: mechanism confirmed, budget-bound AMBER](admission-fairness-results-v2.md)
 - [Original selector history: a resolved provenance question](selector-history-audit.md)
 - [Validation and provenance](validation.md)
 
