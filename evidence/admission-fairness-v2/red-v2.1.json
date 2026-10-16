@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-10-16T15:51:19.770277+00:00",
+  "baseline_revision": "972e56e300a771461ba11355ae18f9f9fcf7f5e2",
+  "command": [
+    "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/.venv/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_fairness_*.py",
+    "-v"
+  ],
+  "exit_code": 1,
+  "failure_scope": "Revision 2 test-first RED before implementation: sdavl.admission lacks FAIRNESS_PATIENCE and the harness still binds the v2 protocol, so the patience-bounded floor and the v2.1 declaration are missing behavior; not observed runtime safety failures.",
+  "file_sha256": {
+    "tests/test_fairness_policy.py": "4bea3dcc2ef79104518fde196239d6fee90463f1b59f3a9777d189762b132905",
+    "tests/test_fairness_experiment.py": "f3be2bcdddfcc9939a0b8f9f4b2f8d0945fd2a687c82fe4d6d6315cd30720c1b",
+    "docs/admission-fairness-protocol-v2.1.md": "dc75bba75fc669ff390eff5e06d50a927e49ecaad2eb48159fde0e1ced1426d5"
+  },
+  "output_sha256": "fe0156f81745e71b26f4be9e9e969802e8038a77fd597af4b5424b4c41fb8ddf"
+}

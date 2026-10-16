@@ -1,0 +1,44 @@
+test_falsified_v2_run_remains_retained_with_its_frozen_protocol (test_fairness_experiment.BaselineAndRetentionTests) ... ok
+test_results_are_written_once_and_round_trip (test_fairness_experiment.BaselineAndRetentionTests) ... ok
+test_v1_amber_baseline_remains_retained_and_unchanged (test_fairness_experiment.BaselineAndRetentionTests) ... ok
+test_protocol_declares_the_same_frozen_workload_and_v2_thresholds (test_fairness_experiment.ProtocolBindingTests) ... FAIL
+test_v2_thresholds_are_the_v1_bounds_plus_the_declared_class_floor (test_fairness_experiment.ProtocolBindingTests) ... ok
+test_every_declared_metric_is_measured_and_complete (test_fairness_experiment.SmokeEvaluationTests) ... ok
+test_hard_invariants_hold_under_multi_process_contention_with_policy (test_fairness_experiment.SmokeEvaluationTests) ... ok
+test_policy_is_active_and_the_floor_engages_under_load (test_fairness_experiment.SmokeEvaluationTests) ... ok
+test_results_never_claim_execution_authority_or_live_calls (test_fairness_experiment.SmokeEvaluationTests) ... ok
+test_any_hard_invariant_failure_is_red (test_fairness_experiment.StatusComputationTests) ... ok
+test_local_green_never_promotes_the_connected_scale_product_gate (test_fairness_experiment.StatusComputationTests) ... ok
+test_per_class_soft_threshold_miss_is_amber (test_fairness_experiment.StatusComputationTests) ... ok
+test_fairness_policy (unittest.loader._FailedTest) ... ERROR
+
+======================================================================
+ERROR: test_fairness_policy (unittest.loader._FailedTest)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_fairness_policy
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/unittest/loader.py", line 436, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/unittest/loader.py", line 377, in _get_module_from_name
+    __import__(name)
+  File "/Users/jkershaw/Documents/Codex/sdavl-repair-fairness/tests/test_fairness_policy.py", line 14, in <module>
+    from sdavl.admission import (AdmissionLedger, FAIRNESS_DEFERRED, FAIRNESS_PATIENCE,
+ImportError: cannot import name 'FAIRNESS_PATIENCE' from 'sdavl.admission' (/Users/jkershaw/Documents/Codex/sdavl-repair-fairness/sdavl/admission.py)
+
+
+======================================================================
+FAIL: test_protocol_declares_the_same_frozen_workload_and_v2_thresholds (test_fairness_experiment.ProtocolBindingTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-repair-fairness/tests/test_fairness_experiment.py", line 40, in test_protocol_declares_the_same_frozen_workload_and_v2_thresholds
+    self.assertEqual('sdavl.admission-fairness-protocol/v2.1', binding['schema_version'])
+AssertionError: 'sdavl.admission-fairness-protocol/v2.1' != 'sdavl.admission-fairness-protocol/v2'
+- sdavl.admission-fairness-protocol/v2.1
+?                                     --
++ sdavl.admission-fairness-protocol/v2
+
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.809s
+
+FAILED (failures=1, errors=1)

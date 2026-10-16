@@ -1,0 +1,48 @@
+{
+  "schema_version": "sdavl.admission-fairness-evidence/v2",
+  "authorizes_execution": false,
+  "generated_at": "2026-10-16T15:57:16.411309+00:00",
+  "source_revision": "11770537016aa12532814c03ca3170adaaa49daa",
+  "source_revision_note": "HEAD of the v2.1 implementation commit; both retained runs and the green artifacts were produced from these working files.",
+  "test_count": 201,
+  "admission_fairness_tests": 15,
+  "fairness_experiment_tests": 12,
+  "categories": {
+    "engineering": "GREEN",
+    "process": "GREEN",
+    "product": "AMBER"
+  },
+  "local_stage_status": {
+    "v2_unbounded_floor": "AMBER",
+    "v2_1_patience_bounded_floor": "AMBER"
+  },
+  "v1_baseline_status": "AMBER (preserved in evidence/scale-recovery-v1, unchanged)",
+  "connected_scale_product_gate": "AMBER",
+  "artifact_sha256": {
+    "README.md": "b7c4590e68d6b210e21f6c1ca52e42f96d586ef1c546508bda7e356653b459b8",
+    "red.json": "1cd808d07817fe89028a4d83091195928d2641bd1ab8f227d90ab58573e4e11c",
+    "red.txt": "2adec11882975300aefae36fd4372db20c60d0e7d43175596649ac9c23660ee7",
+    "red-v2.1.json": "10007f69aaea808962f2f69ca7618f751135e4b098c0a71376ea1c25df77ae3c",
+    "red-v2.1.txt": "fe0156f81745e71b26f4be9e9e969802e8038a77fd597af4b5424b4c41fb8ddf",
+    "results.json": "9e490dc24ef2af1299a269bc20f19dbea4de99b3ed26ae15f71d1e68da4c585c",
+    "results-v2.1.json": "807b834718167d47b5a24c439b1b1abe5d707f10cf77edf8e5258438aaf47cfa",
+    "green/matrix.json": "2a5838e30294bcbe95f9b69862aa14366fe16a6cd423859947443201eaa8c96f",
+    "green/tests.txt": "e493bd8caffc0b1497701808d78e09eaa0397966cb88fbe5ce54f2fd6ea75238",
+    "green/document-experiment.json": "009680836e10e258252de139ac355e912e0076ce89f14681f4eb4762d06a5c52",
+    "docs/admission-fairness-protocol-v2.md": "da3dcfffa6b952d332e4586d020e742280395baf562762d275196e71140fff9e",
+    "docs/admission-fairness-protocol-v2.1.md": "dc75bba75fc669ff390eff5e06d50a927e49ecaad2eb48159fde0e1ced1426d5",
+    "docs/admission-fairness-results-v2.md": "22c5d3b2b57e9ddf683481fdc8b982fe6de5bd442e5facd52c8b9f2074a28452"
+  },
+  "run_protocol_bindings": {
+    "results.json": {
+      "protocol": "docs/admission-fairness-protocol-v2.md",
+      "protocol_sha256": "da3dcfffa6b952d332e4586d020e742280395baf562762d275196e71140fff9e",
+      "matches_frozen_document": true
+    },
+    "results-v2.1.json": {
+      "protocol": "docs/admission-fairness-protocol-v2.1.md",
+      "protocol_sha256": "dc75bba75fc669ff390eff5e06d50a927e49ecaad2eb48159fde0e1ced1426d5",
+      "matches_frozen_document": true
+    }
+  }
+}

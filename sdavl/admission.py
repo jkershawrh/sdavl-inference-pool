@@ -11,10 +11,16 @@ import uuid
 from .capability_selection import CapabilityRecord, TaskRequest, qualification_reasons, stamp
 
 
-VERSION = 'sdavl.local-admission/v1-synthetic'
+VERSION = 'sdavl.local-admission/v2-fairness'
+LEGACY_VERSION = 'sdavl.local-admission/v1-synthetic'
+FAIRNESS_POLICY = 'sdavl.admission-fairness/v2.1'
+FAIRNESS_DEFERRED = 'fairness_wider_request_waiting'
+FAIRNESS_PATIENCE = 10
 HELD = ('reserved', 'dispatching', 'unknown')
 EPOCH = datetime(1970, 1, 1, tzinfo=timezone.utc)
 TABLES = {'metadata', 'profiles', 'requests', 'events'}
+LEGACY_PROFILE_COLUMNS = {'profile_id', 'profile_sha256', 'environment', 'capacity'}
+PROFILE_COLUMNS = LEGACY_PROFILE_COLUMNS | {'fairness_policy'}
 
 
 def _json(value):
@@ -47,15 +53,23 @@ class AdmissionLedger:
             tables = {r[0] for r in db.execute("SELECT name FROM sqlite_master WHERE type='table'")}
             version = db.execute('PRAGMA user_version').fetchone()[0]
             if tables or version:
-                if tables != TABLES or version != 1:
+                if tables != TABLES or version not in (1, 2):
                     raise ValueError('Unknown admission database schema')
-                recorded_version = db.execute("SELECT value FROM metadata WHERE key='version'").fetchone()
-                if recorded_version is None or recorded_version[0] != VERSION:
+                # v1 databases keep exactly their v1 semantics; v2 adds only the
+                # declared per-profile fairness policy. Unknown versions fail visibly.
+                expected = LEGACY_VERSION if version == 1 else VERSION
+                recorded = db.execute("SELECT value FROM metadata WHERE key='version'").fetchone()
+                if recorded is None or recorded[0] != expected:
                     raise ValueError('Unknown admission database version')
+                columns = {row[1] for row in db.execute('PRAGMA table_info(profiles)')}
+                if columns != (LEGACY_PROFILE_COLUMNS if version == 1 else PROFILE_COLUMNS):
+                    raise ValueError('Unknown admission database schema')
+                self.contract = expected
             else:
                 db.execute('CREATE TABLE metadata (key TEXT PRIMARY KEY, value TEXT NOT NULL)')
                 db.execute('CREATE TABLE profiles (profile_id TEXT PRIMARY KEY, profile_sha256 TEXT NOT NULL, '
-                           'environment TEXT NOT NULL, capacity INTEGER NOT NULL CHECK(capacity BETWEEN 1 AND 1024))')
+                           'environment TEXT NOT NULL, capacity INTEGER NOT NULL CHECK(capacity BETWEEN 1 AND 1024), '
+                           'fairness_policy TEXT NOT NULL)')
                 db.execute('CREATE TABLE requests (request_id TEXT PRIMARY KEY, profile_id TEXT NOT NULL, '
                            'intent_sha256 TEXT NOT NULL, request_json TEXT NOT NULL, record_json TEXT NOT NULL, '
                            'slots TEXT NOT NULL, deadline_us INTEGER NOT NULL, '
@@ -67,7 +81,8 @@ class AdmissionLedger:
                 db.execute('CREATE TABLE events (event_id INTEGER PRIMARY KEY, request_id TEXT NOT NULL, '
                            'at_us INTEGER NOT NULL, state TEXT NOT NULL, detail TEXT NOT NULL)')
                 db.execute('INSERT INTO metadata VALUES (?, ?)', ('version', VERSION))
-                db.execute('PRAGMA user_version=1')
+                db.execute('PRAGMA user_version=2')
+                self.contract = VERSION
 
     @contextmanager
     def _connection(self):
@@ -110,10 +125,9 @@ class AdmissionLedger:
         return db.execute("SELECT COALESCE(SUM(slots), 0) FROM requests WHERE profile_id=? "
                           "AND state IN ('reserved','dispatching','unknown')", (profile_id,)).fetchone()[0]
 
-    @staticmethod
-    def _view(row):
+    def _view(self, row):
         record = json.loads(row['record_json'])
-        return dict(schema_version=VERSION, origin='synthetic_experiment', request_id=row['request_id'],
+        return dict(schema_version=self.contract, origin='synthetic_experiment', request_id=row['request_id'],
                     profile_id=row['profile_id'], profile_sha256=record['profile_sha256'],
                     record_id=record['record_id'], state=row['state'], slots=int(row['slots']),
                     deadline_at=_iso(row['deadline_us']), reasons=json.loads(row['reasons']),
@@ -139,21 +153,36 @@ class AdmissionLedger:
             state = 'unknown' if row['state'] == 'dispatching' else 'expired'
             self._transition(db, row['request_id'], state, now, ['deadline_elapsed'])
 
-    def configure(self, profile_id, profile_sha256, environment, capacity, *, as_of=None):
+    def configure(self, profile_id, profile_sha256, environment, capacity, *, fairness_policy=None,
+                  as_of=None):
         if (not _text(profile_id) or not _text(environment) or not isinstance(profile_sha256, str)
                 or not re.fullmatch(r'[0-9a-f]{64}', profile_sha256)
                 or type(capacity) is not int or not 1 <= capacity <= 1024):
             raise ValueError('Invalid local budget configuration')
+        if fairness_policy not in (None, 'none', FAIRNESS_POLICY):
+            raise ValueError('Unknown fairness policy declaration')
+        if fairness_policy not in (None, 'none') and self.contract == LEGACY_VERSION:
+            raise ValueError('Fairness policy requires the v2 admission contract')
         with self._transaction(as_of, timed=True) as (db, now):
             old = db.execute('SELECT * FROM profiles WHERE profile_id=?', (profile_id,)).fetchone()
-            binding = (profile_id, profile_sha256, environment, capacity)
+            if self.contract == LEGACY_VERSION:
+                binding = (profile_id, profile_sha256, environment, capacity)
+                if old is not None and tuple(old) == binding:
+                    return {**dict(old), 'fairness_policy': 'none', 'authorizes_execution': False}
+                if self._held(db, profile_id):
+                    raise ValueError('Cannot reconfigure a profile with held capacity')
+                db.execute('INSERT OR REPLACE INTO profiles VALUES (?, ?, ?, ?)', binding)
+                return dict(profile_id=profile_id, profile_sha256=profile_sha256, environment=environment,
+                            capacity=capacity, fairness_policy='none', authorizes_execution=False)
+            policy = 'none' if fairness_policy is None else fairness_policy
+            binding = (profile_id, profile_sha256, environment, capacity, policy)
             if old is not None and tuple(old) == binding:
                 return {**dict(old), 'authorizes_execution': False}
             if self._held(db, profile_id):
                 raise ValueError('Cannot reconfigure a profile with held capacity')
-            db.execute('INSERT OR REPLACE INTO profiles VALUES (?, ?, ?, ?)', binding)
+            db.execute('INSERT OR REPLACE INTO profiles VALUES (?, ?, ?, ?, ?)', binding)
             return dict(profile_id=profile_id, profile_sha256=profile_sha256, environment=environment,
-                        capacity=capacity, authorizes_execution=False)
+                        capacity=capacity, fairness_policy=policy, authorizes_execution=False)
 
     @staticmethod
     def _proposal(request, record, proposal):
@@ -219,9 +248,30 @@ class AdmissionLedger:
             reasons = self._screen(db, request, record, deadline, now)
             if reasons:
                 return self._transition(db, request.request_id, 'rejected', now, reasons)
-            capacity = db.execute('SELECT capacity FROM profiles WHERE profile_id=?', (record.profile_id,)).fetchone()[0]
-            if self._held(db, record.profile_id) + request.requested_concurrency > capacity:
+            profile = db.execute('SELECT * FROM profiles WHERE profile_id=?', (record.profile_id,)).fetchone()
+            capacity = profile['capacity']
+            held = self._held(db, record.profile_id)
+            if held + request.requested_concurrency > capacity:
                 return self._transition(db, request.request_id, 'deferred', now, ['local_budget_full'])
+            if self.contract != LEGACY_VERSION and profile['fairness_policy'] == FAIRNESS_POLICY:
+                # Declared wide-request floor with bounded yielding
+                # (sdavl.admission-fairness/v2.1): while a request's own deferral count is
+                # below the declared patience, a fitting request is admitted only if it
+                # leaves enough free capacity for the widest other waiting request to still
+                # fit. Aged requests no longer yield; the floor defers, never enqueues,
+                # preempts or reorders equal-width requests.
+                deferrals = db.execute(
+                    "SELECT COUNT(*) FROM events WHERE request_id=? AND state='deferred'",
+                    (request.request_id,)).fetchone()[0]
+                if deferrals < FAIRNESS_PATIENCE:
+                    widest = db.execute(
+                        "SELECT MAX(CAST(slots AS INTEGER)) FROM requests "
+                        "WHERE profile_id=? AND state='deferred' AND request_id!=?",
+                        (record.profile_id, request.request_id)).fetchone()[0]
+                    if (widest is not None and widest > request.requested_concurrency
+                            and held + request.requested_concurrency + widest > capacity):
+                        return self._transition(db, request.request_id, 'deferred', now,
+                                                [FAIRNESS_DEFERRED])
             return self._transition(db, request.request_id, 'reserved', now)
 
     def begin_dispatch(self, request_id, *, as_of=None):
@@ -280,8 +330,11 @@ class AdmissionLedger:
             if profile is None:
                 raise ValueError('Unknown profile')
             held = self._held(db, profile_id)
+            policy = ('none' if self.contract == LEGACY_VERSION
+                      else profile['fairness_policy'])
             return dict(profile_id=profile_id, capacity=profile['capacity'], held_slots=held,
-                        available_slots=profile['capacity'] - held, authorizes_execution=False,
+                        available_slots=profile['capacity'] - held, fairness_policy=policy,
+                        authorizes_execution=False,
                         requests=[self._view(row) for row in db.execute(
                             'SELECT * FROM requests WHERE profile_id=? ORDER BY request_id', (profile_id,))])
 
