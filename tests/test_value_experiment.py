@@ -183,12 +183,13 @@ class SimulationBehaviorTests(unittest.TestCase):
         self.assertEqual(result['summary']['accepted_extractions'], 5)
 
     def test_deferrals_retry_at_the_declared_cadence_and_miss_the_deadline(self):
-        fillers = ([make_task(f'C{i}', arrival=0, responses=stubs(make_task(f'C{i}'), elapsed=5000))
+        fillers = ([make_task(f'C{i}', arrival=0, deadline=10000,
+                              responses=stubs(make_task(f'C{i}'), elapsed=5000))
                     for i in range(4)]
-                   + [make_task(f'G{i}', sensitivity='private', arrival=0,
+                   + [make_task(f'G{i}', sensitivity='private', arrival=0, deadline=10000,
                                 responses=stubs(make_task(f'G{i}'), elapsed=5000,
                                                 profiles=('gpu-private',))) for i in range(4)]
-                   + [make_task(f'S{i}', sensitivity='public', arrival=0,
+                   + [make_task(f'S{i}', sensitivity='public', arrival=0, deadline=10000,
                                 responses=stubs(make_task(f'S{i}'), elapsed=5000,
                                                 profiles=('gpu-shared',))) for i in range(4)])
         probe = make_task('P', arrival=50, deadline=1500, responses=stubs(make_task('P'), elapsed=100))
@@ -253,9 +254,8 @@ class SimulationBehaviorTests(unittest.TestCase):
         self.assertEqual(rows_by_task(ladder_first)['A']['selected_profile'], 'gpu-private')
         self.assertEqual(rows_by_task(adaptive_first)['A']['selected_profile'], 'cpu-basic')
 
-        fillers = [make_task(f'F{i}', arrival=0,
-                             responses=stubs(make_task(f'F{i}'), elapsed=1000,
-                                             profiles=('gpu-private',))) for i in range(4)]
+        fillers = [make_task(f'F{i}', arrival=0, deadline=2000,
+                             responses=stubs(make_task(f'F{i}'), elapsed=1000)) for i in range(4)]
         probe = make_task('P', arrival=50, deadline=2000, responses=stubs(make_task('P')))
         workload = mini_workload(fillers + [probe])
         ladder = run_mini(workload, 'ladder')
@@ -387,28 +387,29 @@ class ThresholdRuleTests(unittest.TestCase):
         self.assertEqual(self.evaluate(levels)['status'], 'GREEN')
 
     def test_benefit_missed_without_harm_is_amber(self):
-        levels = clean_levels(high=('adaptive', arm_summary(extractions=54, reviews=10,
-                                                            abstained=16, missed=15)))
+        levels = clean_levels(high=('adaptive', arm_summary(extractions=50, reviews=8,
+                                                            abstained=17, missed=20)))
         result = self.evaluate(levels)
         self.assertEqual(result['status'], 'AMBER')
         self.assertTrue(any(check['id'] == 'T1' and not check['passed'] for check in result['checks']))
 
     def test_harm_on_the_primary_metric_is_red(self):
-        levels = clean_levels(high=('adaptive', arm_summary(extractions=40, reviews=10,
-                                                            abstained=20, missed=20)))
+        levels = clean_levels(high=('adaptive', arm_summary(extractions=39, reviews=10,
+                                                            abstained=26, missed=20)))
         result = self.evaluate(levels)
         self.assertEqual(result['status'], 'RED')
         self.assertTrue(any(check['id'] == 'T2' and not check['passed'] for check in result['checks']))
 
     def test_reviewer_effort_breach_is_red(self):
-        levels = clean_levels(low=('adaptive', arm_summary(extractions=40, reviews=20)))
+        levels = clean_levels(low=('adaptive', arm_summary(extractions=40, reviews=20,
+                                                           abstained=15)))
         result = self.evaluate(levels)
         self.assertEqual(result['status'], 'RED')
         self.assertTrue(any(check['id'] == 'T4' and not check['passed'] for check in result['checks']))
 
     def test_unresolved_breach_is_red(self):
         levels = clean_levels(saturated=('adaptive', arm_summary(extractions=40, reviews=0,
-                                                                 abstained=30)))
+                                                                 abstained=30, missed=25)))
         result = self.evaluate(levels)
         self.assertEqual(result['status'], 'RED')
         self.assertTrue(any(check['id'] == 'T5' and not check['passed'] for check in result['checks']))
