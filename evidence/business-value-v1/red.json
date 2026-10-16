@@ -1,0 +1,22 @@
+{
+  "started_at": "2026-10-16T14:48:27.583605+00:00",
+  "baseline_revision": "74ada535c39115e7c9a46860d7c93d4565e9148d",
+  "command": [
+    "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/.venv/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_value_experiment.py",
+    "-v"
+  ],
+  "exit_code": 1,
+  "failure_scope": "Missing sdavl.value_workload and sdavl.value_experiment modules before implementation; the intended behaviors are specified by the failing tests.",
+  "file_sha256": {
+    "tests/test_value_experiment.py": "d4f3004e3c9256e5418410fc5896835f2058c6b59c012e3302c162ca079f2591",
+    "docs/business-value-protocol-v1.md": "dec5e18642d0a9895281119f42a9c56fe6799f72c03337728640fc7421551e45"
+  },
+  "output_sha256": "4ff4edb2a9fc989b82d0cceef3cbeafa253207445b89b6dc3bfc74a8c6f19be7"
+}
