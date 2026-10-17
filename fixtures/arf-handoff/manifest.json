@@ -1,0 +1,27 @@
+{
+  "experiment": "arf-capability-handoff-pair/v1",
+  "origin": "byte_identical_copies_of_arf_golden_fixtures",
+  "purpose": "Cross-repo fixture pair retained per arf-integration-protocol-v1: both repositories retain a byte-level fixture plus compatibility and refusal checks before any live import. arf!'s scripts/audit_upstream_pins.py verifies byte identity against its own tests/fixtures/capability_handoff.",
+  "validator": "command_center.capability_handoff.validate_handoff (arf! repository)",
+  "consumer_compatibility": "UNPROVEN: this repository's selector accepts capability-record/v0alpha1-synthetic only. These fixtures exercise arf!'s proposed measured-capability-handoff/v0-proposed boundary; no record has been forwarded between repositories.",
+  "fixture_sha256": {
+    "execution-authority.json": "d5a785071f3e28cb9ff08413bfe9812f0d4cba0ef6fa1f1aa320de3a4bbc57c5",
+    "expiry.json": "36a1176b61646c8e8df9f07dd3531b7984364428973efa3424d02b238150ab7f",
+    "failed-quality.json": "f3ade6a625765f3917aa3c5d78d0a1a1d8b2703b89ef6bc24b0098abbb9d444b",
+    "proposed-valid.json": "1e9778a9c5d46cba0c17dbc5d9e50539dc2811d4893b54f20b851e15763215af",
+    "receipt.json": "ff7067e6d02f33f131d8d60c9866f4aa93a8aef2bdd18e57f55287369edc8db0",
+    "revoked.json": "cb85362a63b54c61ea6f4bb0ea33c3e1b73cce2e0930fceaf5e0cf1f319e8985",
+    "synthetic-version.json": "7f1648342e43725723d8c5cdc631c459987105c1fb6195357d96a5ee94530197",
+    "wrong-target.json": "054caaf617d00514792832b0ce2913ba22c5f4e25a743e6fa6ce737867ae2830"
+  },
+  "positive": "proposed-valid.json + receipt.json",
+  "negative": [
+    "synthetic-version",
+    "failed-quality",
+    "revoked",
+    "expiry",
+    "wrong-target",
+    "execution-authority"
+  ],
+  "note": "Offline illustrative fixtures; no live model evaluation produced them. Acceptance never establishes qualification, producer authentication or execution authority."
+}

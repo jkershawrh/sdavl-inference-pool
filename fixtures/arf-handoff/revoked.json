@@ -1,0 +1,50 @@
+{
+  "schema_version": "measured-capability-handoff/v0-proposed",
+  "record_id": "fixture-folsom-coding-001",
+  "evidence_class": "offline_fixture",
+  "preference_rank": 1,
+  "status": "revoked",
+  "authorizes_execution": false,
+  "receipt_sha256": "ff7067e6d02f33f131d8d60c9866f4aa93a8aef2bdd18e57f55287369edc8db0",
+  "scope": {
+    "source_repository": "fixture://producer",
+    "source_revision": "fixture-001",
+    "target": "rhgaudi3s2",
+    "environment": "folsom",
+    "model_id": "fixture-coder",
+    "model_revision": "fixture-model-1",
+    "workload_id": "bounded-coding",
+    "rubric_revision": "fixture-rubric-1",
+    "input_unit": "tokens",
+    "data_class": "public",
+    "source_sha256": "41cf6794ba4200b839c53531555f0f3998df4cbb01a4d5cb0b94e3ca5e23947d",
+    "profile_sha256": "1900eab6c028483d7126599ee6f50de0d27907b5c65fa90524580b4b0f9852b0",
+    "prompt_sha256": "cf07194ee232eb531e15f690000d19846dea69cf05504782658afcfacb9228a2",
+    "verifier_sha256": "88c9eae68eb300b2971a2bec9e5a26ff4179fd661d6b7d861e4c6557b9aaee14",
+    "dataset_sha256": "b277fd623676a525c29b9eb155afc8c9010681814ceafb2d7627f47b9a232576",
+    "rubric_sha256": "49672f0ef3b3a542b3b86b475936cc9adf1ddf60369e9b120ba33900294c99d8"
+  },
+  "qualification": {
+    "observed_at": "2026-10-15T11:00:00Z",
+    "expires_at": "2026-10-16T11:00:00Z",
+    "quality": "passed",
+    "total_cases": 30,
+    "accepted_cases": 29,
+    "minimum_accepted_cases": 27,
+    "critical_failures": 0
+  },
+  "load_points": [
+    {
+      "concurrency": 1,
+      "input_size_max": 4096,
+      "response_p95_ms": 1000,
+      "quality": "passed"
+    },
+    {
+      "concurrency": 2,
+      "input_size_max": 4096,
+      "response_p95_ms": 2000,
+      "quality": "passed"
+    }
+  ]
+}
