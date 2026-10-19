@@ -1,0 +1,17 @@
+{
+  "schema_version": "portable-document-pilot/v1",
+  "declared_on": "2026-10-19",
+  "hypothesis": "A bounded document workflow can consume signed, scope-bound Fabric measurements, select within the observed client load envelope, execute inference, independently verify output as data, and retain accepted or review outcomes without any application-host integration.",
+  "scope": "assisted engineering pilot on authored fictional purchase-order field grammar",
+  "qualification": {"cases": 12, "client_concurrency": [1, 2], "model_calls": 24, "required_correct_per_load": 12, "deadline_ms": 30000, "retries": 0},
+  "confirmation": {"fresh_to_target_model_cases": 12, "client_concurrency": 1, "model_calls_max": 12, "required_correct": 12, "workflow_deadline_ms": 35000, "retries": 0},
+  "baseline": "deterministic parser of the exact same published field grammar on all 24 case identities; preserve all correct extractions and review outcomes",
+  "mechanics_gate": "all planned cases retained, exact input/profile/procedure/contract bindings, signature and separately pinned public key, complete timing and verification records, zero external actions",
+  "negative_controls": ["tampered packet", "unknown issuer", "revoked record", "expired record", "wrong task", "stale capacity observation", "unsupported concurrency", "missing or oversized input", "fabricated answer", "duplicate field"],
+  "stop_rules": "No retry or repair of measured responses. Failed qualification blocks live consumer confirmation. Endpoint or fingerprint mismatch is a failed observation. A new attempt requires a new explicitly recorded experiment version; exposed cases are never relabeled fresh.",
+  "qualification_lifetime_hours": 24,
+  "producer_consumer_boundary": "workload-capability/v1 with detached Ed25519 signature and measurement receipt; no runtime-host dependency and no automatic import",
+  "unknowns": ["independent population quality", "physical CPU/GPU identity", "provider fleet capacity", "hardware resource sizing", "monetary cost", "business-value advantage", "general workflow graphs", "learning transfer", "production eligibility"],
+  "authorizes_execution": false,
+  "operator_scope": "The owner authorized this bounded model-inference experiment; records authorize no workload side effects."
+}

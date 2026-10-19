@@ -6,7 +6,7 @@ Workload-Side Inference starts with the business task: the result needed, the av
 
 This repository, `sdavl-inference-pool`, develops that approach through **SDAVL: Sense → Decide → Act → Verify → Learn**. The inference pool is logical: existing capabilities can serve workloads without physically moving models to each application.
 
-**Current status:** an executable offline prototype. Capability selection, task-specific verification, bounded candidate memory and a local capacity-reservation ledger are implemented as experiments. The [validation rubric](docs/engineering-validation.md) reports engineering checks separately from unproven product claims. Live dispatch, production admission, broad scalability and measurable business benefit remain to be validated.
+**Current status:** an executable research prototype, with original offline experiments and an opt-in [portable document onboarding pilot](docs/portable-workflow-v1.md). Capability selection, task-specific verification, bounded candidate memory and a local capacity-reservation ledger are implemented as experiments. The [validation rubric](docs/engineering-validation.md) reports engineering checks separately from unproven product claims. Live dispatch, production admission, broad scalability and measurable business benefit remain to be validated.
 
 ## The business problem
 
@@ -78,7 +78,7 @@ Three separate inputs keep qualification distinct from current conditions:
 
 The selector checks exact scope and configuration matches, qualification freshness and explicit quality status. When fresh capacity is available, it checks **existing in-flight work plus requested concurrency** against an exact evidenced load point. It does not interpolate untested concurrency levels. A p95 within a deadline is a screening condition; the verifier separately checks whether the returned answer met its deadline.
 
-Selections include rejection reasons and always retain `authorizes_execution=false`. A deferral does not enqueue work, and a capacity snapshot does not reserve it. The current records and observations are synthetic, trusted development inputs; their digests do not authenticate producers or establish truth.
+Selections include rejection reasons and always retain `authorizes_execution=false`. A deferral does not enqueue work, and a capacity snapshot does not reserve it. The original records and observations are synthetic development inputs. The separate [portable measured-pilot interface](docs/portable-workflow-v1.md) authenticates a prospectively pinned issuer and checks complete measurements; neither hashes nor signatures establish independent truth.
 
 An optional [local admission ledger](docs/admission-protocol-v1.md) now reserves a dedicated experiment budget atomically across cooperating processes. It permits one dispatch-intent claim per request, retains deferrals, and keeps uncertain calls counted after cancellation, timeout or restart. It remains provider and workload agnostic and makes no model calls. Its synthetic qualification records and local budget do not establish real server capacity or authorize execution.
 
@@ -90,13 +90,13 @@ See the [draft capability contract](docs/capability-record-draft.md) for exact s
 
 [Governed Agent Fabric](https://github.com/jkershawrh/governed-agent-fabric) is a separate qualification project. Its responsibility is to establish what a procedure/model/runtime configuration has demonstrated. Workload-Side Inference's responsibility is to use appropriate qualification evidence for a current task and verify the result.
 
-There is no runtime dependency, service connection or implemented record exporter between the repositories. The proposed handoff is a versioned capability record. The prototype can run independently of a particular evidence producer, agent framework, serving platform or cluster.
+There is no runtime dependency or shared service between the repositories. The opt-in portable pilot uses a signed, versioned capability packet with complete measurement receipts and explicit issuer trust. The prototype can run independently of a particular evidence producer, agent framework, serving platform or cluster.
 
-Fabric's [maintained qualification status](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/status.md) records the current evidence and next gate. Its latest fresh-quality requirement has not passed, and confirmation remains conditional on a complete passing qualification. No result is imported as an admitted capability here. Different tasks, rubrics and reference versions require explicit compatibility checks.
+Fabric's [maintained qualification status](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/status.md) records the current evidence and next gate. The earlier clause workload's fresh-quality requirement failed and its source archive is exhausted. Its results are not admitted here. The new portable document pilot has its own contract, cases and admission boundary; its current result is tracked in the [status page](docs/gap-closure.md). Different tasks, rubrics and reference versions require explicit compatibility checks.
 
 The included Cascade adapter supports scoped advisory memory with evidence-revision checks, expiry and revocation. Retrieval strength is not confidence or authority. The vendored engine is a frozen proof snapshot with [license and provenance](vendor/README.md), not qualification of the current upstream release.
 
-An optional [three-way clause adapter](docs/clause-adapter-protocol-v1.md) now supplies category-specific requests and reference-based answer checks through the unchanged selector. It binds category, excerpt, request, profile, rubric and deadline, and separates correct review from automatic completion. Its component checks pass in the retained engineering evaluation. This is an offline adapter with authored references; the versioned producer handoff, live dispatch and compatible quality/load evidence remain unimplemented.
+An optional [three-way clause adapter](docs/clause-adapter-protocol-v1.md) now supplies category-specific requests and reference-based answer checks through the unchanged selector. It binds category, excerpt, request, profile, rubric and deadline, and separates correct review from automatic completion. Its component checks pass in the retained engineering evaluation. This clause adapter remains offline with authored references. The separate portable document pilot does not qualify or import clause evidence.
 
 ## What the current evidence shows
 

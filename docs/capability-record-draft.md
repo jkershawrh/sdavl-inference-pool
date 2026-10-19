@@ -1,5 +1,7 @@
 # Draft capability-record consumer
 
+This page describes the original synthetic API. The separate [measured-pilot interface](portable-workflow-v1.md) has explicit signatures and receipt validation; it does not relabel these fixtures as measured evidence.
+
 This is an experimental consumer-side schema, **not an agreed or implemented Fabric export**. Its `origin` is restricted to `synthetic_fixture` and its version explicitly includes `synthetic`. No production admission or evidence authentication is implemented.
 
 The executable definitions are in `sdavl/capability_selection.py`; JSON Schema snapshots are in `contracts/`. Keep schema and behavior changes versioned and review producer/consumer compatibility before implementing a real bridge.

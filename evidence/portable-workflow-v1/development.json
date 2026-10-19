@@ -1,0 +1,38 @@
+{
+  "schema_version": "portable-pilot-development/v1",
+  "baseline_revision": "38b5e2a73d69d5ee7ba8fed167c034c24e4ecf83",
+  "methods": {
+    "TDD": "New interface and runner tests preceded implementation. Initial RED is missing-interface evidence only, not a claim of behavioral regression. Dependency setup failure retained separately.",
+    "EDD": "Prospective protocol fixes 24 qualification calls and 12 separate execution cases, strict correctness/deadlines, complete denominator, deterministic baseline, no retry.",
+    "CDD": "Versioned signed packet, independent issuer pin, receipt/source/profile/procedure binding, exact measured load and explicit refusal semantics.",
+    "BDD": "Valid selection, verify/review/reject, bad signature, unknown issuer, expiry/revocation, wrong scope, stale availability, unsupported load, malformed model responses and URL credentials.",
+    "CBT": "Measured contract, source verifier, bounded transport and shared selection tested independently, plus cross-repository fabricated-packet compatibility."
+  },
+  "red_test_source_sha256": {
+    "measured_interface": "a6044b9d123cc65738baa0df6c8c8bf39ed970e0d493372a2ccb0915b2dd58f0",
+    "document_workflow": "4b17f64c1af2d35a5a6956b5a24f1c60639636f1fec0bedfae1902a93d854ec3"
+  },
+  "software_gate": {
+    "engineering": "GREEN",
+    "process": "GREEN",
+    "product": "AMBER"
+  },
+  "test_count": 259,
+  "matrix": "engineering-release/matrix.json",
+  "source_sha256": {
+    "sdavl/measured_capability.py": "cd8457d6276fe6506493e871bab3bc842511a9aeab3defffb5f2a38aae3eaca5",
+    "sdavl/document_onboarding.py": "cfe4ec4ea1cc92512a0d35ee0b950ced5cc719e00d70a073f4b59d8517346e5f",
+    "sdavl/portable_transport.py": "060bfd93a9801a86c44faf1dab4f4eefa643e4353e2a4fd8cb4bfada9635d438",
+    "sdavl/capability_selection.py": "d767c2abe608ff07554d2595bab920480e9026bb2a671572bb515422b1eeb222",
+    "tests/test_measured_capability.py": "bdfb64a852cc6bca3cbdb925ba45b85f20306c9d6f3a0dabc1f812fc0ef32054",
+    "tests/test_document_onboarding.py": "6ea23ece5adb7a1052ab8589c84331d00c8f2e3d8f83c7e9f4a0299cb9c3bb72",
+    "contracts/workload-capability-v1.schema.json": "aef934d76db0cc54b6c54e8eacf9c419140e40508fa877a8fede9da952e5be75",
+    "contracts/document-intake-procedure-v1.json": "fabc8ed3d192c9a2e288bda8a7b014c5fd680a39015d68a1cda95f66ded1145e",
+    "contracts/document-intake-cases-v1.json": "6348fd95cfdf0964a7497ee47f9a2100cd437294210f2a3c0a9500b7ec78d5df",
+    "contracts/portable-document-pilot-v1.json": "d2c838281543003179496b820060f76694c667e35886d33f885411fb7062b2a9",
+    "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53"
+  },
+  "measurement_status": "not run at this development snapshot",
+  "model_calls": 0,
+  "authorizes_execution": false
+}

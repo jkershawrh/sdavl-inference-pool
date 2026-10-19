@@ -50,3 +50,5 @@ Frozen source-bound documents and raw evidence remain unchanged. Later decisions
 - [Documentation maintenance — October 15, 2026](../evidence/documentation-maintenance-v1/README.md)
 
 - [October 19 collector repair: genuine RED/GREEN and complete matrix](../evidence/review-repairs-v1/record.json)
+
+- [Portable measured-document onboarding pilot v1](portable-workflow-v1.md)

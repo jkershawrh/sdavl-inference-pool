@@ -1,0 +1,9 @@
+{
+  "context": "Fabricated contract fixture; zero real model calls; not qualification evidence",
+  "producer_export_consumer_import": "passed",
+  "record_id": "fixture-only-no-measurement",
+  "schema_sha256": "aef934d76db0cc54b6c54e8eacf9c419140e40508fa877a8fede9da952e5be75",
+  "source_fixture_sha256": "e5df8b2a00cf050a225c083768d93c6ec0d440e56fc96e90a17a0f3d19a0e8d4",
+  "model_calls": 0,
+  "authorizes_execution": false
+}

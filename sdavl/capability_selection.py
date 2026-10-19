@@ -171,6 +171,15 @@ def select(request, records, observations, as_of, fixed_profile=None,
     request = TaskRequest.model_validate(request)
     records = [CapabilityRecord.model_validate(r) for r in records]
     observations = [Availability.model_validate(s) for s in observations]
+    return _select_validated(request, records, observations, as_of, fixed_profile,
+                             selection_policy, origin='synthetic_experiment')
+
+
+def _select_validated(request, records, observations, as_of, fixed_profile=None,
+                      selection_policy='preference-v1', *, origin):
+    """Shared rules after a version-specific boundary has validated all inputs."""
+    if selection_policy not in SELECTION_POLICIES:
+        raise ValueError('Unknown selection policy: ' + str(selection_policy))
     now = stamp(as_of)
     for values, key in ((records, 'record_id'), (records, 'profile_id'), (observations, 'profile_id')):
         ids = [getattr(value, key) for value in values]
@@ -188,7 +197,7 @@ def select(request, records, observations, as_of, fixed_profile=None,
         if not qualification and not capacity:
             eligible.append(record)
     base = {'request_id': request.request_id, 'subject_sha256': request.subject_sha256,
-            'origin': 'synthetic_experiment', 'authorizes_execution': False,
+            'origin': origin, 'authorizes_execution': False,
             'profile_executed': False, 'capacity_reserved': False, 'queued': False,
             'assessment': assessed, 'selected_profile': None, 'selected_profile_sha256': None,
             'selection_policy': selection_policy}

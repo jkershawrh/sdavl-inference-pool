@@ -1,0 +1,13 @@
+test_execution_authority_and_production_claims_are_not_in_this_contract (test_measured_capability.MeasuredContractTests) ... ok
+test_expired_future_and_revoked_records_refused (test_measured_capability.MeasuredContractTests) ... ok
+test_failed_quality_is_retained_and_abstains (test_measured_capability.MeasuredContractTests) ... ok
+test_issuer_key_must_be_pinned_outside_packet (test_measured_capability.MeasuredContractTests) ... ok
+test_missing_duplicate_or_failed_measurements_cannot_claim_pass (test_measured_capability.MeasuredContractTests) ... ok
+test_tampered_record_receipt_and_wrong_signature_refused (test_measured_capability.MeasuredContractTests) ... ok
+test_unsupported_load_scope_and_stale_capacity_never_dispatch (test_measured_capability.MeasuredContractTests) ... ok
+test_verified_measured_packet_selects_without_synthetic_coercion_or_authority (test_measured_capability.MeasuredContractTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.027s
+
+OK

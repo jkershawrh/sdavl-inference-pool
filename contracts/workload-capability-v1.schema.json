@@ -1,0 +1,190 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "LoadPoint": {
+      "additionalProperties": false,
+      "properties": {
+        "concurrency": {
+          "exclusiveMinimum": 0,
+          "title": "Concurrency",
+          "type": "integer"
+        },
+        "input_size_max": {
+          "exclusiveMinimum": 0,
+          "title": "Input Size Max",
+          "type": "integer"
+        },
+        "response_p95_ms": {
+          "exclusiveMinimum": 0,
+          "title": "Response P95 Ms",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "concurrency",
+        "input_size_max",
+        "response_p95_ms"
+      ],
+      "title": "LoadPoint",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "workload-capability/v1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "origin": {
+      "const": "measured_authored_pilot",
+      "title": "Origin",
+      "type": "string"
+    },
+    "record_id": {
+      "minLength": 1,
+      "title": "Record Id",
+      "type": "string"
+    },
+    "profile_id": {
+      "minLength": 1,
+      "title": "Profile Id",
+      "type": "string"
+    },
+    "profile_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Profile Sha256",
+      "type": "string"
+    },
+    "task_kind": {
+      "minLength": 1,
+      "title": "Task Kind",
+      "type": "string"
+    },
+    "rubric_revision": {
+      "minLength": 1,
+      "title": "Rubric Revision",
+      "type": "string"
+    },
+    "environment": {
+      "minLength": 1,
+      "title": "Environment",
+      "type": "string"
+    },
+    "sensitivities": {
+      "items": {
+        "enum": [
+          "public",
+          "private"
+        ],
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Sensitivities",
+      "type": "array"
+    },
+    "input_unit": {
+      "enum": [
+        "characters",
+        "tokens",
+        "bytes",
+        "items"
+      ],
+      "title": "Input Unit",
+      "type": "string"
+    },
+    "observed_at": {
+      "title": "Observed At",
+      "type": "string"
+    },
+    "expires_at": {
+      "title": "Expires At",
+      "type": "string"
+    },
+    "quality": {
+      "enum": [
+        "passed",
+        "failed",
+        "unknown"
+      ],
+      "title": "Quality",
+      "type": "string"
+    },
+    "load_points": {
+      "items": {
+        "$ref": "#/$defs/LoadPoint"
+      },
+      "title": "Load Points",
+      "type": "array"
+    },
+    "preference_rank": {
+      "minimum": 0,
+      "title": "Preference Rank",
+      "type": "integer"
+    },
+    "authorizes_execution": {
+      "const": false,
+      "default": false,
+      "title": "Authorizes Execution",
+      "type": "boolean"
+    },
+    "issuer_id": {
+      "minLength": 1,
+      "title": "Issuer Id",
+      "type": "string"
+    },
+    "receipt_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Receipt Sha256",
+      "type": "string"
+    },
+    "protocol_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Protocol Sha256",
+      "type": "string"
+    },
+    "procedure_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Procedure Sha256",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "active",
+        "revoked"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "production_qualified": {
+      "const": false,
+      "title": "Production Qualified",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "origin",
+    "record_id",
+    "profile_id",
+    "profile_sha256",
+    "task_kind",
+    "rubric_revision",
+    "environment",
+    "sensitivities",
+    "input_unit",
+    "observed_at",
+    "expires_at",
+    "quality",
+    "load_points",
+    "preference_rank",
+    "issuer_id",
+    "receipt_sha256",
+    "protocol_sha256",
+    "procedure_sha256",
+    "status",
+    "production_qualified"
+  ],
+  "title": "MeasuredCapability",
+  "type": "object"
+}

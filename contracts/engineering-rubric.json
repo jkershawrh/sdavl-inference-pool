@@ -76,6 +76,14 @@
     "matrix_collection_tests": {
       "prefix": "test_validation_collection.CollectionIntegrity.",
       "minimum": 5
+    },
+    "measured_contract_tests": {
+      "prefix": "test_measured_capability.MeasuredContractTests.",
+      "minimum": 11
+    },
+    "document_onboarding_tests": {
+      "prefix": "test_document_onboarding.DocumentOnboardingTests.",
+      "minimum": 6
     }
   },
   "gates": [
@@ -317,6 +325,22 @@
       "scope": "Fresh-case comparison with and without candidate memory before promotion",
       "required_checks": [
         "independent_learning_transfer_passed"
+      ]
+    },
+    {
+      "id": "portable-measured-pilot",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "EDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Explicit signed authored-pilot record boundary and bounded source-verified document workflow. No synthetic-record coercion, production admission, provider-capacity or business-advantage claim.",
+      "required_checks": [
+        "measured_contract_tests",
+        "document_onboarding_tests"
       ]
     }
   ]

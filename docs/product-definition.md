@@ -12,13 +12,13 @@ The product question is: **given this task and current conditions, which evidenc
 
 Inputs are a task contract, the relevant document or other evidence, versioned capability records, current availability observations and a separately established permitted scope. The task contract names its output rubric and limits. Capability records describe scoped qualification evidence; they do not grant permission or prove present availability.
 
-The selection layer filters unsuitable capabilities before applying a declared preference. It records why candidates were excluded, returns a proposed selection or an explicit defer/abstain result, and uses a task-specific verifier on a returned answer. A failed answer is retained for review. The document experiment does not automatically retry, dispatch a model, reserve capacity, learn a policy or grant execution authority. A separate optional local ledger now tests capacity reservation and recovery using synthetic qualification records; it does not invoke a model.
+The selection layer filters unsuitable capabilities before applying a declared preference. It records why candidates were excluded, returns a proposed selection or an explicit defer/abstain result, and uses a task-specific verifier on a returned answer. A failed answer is retained for review. The original synthetic document experiment does not dispatch a model. The optional portable document runner performs only explicitly enabled, bounded inference, with independent source verification and no retry, workload actions or authority grant. A separate optional local ledger now tests capacity reservation and recovery using synthetic qualification records; it does not invoke a model.
 
 ## Boundary with Governed Agent Fabric
 
 [Fabric](https://github.com/jkershawrh/governed-agent-fabric) owns qualification experiments and their evidence. Workload-Side Inference consumes the resulting records and owns task-level selection and verification. Neither product owns the serving engine, fleet autoscaler or external authorization system. GCL remains a candidate governance component without an integration here. The included Cascade adapter implements bounded advisory memory using a vendored proof snapshot; it does not establish learning transfer.
 
-Keep the repositories separate. First establish the smallest useful record through an offline consumer experiment. A producer adapter and compatibility test follow when actual measured results and their export semantics are agreed. A synthetic capability record must never be represented as an issued Fabric qualification.
+Keep the repositories separate. First establish the smallest useful record through an offline consumer experiment. The separate [portable pilot](portable-workflow-v1.md) now implements a producer/consumer contract, signature checks and compatibility tests before its scoped live experiment. A synthetic capability record must never be represented as an issued Fabric qualification.
 
 ## Independence from the demonstration
 
