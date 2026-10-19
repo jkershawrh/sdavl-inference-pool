@@ -52,3 +52,5 @@ Frozen source-bound documents and raw evidence remain unchanged. Later decisions
 - [October 19 collector repair: genuine RED/GREEN and complete matrix](../evidence/review-repairs-v1/record.json)
 
 - [Portable measured-document onboarding pilot v1](portable-workflow-v1.md)
+
+- [Portable document pilot v1: failed qualification](portable-workflow-v1-results.md)

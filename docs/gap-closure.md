@@ -2,7 +2,7 @@
 
 Updated October 19, 2026. The [review repair evidence](../evidence/review-repairs-v1/record.json) records the correction to a collector bug that could mark failed subtests GREEN. The repaired collector records observed parent completion, keeps skipped/unrun checks unknown, and fails engineering on any unittest failure. The repair-only 242-test matrix passed engineering and the required process boundary; all four product gates remain AMBER. Historical results are unchanged.
 
-The next authorized milestone is the [portable document pilot](portable-workflow-v1.md). Its measured-record boundary, source verifier and supervised runner are implemented and pass the [259-test local matrix](../evidence/portable-workflow-v1/engineering-release/matrix.json); live measurement remains pending at this preparation stage. It will remain independent of application hosts. The existing synthetic selector and local ledger are not silently promoted into production admission. [Fabric's status](https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/status.md) maintains producer progress. The [documentation index](index.md) separates current guides from historical protocols and results.
+The [portable document pilot v1](portable-workflow-v1-results.md) failed producer qualification at **18/24 correct**. This consumer authenticated the failed packet and abstained with zero model calls. The [259-test local matrix](../evidence/portable-workflow-v1/engineering-release/matrix.json) passed software checks; that does not change the model failure. A separately versioned v2 will test deterministic input validation before model extraction, keeping the prior RED result and both repositories independent of application hosts.
 
 ## What is implemented
 

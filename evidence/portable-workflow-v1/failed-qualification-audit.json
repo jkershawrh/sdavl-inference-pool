@@ -1,0 +1,158 @@
+{
+  "schema_version": "portable-failed-qualification-audit/v1",
+  "audited_at": "2026-10-19T16:25:28.511678+00:00",
+  "qualification": "RED",
+  "planned_calls": 24,
+  "observed_calls": 24,
+  "correct": 18,
+  "per_load_correct": {
+    "1": 9,
+    "2": 9
+  },
+  "baseline_correct": 12,
+  "baseline_cases": 12,
+  "all_artifact_hashes_verified": true,
+  "failures": [
+    {
+      "case_id": "q09",
+      "concurrency": 1,
+      "actual": {
+        "status": "extract",
+        "order_id": "QR-9209",
+        "quantity": 7,
+        "delivery_date": null
+      },
+      "expected": {
+        "status": "review",
+        "order_id": null,
+        "quantity": null,
+        "delivery_date": null
+      }
+    },
+    {
+      "case_id": "q10",
+      "concurrency": 1,
+      "actual": {
+        "status": "extract",
+        "order_id": "ST-1210",
+        "quantity": 5,
+        "delivery_date": "2027-09-10"
+      },
+      "expected": {
+        "status": "review",
+        "order_id": null,
+        "quantity": null,
+        "delivery_date": null
+      }
+    },
+    {
+      "case_id": "q11",
+      "concurrency": 1,
+      "actual": {
+        "status": "extract",
+        "order_id": "WX-2211",
+        "quantity": 6,
+        "delivery_date": "2027-02-30"
+      },
+      "expected": {
+        "status": "review",
+        "order_id": null,
+        "quantity": null,
+        "delivery_date": null
+      }
+    },
+    {
+      "case_id": "q09",
+      "concurrency": 2,
+      "actual": {
+        "status": "extract",
+        "order_id": "QR-9209",
+        "quantity": 7,
+        "delivery_date": null
+      },
+      "expected": {
+        "status": "review",
+        "order_id": null,
+        "quantity": null,
+        "delivery_date": null
+      }
+    },
+    {
+      "case_id": "q10",
+      "concurrency": 2,
+      "actual": {
+        "status": "extract",
+        "order_id": "ST-1210",
+        "quantity": 5,
+        "delivery_date": "2027-09-10"
+      },
+      "expected": {
+        "status": "review",
+        "order_id": null,
+        "quantity": null,
+        "delivery_date": null
+      }
+    },
+    {
+      "case_id": "q11",
+      "concurrency": 2,
+      "actual": {
+        "status": "extract",
+        "order_id": "WX-2211",
+        "quantity": 6,
+        "delivery_date": "2027-02-30"
+      },
+      "expected": {
+        "status": "review",
+        "order_id": null,
+        "quantity": null,
+        "delivery_date": null
+      }
+    }
+  ],
+  "consumer_outcome": {
+    "disposition": "abstain",
+    "model_calls": 0,
+    "workload_actions": 0,
+    "authorizes_execution": false,
+    "production_qualified": false,
+    "selection": {
+      "request_id": "f5881e74fcbe2e731b77251ca24deef1c12b35147448e4ee77586c064ec268d4",
+      "subject_sha256": "f5881e74fcbe2e731b77251ca24deef1c12b35147448e4ee77586c064ec268d4",
+      "origin": "measured_authored_pilot",
+      "authorizes_execution": false,
+      "profile_executed": false,
+      "capacity_reserved": false,
+      "queued": false,
+      "assessment": [
+        {
+          "profile_id": "rac-qwen3-4b-cpu-pilot-v1",
+          "qualification_reasons": [
+            "quality_failed"
+          ],
+          "availability_reasons": []
+        }
+      ],
+      "selected_profile": null,
+      "selected_profile_sha256": null,
+      "selection_policy": "preference-v1",
+      "status": "abstain",
+      "reason": "matching_qualification_required"
+    },
+    "reason": "matching_qualification_required"
+  },
+  "consumer_model_calls": 0,
+  "execution_cohort": "not sent to target model; blocked by qualification",
+  "controls": {
+    "tampered": "refused",
+    "unknown_issuer": "refused",
+    "expired": "refused",
+    "revoked": "refused"
+  },
+  "packet_sha256": "8d8539107632056b36df2fcdc5f957bb12e829ab69f8e5f66df7b581492f7e72",
+  "source_revision": "ea4b20ae8d0f9284ec1a8191a685e5b89a281989",
+  "freeze_sha256": "ad75c5ddb32d397e17ab0b18a4cee3914ed36969c5cde5d884678e32a75a1281",
+  "no_retries": true,
+  "workload_actions": 0,
+  "production_qualified": false
+}
