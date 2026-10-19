@@ -1,0 +1,20 @@
+test_failed_call_retains_prompt_timestamps_and_single_attempt (test_support_routing.SupportRoutingTests) ... {"case_id": "fixture-case", "status": "error", "latency_ms": 2}
+ERROR
+test_invalid_queue_extra_fields_and_duplicate_json_keys_are_not_proposals (test_support_routing.SupportRoutingTests) ... ok
+test_matrix_snapshot_binds_optional_classifier_dependencies (test_support_routing.SupportRoutingTests) ... ok
+test_messages_exclude_evaluation_labels_and_unsafe_instructions_stay_data (test_support_routing.SupportRoutingTests) ... ok
+test_signature_unknown_issuer_expiry_and_authority_are_refused (test_support_routing.SupportRoutingTests) ... ok
+test_trained_baselines_and_retrieval_use_only_supplied_training (test_support_routing.SupportRoutingTests) ... ok
+
+======================================================================
+ERROR: test_failed_call_retains_prompt_timestamps_and_single_attempt (test_support_routing.SupportRoutingTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_support_routing.py", line 30, in test_failed_call_retains_prompt_timestamps_and_single_attempt
+    self.assertEqual(routing.messages(protocol,'sample',[]),intent['prompt'])
+KeyError: 'prompt'
+
+----------------------------------------------------------------------
+Ran 6 tests in 3.682s
+
+FAILED (errors=1)

@@ -1,6 +1,9 @@
 import copy
 from datetime import datetime,timezone
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
 from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
 from cryptography.hazmat.primitives import serialization
@@ -8,6 +11,26 @@ from sdavl import support_routing as routing
 
 
 class SupportRoutingTests(unittest.TestCase):
+    def test_failed_call_retains_prompt_timestamps_and_single_attempt(self):
+        protocol={'system_message':'Classify only.', 'labels':{'a':'A'},'planned_cases':1,'experiment_id':'fixture'}
+        case={'case_id':'fixture-case','text':'sample','input_sha256':'sample-digest'}
+        payload={'inputs':[case],'training':[]}
+        baseline={'word_char_tfidf_nearest_neighbor':{'queue':'a','latency_ns':1}}
+        with TemporaryDirectory() as directory:
+            root=Path(directory); (root/'contracts').mkdir()
+            (root/'contracts/portable-pilot-issuer-v1.json').write_text('{}')
+            with patch.object(routing,'ROOT',root), patch.object(routing,'authenticate',return_value=payload), \
+                 patch.object(routing,'validate_plan',return_value=protocol), patch.object(routing,'source_pin',return_value={'sha256':{}}), \
+                 patch.object(routing,'Baselines') as engine, patch.object(routing,'complete',side_effect=ValueError('failure')) as complete:
+                engine.return_value.predict.return_value=(baseline,[]);engine.return_value.fit_ms=1
+                summary=routing.run({}, {}, root/'output')
+                row=routing.read(root/'output/fixture-case.json')
+                intent=routing.read(root/'output/fixture-case-intent.json')
+                self.assertEqual(1,summary['model_errors']); self.assertEqual(1,complete.call_count)
+                self.assertEqual(routing.messages(protocol,'sample',[]),intent['prompt'])
+                self.assertLessEqual(datetime.fromisoformat(intent['started_at']),datetime.fromisoformat(row['finished_at']))
+                self.assertEqual(1,row['model_calls'])
+
     def test_matrix_snapshot_binds_optional_classifier_dependencies(self):
         from sdavl.validation import snapshot
         self.assertIn('requirements-support-routing.txt', snapshot())

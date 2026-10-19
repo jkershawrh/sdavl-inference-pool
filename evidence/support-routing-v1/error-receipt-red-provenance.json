@@ -1,0 +1,9 @@
+{
+  "baseline_revision": "859d2c0",
+  "reason": "Failed-call receipt omitted exact prompt and per-case timestamps; observed before any live measurement.",
+  "sha256": {
+    "tests/test_support_routing.py": "e7a09aec433c47b02d7b65fae6c5c65a315ea06c7f18aa58d38a286bdfee836d",
+    "sdavl/support_routing.py": "e2000c9274b8ca4add5837575fdbb8764a42749104c59a2b07634eb34baee4c0",
+    "evidence/support-routing-v1/error-receipt-red.txt": "cddd1c5cef5e67e8e010464d321fbaf5d5e7929e737e9e145b4b43838592b24e"
+  }
+}

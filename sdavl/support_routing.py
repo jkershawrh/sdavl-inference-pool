@@ -221,13 +221,16 @@ def run(packet, profile, output):
         authenticate(packet, trust, datetime.now(timezone.utc).isoformat())
         baseline, examples = engine.predict(case['text'])
         write_new(output / (case['case_id'] + '-intent.json'), {'case_id': case['case_id'], 'attempt': 1,
-                  'input_sha256': case['input_sha256'], 'examples_sha256': digest(examples)})
+                  'input_sha256': case['input_sha256'], 'examples_sha256': digest(examples),
+                  'prompt': messages(protocol, case['text'], examples),
+                  'started_at': datetime.now(timezone.utc).isoformat()})
         started = time.monotonic_ns()
         try:
             model = complete(profile, protocol, case['text'], examples)
         except Exception as error:
             model = {'status': 'error', 'error_type': type(error).__name__}
         row = {'case_id': case['case_id'], 'input_sha256': case['input_sha256'], 'model': model,
+               'finished_at': datetime.now(timezone.utc).isoformat(),
                'baselines': baseline, 'retrieved_training_examples': examples, 'model_calls': 1,
                'inference_latency_ms': math.ceil((time.monotonic_ns() - started) / 1_000_000),
                'retrieval_ns': baseline['word_char_tfidf_nearest_neighbor']['latency_ns'],
