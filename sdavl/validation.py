@@ -122,7 +122,8 @@ def schema_matches(published, model_schema):
 
 
 def snapshot():
-    paths = [ROOT / 'requirements.txt', ROOT / 'CONTRIBUTING.md', ROOT / 'docs/engineering-validation.md',
+    paths = [ROOT / 'requirements.txt', ROOT / 'requirements-support-routing.txt',
+             ROOT / 'CONTRIBUTING.md', ROOT / 'docs/engineering-validation.md',
              ROOT / 'docs/document-experiment-protocol.md', ROOT / 'docs/admission-protocol-v1.md',
              ROOT / 'docs/clause-adapter-protocol-v1.md']
     if SELECTOR_HISTORY_PATH.is_file():

@@ -1,0 +1,5 @@
+{
+  "test_source_sha256": "491e634383316b9b0edaa5f0bfc77841df6746c4042d097a72d0866c80c53377",
+  "red_sha256": "c006807da7b7886f56bcf9a3813e35c2b1d90c82f22cb7e5f58711768401ec27",
+  "failure": "Optional trained-classifier dependency pins were not included in the engineering source snapshot."
+}

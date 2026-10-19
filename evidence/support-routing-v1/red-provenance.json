@@ -1,0 +1,6 @@
+{
+  "test_source": "tests/test_support_routing.py",
+  "test_sha256": "bbdb8963868f37a2b6ed6bfed53c2d8333eef32bcaa8a2fcdfdc0a8feb7f6985",
+  "red_sha256": "2641629cc195e6e246a77377b5758b4f8ce4aed9529e902c0872933ec741b72a",
+  "interpretation": "New-module import failure proves interface absence only. Positive and negative behavioral assertions run after implementation."
+}

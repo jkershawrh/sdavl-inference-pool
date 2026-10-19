@@ -1,0 +1,32 @@
+{
+  "scope": "Development checks before any support-routing evaluation case was selected or measured",
+  "baseline_revision": "28753cf5a32b389d61b62dc1fcc67c03a96e3200",
+  "TDD": {
+    "component_red": "component-red.txt",
+    "component_red_scope": "New interface absent; not a behavioral regression claim",
+    "dependency_regression_red": "dependency-binding-red.txt",
+    "dependency_regression": "Optional classifier requirements omitted from evidence snapshot; regression fails before implementation fix",
+    "green": "engineering/tests.txt",
+    "tests_passed": 266
+  },
+  "EDD": "Prospective protocol freezes independent upstream labels, three baselines, 72 planned cases and value/quality thresholds; no real model observation at this point",
+  "CDD": "Signed research plan, pinned independent issuer, bounded expiry, committed source and profile binding; no qualified capability exported",
+  "BDD": "Proposal and malformed output; invalid issuer/expiry/authority; missing labels and denominator; model must beat every baseline",
+  "CBT": "Consumer classifier/retrieval/prompt/proposal boundary tests separate from producer selection/scoring tests",
+  "engineering_gate": "GREEN",
+  "process_gate": "GREEN",
+  "product_gate": "AMBER",
+  "workload_actions": 0,
+  "production_qualified": false,
+  "artifact_sha256": {
+    "dependency-binding-provenance.json": "11c9b0061b9dc8d1b716f09bd36e8d79c545a4c67ba736bd60fe8ca681cd1162",
+    "component-red.txt": "2641629cc195e6e246a77377b5758b4f8ce4aed9529e902c0872933ec741b72a",
+    "red-provenance.json": "f91d7359f0713f1d02b0f45c4e34441a68da28fa321d9aac54cad3def0926536",
+    "component-green.txt": "a741122d9e9218822160010314068503977aa3eccbfff8f33606f05361ba02bf",
+    "validation-console.txt": "b7f1504b05558bd5f11fac865015f5d7e6c083da25d852a11fd1d510b26768c5",
+    "dependency-binding-red.txt": "c006807da7b7886f56bcf9a3813e35c2b1d90c82f22cb7e5f58711768401ec27",
+    "engineering/document-experiment.json": "1a998f030f64e740e10065e53f07ebd79e6f4e7a60e92ce87531cb963abf1bbf",
+    "engineering/tests.txt": "0ccfb3f8b8a6082abd4b56b5c2d58e26f3ef0a954781c5b489710f673ecafad3",
+    "engineering/matrix.json": "803504a9fb362a6b072349bb7520d1c9111c74c869f6bd75ba79876c29a93c68"
+  }
+}

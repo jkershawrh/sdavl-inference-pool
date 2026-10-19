@@ -1,0 +1,9 @@
+test_invalid_queue_extra_fields_and_duplicate_json_keys_are_not_proposals (test_support_routing.SupportRoutingTests) ... ok
+test_messages_exclude_evaluation_labels_and_unsafe_instructions_stay_data (test_support_routing.SupportRoutingTests) ... ok
+test_signature_unknown_issuer_expiry_and_authority_are_refused (test_support_routing.SupportRoutingTests) ... ok
+test_trained_baselines_and_retrieval_use_only_supplied_training (test_support_routing.SupportRoutingTests) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 31.121s
+
+OK

@@ -84,6 +84,10 @@
     "document_onboarding_tests": {
       "prefix": "test_document_onboarding.DocumentOnboardingTests.",
       "minimum": 6
+    },
+    "support_routing_tests": {
+      "prefix": "test_support_routing.SupportRoutingTests.",
+      "minimum": 5
     }
   },
   "gates": [
@@ -341,6 +345,21 @@
       "required_checks": [
         "measured_contract_tests",
         "document_onboarding_tests"
+      ]
+    },
+    {
+      "id": "support-routing-experiment",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "EDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Signed research-plan admission, trained deterministic baselines, retrieval/prompt separation and proposal parsing. Not a semantic correctness, business value or production qualification claim.",
+      "required_checks": [
+        "support_routing_tests"
       ]
     }
   ]

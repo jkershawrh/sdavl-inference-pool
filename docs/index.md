@@ -58,3 +58,5 @@ Frozen source-bound documents and raw evidence remain unchanged. Later decisions
 - [Portable document workflow v2: deterministic input constraints](portable-workflow-v2.md)
 
 - [Portable workflow v2: bounded onboarding result and revision pin](portable-workflow-v2-results.md)
+
+- [Fresh support-routing protocol v1](support-routing-protocol-v1.md)
