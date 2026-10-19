@@ -1,0 +1,7 @@
+{
+  "test_source": "tests/test_document_onboarding.py",
+  "test_source_sha256": "0c7bec9ecf11049e287f98fb84a94c55f7e3019bd6c30cb93d7d495814d533b9",
+  "red_output": "intake-red.txt",
+  "red_sha256": "748d36388549da04b0a14063e6865357833921d66515279a83c38d5f9c118e65",
+  "interpretation": "Behavioral failure before v2: invalid source reaches model; producer accepts invalid qualification scope. Consumer also records missing v2 case file as interface absence, not a behavioral failure."
+}

@@ -1,5 +1,7 @@
 # Portable document onboarding pilot v1
 
+Historical v1 protocol. Its [live result is RED](portable-workflow-v1-results.md); use the pinned revisions in that result to reproduce the historical implementation. The current runner implements the separately versioned [v2 workflow](portable-workflow-v2.md).
+
 This iteration connects two independently runnable repositories through a versioned file contract. Fabric owns measurement and evidence publication. Workload-Side Inference owns evidence admission, task selection and answer verification. No application host is involved. Provider, model and runtime identifiers are configuration data; the generic selector contains no document rules.
 
 ## Frozen question and limits

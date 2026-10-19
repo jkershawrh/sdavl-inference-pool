@@ -1,0 +1,26 @@
+{
+  "schema_version": "portable-workflow-v2-development/v1",
+  "base_revision": "abc22c2977c35ff693604e4c89f48e53ce8f5efb",
+  "TDD": "Five malformed-input subcases reached the client before the fix; all now produce deterministic review with no model call. The separate missing v2 manifest error is interface-absence evidence only.",
+  "EDD": "Evaluation-driven: 24 exact valid-input qualification calls and 12 workflow outcomes, with 8 model calls plus 4 deterministic reviews, fixed deadlines, new inputs and no retries. V1 remains failed.",
+  "CDD": "Same versioned signed record, new explicit procedure/rubric scope; independent issuer pin and source binding.",
+  "BDD": "Malformed source is reviewed before inference; valid source requires qualified evidence and independently verified answer; unsupported or failed evidence abstains.",
+  "CBT": "Separate measured-contract and document-onboarding components, full engineering collector, plus later offline negative controls.",
+  "test_count": 261,
+  "categories": {
+    "engineering": "GREEN",
+    "process": "GREEN",
+    "product": "AMBER"
+  },
+  "overall": "AMBER",
+  "live_v2_model_calls": 0,
+  "v1_live_model_calls": 24,
+  "source_sha256": {
+    "sdavl/document_onboarding.py": "41d19541b822bddc25443c6c2c5bf531e27a05e643012f6e8a4867ed75655326",
+    "tests/test_document_onboarding.py": "0c7bec9ecf11049e287f98fb84a94c55f7e3019bd6c30cb93d7d495814d533b9",
+    "contracts/document-intake-cases-v2.json": "fa5ca0b6db1467d329e2d8dd35b1321c8e66c25bfe55130bf9147607086509fb",
+    "contracts/document-intake-procedure-v2.json": "ea0babaff599c56970e112cecc5fb18849fe799c8d08f9acfee31105bd03b5c1",
+    "contracts/portable-document-pilot-v2.json": "2aa6f7859b12498a19d908e824980fce412a07d1694ae88c3f1ec4f284965ff8"
+  },
+  "production_qualified": false
+}

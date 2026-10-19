@@ -6,6 +6,46 @@ from test_measured_capability import fixture, canon, digest
 
 
 class DocumentOnboardingTests(unittest.TestCase):
+    def test_malformed_inputs_are_reviewed_before_any_model_call(self):
+        doc = 'Document: Purchase order\nOrder ID: RX-4179\nQuantity: 7\nDelivery date: 2028-02-29\n'
+        key, trust, packet, _, _ = fixture()
+        protocol = packet['receipt']['protocol']
+        for name in ('task_kind', 'rubric_revision'):
+            protocol[name] = packet['record'][name] = onboarding.PROCEDURE[name]
+        protocol['procedure_sha256'] = packet['record']['procedure_sha256'] = digest(onboarding.PROCEDURE)
+        protocol['case_manifest']['c1']['input_size'] = 2048
+        packet['record']['load_points'][0]['input_size_max'] = 2048
+        packet['record']['receipt_sha256'] = digest(packet['receipt'])
+        packet['record']['protocol_sha256'] = digest(protocol)
+        packet['signature'] = key.sign(canon(packet['record'])).hex()
+        for invalid in (doc.replace('Delivery date: 2028-02-29\n', ''),
+                        doc + 'Order ID: YY-0000\n', doc.replace('2028-02-29', '2028-02-31'),
+                        doc.replace('Quantity: 7', 'Quantity: 0'), doc.replace('Purchase order', 'Invoice')):
+            with self.subTest(document=invalid):
+                calls = []
+                result = onboarding.execute(invalid, packet, packet['receipt']['profile'], trust,
+                                            lambda d: calls.append(d), as_of='2026-10-19T10:01:00Z')
+                self.assertEqual([], calls)
+                self.assertEqual(0, result['model_calls'])
+                self.assertEqual('review', result['disposition'])
+                self.assertEqual('deterministic_input_guard', result['answer_origin'])
+                self.assertEqual(onboarding.reference_parse(invalid), result['answer'])
+                self.assertNotIn('response', result)
+                self.assertFalse(result['authorizes_execution'])
+
+    def test_v2_scope_is_explicit_and_new_cases_are_not_v1_replays(self):
+        import json
+        v1 = json.loads((onboarding.ROOT / 'contracts/document-intake-cases-v1.json').read_text())
+        v2 = json.loads((onboarding.ROOT / 'contracts/document-intake-cases-v2.json').read_text())
+        self.assertEqual('validated-purchase-order-fields/v2', onboarding.PROCEDURE['rubric_revision'])
+        old_inputs = {c['document'] for stage in ('qualification', 'confirmation') for c in v1[stage]}
+        new_inputs = {c['document'] for stage in ('qualification', 'confirmation') for c in v2[stage]}
+        self.assertEqual(24, len(new_inputs))
+        self.assertFalse(old_inputs & new_inputs)
+        for stage in ('qualification', 'confirmation'):
+            for case in v2[stage]:
+                self.assertEqual(case['expected'], onboarding.reference_parse(case['document']))
+
     def test_transport_identity_completion_and_token_bounds_are_checked_independently(self):
         profile = {'id':'p', 'api_base':'https://example.invalid/v1', 'model':'m',
                    'system_fingerprint':'f', 'max_tokens':128, 'timeout_seconds':30}

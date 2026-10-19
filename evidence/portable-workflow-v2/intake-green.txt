@@ -1,0 +1,13 @@
+test_independent_source_verifier_accepts_contract_and_refuses_fabrication (test_document_onboarding.DocumentOnboardingTests) ... ok
+test_invalid_source_goes_to_review_without_fabricated_values (test_document_onboarding.DocumentOnboardingTests) ... ok
+test_malformed_inputs_are_reviewed_before_any_model_call (test_document_onboarding.DocumentOnboardingTests) ... ok
+test_new_documents_with_unknown_scope_are_refused_before_model_call (test_document_onboarding.DocumentOnboardingTests) ... ok
+test_runtime_profile_rejects_credentials_in_url_and_non_https_destinations (test_document_onboarding.DocumentOnboardingTests) ... ok
+test_transport_identity_completion_and_token_bounds_are_checked_independently (test_document_onboarding.DocumentOnboardingTests) ... ok
+test_v2_scope_is_explicit_and_new_cases_are_not_v1_replays (test_document_onboarding.DocumentOnboardingTests) ... ok
+test_verified_result_bad_answer_and_transport_error_are_distinct (test_document_onboarding.DocumentOnboardingTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.022s
+
+OK

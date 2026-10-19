@@ -1,0 +1,60 @@
+{
+  "schema_version": "portable-document-pilot/v2",
+  "declared_on": "2026-10-19",
+  "hypothesis": "Exact input constraints can route malformed documents to deterministic review before inference, while a separately qualified valid-input extractor completes the eight eligible documents through a signed producer/consumer boundary.",
+  "scope": "assisted engineering pilot for validated purchase-order extraction plus deterministic review",
+  "qualification": {
+    "cases": 12,
+    "client_concurrency": [
+      1,
+      2
+    ],
+    "model_calls": 24,
+    "required_correct_per_load": 12,
+    "deadline_ms": 30000,
+    "retries": 0
+  },
+  "confirmation": {
+    "fresh_to_target_model_cases": 12,
+    "client_concurrency": 1,
+    "model_calls_max": 8,
+    "required_correct": 12,
+    "workflow_deadline_ms": 35000,
+    "retries": 0,
+    "required_model_calls": 8,
+    "required_deterministic_reviews": 4,
+    "required_accepted_model_outputs": 8
+  },
+  "baseline": "deterministic parser of the exact same published field grammar on all 24 case identities; preserve all correct extractions and review outcomes",
+  "mechanics_gate": "All 24 qualification calls and 12 workflow outcomes retained; exactly 8 consumer model calls and 4 zero-call deterministic reviews; independent output verification, signed source-bound evidence, zero actions.",
+  "negative_controls": [
+    "tampered packet",
+    "unknown issuer",
+    "revoked record",
+    "expired record",
+    "wrong task",
+    "stale capacity observation",
+    "unsupported concurrency",
+    "missing or oversized input",
+    "fabricated answer",
+    "duplicate field"
+  ],
+  "stop_rules": "No retry or repair of measured responses. Failed qualification blocks live consumer confirmation. Endpoint or fingerprint mismatch is a failed observation. A new attempt requires a new explicitly recorded experiment version; exposed cases are never relabeled fresh.",
+  "qualification_lifetime_hours": 24,
+  "producer_consumer_boundary": "workload-capability/v1 with detached Ed25519 signature and measurement receipt; no runtime-host dependency and no automatic import",
+  "unknowns": [
+    "independent population quality",
+    "physical CPU/GPU identity",
+    "provider fleet capacity",
+    "hardware resource sizing",
+    "monetary cost",
+    "business-value advantage",
+    "general workflow graphs",
+    "learning transfer",
+    "production eligibility"
+  ],
+  "authorizes_execution": false,
+  "operator_scope": "The owner authorized this bounded model-inference experiment; records authorize no workload side effects.",
+  "supersedes_scope": "v1 remains RED at 18/24. v2 narrows model qualification to valid input and moves malformed-input handling into deterministic control; not a regrade.",
+  "development_lineage": "v2 was designed after v1 failed; fresh document texts are not independent task families or human-adjudicated labels."
+}

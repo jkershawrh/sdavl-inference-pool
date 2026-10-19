@@ -1,0 +1,114 @@
+test_independent_source_verifier_accepts_contract_and_refuses_fabrication (test_document_onboarding.DocumentOnboardingTests) ... ok
+test_invalid_source_goes_to_review_without_fabricated_values (test_document_onboarding.DocumentOnboardingTests) ... ok
+test_malformed_inputs_are_reviewed_before_any_model_call (test_document_onboarding.DocumentOnboardingTests) ... test_new_documents_with_unknown_scope_are_refused_before_model_call (test_document_onboarding.DocumentOnboardingTests) ... ok
+test_runtime_profile_rejects_credentials_in_url_and_non_https_destinations (test_document_onboarding.DocumentOnboardingTests) ... ok
+test_transport_identity_completion_and_token_bounds_are_checked_independently (test_document_onboarding.DocumentOnboardingTests) ... ok
+test_v2_scope_is_explicit_and_new_cases_are_not_v1_replays (test_document_onboarding.DocumentOnboardingTests) ... ERROR
+test_verified_result_bad_answer_and_transport_error_are_distinct (test_document_onboarding.DocumentOnboardingTests) ... ok
+
+======================================================================
+ERROR: test_v2_scope_is_explicit_and_new_cases_are_not_v1_replays (test_document_onboarding.DocumentOnboardingTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_document_onboarding.py", line 39, in test_v2_scope_is_explicit_and_new_cases_are_not_v1_replays
+    v2 = json.loads((onboarding.ROOT / 'contracts/document-intake-cases-v2.json').read_text())
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1256, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1242, in open
+    return io.open(self, mode, buffering, encoding, errors, newline,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1110, in _opener
+    return self._accessor.open(self, flags, mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/jkershaw/Documents/Codex/sdavl-inference-pool/contracts/document-intake-cases-v2.json'
+
+======================================================================
+FAIL: test_malformed_inputs_are_reviewed_before_any_model_call (test_document_onboarding.DocumentOnboardingTests) (document='Document: Purchase order\nOrder ID: RX-4179\nQuantity: 7\n')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_document_onboarding.py", line 28, in test_malformed_inputs_are_reviewed_before_any_model_call
+    self.assertEqual([], calls)
+AssertionError: Lists differ: [] != ['Document: Purchase order\nOrder ID: RX-4179\nQuantity: 7\n']
+
+Second list contains 1 additional elements.
+First extra element 0:
+'Document: Purchase order\nOrder ID: RX-4179\nQuantity: 7\n'
+
+- []
++ ['Document: Purchase order\nOrder ID: RX-4179\nQuantity: 7\n']
+
+======================================================================
+FAIL: test_malformed_inputs_are_reviewed_before_any_model_call (test_document_onboarding.DocumentOnboardingTests) (document='Document: Purchase order\nOrder ID: RX-4179\nQuantity: 7\nDelivery date: 2028-02-29\nOrder ID: YY-0000\n')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_document_onboarding.py", line 28, in test_malformed_inputs_are_reviewed_before_any_model_call
+    self.assertEqual([], calls)
+AssertionError: Lists differ: [] != ['Document: Purchase order\nOrder ID: RX-4[61 chars]0\n']
+
+Second list contains 1 additional elements.
+First extra element 0:
+'Document: Purchase order\nOrder ID: RX-4179\nQuantity: 7\nDelivery date: 2028-02-29\nOrder ID: YY-0000\n'
+
+- []
++ ['Document: Purchase order\n'
++  'Order ID: RX-4179\n'
++  'Quantity: 7\n'
++  'Delivery date: 2028-02-29\n'
++  'Order ID: YY-0000\n']
+
+======================================================================
+FAIL: test_malformed_inputs_are_reviewed_before_any_model_call (test_document_onboarding.DocumentOnboardingTests) (document='Document: Purchase order\nOrder ID: RX-4179\nQuantity: 7\nDelivery date: 2028-02-31\n')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_document_onboarding.py", line 28, in test_malformed_inputs_are_reviewed_before_any_model_call
+    self.assertEqual([], calls)
+AssertionError: Lists differ: [] != ['Document: Purchase order\nOrder ID: RX-4[42 chars]1\n']
+
+Second list contains 1 additional elements.
+First extra element 0:
+'Document: Purchase order\nOrder ID: RX-4179\nQuantity: 7\nDelivery date: 2028-02-31\n'
+
+- []
++ ['Document: Purchase order\n'
++  'Order ID: RX-4179\n'
++  'Quantity: 7\n'
++  'Delivery date: 2028-02-31\n']
+
+======================================================================
+FAIL: test_malformed_inputs_are_reviewed_before_any_model_call (test_document_onboarding.DocumentOnboardingTests) (document='Document: Purchase order\nOrder ID: RX-4179\nQuantity: 0\nDelivery date: 2028-02-29\n')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_document_onboarding.py", line 28, in test_malformed_inputs_are_reviewed_before_any_model_call
+    self.assertEqual([], calls)
+AssertionError: Lists differ: [] != ['Document: Purchase order\nOrder ID: RX-4[42 chars]9\n']
+
+Second list contains 1 additional elements.
+First extra element 0:
+'Document: Purchase order\nOrder ID: RX-4179\nQuantity: 0\nDelivery date: 2028-02-29\n'
+
+- []
++ ['Document: Purchase order\n'
++  'Order ID: RX-4179\n'
++  'Quantity: 0\n'
++  'Delivery date: 2028-02-29\n']
+
+======================================================================
+FAIL: test_malformed_inputs_are_reviewed_before_any_model_call (test_document_onboarding.DocumentOnboardingTests) (document='Document: Invoice\nOrder ID: RX-4179\nQuantity: 7\nDelivery date: 2028-02-29\n')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_document_onboarding.py", line 28, in test_malformed_inputs_are_reviewed_before_any_model_call
+    self.assertEqual([], calls)
+AssertionError: Lists differ: [] != ['Document: Invoice\nOrder ID: RX-4179\nQu[35 chars]9\n']
+
+Second list contains 1 additional elements.
+First extra element 0:
+'Document: Invoice\nOrder ID: RX-4179\nQuantity: 7\nDelivery date: 2028-02-29\n'
+
+- []
++ ['Document: Invoice\n'
++  'Order ID: RX-4179\n'
++  'Quantity: 7\n'
++  'Delivery date: 2028-02-29\n']
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.023s
+
+FAILED (failures=5, errors=1)
