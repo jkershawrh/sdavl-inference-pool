@@ -1,0 +1,63 @@
+{
+  "case_id": "v2-f08",
+  "input_sha256": "83fcb8d8fd4b09307f496820c95bd5e3831ac988173937f7aa563d2f919c8bcd",
+  "correct": true,
+  "baseline_correct": true,
+  "baseline_latency_ns": 36833,
+  "baseline_answer": {
+    "status": "extract",
+    "order_id": "WB-6808",
+    "quantity": 74,
+    "delivery_date": "2030-08-17"
+  },
+  "disposition": "accepted",
+  "model_calls": 1,
+  "workload_actions": 0,
+  "authorizes_execution": false,
+  "production_qualified": false,
+  "selection": {
+    "request_id": "83fcb8d8fd4b09307f496820c95bd5e3831ac988173937f7aa563d2f919c8bcd",
+    "subject_sha256": "83fcb8d8fd4b09307f496820c95bd5e3831ac988173937f7aa563d2f919c8bcd",
+    "origin": "measured_authored_pilot",
+    "authorizes_execution": false,
+    "profile_executed": false,
+    "capacity_reserved": false,
+    "queued": false,
+    "assessment": [
+      {
+        "profile_id": "rac-qwen3-4b-cpu-pilot-v1",
+        "qualification_reasons": [],
+        "availability_reasons": []
+      }
+    ],
+    "selected_profile": "rac-qwen3-4b-cpu-pilot-v1",
+    "selected_profile_sha256": "ba3c4c2baba10c602585c18ae132c73d9b2bb1fb4c2297cadfc4cadd03abdb24",
+    "selection_policy": "preference-v1",
+    "status": "selected",
+    "record_id": "document-pilot-29b60f2983614fb0a005e10dd9dcecce",
+    "reason": "lowest_preference_rank_among_eligible"
+  },
+  "response": {
+    "answer": {
+      "status": "extract",
+      "order_id": "WB-6808",
+      "quantity": 74,
+      "delivery_date": "2030-08-17"
+    },
+    "usage": {
+      "completion_tokens": 35,
+      "prompt_tokens": 149,
+      "total_tokens": 184,
+      "prompt_tokens_details": {
+        "cached_tokens": 105
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "request_sha256": "36bae8f8c88de82304159d30e836a9ce3584b2b24350207013006f0f672ddf9b"
+  },
+  "answer_origin": "model_response",
+  "verified": true,
+  "inference_and_verification_ms": 2855,
+  "workflow_latency_ms": 2857
+}

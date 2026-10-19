@@ -1,5 +1,7 @@
 # Portable document workflow v2
 
+The [completed v2 result](portable-workflow-v2-results.md) passed this bounded pilot. The protocol below retains the criteria declared before measurement.
+
 This is an explicitly narrower follow-on to the [failed v1 experiment](portable-workflow-v1-results.md). V1 remains **RED at 18/24**. Its model mishandled missing fields, duplicates and invalid dates. V2 moves those exact constraints into deterministic input validation and qualifies the model only for extracting valid inputs. A future pass cannot establish that the model learned to handle malformed inputs.
 
 The workflow is **intake → deterministic input check → measured capability admission → inference → independent source verification → accepted or review**. Malformed documents receive a labeled deterministic review with zero model calls and no fabricated model response. A changed field in a model answer is rejected. Review means a recorded disposition; this pilot does not contact a reviewer or execute an action.

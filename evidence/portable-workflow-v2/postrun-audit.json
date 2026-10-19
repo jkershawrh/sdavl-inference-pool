@@ -1,0 +1,362 @@
+{
+  "schema_version": "portable-workflow-postrun-audit/v2",
+  "audited_as_of": "2026-10-19T16:36:20.122360+00:00",
+  "scope": "post-run artifact audit and offline negative controls; not new independent labels",
+  "all_passed": true,
+  "checks": [
+    "real packet authenticates against prospectively pinned issuer",
+    "consumer retained exact producer packet",
+    "consumer retained pinned trust",
+    "freeze content hash",
+    "receipt binds frozen source and protocol",
+    "producer source binding: portable_workflow.py",
+    "producer source binding: proxy_inference.py",
+    "producer source binding: requirements.txt",
+    "producer source binding: contracts/document-intake-procedure-v2.json",
+    "producer source binding: contracts/document-intake-cases-v2.json",
+    "producer source binding: contracts/portable-document-pilot-v2.json",
+    "producer source binding: contracts/workload-capability-v1.schema.json",
+    "producer source binding: contracts/portable-pilot-issuer-v1.json",
+    "consumer source binding: sdavl/document_onboarding.py",
+    "consumer source binding: sdavl/measured_capability.py",
+    "consumer source binding: sdavl/capability_selection.py",
+    "consumer source binding: sdavl/portable_transport.py",
+    "consumer source binding: contracts/document-intake-procedure-v2.json",
+    "consumer source binding: contracts/workload-capability-v1.schema.json",
+    "consumer source binding: requirements.txt",
+    "consumer source binding: contracts/document-intake-cases-v2.json",
+    "consumer source binding: contracts/portable-document-pilot-v2.json",
+    "consumer source binding: contracts/portable-pilot-issuer-v1.json",
+    "independent contract copies match: document-intake-cases-v2.json",
+    "independent contract copies match: document-intake-procedure-v2.json",
+    "independent contract copies match: portable-document-pilot-v2.json",
+    "independent contract copies match: portable-pilot-issuer-v1.json",
+    "independent contract copies match: workload-capability-v1.schema.json",
+    "qualification artifact: load-1-v2-q01.json",
+    "qualification artifact: load-1-batch-10-intent.json",
+    "qualification artifact: load-1-batch-0-intent.json",
+    "qualification artifact: load-2-batch-0-intent.json",
+    "qualification artifact: load-2-v2-q06.json",
+    "qualification artifact: load-2-v2-q10.json",
+    "qualification artifact: load-1-batch-9-intent.json",
+    "qualification artifact: load-2-batch-5-intent.json",
+    "qualification artifact: load-2-v2-q11.json",
+    "qualification artifact: load-2-v2-q07.json",
+    "qualification artifact: load-1-batch-5-intent.json",
+    "qualification artifact: load-1-batch-6-intent.json",
+    "qualification artifact: packet.json",
+    "qualification artifact: load-1-v2-q07.json",
+    "qualification artifact: load-1-v2-q11.json",
+    "qualification artifact: load-1-v2-q10.json",
+    "qualification artifact: load-1-v2-q06.json",
+    "qualification artifact: load-2-batch-3-intent.json",
+    "qualification artifact: load-1-batch-3-intent.json",
+    "qualification artifact: load-2-v2-q01.json",
+    "qualification artifact: public-key.json",
+    "qualification artifact: load-1-batch-4-intent.json",
+    "qualification artifact: load-2-v2-q02.json",
+    "qualification artifact: load-1-v2-q09.json",
+    "qualification artifact: baseline.json",
+    "qualification artifact: load-1-v2-q05.json",
+    "qualification artifact: load-2-batch-4-intent.json",
+    "qualification artifact: load-1-v2-q04.json",
+    "qualification artifact: load-1-batch-8-intent.json",
+    "qualification artifact: load-1-v2-q12.json",
+    "qualification artifact: load-2-batch-1-intent.json",
+    "qualification artifact: claim.json",
+    "qualification artifact: load-1-v2-q08.json",
+    "qualification artifact: load-2-v2-q03.json",
+    "qualification artifact: load-1-batch-1-intent.json",
+    "qualification artifact: load-1-batch-11-intent.json",
+    "qualification artifact: load-1-batch-2-intent.json",
+    "qualification artifact: load-2-v2-q08.json",
+    "qualification artifact: load-1-v2-q03.json",
+    "qualification artifact: load-2-batch-2-intent.json",
+    "qualification artifact: load-2-v2-q12.json",
+    "qualification artifact: load-2-v2-q04.json",
+    "qualification artifact: load-2-v2-q05.json",
+    "qualification artifact: freeze.json",
+    "qualification artifact: load-1-v2-q02.json",
+    "qualification artifact: load-2-v2-q09.json",
+    "qualification artifact: load-1-batch-7-intent.json",
+    "execution artifact: v2-f11.json",
+    "execution artifact: v2-f07.json",
+    "execution artifact: v2-f06.json",
+    "execution artifact: v2-f10.json",
+    "execution artifact: v2-f01.json",
+    "execution artifact: packet.json",
+    "execution artifact: v2-f03.json",
+    "execution artifact: trusted-public-key.json",
+    "execution artifact: cases.json",
+    "execution artifact: claim.json",
+    "execution artifact: v2-f02.json",
+    "execution artifact: v2-f09.json",
+    "execution artifact: v2-f05.json",
+    "execution artifact: v2-f12.json",
+    "execution artifact: v2-f04.json",
+    "execution artifact: v2-f08.json",
+    "12 separate execution inputs",
+    "retained execution cases match preregistration",
+    "all 24 planned attempts retained",
+    "measured source and output: 1/v2-q01",
+    "measured source and output: 1/v2-q02",
+    "measured source and output: 1/v2-q03",
+    "measured source and output: 1/v2-q04",
+    "measured source and output: 1/v2-q05",
+    "measured source and output: 1/v2-q06",
+    "measured source and output: 1/v2-q07",
+    "measured source and output: 1/v2-q08",
+    "measured source and output: 1/v2-q09",
+    "measured source and output: 1/v2-q10",
+    "measured source and output: 1/v2-q11",
+    "measured source and output: 1/v2-q12",
+    "measured source and output: 2/v2-q01",
+    "measured source and output: 2/v2-q02",
+    "measured source and output: 2/v2-q03",
+    "measured source and output: 2/v2-q04",
+    "measured source and output: 2/v2-q05",
+    "measured source and output: 2/v2-q06",
+    "measured source and output: 2/v2-q07",
+    "measured source and output: 2/v2-q08",
+    "measured source and output: 2/v2-q09",
+    "measured source and output: 2/v2-q10",
+    "measured source and output: 2/v2-q11",
+    "measured source and output: 2/v2-q12",
+    "qualification baseline independently matches all references",
+    "execution and independent baseline: v2-f01",
+    "execution and independent baseline: v2-f02",
+    "execution and independent baseline: v2-f03",
+    "execution and independent baseline: v2-f04",
+    "execution and independent baseline: v2-f05",
+    "execution and independent baseline: v2-f06",
+    "execution and independent baseline: v2-f07",
+    "execution and independent baseline: v2-f08",
+    "execution and independent baseline: v2-f09",
+    "execution and independent baseline: v2-f10",
+    "execution and independent baseline: v2-f11",
+    "execution and independent baseline: v2-f12",
+    "summary matches retained execution",
+    "wrong task abstains",
+    "unsupported concurrency abstains",
+    "input beyond measured bound abstains",
+    "stale local budget defers",
+    "missing input rejected before client",
+    "empty input rejected before client",
+    "oversized input rejected before client",
+    "fabricated answer rejected",
+    "duplicate field retained for review"
+  ],
+  "negative_controls": [
+    {
+      "control": "tampered record",
+      "passed": true,
+      "model_calls": 0
+    },
+    {
+      "control": "tampered receipt",
+      "passed": true,
+      "model_calls": 0
+    },
+    {
+      "control": "tampered signature",
+      "passed": true,
+      "model_calls": 0
+    },
+    {
+      "control": "unknown issuer",
+      "passed": true,
+      "model_calls": 0
+    },
+    {
+      "control": "expired record",
+      "passed": true,
+      "model_calls": 0
+    },
+    {
+      "control": "revoked record",
+      "passed": true,
+      "model_calls": 0
+    },
+    {
+      "control": "wrong task",
+      "passed": true,
+      "model_calls": 0,
+      "outcome": {
+        "request_id": "offline-control",
+        "subject_sha256": "47afc9285708b5910db673f58ffcb13ca1d605f6e6aabd8349e57f78bfa9c0ff",
+        "origin": "measured_authored_pilot",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "rac-qwen3-4b-cpu-pilot-v1",
+            "qualification_reasons": [
+              "task_kind_mismatch"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "selection_policy": "preference-v1",
+        "status": "abstain",
+        "reason": "matching_qualification_required"
+      }
+    },
+    {
+      "control": "unsupported concurrency",
+      "passed": true,
+      "model_calls": 0,
+      "outcome": {
+        "request_id": "offline-control",
+        "subject_sha256": "47afc9285708b5910db673f58ffcb13ca1d605f6e6aabd8349e57f78bfa9c0ff",
+        "origin": "measured_authored_pilot",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "rac-qwen3-4b-cpu-pilot-v1",
+            "qualification_reasons": [
+              "load_not_evidenced"
+            ],
+            "availability_reasons": [
+              "capacity_unavailable"
+            ]
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "selection_policy": "preference-v1",
+        "status": "abstain",
+        "reason": "matching_qualification_required"
+      }
+    },
+    {
+      "control": "input beyond measured bound",
+      "passed": true,
+      "model_calls": 0,
+      "outcome": {
+        "request_id": "offline-control",
+        "subject_sha256": "47afc9285708b5910db673f58ffcb13ca1d605f6e6aabd8349e57f78bfa9c0ff",
+        "origin": "measured_authored_pilot",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "rac-qwen3-4b-cpu-pilot-v1",
+            "qualification_reasons": [
+              "input_exceeds_evidence"
+            ],
+            "availability_reasons": []
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "selection_policy": "preference-v1",
+        "status": "abstain",
+        "reason": "matching_qualification_required"
+      }
+    },
+    {
+      "control": "stale local budget",
+      "passed": true,
+      "model_calls": 0,
+      "outcome": {
+        "request_id": "offline-control",
+        "subject_sha256": "47afc9285708b5910db673f58ffcb13ca1d605f6e6aabd8349e57f78bfa9c0ff",
+        "origin": "measured_authored_pilot",
+        "authorizes_execution": false,
+        "profile_executed": false,
+        "capacity_reserved": false,
+        "queued": false,
+        "assessment": [
+          {
+            "profile_id": "rac-qwen3-4b-cpu-pilot-v1",
+            "qualification_reasons": [],
+            "availability_reasons": [
+              "availability_not_current"
+            ]
+          }
+        ],
+        "selected_profile": null,
+        "selected_profile_sha256": null,
+        "selection_policy": "preference-v1",
+        "status": "defer",
+        "reason": "fresh_available_capacity_required"
+      }
+    },
+    {
+      "control": "missing input",
+      "passed": true,
+      "model_calls": 0,
+      "outcome": {
+        "disposition": "abstain",
+        "model_calls": 0,
+        "workload_actions": 0,
+        "authorizes_execution": false,
+        "production_qualified": false,
+        "reason": "Input outside contract"
+      }
+    },
+    {
+      "control": "empty input",
+      "passed": true,
+      "model_calls": 0,
+      "outcome": {
+        "disposition": "abstain",
+        "model_calls": 0,
+        "workload_actions": 0,
+        "authorizes_execution": false,
+        "production_qualified": false,
+        "reason": "Input outside contract"
+      }
+    },
+    {
+      "control": "oversized input",
+      "passed": true,
+      "model_calls": 0,
+      "outcome": {
+        "disposition": "abstain",
+        "model_calls": 0,
+        "workload_actions": 0,
+        "authorizes_execution": false,
+        "production_qualified": false,
+        "reason": "Input outside contract"
+      }
+    },
+    {
+      "control": "fabricated answer",
+      "passed": true,
+      "model_calls": 0,
+      "client": "offline injected answer; one simulated client invocation"
+    },
+    {
+      "control": "duplicate field",
+      "passed": true,
+      "model_calls": 0,
+      "client": "no client invocation; deterministic input review"
+    }
+  ],
+  "negative_controls_passed": 15,
+  "audit_model_calls": 0,
+  "qualification_correct": 24,
+  "qualification_unique_cases": 12,
+  "execution_correct": 12,
+  "total_real_model_calls": 32,
+  "retries": 0,
+  "baseline_correct": 24,
+  "baseline_unique_cases": 24,
+  "producer_source_revision": "0c44a139a7f9c4255a229c7de91945c6e3b2b9bc",
+  "consumer_source_revision": "678bfbc4fa09da49fdc135037445db597009ad5d",
+  "freeze_sha256": "7fc839121e75f35a3dc65129046cf8b6f76c0677cef0cdfed94ce6374dc1a557",
+  "packet_sha256": "86bef9424fd2843bb3d0b11c6bb07232e0f37aa2e86df1719325efcc96ab5a3b",
+  "qualification_summary_sha256": "ecac7557b4c2e8e52bb867b98b6d49e52d22f8835fc3c89d109955310a5807a2",
+  "execution_summary_sha256": "5bcbdbe6bffa4cd4c228bb8cc4afc28fa35042d46cae2e05ae0ada8fe8bd4ff6",
+  "audit_source_sha256": "36cfe50c346e47e60d4dba3ec8a29ec6341cf54484e5cd8760d62e5e46cb5fe5"
+}

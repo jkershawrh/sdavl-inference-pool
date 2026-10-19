@@ -56,3 +56,5 @@ Frozen source-bound documents and raw evidence remain unchanged. Later decisions
 - [Portable document pilot v1: failed qualification](portable-workflow-v1-results.md)
 
 - [Portable document workflow v2: deterministic input constraints](portable-workflow-v2.md)
+
+- [Portable workflow v2: bounded onboarding result and revision pin](portable-workflow-v2-results.md)

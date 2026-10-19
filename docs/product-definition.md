@@ -18,7 +18,7 @@ The selection layer filters unsuitable capabilities before applying a declared p
 
 [Fabric](https://github.com/jkershawrh/governed-agent-fabric) owns qualification experiments and their evidence. Workload-Side Inference consumes the resulting records and owns task-level selection and verification. Neither product owns the serving engine, fleet autoscaler or external authorization system. GCL remains a candidate governance component without an integration here. The included Cascade adapter implements bounded advisory memory using a vendored proof snapshot; it does not establish learning transfer.
 
-Keep the repositories separate. First establish the smallest useful record through an offline consumer experiment. The separate [portable pilot](portable-workflow-v1.md) now implements a producer/consumer contract, signature checks and compatibility tests before its scoped live experiment. A synthetic capability record must never be represented as an issued Fabric qualification.
+Keep the repositories separate. The initial offline consumer experiment established the record boundary. The separate [portable pilot](portable-workflow-v2.md) now has a [completed bounded live result](portable-workflow-v2-results.md), with signature checks, explicit scope and independent answer verification. A synthetic capability record must never be represented as an issued Fabric qualification.
 
 ## Independence from the demonstration
 
@@ -30,7 +30,7 @@ Another workflow can supply its own task and rubric without changing the selecto
 
 The hypothesis is that selecting among evidenced capabilities can complete more acceptable tasks under changing constraints than a fixed choice, without increasing boundary violations. Compare fixed CPU and fixed GPU choices using the same eligibility gates and output verifier. Count abstentions, deferrals, verifier failures and unavailable profiles; retain every planned case.
 
-The initial document experiment checks only decision and verification behavior with authored inputs and response stubs. It cannot measure real model quality, CPU/GPU economics, latency, throughput or learned improvement. The next stage requires independently scored document cases and actual measured profiles. Promotion requires improvement against a credible fixed-policy baseline with no additional privacy or qualification violations.
+The initial document experiment checks only decision and verification behavior with authored inputs and response stubs. It cannot measure real model quality, CPU/GPU economics, latency, throughput or learned improvement. The authored v2 pilot adds one measured profile and a bounded live path. The next stage requires independently scored realistic documents and broader measured profiles. Promotion requires improvement against a credible fixed-policy baseline with no additional privacy or qualification violations.
 
 ## Scale responsibility
 

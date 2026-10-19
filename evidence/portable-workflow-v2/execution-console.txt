@@ -1,0 +1,12 @@
+{"case_id": "v2-f01", "disposition": "accepted", "correct": true}
+{"case_id": "v2-f02", "disposition": "accepted", "correct": true}
+{"case_id": "v2-f03", "disposition": "accepted", "correct": true}
+{"case_id": "v2-f04", "disposition": "accepted", "correct": true}
+{"case_id": "v2-f05", "disposition": "accepted", "correct": true}
+{"case_id": "v2-f06", "disposition": "accepted", "correct": true}
+{"case_id": "v2-f07", "disposition": "accepted", "correct": true}
+{"case_id": "v2-f08", "disposition": "accepted", "correct": true}
+{"case_id": "v2-f09", "disposition": "review", "correct": true}
+{"case_id": "v2-f10", "disposition": "review", "correct": true}
+{"case_id": "v2-f11", "disposition": "review", "correct": true}
+{"case_id": "v2-f12", "disposition": "review", "correct": true}

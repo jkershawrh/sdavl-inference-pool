@@ -1,0 +1,29 @@
+{
+  "case_id": "v2-f12",
+  "input_sha256": "632345a7488f56334bf11cf75115f37de52332079d9f5797aaa608a8455f5df7",
+  "correct": true,
+  "baseline_correct": true,
+  "baseline_latency_ns": 8834,
+  "baseline_answer": {
+    "status": "review",
+    "order_id": null,
+    "quantity": null,
+    "delivery_date": null
+  },
+  "disposition": "review",
+  "model_calls": 0,
+  "workload_actions": 0,
+  "authorizes_execution": false,
+  "production_qualified": false,
+  "answer": {
+    "status": "review",
+    "order_id": null,
+    "quantity": null,
+    "delivery_date": null
+  },
+  "verified": true,
+  "answer_origin": "deterministic_input_guard",
+  "reason": "Required source fields are missing, duplicated, invalid or out of scope",
+  "inference_and_verification_ms": 0,
+  "workflow_latency_ms": 1
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": "workflow-operating-envelope/v2",
+  "scope": "single-profile, authored valid-input extraction and deterministic review",
+  "profile": {
+    "id": "rac-qwen3-4b-cpu-pilot-v1",
+    "api_base": "https://litellm.apps.ocp-rac-maas.rs-dfw3.infra.demo.redhat.com/v1",
+    "model": "qwen3-4b-instruct-2507-cpu",
+    "system_fingerprint": "b11610-091b6a7fc",
+    "max_tokens": 128,
+    "timeout_seconds": 30
+  },
+  "task_kind": "document-intake",
+  "rubric_revision": "validated-purchase-order-fields/v2",
+  "record_id": "document-pilot-29b60f2983614fb0a005e10dd9dcecce",
+  "observed_at": "2026-10-19T16:33:57.100790+00:00",
+  "expires_at": "2026-10-20T16:33:57.100790+00:00",
+  "qualification_correct": 24,
+  "qualification_unique_documents": 12,
+  "load_semantics": "client in-flight requests; not model parallelism or fleet capacity",
+  "observed_load_points": [
+    {
+      "concurrency": 1,
+      "input_size_max": 1683,
+      "response_p95_ms": 5252,
+      "samples": 12,
+      "median_latency_ms": 2918.0,
+      "min_latency_ms": 2692,
+      "max_latency_ms": 5252
+    },
+    {
+      "concurrency": 2,
+      "input_size_max": 1683,
+      "response_p95_ms": 8813,
+      "samples": 12,
+      "median_latency_ms": 5464.0,
+      "min_latency_ms": 2923,
+      "max_latency_ms": 8813
+    }
+  ],
+  "input_bound_interpretation": "Maximum observed input size, not exhaustive coverage of all contents or lengths below the bound.",
+  "executed_workflow_cases": 12,
+  "verified_model_extractions": 8,
+  "deterministic_reviews": 4,
+  "consumer_client_concurrency": 1,
+  "workflow_p95_ms": 4140,
+  "model_call_and_verification_p95_ms": 4138,
+  "deterministic_review_max_ms": 5,
+  "percentile_interpretation": "Nearest-rank sample p95 equals the maximum for these 8- or 12-observation samples; no population latency guarantee.",
+  "execution_token_usage": {
+    "prompt_tokens": 1202,
+    "completion_tokens": 281,
+    "total_tokens": 1483
+  },
+  "deterministic_baseline_correct": 24,
+  "baseline_unique_documents": 24,
+  "model_business_advantage": "not established; the exact parser already solves this grammar",
+  "workflow_onboarding": "assisted engineering pilot demonstrated for this bounded scope",
+  "candidate_models_compared": 1,
+  "hardware_sizing": null,
+  "physical_processor_identity": null,
+  "provider_capacity": null,
+  "monetary_cost": null,
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0,
+  "next_evidence": "Independent realistic documents requiring inference, stronger baseline comparison, and provider-confirmed resource/load/recovery observations before a sizing recommendation."
+}

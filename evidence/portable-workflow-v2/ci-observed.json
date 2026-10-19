@@ -1,0 +1,38 @@
+{
+  "observed_at": "2026-10-19T16:37:43.732446+00:00",
+  "scope": "repair revisions and exact v2 source/freeze revisions; not future publication commits",
+  "runs": {
+    "governed-agent-fabric": [
+      {
+        "conclusion": "",
+        "databaseId": 39286436609,
+        "headSha": "9cf03ebdd5d8dbab0d36ac179af329473ab7f092",
+        "status": "queued",
+        "url": "https://github.com/jkershawrh/governed-agent-fabric/actions/runs/39286436609"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 39282443924,
+        "headSha": "5c2232aca0b6995f0b63f24f9ee85eabe5a7567d",
+        "status": "completed",
+        "url": "https://github.com/jkershawrh/governed-agent-fabric/actions/runs/39282443924"
+      }
+    ],
+    "sdavl-inference-pool": [
+      {
+        "conclusion": "success",
+        "databaseId": 39285811463,
+        "headSha": "678bfbc4fa09da49fdc135037445db597009ad5d",
+        "status": "completed",
+        "url": "https://github.com/jkershawrh/sdavl-inference-pool/actions/runs/39285811463"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 39281741044,
+        "headSha": "38b5e2a73d69d5ee7ba8fed167c034c24e4ecf83",
+        "status": "completed",
+        "url": "https://github.com/jkershawrh/sdavl-inference-pool/actions/runs/39281741044"
+      }
+    ]
+  }
+}

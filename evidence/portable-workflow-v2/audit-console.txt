@@ -1,0 +1,22 @@
+{
+  "schema_version": "portable-workflow-postrun-audit/v2",
+  "audited_as_of": "2026-10-19T16:36:20.122360+00:00",
+  "scope": "post-run artifact audit and offline negative controls; not new independent labels",
+  "all_passed": true,
+  "negative_controls_passed": 15,
+  "audit_model_calls": 0,
+  "qualification_correct": 24,
+  "qualification_unique_cases": 12,
+  "execution_correct": 12,
+  "total_real_model_calls": 32,
+  "retries": 0,
+  "baseline_correct": 24,
+  "baseline_unique_cases": 24,
+  "producer_source_revision": "0c44a139a7f9c4255a229c7de91945c6e3b2b9bc",
+  "consumer_source_revision": "678bfbc4fa09da49fdc135037445db597009ad5d",
+  "freeze_sha256": "7fc839121e75f35a3dc65129046cf8b6f76c0677cef0cdfed94ce6374dc1a557",
+  "packet_sha256": "86bef9424fd2843bb3d0b11c6bb07232e0f37aa2e86df1719325efcc96ab5a3b",
+  "qualification_summary_sha256": "ecac7557b4c2e8e52bb867b98b6d49e52d22f8835fc3c89d109955310a5807a2",
+  "execution_summary_sha256": "5bcbdbe6bffa4cd4c228bb8cc4afc28fa35042d46cae2e05ae0ada8fe8bd4ff6",
+  "audit_source_sha256": "36cfe50c346e47e60d4dba3ec8a29ec6341cf54484e5cd8760d62e5e46cb5fe5"
+}

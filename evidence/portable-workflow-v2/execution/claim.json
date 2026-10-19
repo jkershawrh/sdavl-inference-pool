@@ -1,0 +1,20 @@
+{
+  "scope_sha256": "252d4f6f31d8ec296b07c51ea82f51cccd6818a468213bde1a264edf1759003d",
+  "planned_model_calls": 8,
+  "planned_deterministic_reviews": 4,
+  "retries": 0,
+  "started_at": "2026-10-19T16:35:35.423379+00:00",
+  "source_sha256": {
+    "sdavl/document_onboarding.py": "41d19541b822bddc25443c6c2c5bf531e27a05e643012f6e8a4867ed75655326",
+    "sdavl/measured_capability.py": "cd8457d6276fe6506493e871bab3bc842511a9aeab3defffb5f2a38aae3eaca5",
+    "sdavl/capability_selection.py": "d767c2abe608ff07554d2595bab920480e9026bb2a671572bb515422b1eeb222",
+    "sdavl/portable_transport.py": "060bfd93a9801a86c44faf1dab4f4eefa643e4353e2a4fd8cb4bfada9635d438",
+    "contracts/document-intake-procedure-v2.json": "ea0babaff599c56970e112cecc5fb18849fe799c8d08f9acfee31105bd03b5c1",
+    "contracts/workload-capability-v1.schema.json": "aef934d76db0cc54b6c54e8eacf9c419140e40508fa877a8fede9da952e5be75",
+    "requirements.txt": "39495d584131dafc9e58d104453937241a0458d7ff828b3953000148a3aff7c1",
+    "contracts/document-intake-cases-v2.json": "fa5ca0b6db1467d329e2d8dd35b1321c8e66c25bfe55130bf9147607086509fb",
+    "contracts/portable-document-pilot-v2.json": "2aa6f7859b12498a19d908e824980fce412a07d1694ae88c3f1ec4f284965ff8",
+    "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53"
+  },
+  "source_revision": "678bfbc4fa09da49fdc135037445db597009ad5d"
+}

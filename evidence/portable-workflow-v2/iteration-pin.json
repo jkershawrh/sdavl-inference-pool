@@ -1,0 +1,40 @@
+{
+  "schema_version": "standalone-workflow-iteration-pin/v2",
+  "created_at": "2026-10-19T16:36:24.715999+00:00",
+  "producer": {
+    "repository": "https://github.com/jkershawrh/governed-agent-fabric",
+    "source_revision": "0c44a139a7f9c4255a229c7de91945c6e3b2b9bc",
+    "freeze_commit": "9cf03ebdd5d8dbab0d36ac179af329473ab7f092"
+  },
+  "consumer": {
+    "repository": "https://github.com/jkershawrh/sdavl-inference-pool",
+    "source_revision": "678bfbc4fa09da49fdc135037445db597009ad5d"
+  },
+  "interface": "workload-capability/v1",
+  "rubric_revision": "validated-purchase-order-fields/v2",
+  "record_id": "document-pilot-29b60f2983614fb0a005e10dd9dcecce",
+  "observed_at": "2026-10-19T16:33:57.100790+00:00",
+  "expires_at": "2026-10-20T16:33:57.100790+00:00",
+  "freeze_sha256": "7fc839121e75f35a3dc65129046cf8b6f76c0677cef0cdfed94ce6374dc1a557",
+  "packet_file_sha256": "86bef9424fd2843bb3d0b11c6bb07232e0f37aa2e86df1719325efcc96ab5a3b",
+  "receipt_sha256": "aae57afec6f2ea1752ac115e45d5b6ab433067d135fe8ff5c457655448ad7a9e",
+  "contract_file_sha256": "aef934d76db0cc54b6c54e8eacf9c419140e40508fa877a8fede9da952e5be75",
+  "procedure_file_sha256": "ea0babaff599c56970e112cecc5fb18849fe799c8d08f9acfee31105bd03b5c1",
+  "cases_file_sha256": "fa5ca0b6db1467d329e2d8dd35b1321c8e66c25bfe55130bf9147607086509fb",
+  "protocol_file_sha256": "2aa6f7859b12498a19d908e824980fce412a07d1694ae88c3f1ec4f284965ff8",
+  "issuer_file_sha256": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53",
+  "qualification_summary_file_sha256": "ecac7557b4c2e8e52bb867b98b6d49e52d22f8835fc3c89d109955310a5807a2",
+  "execution_summary_file_sha256": "5bcbdbe6bffa4cd4c228bb8cc4afc28fa35042d46cae2e05ae0ada8fe8bd4ff6",
+  "audit_file_sha256": "4e7224a54d8e4c1f2e8eaf17632c178388bbb483ecd8c20592ecec8c3f0198c9",
+  "repository_relationship": "separate, independently runnable; explicit file packet only",
+  "application_host_dependency": null,
+  "application_host_changes": false,
+  "v1_result": "RED, 18/24; retained and not regraded",
+  "v2_model_calls": 32,
+  "total_model_calls_including_v1": 56,
+  "retries": 0,
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0,
+  "replay_note": "Use the exact pinned revisions and recorded as-of time for offline audit. Expiry remains effective; this pin never renews admission."
+}

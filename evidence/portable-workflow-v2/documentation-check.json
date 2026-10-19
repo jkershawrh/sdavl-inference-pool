@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-10-19T16:38:04.536930+00:00",
+  "scope": "file existence for relative and main-branch links within these two local repositories; other URLs and anchors not validated",
+  "files_sha256": {
+    "README.md": "e02c7e32a84c014fea49eeca1bf34c058172087e9f74786f207f08aba757b056",
+    "docs/index.md": "912270b743764446a4247793dca21f8d3f7862009acf25097bc7d1430c934184",
+    "docs/product-definition.md": "d3a2ffa7a29987835f9a28eb6b153875ac988375f7f70e7818a3b81c4a7a651a",
+    "docs/portable-workflow-v1.md": "7cea51a84603e70441d3fffa6b18269bdd3c1aa8f972a4f3344abe279ff48011",
+    "docs/portable-workflow-v1-results.md": "05dfbedd9b1883b3724a405b0b12c5f73ce4c73ef67191953b6cc155694d2001",
+    "docs/portable-workflow-v2.md": "0fb97772c659567608acaf8e8c17729836d2f278a726e212203a42746a1bb1f4",
+    "docs/portable-workflow-v2-results.md": "7bca79175f40ba3b5f3b71c94733b2910e940676de396fb79db06ae1ec1abe9e",
+    "docs/gap-closure.md": "41b472e0d437e50586c7a7caba31086ba6e2ee97254e1aa7a40771ff7c924556"
+  },
+  "checked_links": 104,
+  "external_links_not_checked": [
+    {
+      "file": "README.md",
+      "url": "https://github.com/jkershawrh/governed-agent-fabric"
+    },
+    {
+      "file": "docs/product-definition.md",
+      "url": "https://github.com/jkershawrh/governed-agent-fabric"
+    }
+  ],
+  "broken_links": [],
+  "claims_checked": "Maintained status distinguishes v1 failure, v2 narrow proof, local tests, remote CI and unknown product gates."
+}
