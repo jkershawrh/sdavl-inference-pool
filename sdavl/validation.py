@@ -144,6 +144,58 @@ def test_ids(suite):
             yield item.id()
 
 
+class ObservedTestResult(unittest.TextTestResult):
+    """Record parent outcomes only from events; unrun/partial tests are unknown."""
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.outcomes = {}
+        self.started_ids = []
+        self.completed_ids = []
+
+    def startTest(self, test):
+        self.started_ids.append(test.id())
+        super().startTest(test)
+
+    def stopTest(self, test):
+        self.completed_ids.append(test.id())
+        super().stopTest(test)
+
+    def observe(self, test, value):
+        parent = getattr(test, 'test_case', test)
+        name = parent.id()
+        if self.outcomes.get(name) is not False:
+            self.outcomes[name] = value
+
+    def addSuccess(self, test):
+        self.observe(test, True)
+        super().addSuccess(test)
+
+    def addFailure(self, test, err):
+        self.observe(test, False)
+        super().addFailure(test, err)
+
+    def addError(self, test, err):
+        self.observe(test, False)
+        super().addError(test, err)
+
+    def addSubTest(self, test, subtest, err):
+        if err is not None:
+            self.observe(test, False)
+        super().addSubTest(test, subtest, err)
+
+    def addSkip(self, test, reason):
+        self.observe(test, None)
+        super().addSkip(test, reason)
+
+    def addExpectedFailure(self, test, err):
+        self.observe(test, None)
+        super().addExpectedFailure(test, err)
+
+    def addUnexpectedSuccess(self, test):
+        self.observe(test, False)
+        super().addUnexpectedSuccess(test)
+
+
 def collect(output):
     from .capability_selection import Availability, CapabilityRecord, TaskRequest
     from .document_experiment import run
@@ -158,16 +210,16 @@ def collect(output):
     suite = unittest.defaultTestLoader.discover(str(ROOT / 'tests'))
     planned = list(test_ids(suite))
     with (output / 'tests.txt').open('x') as stream:
-        result = unittest.TextTestRunner(stream=stream, verbosity=2).run(suite)
-    outcomes = dict.fromkeys(planned, True)
-    for test, _ in result.skipped + result.expectedFailures:
-        outcomes[test.id()] = None
-    for test, _ in result.failures + result.errors:
-        outcomes[test.id()] = False
-    for test in result.unexpectedSuccesses:
-        outcomes[test.id()] = False
-    observations['all_tests'] = check_tests(set(planned), outcomes, 1)
-    observations['test_inventory_complete'] = len(planned) == len(set(planned)) == result.testsRun
+        result = unittest.TextTestRunner(stream=stream, verbosity=2,
+                                        resultclass=ObservedTestResult).run(suite)
+    outcomes = dict.fromkeys(planned, None)
+    outcomes.update(result.outcomes)
+    observations['all_tests'] = (check_tests(set(planned), outcomes, 1)
+                                 if result.wasSuccessful() else False)
+    observations['test_inventory_complete'] = (
+        len(planned) == len(set(planned)) == result.testsRun
+        == len(result.started_ids) == len(result.completed_ids)
+        and set(planned) == set(result.started_ids) == set(result.completed_ids))
     component_counts = {}
     for name, spec in rubric['test_groups'].items():
         ids = {test for test in planned if test.startswith(spec['prefix'])}

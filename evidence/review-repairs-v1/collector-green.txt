@@ -1,0 +1,10 @@
+test_failed_subtest_marks_parent_and_engineering_red (test_validation_collection.CollectionIntegrity) ... ok
+test_failure_wins_over_later_skip (test_validation_collection.CollectionIntegrity) ... ok
+test_setup_failure_never_marks_unrun_tests_passed (test_validation_collection.CollectionIntegrity) ... ok
+test_skipped_subtest_is_unknown_not_green (test_validation_collection.CollectionIntegrity) ... ok
+test_success_has_observed_parent_completion (test_validation_collection.CollectionIntegrity) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.465s
+
+OK

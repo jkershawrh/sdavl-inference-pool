@@ -1,0 +1,46 @@
+{
+  "schema_version": "review-repair-evidence/v1",
+  "baseline_revision": "f5527b7482ade96a482ae1b3f9b1ea24a20577b5",
+  "finding": "F5 consumer failed-subtest false GREEN",
+  "hypothesis": "A real unittest failure or setup error must veto engineering GREEN; skipped/unrun checks must remain unknown.",
+  "commands": {
+    "red": ".venv/bin/python -m unittest discover -s tests -p test_validation_collection.py -v",
+    "green": ".venv/bin/python -m unittest discover -s tests -p test_validation_collection.py -v",
+    "full": ".venv/bin/python -m sdavl.validation --output-dir evidence/review-repairs-v1/engineering-final --require engineering"
+  },
+  "red_test_sha256": "2acc19e521f099311a6b3ee42cc0762601c45e9970d10b7a4b1fd66ff1c1d802",
+  "red": {
+    "tests": 5,
+    "behavioral_failures": 4
+  },
+  "green": {
+    "tests": 5,
+    "failures": 0
+  },
+  "full_test_count": 242,
+  "categories": {
+    "engineering": "GREEN",
+    "process": "GREEN",
+    "product": "AMBER"
+  },
+  "authorizes_execution": false,
+  "artifact_sha256": {
+    "collector-red.txt": "1dafbc0efeed46724cc0363be01579852cdaf4a00a8077ce6ff01266e4256bfb",
+    "collector-green.txt": "161e6c74e75fb5a6a990bbcef561439a30c9ab8fe724ed0fbcb6331d455f9c0c",
+    "validation-final-summary.txt": "7aa270384844c7cdc85fcb1d60b96f4a12093544d7d2454ccf5488d868108c03",
+    "validation-summary.txt": "ede4443d0c1059b2ba90360ce38761c1c8e8131d4d0e63da8bc5bf0761f878ff",
+    "red-test-source.py.txt": "2acc19e521f099311a6b3ee42cc0762601c45e9970d10b7a4b1fd66ff1c1d802",
+    "engineering-final/document-experiment.json": "b76c0298b848d4b6a994df1e2249c402276091ade377ab66ef2f244f969a5c49",
+    "engineering-final/tests.txt": "c78315c7ee5ccf6b99808b15e5f19787e54183a4bf6cb7c146823e4e76b5d7f4",
+    "engineering-final/matrix.json": "94b3bc39d187d66c91e87d8b5edd122a0a3cf79a4f841cac1b0f01703f1c348f",
+    "engineering-matrix/document-experiment.json": "b76c0298b848d4b6a994df1e2249c402276091ade377ab66ef2f244f969a5c49",
+    "engineering-matrix/tests.txt": "36f38a8988172b82ebc28a2dc0b5faf60c50b84602c50d95deb83482d30618d3",
+    "engineering-matrix/matrix.json": "c24470180346f789dc0543c9add9c6971ccc1ab523dc3e6fba559e069f3d222e"
+  },
+  "final_matrix": "engineering-final/matrix.json",
+  "final_source_sha256": {
+    "sdavl/validation.py": "e23ceb6eb42a7e733784756e42a58df91d9b00943e836ecb2b28d6f40ec16104",
+    "tests/test_validation_collection.py": "e2202497bf35dd7e0702f7b2831277bb1e8dc77e1f168eb5a98b91c90d60f78c",
+    "contracts/engineering-rubric.json": "670c63a69d2e4a2332ccb40b015a9db0615ca6b46c817a793c4732440a9fb81a"
+  }
+}

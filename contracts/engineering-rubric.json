@@ -72,6 +72,10 @@
     "fairness_experiment_tests": {
       "prefix": "test_fairness_experiment.",
       "minimum": 12
+    },
+    "matrix_collection_tests": {
+      "prefix": "test_validation_collection.CollectionIntegrity.",
+      "minimum": 5
     }
   },
   "gates": [
@@ -182,7 +186,8 @@
       "scope": "Scoped RED/GREEN/AMBER aggregation and retained-output protection",
       "required_checks": [
         "matrix_tests",
-        "historical_observation_tests"
+        "historical_observation_tests",
+        "matrix_collection_tests"
       ]
     },
     {

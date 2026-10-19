@@ -48,3 +48,5 @@ Frozen source-bound documents and raw evidence remain unchanged. Later decisions
 - [Engineering validation evidence — 2026-10-14](../evidence/validation-v1/README.md)
 
 - [Documentation maintenance — October 15, 2026](../evidence/documentation-maintenance-v1/README.md)
+
+- [October 19 collector repair: genuine RED/GREEN and complete matrix](../evidence/review-repairs-v1/record.json)

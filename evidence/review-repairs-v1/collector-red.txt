@@ -1,0 +1,45 @@
+test_failed_subtest_marks_parent_and_engineering_red (test_validation_collection.CollectionIntegrity) ... FAIL
+test_failure_wins_over_later_skip (test_validation_collection.CollectionIntegrity) ... FAIL
+test_setup_failure_never_marks_unrun_tests_passed (test_validation_collection.CollectionIntegrity) ... FAIL
+test_skipped_subtest_is_unknown_not_green (test_validation_collection.CollectionIntegrity) ... FAIL
+test_success_has_observed_parent_completion (test_validation_collection.CollectionIntegrity) ... ok
+
+======================================================================
+FAIL: test_failed_subtest_marks_parent_and_engineering_red (test_validation_collection.CollectionIntegrity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_validation_collection.py", line 26, in test_failed_subtest_marks_parent_and_engineering_red
+    self.assertEqual('RED', report['categories']['engineering'])
+AssertionError: 'RED' != 'AMBER'
+- RED
++ AMBER
+
+
+======================================================================
+FAIL: test_failure_wins_over_later_skip (test_validation_collection.CollectionIntegrity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_validation_collection.py", line 64, in test_failure_wins_over_later_skip
+    self.assertIs(report['test_outcomes'][Cases('test_boundary').id()], False)
+AssertionError: True is not False
+
+======================================================================
+FAIL: test_setup_failure_never_marks_unrun_tests_passed (test_validation_collection.CollectionIntegrity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_validation_collection.py", line 46, in test_setup_failure_never_marks_unrun_tests_passed
+    self.assertIsNone(report['test_outcomes'][Cases('test_never_run').id()])
+AssertionError: True is not None
+
+======================================================================
+FAIL: test_skipped_subtest_is_unknown_not_green (test_validation_collection.CollectionIntegrity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_validation_collection.py", line 35, in test_skipped_subtest_is_unknown_not_green
+    self.assertIsNone(report['test_outcomes'][Cases('test_boundary').id()])
+AssertionError: True is not None
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.504s
+
+FAILED (failures=4)

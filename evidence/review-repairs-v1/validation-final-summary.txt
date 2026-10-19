@@ -1,0 +1,377 @@
+{
+  "overall": "AMBER",
+  "categories": {
+    "engineering": "GREEN",
+    "process": "GREEN",
+    "product": "AMBER"
+  },
+  "test_count": 242,
+  "rows": [
+    {
+      "id": "regression",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "CBT"
+      ],
+      "scope": "Complete current local unittest inventory",
+      "required_checks": [
+        "all_tests",
+        "test_inventory_complete",
+        "source_unchanged_during_run"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "all_tests": true,
+        "test_inventory_complete": true,
+        "source_unchanged_during_run": true
+      }
+    },
+    {
+      "id": "contracts",
+      "category": "engineering",
+      "methods": [
+        "CDD"
+      ],
+      "scope": "Synthetic consumer inputs and published schema consistency",
+      "required_checks": [
+        "published_schemas_match",
+        "selector_tests",
+        "workload_contract_tests",
+        "schema_contract_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "published_schemas_match": true,
+        "selector_tests": true,
+        "workload_contract_tests": true,
+        "schema_contract_tests": true
+      }
+    },
+    {
+      "id": "behaviors",
+      "category": "engineering",
+      "methods": [
+        "BDD"
+      ],
+      "scope": "20 frozen authored scenarios across three policies",
+      "required_checks": [
+        "scenario_tests",
+        "frozen_evaluation"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "scenario_tests": true,
+        "frozen_evaluation": true
+      }
+    },
+    {
+      "id": "selector",
+      "category": "engineering",
+      "methods": [
+        "CBT"
+      ],
+      "scope": "Workload-neutral selection on synthetic records",
+      "required_checks": [
+        "selector_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "selector_tests": true
+      }
+    },
+    {
+      "id": "verifier",
+      "category": "engineering",
+      "methods": [
+        "CBT"
+      ],
+      "scope": "Reference-based fictional document answer checks",
+      "required_checks": [
+        "verifier_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "verifier_tests": true
+      }
+    },
+    {
+      "id": "evidence-authority",
+      "category": "engineering",
+      "methods": [
+        "CBT"
+      ],
+      "scope": "Local evidence, exact-read and authority boundaries",
+      "required_checks": [
+        "authority_tests",
+        "workload_contract_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "authority_tests": true,
+        "workload_contract_tests": true
+      }
+    },
+    {
+      "id": "candidate-memory",
+      "category": "engineering",
+      "methods": [
+        "CBT"
+      ],
+      "scope": "Local candidate persistence, scope, expiry and revocation",
+      "required_checks": [
+        "memory_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "memory_tests": true
+      }
+    },
+    {
+      "id": "authored-evaluation",
+      "category": "engineering",
+      "methods": [
+        "EDD"
+      ],
+      "scope": "Same 20 authored cases and checks for adaptive and fixed baselines; no advantage claim",
+      "required_checks": [
+        "frozen_evaluation",
+        "scenario_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "frozen_evaluation": true,
+        "scenario_tests": true
+      }
+    },
+    {
+      "id": "matrix-rules",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "CBT"
+      ],
+      "scope": "Scoped RED/GREEN/AMBER aggregation and retained-output protection",
+      "required_checks": [
+        "matrix_tests",
+        "historical_observation_tests",
+        "matrix_collection_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "matrix_tests": true,
+        "historical_observation_tests": true,
+        "matrix_collection_tests": true
+      }
+    },
+    {
+      "id": "local-admission",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Single-host dedicated SQLite budget, synthetic scope checks, competing processes, dispatch-intent/cancellation/recovery boundaries; no live scale claim",
+      "required_checks": [
+        "admission_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "admission_tests": true
+      }
+    },
+    {
+      "id": "clause-adapter",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Optional three-way clause requests and offline pinned-reference verification on authored fixtures; unchanged selector; no live inference or producer compatibility claim",
+      "required_checks": [
+        "clause_adapter_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "clause_adapter_tests": true
+      }
+    },
+    {
+      "id": "local-scale-recovery-harness",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "EDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Frozen single-host multi-process scale-and-recovery harness for the local admission ledger: contention, deferral, tail latency, fairness, claim races, interruption and restart scenarios with retained evidence; not a provider-capacity, distributed-recovery or product-scale claim",
+      "required_checks": [
+        "scale_experiment_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "scale_experiment_tests": true
+      }
+    },
+    {
+      "id": "local-admission-fairness",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "EDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Versioned opt-in wide-request fairness floor for the local admission ledger inside its no-queue contract (v1 semantics preserved by default and on v1 databases), with a frozen re-measurement of the identical v1 scale workload under the declared policy and per-size-class thresholds; the retained v1 AMBER evidence stays unchanged; not a provider-capacity, distributed-recovery, tenant-fairness or product-scale claim",
+      "required_checks": [
+        "admission_fairness_tests",
+        "fairness_experiment_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "admission_fairness_tests": true,
+        "fairness_experiment_tests": true
+      }
+    },
+    {
+      "id": "prior-tdd-provenance",
+      "category": "process",
+      "methods": [
+        "TDD"
+      ],
+      "scope": "Historical original-selector finding remains RED; explicitly excepted from required aggregation by owner decision, conditional on unchanged approval and history evidence.",
+      "required_checks": [
+        "prior_selector_red_green_retained"
+      ],
+      "legacy_exception": "original-selector-before-tdd-request",
+      "color": "RED",
+      "required_for_overall": false,
+      "disposition": "approved_legacy_exception",
+      "observations": {
+        "prior_selector_red_green_retained": false
+      }
+    },
+    {
+      "id": "legacy-exception-boundary",
+      "category": "process",
+      "methods": [
+        "TDD",
+        "CBT"
+      ],
+      "scope": "Retained owner-approved original-selector exception and tested aggregation boundary; subsequent changes remain subject to CONTRIBUTING test-first requirements. This is not a claim of repository-wide historical TDD.",
+      "required_checks": [
+        "selector_legacy_exception_valid",
+        "legacy_exception_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "selector_legacy_exception_valid": true,
+        "legacy_exception_tests": true
+      }
+    },
+    {
+      "id": "measured-quality",
+      "category": "product",
+      "methods": [
+        "EDD"
+      ],
+      "scope": "Independent fresh workload quality under actual inference",
+      "required_checks": [
+        "fresh_independent_quality_passed"
+      ],
+      "color": "AMBER",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "fresh_independent_quality_passed": null
+      }
+    },
+    {
+      "id": "connected-scale",
+      "category": "product",
+      "methods": [
+        "EDD",
+        "BDD"
+      ],
+      "scope": "Measured acceptable completion under declared mixed load and recovery",
+      "required_checks": [
+        "live_scale_and_recovery_passed"
+      ],
+      "color": "AMBER",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "live_scale_and_recovery_passed": null
+      }
+    },
+    {
+      "id": "business-value",
+      "category": "product",
+      "methods": [
+        "EDD"
+      ],
+      "scope": "Preregistered benefit and risk thresholds versus credible baselines",
+      "required_checks": [
+        "measured_business_thresholds_met"
+      ],
+      "color": "AMBER",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "measured_business_thresholds_met": null
+      }
+    },
+    {
+      "id": "learning-transfer",
+      "category": "product",
+      "methods": [
+        "EDD"
+      ],
+      "scope": "Fresh-case comparison with and without candidate memory before promotion",
+      "required_checks": [
+        "independent_learning_transfer_passed"
+      ],
+      "color": "AMBER",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "independent_learning_transfer_passed": null
+      }
+    }
+  ]
+}
