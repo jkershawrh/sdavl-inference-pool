@@ -1,0 +1,63 @@
+{
+  "schema_version": "support-routing-iteration-pin/v1",
+  "recorded_at": "2026-10-19T17:50:19.667652+00:00",
+  "producer_source": {
+    "revision": "3d172f5741c11eeb49ff5b90b41f025aa981939e",
+    "sha256": {
+      "support_routing.py": "34b6c1caaad08321638ce3d025fd407db62e8483665cc8ebe34fdd52162340c6",
+      "portable_workflow.py": "0465e43f64578001c1322184b820474f592410573b810d7e071abbb0317b43cf",
+      "proxy_inference.py": "c24886c59689fca613dabf08cd437068b8f238fa9b1cf2caae87baa1e1634611",
+      "requirements.txt": "2ecaf02c17ff544771f49ed3299bd5e1dc5101ba1c7a0e0d215bf8232c706c43",
+      "contracts/support-routing-v1.json": "52a3e46d05918885a5685f1084122948ffd3003837b9222b429fb8b4707150f3",
+      "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53",
+      "data/support-routing-v1/train.csv": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+      "data/support-routing-v1/test.csv": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+      "data/support-routing-v1/source-manifest.json": "1f590eb0a97f72f6d0109d40630df4bbff533fded9e81cbfae5f2843d2c93ac8",
+      "data/support-routing-v1/LICENSE": "7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661"
+    }
+  },
+  "consumer_source": {
+    "revision": "2ce201355455579b0f0ba670fd8197e950f4e623",
+    "sha256": {
+      "sdavl/support_routing.py": "853f06821028f68cbab6f2653e9d9e8568b5f5743e9d7668ad38f0228f7c994a",
+      "sdavl/portable_transport.py": "060bfd93a9801a86c44faf1dab4f4eefa643e4353e2a4fd8cb4bfada9635d438",
+      "requirements.txt": "39495d584131dafc9e58d104453937241a0458d7ff828b3953000148a3aff7c1",
+      "requirements-support-routing.txt": "feb509720f0e917289390478c300e3e30e2fb081bdcbef6d1d814f47f6e00587",
+      "contracts/support-routing-v1.json": "52a3e46d05918885a5685f1084122948ffd3003837b9222b429fb8b4707150f3",
+      "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53"
+    }
+  },
+  "producer_frozen_plan_commit": "06f51477ab40191b013bc6f02940bfd008deb5df",
+  "packet_sha256": "e245334505f85094ca7bc24ab9fb9fe8ec36d0f52592738d2bb8f805be4a6fe8",
+  "protocol_sha256": "52a3e46d05918885a5685f1084122948ffd3003837b9222b429fb8b4707150f3",
+  "producer_artifacts": {
+    "plan/packet.json": "a374bdca287bf118d07d4504ebe0091fc9ea72c3ac3f9c0820e2480bf3e201ba",
+    "plan/references.json": "ffcce123336adeebd18ffb4317fd87d089e88d6ad3cb3c2818c4079d3299d341",
+    "plan/selection.json": "d2956bb03084c80bc04e025fbf3d67b169fbc06d34aca316153cb096c8293c47",
+    "score.json": "8637b4b04968e3218d92fc76d03bb1d78e6087880003fb0a2a19abf4246d216d",
+    "postrun-audit.json": "658173bbbf91474a5b26d212843ba8f10eec2855272c52da45d3dc83bd01a902",
+    "audit.py": "95c56c91c5679eb057c9dd75b55b6a3b282186613dbc600884780af1acd7d405",
+    "development.json": "09c1203edd1c5591f717a3a2823020652ed1ac57cb2f161ad77315e17a3991d1",
+    "full-suite-final.txt": "ed75e46f38ec2f7f03bfd8b5061eeb271ba30294ae72a0914f041bb0ff827ee6"
+  },
+  "consumer_artifacts": {
+    "source-pin.json": "a7483fd69a6088dca979e351b2c7d372d784a229462316d358dfdec55884ea42",
+    "observations/summary.json": "093551113a5539cfa5fe607abc55fa6d7b509571eedcc7a828e4387dcfde622c",
+    "offline-controls.json": "3843ec006c32e4918833a520467469a85c8f7927f00d015203fdb1087cddc14b",
+    "baseline-replay.json": "42a79cdb11b2bcfec73c1ebe9f0915092a4b1d67c6acb18e3e6a3eb1cbc0bf79",
+    "development-final.json": "f3fd1a77f54f90da8e9c9c33bb6957b55e7f126777b3402148c2fb257212f7db",
+    "engineering-final/matrix.json": "85b4b5a72ae374360bfbd5ab9860f0a35daf9e268402ad55566bd9cbac500781",
+    "consumer-source-ci.json": "d20f51cd42a5073755b1dc70a8f3e523c9de1dcc6afdca5f11202f746ba0b975"
+  },
+  "planned_cases": 72,
+  "observed_cases": 72,
+  "inference_calls": 72,
+  "retries": 0,
+  "quality_gate": "GREEN",
+  "incremental_routing_value_gate": "AMBER",
+  "business_value_gate": "AMBER",
+  "workload_actions": 0,
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "boundary": "Separate optional producer and consumer research adapters. No application-host dependency, deployment, core-selector change, automatic promotion or live customer/payment action."
+}

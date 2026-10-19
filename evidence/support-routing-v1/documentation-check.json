@@ -1,0 +1,504 @@
+{
+  "checked_at": "2026-10-19T17:51:09.728541+00:00",
+  "source_unchanged": true,
+  "source_pin_revision": "2ce201355455579b0f0ba670fd8197e950f4e623",
+  "checked_links": 97,
+  "broken_links": [],
+  "scope": "Relative and mapped cross-repository file existence in changed maintained documents; source pin matches exact committed measured files. External third-party URLs and anchors not rechecked.",
+  "documents": {
+    "README.md": "41556a7c8e79ad29a3ef5f2d87ae394c8c1e5cb7172527711ec1ca68dcf884e1",
+    "docs/index.md": "8eb76d20861f3adac5907878da43fbf7e77cefb32844c520a12c7b92bdab6da9",
+    "docs/support-routing-protocol-v1.md": "d7b29df26d8558279fc0e2f29c51a5aceadada5b5a473897e391ce04d91e06b9",
+    "docs/support-routing-results-v1.md": "4ddc8a139dd971ea6f488ed09e0608b679c551f9768c50e616b7c77591c3dfcd",
+    "docs/gap-closure.md": "6cd16b6a5dd2851abbfb68d6be7a15e43c1e0a574106ad05f3c5bfd1e9c5f196"
+  },
+  "checks": [
+    {
+      "document": "README.md",
+      "target": "docs/portable-workflow-v2.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/engineering-validation.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/portable-workflow-v2-results.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/support-routing-results-v1.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/portable-workflow-v2.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/admission-protocol-v1.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/capability-record-draft.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "https://github.com/jkershawrh/governed-agent-fabric/blob/main/docs/status.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/gap-closure.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "vendor/README.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/clause-adapter-protocol-v1.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/document-experiment-protocol.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/document-experiment-results.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/validation.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/gap-closure.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/index.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/gap-closure.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "CONTRIBUTING.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "contracts/engineering-rubric.json",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/engineering-validation.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/selector-history-audit.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "docs/gap-closure.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "../CONTRIBUTING.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "../README.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "capability-record-draft.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "gap-closure.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "product-definition.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "admission-protocol-v1.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "clause-adapter-protocol-v1.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "document-experiment-protocol.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "engineering-validation.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "scale-recovery-protocol-v1.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "business-value-protocol-v1.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "business-value-protocol-v2.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "learning-transfer-protocol-v1.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "admission-fairness-protocol-v2.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "admission-fairness-protocol-v2.1.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "arf-integration-protocol-v1.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "admission-results-v1.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "business-use-case.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "document-experiment-results.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "scale-recovery-results-v1.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "business-value-results-v1.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "business-value-results-v2.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "learning-transfer-results-v1.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "admission-fairness-results-v2.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "selector-history-audit.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "validation.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "../evidence/admission-v1/README.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "../evidence/clause-adapter-v1/README.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "../evidence/legacy-exception-v1/README.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "../evidence/selector-history-v1/README.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "../evidence/validation-v1/README.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "../evidence/documentation-maintenance-v1/README.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "../evidence/review-repairs-v1/record.json",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "portable-workflow-v1.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "portable-workflow-v1-results.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "portable-workflow-v2.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "portable-workflow-v2-results.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "support-routing-protocol-v1.md",
+      "exists": true
+    },
+    {
+      "document": "docs/index.md",
+      "target": "support-routing-results-v1.md",
+      "exists": true
+    },
+    {
+      "document": "docs/support-routing-protocol-v1.md",
+      "target": "../contracts/support-routing-v1.json",
+      "exists": true
+    },
+    {
+      "document": "docs/support-routing-results-v1.md",
+      "target": "support-routing-protocol-v1.md",
+      "exists": true
+    },
+    {
+      "document": "docs/support-routing-results-v1.md",
+      "target": "../evidence/support-routing-v1/iteration-pin.json",
+      "exists": true
+    },
+    {
+      "document": "docs/support-routing-results-v1.md",
+      "target": "../evidence/support-routing-v1/score-summary.json",
+      "exists": true
+    },
+    {
+      "document": "docs/support-routing-results-v1.md",
+      "target": "../evidence/support-routing-v1/postrun-audit-summary.json",
+      "exists": true
+    },
+    {
+      "document": "docs/support-routing-results-v1.md",
+      "target": "../evidence/support-routing-v1/observations/summary.json",
+      "exists": true
+    },
+    {
+      "document": "docs/support-routing-results-v1.md",
+      "target": "../evidence/support-routing-v1/offline-controls.json",
+      "exists": true
+    },
+    {
+      "document": "docs/support-routing-results-v1.md",
+      "target": "../evidence/support-routing-v1/baseline-replay.json",
+      "exists": true
+    },
+    {
+      "document": "docs/support-routing-results-v1.md",
+      "target": "../evidence/support-routing-v1/development-final.json",
+      "exists": true
+    },
+    {
+      "document": "docs/support-routing-results-v1.md",
+      "target": "../evidence/support-routing-v1/engineering-final/matrix.json",
+      "exists": true
+    },
+    {
+      "document": "docs/support-routing-results-v1.md",
+      "target": "https://github.com/jkershawrh/governed-agent-fabric/blob/main/evidence/support-routing-v1/score.json",
+      "exists": true
+    },
+    {
+      "document": "docs/support-routing-results-v1.md",
+      "target": "https://github.com/jkershawrh/governed-agent-fabric/blob/main/evidence/support-routing-v1/postrun-audit.json",
+      "exists": true
+    },
+    {
+      "document": "docs/support-routing-results-v1.md",
+      "target": "https://github.com/jkershawrh/governed-agent-fabric/blob/main/evidence/support-routing-v1/plan/references.json",
+      "exists": true
+    },
+    {
+      "document": "docs/support-routing-results-v1.md",
+      "target": "https://github.com/jkershawrh/governed-agent-fabric/blob/main/data/support-routing-v1/README.md",
+      "exists": true
+    },
+    {
+      "document": "docs/gap-closure.md",
+      "target": "../evidence/review-repairs-v1/record.json",
+      "exists": true
+    },
+    {
+      "document": "docs/gap-closure.md",
+      "target": "portable-workflow-v2-results.md",
+      "exists": true
+    },
+    {
+      "document": "docs/gap-closure.md",
+      "target": "portable-workflow-v1-results.md",
+      "exists": true
+    },
+    {
+      "document": "docs/gap-closure.md",
+      "target": "../evidence/portable-workflow-v2/engineering/matrix.json",
+      "exists": true
+    },
+    {
+      "document": "docs/gap-closure.md",
+      "target": "../evidence/portable-workflow-v2/iteration-pin.json",
+      "exists": true
+    },
+    {
+      "document": "docs/gap-closure.md",
+      "target": "support-routing-results-v1.md",
+      "exists": true
+    },
+    {
+      "document": "docs/gap-closure.md",
+      "target": "../evidence/support-routing-v1/engineering-final/matrix.json",
+      "exists": true
+    },
+    {
+      "document": "docs/gap-closure.md",
+      "target": "portable-workflow-v2.md",
+      "exists": true
+    },
+    {
+      "document": "docs/gap-closure.md",
+      "target": "../evidence/review-repairs-v1/engineering-final/matrix.json",
+      "exists": true
+    },
+    {
+      "document": "docs/gap-closure.md",
+      "target": "selector-history-audit.md",
+      "exists": true
+    },
+    {
+      "document": "docs/gap-closure.md",
+      "target": "document-experiment-results.md",
+      "exists": true
+    },
+    {
+      "document": "docs/gap-closure.md",
+      "target": "https://github.com/jkershawrh/governed-agent-fabric/blob/main/evidence/clause-qualification-closure-v1/owner-decision.json",
+      "exists": true
+    },
+    {
+      "document": "docs/gap-closure.md",
+      "target": "scale-recovery-results-v1.md",
+      "exists": true
+    },
+    {
+      "document": "docs/gap-closure.md",
+      "target": "admission-fairness-results-v2.md",
+      "exists": true
+    },
+    {
+      "document": "docs/gap-closure.md",
+      "target": "business-value-results-v1.md",
+      "exists": true
+    },
+    {
+      "document": "docs/gap-closure.md",
+      "target": "business-value-results-v2.md",
+      "exists": true
+    },
+    {
+      "document": "docs/gap-closure.md",
+      "target": "learning-transfer-results-v1.md",
+      "exists": true
+    },
+    {
+      "document": "docs/gap-closure.md",
+      "target": "capability-record-draft.md",
+      "exists": true
+    },
+    {
+      "document": "docs/gap-closure.md",
+      "target": "portable-workflow-v2.md",
+      "exists": true
+    },
+    {
+      "document": "docs/gap-closure.md",
+      "target": "../evidence/documentation-maintenance-v1/README.md",
+      "exists": true
+    },
+    {
+      "document": "docs/gap-closure.md",
+      "target": "../evidence/documentation-maintenance-v1/combined-v13-audit.json",
+      "exists": true
+    },
+    {
+      "document": "docs/gap-closure.md",
+      "target": "../evidence/documentation-maintenance-v1/combined-v13-result-audit.json",
+      "exists": true
+    }
+  ],
+  "tests_rerun": false,
+  "test_reason": "Only evidence and documentation changed after the passing source-bound full suites."
+}

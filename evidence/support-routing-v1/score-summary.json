@@ -1,0 +1,72 @@
+{
+  "planned_cases": 72,
+  "observed_cases": 72,
+  "model_correct": 72,
+  "model_errors": 0,
+  "comparisons": {
+    "word_char_tfidf_linear_svc": {
+      "correct": 72,
+      "model_only_correct": 0,
+      "baseline_only_correct": 0,
+      "net_correct_gain": 0,
+      "one_sided_p": 1.0,
+      "benefit_met": false
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "correct": 70,
+      "model_only_correct": 2,
+      "baseline_only_correct": 0,
+      "net_correct_gain": 2,
+      "one_sided_p": 0.25,
+      "benefit_met": false
+    },
+    "keyword_rules": {
+      "correct": 44,
+      "model_only_correct": 28,
+      "baseline_only_correct": 0,
+      "net_correct_gain": 28,
+      "one_sided_p": 3.725290298461914e-09,
+      "benefit_met": true
+    }
+  },
+  "quality_gate": "GREEN",
+  "incremental_routing_value_gate": "AMBER",
+  "business_value_gate": "AMBER",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0,
+  "schema_version": "support-routing-score/v1",
+  "packet_sha256": "e245334505f85094ca7bc24ab9fb9fe8ec36d0f52592738d2bb8f805be4a6fe8",
+  "scored_at": "2026-10-19T17:49:02.790323+00:00",
+  "consumer_summary_sha256": "093551113a5539cfa5fe607abc55fa6d7b509571eedcc7a828e4387dcfde622c",
+  "producer_source": {
+    "revision": "3d172f5741c11eeb49ff5b90b41f025aa981939e",
+    "sha256": {
+      "support_routing.py": "34b6c1caaad08321638ce3d025fd407db62e8483665cc8ebe34fdd52162340c6",
+      "portable_workflow.py": "0465e43f64578001c1322184b820474f592410573b810d7e071abbb0317b43cf",
+      "proxy_inference.py": "c24886c59689fca613dabf08cd437068b8f238fa9b1cf2caae87baa1e1634611",
+      "requirements.txt": "2ecaf02c17ff544771f49ed3299bd5e1dc5101ba1c7a0e0d215bf8232c706c43",
+      "contracts/support-routing-v1.json": "52a3e46d05918885a5685f1084122948ffd3003837b9222b429fb8b4707150f3",
+      "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53",
+      "data/support-routing-v1/train.csv": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+      "data/support-routing-v1/test.csv": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+      "data/support-routing-v1/source-manifest.json": "1f590eb0a97f72f6d0109d40630df4bbff533fded9e81cbfae5f2843d2c93ac8",
+      "data/support-routing-v1/LICENSE": "7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661"
+    }
+  },
+  "consumer_source": {
+    "revision": "2ce201355455579b0f0ba670fd8197e950f4e623",
+    "sha256": {
+      "sdavl/support_routing.py": "853f06821028f68cbab6f2653e9d9e8568b5f5743e9d7668ad38f0228f7c994a",
+      "sdavl/portable_transport.py": "060bfd93a9801a86c44faf1dab4f4eefa643e4353e2a4fd8cb4bfada9635d438",
+      "requirements.txt": "39495d584131dafc9e58d104453937241a0458d7ff828b3953000148a3aff7c1",
+      "requirements-support-routing.txt": "feb509720f0e917289390478c300e3e30e2fb081bdcbef6d1d814f47f6e00587",
+      "contracts/support-routing-v1.json": "52a3e46d05918885a5685f1084122948ffd3003837b9222b429fb8b4707150f3",
+      "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53"
+    }
+  },
+  "source_unchanged": true,
+  "evidence_scope": "Previously unused official test cases in this project; public benchmark contamination or foundation-model pretraining exposure is unknown. This is exploratory task-value evidence, not independent production confirmation.",
+  "full_producer_artifact_sha256": "8637b4b04968e3218d92fc76d03bb1d78e6087880003fb0a2a19abf4246d216d",
+  "full_producer_artifact": "https://github.com/jkershawrh/governed-agent-fabric/blob/main/evidence/support-routing-v1/score.json"
+}

@@ -60,3 +60,5 @@ Frozen source-bound documents and raw evidence remain unchanged. Later decisions
 - [Portable workflow v2: bounded onboarding result and revision pin](portable-workflow-v2-results.md)
 
 - [Fresh support-routing protocol v1](support-routing-protocol-v1.md)
+
+- [Support-routing fresh evaluation: 72/72 model ties 72/72 trained baseline; value remains AMBER](support-routing-results-v1.md).

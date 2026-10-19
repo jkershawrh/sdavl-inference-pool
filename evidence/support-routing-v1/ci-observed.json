@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-10-19T17:52:04.416765+00:00",
+  "fabric": {
+    "head_sha": "06f51477ab40191b013bc6f02940bfd008deb5df",
+    "status": "in_progress",
+    "conclusion": null,
+    "url": "https://github.com/jkershawrh/governed-agent-fabric/actions/runs/39297005978",
+    "local_final_tests": 826,
+    "local_conclusion": "passed"
+  },
+  "consumer": {
+    "head_sha": "2ce201355455579b0f0ba670fd8197e950f4e623",
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/jkershawrh/sdavl-inference-pool/actions/runs/39296277936",
+    "local_final_tests": 267,
+    "local_conclusion": "passed"
+  },
+  "scope": "Exact frozen source revision CI as observed before final evidence/documentation-only commits; an unfinished remote run is not reported GREEN."
+}

@@ -8,6 +8,8 @@ This repository, `sdavl-inference-pool`, develops that approach through **SDAVL:
 
 **Current status:** an executable research prototype, with original offline experiments and an opt-in [portable document onboarding pilot](docs/portable-workflow-v2.md). Capability selection, task-specific verification, bounded candidate memory and a local capacity-reservation ledger are implemented as experiments. The [validation rubric](docs/engineering-validation.md) reports engineering checks separately from unproven product claims. A [bounded standalone document workflow](docs/portable-workflow-v2-results.md) has completed live qualification and execution: eight verified model extractions and four deterministic reviews across 12 separate inputs. General workflow onboarding, hardware sizing, production admission, broad scalability and measurable business benefit remain to be validated.
 
+The latest [fresh payment-support evaluation](docs/support-routing-results-v1.md) completed a second workload shape through separate research adapters: **72/72 correct model proposals, tied with the trained deterministic classifier**. It beat keyword rules but did not establish incremental value over the strongest comparator. The result supports keeping deterministic processing for this bounded task; production, scale and broad business-value gates remain AMBER.
+
 ## The business problem
 
 An application can have several models or tools available and still lack a defensible way to choose among them. A configuration that works for one task may fail on a longer input, an unfamiliar document, a stricter deadline or a different data boundary. A previously suitable endpoint may also be unavailable or overloaded.
@@ -36,7 +38,8 @@ The shared selector accepts task and rubric identifiers, capability records, inp
 
 Each workload supplies an adapter and a definition of success:
 
-- **Document processing:** extract a requested fact and verify its value and source citation. Implemented as an offline experiment with fictional documents and response stubs.
+- **Document processing:** extract a requested fact and verify its value and source citation. Implemented in offline scenarios and the separate bounded live document pilot.
+- **Support routing:** propose a queue from a customer's message using an optional classifier/retrieval/inference adapter. Tested on 72 previously unused public cases; semantic correctness is scored against separate original labels afterward, not inferred from valid JSON.
 - **Operations and provisioning:** distinguish insufficient evidence from an observed failure, evaluate diagnostic hypotheses and choose a permitted next read. Implemented in the original VM, build and workflow experiments.
 - **Structured data processing:** select against a schema/rubric and input-size contract. A record-normalization contract test exercises the unchanged selector; a complete processing adapter is still future work.
 - **Software development:** select an implementation or review capability, then validate through tests and task acceptance criteria. Proposed application.
@@ -58,13 +61,13 @@ flowchart LR
     V --> O[Accepted result, review or rejection]
 ```
 
-The current selector and verifier operate offline. The diagram does not imply that a selected profile has been invoked. A future runtime adapter must independently enforce authorization and admission before execution.
+The core selector and original scenario experiments operate offline. Separate, explicitly enabled document and support-routing pilot adapters can make bounded inference calls. The diagram alone does not imply dispatch, and a selection never grants execution authority or establishes provider capacity.
 
 The SDAVL lifecycle provides the broader development structure:
 
 1. **Sense:** identify the task, current evidence, constraints and availability. Keep missing, stale and conflicting information visible.
 2. **Decide:** filter unsuitable capabilities before applying a declared preference. Preserve the reasons for exclusions and the option to abstain.
-3. **Act:** submit a bounded request through an independently authorized runtime. This connection is planned; current selection outputs are proposals only.
+3. **Act:** submit a bounded request through an independently authorized runtime. Optional supervised pilot adapters implement this boundary for their declared tasks; generic production dispatch remains unimplemented. Selection outputs remain proposals.
 4. **Verify:** check the returned result against the workload's rubric, evidence and deadline. An accepted request or valid JSON response does not establish task success.
 5. **Learn:** retain scoped, evidence-linked candidate lessons and evaluate their usefulness on later cases. Candidate recall exists in a separate experiment; automatic promotion, model training and a connected learning loop are not implemented.
 
@@ -114,12 +117,12 @@ Tested with Python 3.9.6 and the pinned dependencies in `requirements.txt`. From
 
 ```sh
 python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m pip install -r requirements.txt -r requirements-support-routing.txt
 .venv/bin/python -m unittest discover -s tests -v
 .venv/bin/python -m sdavl.document_experiment
 ```
 
-No credentials or external services are required after dependency installation. To retain the full report, add `--output /path/to/new-report.json`; its parent directory must exist and the file must not already exist. The experiment uses a fixed illustrative clock for repeatable freshness checks.
+No credentials or external services are required for these local checks after dependency installation. The extra requirements pin the optional support-routing classifier used in its component tests. To retain the document report, add `--output /path/to/new-report.json`; its parent directory must exist and the file must not already exist. That experiment uses a fixed illustrative clock for repeatable freshness checks.
 
 Run the original operations and candidate-memory examples with `.venv/bin/python -m sdavl.demo`.
 

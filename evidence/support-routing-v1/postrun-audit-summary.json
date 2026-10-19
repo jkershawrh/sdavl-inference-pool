@@ -1,0 +1,76 @@
+{
+  "schema_version": "support-routing-audit/v1",
+  "audited_at": "2026-10-19T17:49:04.595378+00:00",
+  "all_checks_passed": true,
+  "checks": {
+    "identical_protocols": true,
+    "signature_verified": true,
+    "reference_digest": true,
+    "packet_binding": true,
+    "source_bytes": true,
+    "committed_plan": true,
+    "artifact_hashes": true,
+    "upstream_data_hashes": true,
+    "all_986_training_examples": true,
+    "original_independent_labels": true,
+    "unique_disjoint_inputs": true,
+    "no_test_answers_in_inputs": true,
+    "twelve_per_original_label": true,
+    "prospective_selection": true,
+    "complete_denominator": true,
+    "single_attempt_zero_actions": true,
+    "exact_intents_and_prompts": true,
+    "timestamps_and_identity": true,
+    "score_word_char_tfidf_linear_svc": true,
+    "score_word_char_tfidf_nearest_neighbor": true,
+    "score_keyword_rules": true,
+    "model_correct": true,
+    "all_receipts_present": true
+  },
+  "model_correct": 72,
+  "comparisons": {
+    "word_char_tfidf_linear_svc": {
+      "correct": 72,
+      "model_only_correct": 0,
+      "baseline_only_correct": 0,
+      "net_correct_gain": 0,
+      "one_sided_p": 1.0
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "correct": 70,
+      "model_only_correct": 2,
+      "baseline_only_correct": 0,
+      "net_correct_gain": 2,
+      "one_sided_p": 0.25
+    },
+    "keyword_rules": {
+      "correct": 44,
+      "model_only_correct": 28,
+      "baseline_only_correct": 0,
+      "net_correct_gain": 28,
+      "one_sided_p": 3.725290298461914e-09
+    }
+  },
+  "resources": {
+    "baseline_fit_ms": 118,
+    "model_workflow_p95_ms": 2732,
+    "baseline_p95_ms": {
+      "word_char_tfidf_linear_svc": 8.273166,
+      "word_char_tfidf_nearest_neighbor": 9.418209,
+      "keyword_rules": 0.118042
+    },
+    "tokens": {
+      "prompt_tokens": 25316,
+      "completion_tokens": 756,
+      "total_tokens": 26072
+    },
+    "resource_limitations": "Baseline runs locally, model remotely. Equal hardware, provider utilization, monetary cost and reviewer effort are not measured."
+  },
+  "source_script_sha256": "95c56c91c5679eb057c9dd75b55b6a3b282186613dbc600884780af1acd7d405",
+  "inference_calls": 0,
+  "workload_actions": 0,
+  "production_qualified": false,
+  "boundary": "Independent offline recomputation from locally retained evidence; no independent provider attestation or fresh production confirmation.",
+  "full_producer_artifact_sha256": "658173bbbf91474a5b26d212843ba8f10eec2855272c52da45d3dc83bd01a902",
+  "full_producer_artifact": "https://github.com/jkershawrh/governed-agent-fabric/blob/main/evidence/support-routing-v1/postrun-audit.json"
+}

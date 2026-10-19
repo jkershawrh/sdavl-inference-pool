@@ -1,0 +1,8 @@
+{
+  "observed_at": "2026-10-19T17:43:49.903596+00:00",
+  "source_revision": "2ce201355455579b0f0ba670fd8197e950f4e623",
+  "conclusion": "success",
+  "status": "completed",
+  "url": "https://github.com/jkershawrh/sdavl-inference-pool/actions/runs/39296277936",
+  "scope": "Exact consumer source revision before fresh-case measurement; no product qualification"
+}
