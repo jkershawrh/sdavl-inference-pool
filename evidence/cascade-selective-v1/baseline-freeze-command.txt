@@ -1,0 +1,1 @@
+{"cv_reproduced": true, "exposed_v6_escalations": 32, "fresh_cases_authored": false}

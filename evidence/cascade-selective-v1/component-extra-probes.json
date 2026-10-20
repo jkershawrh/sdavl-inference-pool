@@ -1,0 +1,20 @@
+{
+  "malformed_pipeline_rejections": [
+    "drop",
+    "suppress",
+    "dedupe",
+    "wrong_signal",
+    "wrong_agent",
+    "wrong_states",
+    "duplicate",
+    "remaining",
+    "wrong_count"
+  ],
+  "policy_permutations_checked": 24,
+  "scoring_boundary_checks": [
+    "late selective success becomes wrong and retention loss",
+    "policy route disagreement vetoes retention",
+    "mechanical failure is not a completed skip or green result"
+  ],
+  "producer_source_sha256": "9667dbafc12f0d0f7feb9383c72fc095c21ff361d107b3d8bbe9e9d1540f5217"
+}
