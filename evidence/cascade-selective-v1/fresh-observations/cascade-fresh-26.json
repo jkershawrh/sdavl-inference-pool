@@ -1,0 +1,301 @@
+{
+  "case_id": "cascade-fresh-26",
+  "input_sha256": "811ade65b65d31fb58c4724357bcaf0166de77e3710e95aea8bd31eeecff94f0",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "unknown",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1022709
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 13113667
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 6457958
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 6642542
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the latest export query produced the requested result",
+      "category": "up"
+    },
+    {
+      "current_text": "the latest rendering query produced the requested result",
+      "category": "up"
+    },
+    {
+      "current_text": "the latest directory query produced the requested result",
+      "category": "up"
+    },
+    {
+      "current_text": "the latest catalog query produced the requested result",
+      "category": "up"
+    },
+    {
+      "current_text": "the donation-receipt endpoint disconnected before returning the required donation receipt",
+      "category": "down"
+    },
+    {
+      "current_text": "the parcel-ledger endpoint delivered the expected receipt in this test",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "up",
+      "up"
+    ],
+    "reason": "unclear_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "07a1b402-ff0e-5026-b64f-3767a8d4b34a"
+      ],
+      "decisions": [
+        {
+          "signal_id": "07a1b402-ff0e-5026-b64f-3767a8d4b34a",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "escalate",
+          "states": [
+            "unknown",
+            "unknown",
+            "up",
+            "up"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "up",
+      "up"
+    ],
+    "reason": "unclear_or_disagreement"
+  },
+  "baseline_ns": 29588541,
+  "retrieval_ns": 4681542,
+  "gate_ns": 2840834,
+  "body_ns": 1621042,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"down\",\"unknown\",\"down\",\"up\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 458,
+          "total_tokens": 470,
+          "prompt_tokens_details": {
+            "cached_tokens": 214
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "unknown",
+          "down",
+          "up"
+        ],
+        "raw_states": [
+          "down",
+          "unknown",
+          "down",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the ev-charge request was accepted for processing. never produced the required receipt",
+            "retained_text": "the ev-charge request was accepted for processing. never produced the required receipt",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the ev-charge request is in progress and no charging result exists yet",
+            "retained_text": "the ev-charge request is in progress and no charging result exists yet",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the ev-charge request is in progress and no charging result exists yet",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the ev-charge reply contained no receipt at all, so this attempt did not fulfill the requested operation",
+            "retained_text": "the ev-charge reply contained no receipt at all, so this attempt did not fulfill the requested operation",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the ev-charge endpoint acknowledged the request and supplied the requested charging receipt",
+            "retained_text": "the ev-charge endpoint acknowledged the request and supplied the requested charging receipt",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [
+          0
+        ],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3011687376,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\": [\"down\", \"unknown\", \"down\", \"up\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 458,
+          "total_tokens": 474,
+          "prompt_tokens_details": {
+            "cached_tokens": 457
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "unknown",
+          "down",
+          "up"
+        ],
+        "raw_states": [
+          "down",
+          "unknown",
+          "down",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the ev-charge request was accepted for processing. never produced the required receipt",
+            "retained_text": "the ev-charge request was accepted for processing. never produced the required receipt",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the ev-charge request is in progress and no charging result exists yet",
+            "retained_text": "the ev-charge request is in progress and no charging result exists yet",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the ev-charge request is in progress and no charging result exists yet",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the ev-charge reply contained no receipt at all, so this attempt did not fulfill the requested operation",
+            "retained_text": "the ev-charge reply contained no receipt at all, so this attempt did not fulfill the requested operation",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the ev-charge endpoint acknowledged the request and supplied the requested charging receipt",
+            "retained_text": "the ev-charge endpoint acknowledged the request and supplied the requested charging receipt",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [
+          0
+        ],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1296495334,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 4304261292
+}

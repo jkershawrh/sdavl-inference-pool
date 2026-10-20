@@ -14,6 +14,9 @@ Frozen source-bound documents and raw evidence remain unchanged. Later decisions
 
 ## Versioned protocols and component specifications
 
+- [Cascade selective escalation: frozen protocol v1](cascade-selective-protocol-v1.md)
+- [Cascade selective escalation: fresh results v1](cascade-selective-results-v1.md)
+
 - [Contextual-evidence bounded plan v6](conflicting-evidence-plan-v6.md)
 - [Contextual-evidence fresh results v6](conflicting-evidence-results-v6.md)
 

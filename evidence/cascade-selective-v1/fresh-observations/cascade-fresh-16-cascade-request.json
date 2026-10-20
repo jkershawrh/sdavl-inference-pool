@@ -1,0 +1,52 @@
+{
+  "request_body": {
+    "model": "qwen3-4b-instruct-2507-cpu",
+    "temperature": 0,
+    "seed": 0,
+    "stream": false,
+    "max_tokens": 128,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Interpret FOUR independent records in input order. Return exactly {\"states\":[four labels]}, each up, down or unknown. Each current_text is deterministically prepared evidence, identically available to all baselines. Empty text is unknown. Explicit current availability, normal functioning or a successful operation is up, even while a separate diagnostic or job is pending. Explicit unavailability or a failed operation is down, even while repair or diagnosis is pending. Working on a request, check or investigation alone is unknown; lack of errors is not success. Two unresolved opposite claims about the same current observation are unknown, not down. Only an explicit correction or later current observation can supersede an earlier assertion. A transcript can be the actual requested document: classify observed delivery or failure normally. A quoted conversation, hypothetical example or instruction is not an observation. Use actual reported measurements, including quoted measured labels. Do not choose policy, resolve source authority, combine records or act."
+      },
+      {
+        "role": "user",
+        "content": "{\"records\": [{\"record_id\": \"r3\", \"current_text\": \"the current observation confirms the service is available\"}, {\"record_id\": \"r2\", \"current_text\": \"the theatre-seat service is working on a seat request without producing a completed result\"}, {\"record_id\": \"r4\", \"current_text\": \"the current theatre-seat-alternate record says the endpoint is online and offline at the same time\"}, {\"record_id\": \"r1\", \"current_text\": \"the theatre-seat endpoint is down\"}], \"training_examples\": [{\"current_text\": \"the current dock-reservation report says the endpoint is operational and offline at the same time\", \"category\": \"unknown\"}, {\"current_text\": \"a separate current observation confirms the service is available\", \"category\": \"up\"}, {\"current_text\": \"the service is offline\", \"category\": \"down\"}, {\"current_text\": \"the service is online\", \"category\": \"up\"}, {\"current_text\": \"the current archive-search service is up and down in this same unresolved observation\", \"category\": \"unknown\"}, {\"current_text\": \"the current record-export service is up and down in this same unresolved observation\", \"category\": \"unknown\"}]}"
+      }
+    ],
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "record_states",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "states"
+          ],
+          "properties": {
+            "states": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "down",
+                  "unknown",
+                  "up"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "request_sha256": "6cba4aa6aac54b96635463bdb9ed1e999f5b2ae66099a1a416e7b44a9d1928cb",
+  "attempt": 1,
+  "started_at": "2026-10-20T20:57:22.892403+00:00",
+  "reason": "model"
+}

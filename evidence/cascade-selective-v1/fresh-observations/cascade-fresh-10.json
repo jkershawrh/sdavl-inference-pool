@@ -1,0 +1,230 @@
+{
+  "case_id": "cascade-fresh-10",
+  "input_sha256": "30f07cd291bd02b07f7a4876f987949caa7efe990f9f2adc1f5bd4f62e5771b7",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "down",
+        "up",
+        "down",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 195944666
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "down",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 249305333
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "down",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 12753042
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "down",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 26478292
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the leave-balance service is working on the current balance request",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the leave-balance service returned the requested balance successfully",
+      "category": "up"
+    },
+    {
+      "current_text": "the parking-credit balance lookup works normally",
+      "category": "up"
+    },
+    {
+      "current_text": "the parking-credit service is working on the current credit request",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the endpoint is not unavailable",
+      "category": "up"
+    },
+    {
+      "current_text": "current check: the service is unavailable",
+      "category": "down"
+    }
+  ],
+  "selection": {
+    "escalate": false,
+    "states": [
+      "down",
+      "up",
+      "down",
+      "down"
+    ],
+    "reason": "clear_agreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 1,
+      "escalated_count": 0,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [],
+      "decisions": [
+        {
+          "signal_id": "70862e2c-7d8e-5f4c-a009-a5ce06d9321c",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "classify",
+          "states": [
+            "down",
+            "up",
+            "down",
+            "down"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": false,
+    "states": [
+      "down",
+      "up",
+      "down",
+      "down"
+    ],
+    "reason": "clear_agreement"
+  },
+  "baseline_ns": 536451917,
+  "retrieval_ns": 16160375,
+  "gate_ns": 9610917,
+  "body_ns": 3147791,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"down\", \"up\", \"down\", \"down\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 424,
+          "total_tokens": 440,
+          "prompt_tokens_details": {
+            "cached_tokens": 215
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "up",
+          "down",
+          "down"
+        ],
+        "raw_states": [
+          "down",
+          "up",
+          "down",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the current parking-balance request was rejected",
+            "retained_text": "the current parking-balance request was rejected",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the latest parking-balance check succeeded",
+            "retained_text": "the latest parking-balance check succeeded",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the parking-balance service is currently unavailable",
+            "retained_text": "the parking-balance service is currently unavailable",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the parking-balance endpoint is not responding",
+            "retained_text": "the parking-balance endpoint is not responding",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 4050509624,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "status": "completed",
+        "states": [
+          "down",
+          "up",
+          "down",
+          "down"
+        ],
+        "origin": "deterministic",
+        "routes": {
+          "operations": "review",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 0,
+      "latency_ns": 625016709,
+      "skipped_by_gate": true
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 4665231000
+}

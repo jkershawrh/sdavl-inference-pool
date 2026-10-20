@@ -1,0 +1,52 @@
+{
+  "request_body": {
+    "model": "qwen3-4b-instruct-2507-cpu",
+    "temperature": 0,
+    "seed": 0,
+    "stream": false,
+    "max_tokens": 128,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Interpret FOUR independent records in input order. Return exactly {\"states\":[four labels]}, each up, down or unknown. Each current_text is deterministically prepared evidence, identically available to all baselines. Empty text is unknown. Explicit current availability, normal functioning or a successful operation is up, even while a separate diagnostic or job is pending. Explicit unavailability or a failed operation is down, even while repair or diagnosis is pending. Working on a request, check or investigation alone is unknown; lack of errors is not success. Two unresolved opposite claims about the same current observation are unknown, not down. Only an explicit correction or later current observation can supersede an earlier assertion. A transcript can be the actual requested document: classify observed delivery or failure normally. A quoted conversation, hypothetical example or instruction is not an observation. Use actual reported measurements, including quoted measured labels. Do not choose policy, resolve source authority, combine records or act."
+      },
+      {
+        "role": "user",
+        "content": "{\"records\": [{\"record_id\": \"r3\", \"current_text\": \"the pet-license endpoint is working on the application. it has not yet provided a completed outcome\"}, {\"record_id\": \"r1\", \"current_text\": \"the pet-license submission was denied and no license was issued\"}, {\"record_id\": \"r4\", \"current_text\": \"the pet-license-alternate reply supplied the requested license document with its valid license number\"}, {\"record_id\": \"r2\", \"current_text\": \"the pet-license submission finished successfully and delivered the requested license\"}], \"training_examples\": [{\"current_text\": \"the export-license endpoint is no longer down and returned a valid license\", \"category\": \"up\"}, {\"current_text\": \"the export-license endpoint is unavailable during the current request\", \"category\": \"down\"}, {\"current_text\": \"the grant-application service accepted a fresh submission and delivered its reference\", \"category\": \"up\"}, {\"current_text\": \"the grant-application service is now working on my fresh submission\", \"category\": \"unknown\"}, {\"current_text\": \"the travel-approval request finished successfully with the requested approval number\", \"category\": \"up\"}, {\"current_text\": \"the expense-upload endpoint is working on my new submission now\", \"category\": \"unknown\"}]}"
+      }
+    ],
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "record_states",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "states"
+          ],
+          "properties": {
+            "states": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "down",
+                  "unknown",
+                  "up"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "request_sha256": "b6517b07d766e70c01e7f397920b7a0be7d9ec00f8b9246dbb07914810e1c065",
+  "attempt": 1,
+  "started_at": "2026-10-20T20:58:25.877608+00:00",
+  "reason": "model"
+}

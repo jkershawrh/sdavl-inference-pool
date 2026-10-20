@@ -1,0 +1,230 @@
+{
+  "case_id": "cascade-fresh-06",
+  "input_sha256": "91a1a4e3e88f1fd272a2623879332e1347c62cd84e0920180ea528dd48b64e5c",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 923792
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 11017958
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 5087834
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 3658084
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the service is responding normally now",
+      "category": "up"
+    },
+    {
+      "current_text": "current check: the service is unavailable",
+      "category": "down"
+    },
+    {
+      "current_text": "the endpoint is not unavailable",
+      "category": "up"
+    },
+    {
+      "current_text": "the secondary export service is responding normally",
+      "category": "up"
+    },
+    {
+      "current_text": "the secondary rendering service is responding normally",
+      "category": "up"
+    },
+    {
+      "current_text": "the secondary catalog service is responding normally",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": false,
+    "states": [
+      "up",
+      "down",
+      "up",
+      "down"
+    ],
+    "reason": "clear_agreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 1,
+      "escalated_count": 0,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [],
+      "decisions": [
+        {
+          "signal_id": "987156f3-7d87-5ff6-adf9-912d5519b69b",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "classify",
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": false,
+    "states": [
+      "up",
+      "down",
+      "up",
+      "down"
+    ],
+    "reason": "clear_agreement"
+  },
+  "baseline_ns": 22253042,
+  "retrieval_ns": 2830417,
+  "gate_ns": 1501042,
+  "body_ns": 581292,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"up\", \"down\", \"up\", \"down\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 412,
+          "total_tokens": 428,
+          "prompt_tokens_details": {
+            "cached_tokens": 206
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "down",
+          "up",
+          "down"
+        ],
+        "raw_states": [
+          "up",
+          "down",
+          "up",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the latest bike-dock check succeeded",
+            "retained_text": "the latest bike-dock check succeeded",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current bike-dock-alternate request was rejected",
+            "retained_text": "the current bike-dock-alternate request was rejected",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the bike-dock endpoint is responding normally",
+            "retained_text": "the bike-dock endpoint is responding normally",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the bike-dock service is currently unavailable",
+            "retained_text": "the bike-dock service is currently unavailable",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "unavailable",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3284642793,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "status": "completed",
+        "states": [
+          "up",
+          "down",
+          "up",
+          "down"
+        ],
+        "origin": "deterministic",
+        "routes": {
+          "operations": "unavailable",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 0,
+      "latency_ns": 41331210,
+      "skipped_by_gate": true
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 3323688791
+}

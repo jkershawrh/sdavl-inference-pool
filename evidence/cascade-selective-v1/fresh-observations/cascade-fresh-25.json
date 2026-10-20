@@ -1,0 +1,287 @@
+{
+  "case_id": "cascade-fresh-25",
+  "input_sha256": "e5bab84c68c4fa5fbfe624875c6260674683c24d907b97b2437598256d7021bd",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2439584
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "review"
+      },
+      "latency_ns": 13860167
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "review"
+      },
+      "latency_ns": 15841125
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "review"
+      },
+      "latency_ns": 16838833
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the fresh returns lookup completed and displayed the item",
+      "category": "up"
+    },
+    {
+      "current_text": "the meal-voucher lookup displayed my valid voucher. its correct remaining balance",
+      "category": "up"
+    },
+    {
+      "current_text": "the invoice-search diagnostic displayed the label healthy after the lookup completed successfully",
+      "category": "up"
+    },
+    {
+      "current_text": "nothing in this record reports the current state",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the hearing-calendar service returned the requested listing in the operator test",
+      "category": "up"
+    },
+    {
+      "current_text": "the current museum-ticket test displayed \"ticket accepted\" and generated the requested ticket",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "down",
+      "unknown",
+      "up",
+      "unknown"
+    ],
+    "reason": "unclear_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "2efae1d9-a82b-5fb2-a30e-e180df819749"
+      ],
+      "decisions": [
+        {
+          "signal_id": "2efae1d9-a82b-5fb2-a30e-e180df819749",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "escalate",
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "unknown"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "down",
+      "unknown",
+      "up",
+      "unknown"
+    ],
+    "reason": "unclear_or_disagreement"
+  },
+  "baseline_ns": 53234209,
+  "retrieval_ns": 6480166,
+  "gate_ns": 3627834,
+  "body_ns": 2166917,
+  "arms": {
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\":[\"down\",\"unknown\",\"up\",\"up\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 483,
+          "total_tokens": 495,
+          "prompt_tokens_details": {
+            "cached_tokens": 214
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "unknown",
+          "up",
+          "up"
+        ],
+        "raw_states": [
+          "down",
+          "unknown",
+          "up",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the meal-allergen lookup did not display the requested allergen information",
+            "retained_text": "the meal-allergen lookup did not display the requested allergen information",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the meal-allergen operator has begun looking into the query. no service state has been established",
+            "retained_text": "the meal-allergen operator has begun looking into the query. no service state has been established",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the meal-allergen lookup displayed the requested allergen list with every expected ingredient",
+            "retained_text": "the meal-allergen lookup displayed the requested allergen list with every expected ingredient",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the meal-allergen-alternate reply put the full requested ingredient list in front of the caller, with nothing missing",
+            "retained_text": "the meal-allergen-alternate reply put the full requested ingredient list in front of the caller, with nothing missing",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "available",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3678777501,
+      "skipped_by_gate": false
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"down\",\"unknown\",\"up\",\"up\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 483,
+          "total_tokens": 495,
+          "prompt_tokens_details": {
+            "cached_tokens": 482
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "unknown",
+          "up",
+          "up"
+        ],
+        "raw_states": [
+          "down",
+          "unknown",
+          "up",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the meal-allergen lookup did not display the requested allergen information",
+            "retained_text": "the meal-allergen lookup did not display the requested allergen information",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the meal-allergen operator has begun looking into the query. no service state has been established",
+            "retained_text": "the meal-allergen operator has begun looking into the query. no service state has been established",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the meal-allergen lookup displayed the requested allergen list with every expected ingredient",
+            "retained_text": "the meal-allergen lookup displayed the requested allergen list with every expected ingredient",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the meal-allergen-alternate reply put the full requested ingredient list in front of the caller, with nothing missing",
+            "retained_text": "the meal-allergen-alternate reply put the full requested ingredient list in front of the caller, with nothing missing",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "available",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1113604458,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 4787806750
+}

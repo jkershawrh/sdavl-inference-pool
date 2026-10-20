@@ -1,0 +1,230 @@
+{
+  "case_id": "cascade-fresh-11",
+  "input_sha256": "0833601632dd54fc80e4de528d0a74b45afe42ea61173f6011a554a49aa27ba7",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 862125
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 40428292
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 7691250
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 4720125
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the water-meter endpoint refused this upload with a service error",
+      "category": "down"
+    },
+    {
+      "current_text": "the water-meter query ended before delivering the requested meter data",
+      "category": "down"
+    },
+    {
+      "current_text": "the water-meter response contained the latest meter reading that the customer requested",
+      "category": "up"
+    },
+    {
+      "current_text": "the water-meter service is both working and unavailable in this unresolved statement",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the water-meter service is available. an administrative invoice review is pending",
+      "category": "up"
+    },
+    {
+      "current_text": "the water-meter endpoint acknowledged this upload and delivered a confirmation",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": false,
+    "states": [
+      "down",
+      "up",
+      "up",
+      "up"
+    ],
+    "reason": "clear_agreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 1,
+      "escalated_count": 0,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [],
+      "decisions": [
+        {
+          "signal_id": "ac8681ec-8702-516a-a344-b55fd79061df",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "classify",
+          "states": [
+            "down",
+            "up",
+            "up",
+            "up"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": false,
+    "states": [
+      "down",
+      "up",
+      "up",
+      "up"
+    ],
+    "reason": "clear_agreement"
+  },
+  "baseline_ns": 55781499,
+  "retrieval_ns": 4857334,
+  "gate_ns": 1974541,
+  "body_ns": 1017083,
+  "arms": {
+    "cascade": {
+      "result": {
+        "status": "completed",
+        "states": [
+          "down",
+          "up",
+          "up",
+          "up"
+        ],
+        "origin": "deterministic",
+        "routes": {
+          "operations": "review",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 0,
+      "latency_ns": 81047457,
+      "skipped_by_gate": true
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"down\", \"up\", \"up\", \"up\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 443,
+          "total_tokens": 459,
+          "prompt_tokens_details": {
+            "cached_tokens": 214
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "up",
+          "up",
+          "up"
+        ],
+        "raw_states": [
+          "down",
+          "up",
+          "up",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the water-meter endpoint is not responding",
+            "retained_text": "the water-meter endpoint is not responding",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current water-meter-alternate request returned the expected result",
+            "retained_text": "the current water-meter-alternate request returned the expected result",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the latest water-meter check succeeded",
+            "retained_text": "the latest water-meter check succeeded",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the water-meter service is currently available",
+            "retained_text": "the water-meter service is currently available",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3612466167,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 3689794250
+}

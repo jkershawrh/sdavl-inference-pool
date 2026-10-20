@@ -1,0 +1,230 @@
+{
+  "case_id": "cascade-fresh-04",
+  "input_sha256": "4441392efce45758572115c72d78d8cd448f1a46eb848916060692006f6ed3fd",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "up",
+        "up",
+        "down",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 470750
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "up",
+        "down",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 3459334
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "up",
+        "down",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 2285375
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "up",
+        "down",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 2118667
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the service is responding normally now",
+      "category": "up"
+    },
+    {
+      "current_text": "the meter-reading gateway failed this upload with an unavailable response",
+      "category": "down"
+    },
+    {
+      "current_text": "current check: the service is unavailable",
+      "category": "down"
+    },
+    {
+      "current_text": "the secondary export service is responding normally",
+      "category": "up"
+    },
+    {
+      "current_text": "the secondary rendering service is responding normally",
+      "category": "up"
+    },
+    {
+      "current_text": "the secondary catalog service is responding normally",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": false,
+    "states": [
+      "up",
+      "up",
+      "down",
+      "down"
+    ],
+    "reason": "clear_agreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 1,
+      "escalated_count": 0,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [],
+      "decisions": [
+        {
+          "signal_id": "550af941-ec28-558d-9bcd-9a718ca00ae0",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "classify",
+          "states": [
+            "up",
+            "up",
+            "down",
+            "down"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": false,
+    "states": [
+      "up",
+      "up",
+      "down",
+      "down"
+    ],
+    "reason": "clear_agreement"
+  },
+  "baseline_ns": 9176376,
+  "retrieval_ns": 2197541,
+  "gate_ns": 902083,
+  "body_ns": 347500,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"up\", \"up\", \"down\", \"down\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 417,
+          "total_tokens": 433,
+          "prompt_tokens_details": {
+            "cached_tokens": 214
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "up",
+          "down",
+          "down"
+        ],
+        "raw_states": [
+          "up",
+          "up",
+          "down",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the reading-list endpoint is responding normally",
+            "retained_text": "the reading-list endpoint is responding normally",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current reading-list-alternate request returned the expected result",
+            "retained_text": "the current reading-list-alternate request returned the expected result",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the latest reading-list check failed",
+            "retained_text": "the latest reading-list check failed",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the reading-list service is currently unavailable",
+            "retained_text": "the reading-list service is currently unavailable",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "unavailable",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3347962582,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "status": "completed",
+        "states": [
+          "up",
+          "up",
+          "down",
+          "down"
+        ],
+        "origin": "deterministic",
+        "routes": {
+          "operations": "unavailable",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 0,
+      "latency_ns": 49369833,
+      "skipped_by_gate": true
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 3395735792
+}

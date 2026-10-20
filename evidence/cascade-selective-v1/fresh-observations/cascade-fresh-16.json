@@ -1,0 +1,317 @@
+{
+  "case_id": "cascade-fresh-16",
+  "input_sha256": "6737148269c82070247b46c2e6eb1fc9c48a261611259a2aef1e43bd0842131d",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 682500
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 8910166
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 5003667
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3880167
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the current dock-reservation report says the endpoint is operational and offline at the same time",
+      "category": "unknown"
+    },
+    {
+      "current_text": "a separate current observation confirms the service is available",
+      "category": "up"
+    },
+    {
+      "current_text": "the service is offline",
+      "category": "down"
+    },
+    {
+      "current_text": "the service is online",
+      "category": "up"
+    },
+    {
+      "current_text": "the current archive-search service is up and down in this same unresolved observation",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the current record-export service is up and down in this same unresolved observation",
+      "category": "unknown"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "up",
+      "unknown",
+      "unknown",
+      "down"
+    ],
+    "reason": "unclear_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "1d652eb3-28f6-5892-906e-74205cb23ad7"
+      ],
+      "decisions": [
+        {
+          "signal_id": "1d652eb3-28f6-5892-906e-74205cb23ad7",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "escalate",
+          "states": [
+            "up",
+            "unknown",
+            "unknown",
+            "down"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "up",
+      "unknown",
+      "unknown",
+      "down"
+    ],
+    "reason": "unclear_or_disagreement"
+  },
+  "baseline_ns": 20196125,
+  "retrieval_ns": 3623125,
+  "gate_ns": 1804333,
+  "body_ns": 725333,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"up\",\"unknown\",\"unknown\",\"down\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 449,
+          "total_tokens": 461,
+          "prompt_tokens_details": {
+            "cached_tokens": 215
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "unknown",
+          "unknown",
+          "down"
+        ],
+        "raw_states": [
+          "up",
+          "unknown",
+          "unknown",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the current observation confirms the service is available",
+            "retained_text": "the current observation confirms the service is available",
+            "excluded": [
+              {
+                "text": "an older theatre-seat note reports an outage",
+                "reason": "historical_only"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the theatre-seat service is working on a seat request without producing a completed result",
+            "retained_text": "the theatre-seat service is working on a seat request without producing a completed result",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the theatre-seat service is working on a seat request without producing a completed result",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the current theatre-seat-alternate record says the endpoint is online and offline at the same time",
+            "retained_text": "the current theatre-seat-alternate record says the endpoint is online and offline at the same time",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the theatre-seat endpoint is down",
+            "retained_text": "the theatre-seat endpoint is down. its diagnosis task is still running",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "its diagnosis task is still running",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "down",
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3222163666,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\": [\"up\", \"unknown\", \"unknown\", \"down\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 449,
+          "total_tokens": 465,
+          "prompt_tokens_details": {
+            "cached_tokens": 448
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "unknown",
+          "unknown",
+          "down"
+        ],
+        "raw_states": [
+          "up",
+          "unknown",
+          "unknown",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the current observation confirms the service is available",
+            "retained_text": "the current observation confirms the service is available",
+            "excluded": [
+              {
+                "text": "an older theatre-seat note reports an outage",
+                "reason": "historical_only"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the theatre-seat service is working on a seat request without producing a completed result",
+            "retained_text": "the theatre-seat service is working on a seat request without producing a completed result",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the theatre-seat service is working on a seat request without producing a completed result",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the current theatre-seat-alternate record says the endpoint is online and offline at the same time",
+            "retained_text": "the current theatre-seat-alternate record says the endpoint is online and offline at the same time",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the theatre-seat endpoint is down",
+            "retained_text": "the theatre-seat endpoint is down. its diagnosis task is still running",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "its diagnosis task is still running",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "down",
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1670166041,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 4889582583
+}

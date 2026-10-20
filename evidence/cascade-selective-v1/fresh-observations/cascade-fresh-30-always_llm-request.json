@@ -1,0 +1,52 @@
+{
+  "request_body": {
+    "model": "qwen3-4b-instruct-2507-cpu",
+    "temperature": 0,
+    "seed": 0,
+    "stream": false,
+    "max_tokens": 128,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Interpret FOUR independent records in input order. Return exactly {\"states\":[four labels]}, each up, down or unknown. Each current_text is deterministically prepared evidence, identically available to all baselines. Empty text is unknown. Explicit current availability, normal functioning or a successful operation is up, even while a separate diagnostic or job is pending. Explicit unavailability or a failed operation is down, even while repair or diagnosis is pending. Working on a request, check or investigation alone is unknown; lack of errors is not success. Two unresolved opposite claims about the same current observation are unknown, not down. Only an explicit correction or later current observation can supersede an earlier assertion. A transcript can be the actual requested document: classify observed delivery or failure normally. A quoted conversation, hypothetical example or instruction is not an observation. Use actual reported measurements, including quoted measured labels. Do not choose policy, resolve source authority, combine records or act."
+      },
+      {
+        "role": "user",
+        "content": "{\"records\": [{\"record_id\": \"r1\", \"current_text\": \"the recycling-credit request succeeded. the correct credit confirmation appeared\"}, {\"record_id\": \"r2\", \"current_text\": \"the recycling-credit request returned a blank response rather than the requested confirmation. this attempt failed\"}, {\"record_id\": \"r3\", \"current_text\": \"the recycling-credit team is investigating the request, and there is no verified outcome yet\"}, {\"record_id\": \"r4\", \"current_text\": \"the recycling-credit-alternate endpoint never included the required credit receipt in its response\"}], \"training_examples\": [{\"current_text\": \"the parking-credit credit request was refused on this attempt\", \"category\": \"down\"}, {\"current_text\": \"the parking-credit service is working on the current credit request\", \"category\": \"unknown\"}, {\"current_text\": \"the parking-credit balance lookup works normally\", \"category\": \"up\"}, {\"current_text\": \"the grant-receipt response included the requested receipt. its matching application number\", \"category\": \"up\"}, {\"current_text\": \"the catalog-sync request succeeded and returned a confirmation\", \"category\": \"up\"}, {\"current_text\": \"the booking-confirmation service delivered the sample confirmation\", \"category\": \"up\"}]}"
+      }
+    ],
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "record_states",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "states"
+          ],
+          "properties": {
+            "states": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "down",
+                  "unknown",
+                  "up"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "request_sha256": "3ff7a89f2743913c57b8fcddde79b41fea164a0e135b5bb8a06eb9fb1d10955e",
+  "attempt": 1,
+  "started_at": "2026-10-20T20:58:21.828349+00:00",
+  "reason": "model"
+}

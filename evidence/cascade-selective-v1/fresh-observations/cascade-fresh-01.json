@@ -1,0 +1,230 @@
+{
+  "case_id": "cascade-fresh-01",
+  "input_sha256": "9e8349ca9546384c25906e6b5ef5fc41a02f77756c3a08c91b4173de32094c3c",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 560833
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2929834
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 3129958
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 3164291
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the latest locker-allocation call was refused",
+      "category": "down"
+    },
+    {
+      "current_text": "the service is responding normally now",
+      "category": "up"
+    },
+    {
+      "current_text": "the locker-access service is operational",
+      "category": "up"
+    },
+    {
+      "current_text": "the locker-allocation request ended without receiving the expected response",
+      "category": "down"
+    },
+    {
+      "current_text": "the locker-access endpoint is working on the current access investigation",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the fresh locker-access access attempt was rejected. the requested access was not granted",
+      "category": "down"
+    }
+  ],
+  "selection": {
+    "escalate": false,
+    "states": [
+      "up",
+      "down",
+      "up",
+      "down"
+    ],
+    "reason": "clear_agreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 1,
+      "escalated_count": 0,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [],
+      "decisions": [
+        {
+          "signal_id": "a51dcadb-4bdc-5147-b98e-5f40d8f8c1bb",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "classify",
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": false,
+    "states": [
+      "up",
+      "down",
+      "up",
+      "down"
+    ],
+    "reason": "clear_agreement"
+  },
+  "baseline_ns": 10867291,
+  "retrieval_ns": 3272000,
+  "gate_ns": 1869084,
+  "body_ns": 492250,
+  "arms": {
+    "cascade": {
+      "result": {
+        "status": "completed",
+        "states": [
+          "up",
+          "down",
+          "up",
+          "down"
+        ],
+        "origin": "deterministic",
+        "routes": {
+          "operations": "available",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 0,
+      "latency_ns": 35647000,
+      "skipped_by_gate": true
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"up\", \"down\", \"up\", \"down\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 426,
+          "total_tokens": 442,
+          "prompt_tokens_details": {
+            "cached_tokens": 214
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "down",
+          "up",
+          "down"
+        ],
+        "raw_states": [
+          "up",
+          "down",
+          "up",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the locker-pin service is currently available",
+            "retained_text": "the locker-pin service is currently available",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the latest locker-pin check failed",
+            "retained_text": "the latest locker-pin check failed",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the locker-pin endpoint is responding normally",
+            "retained_text": "the locker-pin endpoint is responding normally",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current locker-pin-alternate request was rejected",
+            "retained_text": "the current locker-pin-alternate request was rejected",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "available",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3446384834,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 3479321041
+}

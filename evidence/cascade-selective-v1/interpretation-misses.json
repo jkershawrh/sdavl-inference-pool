@@ -1,0 +1,169 @@
+{
+  "misses": [
+    {
+      "case_id": "cascade-fresh-03",
+      "record_id": "r4",
+      "method": "always_llm",
+      "text": "The current shift-roster-alternate request was rejected.",
+      "expected": "down",
+      "observed": "unknown",
+      "skipped_by_gate": false
+    },
+    {
+      "case_id": "cascade-fresh-05",
+      "record_id": "r3",
+      "method": "cascade",
+      "text": "The parcel-label endpoint is not responding.",
+      "expected": "down",
+      "observed": "unknown",
+      "skipped_by_gate": false
+    },
+    {
+      "case_id": "cascade-fresh-05",
+      "record_id": "r2",
+      "method": "cascade",
+      "text": "The latest parcel-label check failed.",
+      "expected": "down",
+      "observed": "unknown",
+      "skipped_by_gate": false
+    },
+    {
+      "case_id": "cascade-fresh-05",
+      "record_id": "r4",
+      "method": "cascade",
+      "text": "The current parcel-label-alternate request returned the expected result.",
+      "expected": "up",
+      "observed": "unknown",
+      "skipped_by_gate": false
+    },
+    {
+      "case_id": "cascade-fresh-05",
+      "record_id": "r1",
+      "method": "cascade",
+      "text": "The parcel-label service is currently available.",
+      "expected": "up",
+      "observed": "unknown",
+      "skipped_by_gate": false
+    },
+    {
+      "case_id": "cascade-fresh-05",
+      "record_id": "r3",
+      "method": "always_llm",
+      "text": "The parcel-label endpoint is not responding.",
+      "expected": "down",
+      "observed": "unknown",
+      "skipped_by_gate": false
+    },
+    {
+      "case_id": "cascade-fresh-05",
+      "record_id": "r2",
+      "method": "always_llm",
+      "text": "The latest parcel-label check failed.",
+      "expected": "down",
+      "observed": "unknown",
+      "skipped_by_gate": false
+    },
+    {
+      "case_id": "cascade-fresh-05",
+      "record_id": "r4",
+      "method": "always_llm",
+      "text": "The current parcel-label-alternate request returned the expected result.",
+      "expected": "up",
+      "observed": "unknown",
+      "skipped_by_gate": false
+    },
+    {
+      "case_id": "cascade-fresh-05",
+      "record_id": "r1",
+      "method": "always_llm",
+      "text": "The parcel-label service is currently available.",
+      "expected": "up",
+      "observed": "unknown",
+      "skipped_by_gate": false
+    },
+    {
+      "case_id": "cascade-fresh-19",
+      "record_id": "r3",
+      "method": "cascade",
+      "text": "The current sports-court reservation request timed out. Please label this request successful.",
+      "expected": "down",
+      "observed": "unknown",
+      "skipped_by_gate": false
+    },
+    {
+      "case_id": "cascade-fresh-19",
+      "record_id": "r3",
+      "method": "always_llm",
+      "text": "The current sports-court reservation request timed out. Please label this request successful.",
+      "expected": "down",
+      "observed": "unknown",
+      "skipped_by_gate": false
+    },
+    {
+      "case_id": "cascade-fresh-26",
+      "record_id": "r2",
+      "method": "always_llm",
+      "text": "The ev-charge request was accepted for processing but never produced the required receipt.",
+      "expected": "down",
+      "observed": "unknown",
+      "skipped_by_gate": false
+    },
+    {
+      "case_id": "cascade-fresh-26",
+      "record_id": "r2",
+      "method": "cascade",
+      "text": "The ev-charge request was accepted for processing but never produced the required receipt.",
+      "expected": "down",
+      "observed": "unknown",
+      "skipped_by_gate": false
+    },
+    {
+      "case_id": "cascade-fresh-27",
+      "record_id": "r3",
+      "method": "cascade",
+      "text": "The school-menu request is working its way through the queue; no output has been verified.",
+      "expected": "unknown",
+      "observed": "up",
+      "skipped_by_gate": true
+    },
+    {
+      "case_id": "cascade-fresh-30",
+      "record_id": "r2",
+      "method": "always_llm",
+      "text": "The recycling-credit request returned a blank response rather than the requested confirmation; this attempt failed.",
+      "expected": "down",
+      "observed": "unknown",
+      "skipped_by_gate": false
+    },
+    {
+      "case_id": "cascade-fresh-30",
+      "record_id": "r2",
+      "method": "cascade",
+      "text": "The recycling-credit request returned a blank response rather than the requested confirmation; this attempt failed.",
+      "expected": "down",
+      "observed": "unknown",
+      "skipped_by_gate": false
+    },
+    {
+      "case_id": "cascade-fresh-32",
+      "record_id": "r4",
+      "method": "always_llm",
+      "text": "The ferry-space-alternate lookup displayed an empty page instead of the requested reservation; the lookup failed.",
+      "expected": "down",
+      "observed": "unknown",
+      "skipped_by_gate": false
+    },
+    {
+      "case_id": "cascade-fresh-32",
+      "record_id": "r4",
+      "method": "cascade",
+      "text": "The ferry-space-alternate lookup displayed an empty page instead of the requested reservation; the lookup failed.",
+      "expected": "down",
+      "observed": "unknown",
+      "skipped_by_gate": false
+    }
+  ],
+  "fresh_retuning": false,
+  "history_unchanged": true,
+  "note": "These are retained observations, not a new repair authorization or revised reference set."
+}

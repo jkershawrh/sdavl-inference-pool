@@ -1,0 +1,291 @@
+{
+  "case_id": "cascade-fresh-30",
+  "input_sha256": "e18933541afa75cd3a0e20bd57dfe65467472ccbe2819a4fa304ce311480b300",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1537250
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 9764625
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 4825791
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 5496542
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the parking-credit credit request was refused on this attempt",
+      "category": "down"
+    },
+    {
+      "current_text": "the parking-credit service is working on the current credit request",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the parking-credit balance lookup works normally",
+      "category": "up"
+    },
+    {
+      "current_text": "the grant-receipt response included the requested receipt. its matching application number",
+      "category": "up"
+    },
+    {
+      "current_text": "the catalog-sync request succeeded and returned a confirmation",
+      "category": "up"
+    },
+    {
+      "current_text": "the booking-confirmation service delivered the sample confirmation",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "up",
+      "unknown",
+      "unknown",
+      "down"
+    ],
+    "reason": "unclear_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "cc0edba5-9b47-5d8e-9ce4-a94388064300"
+      ],
+      "decisions": [
+        {
+          "signal_id": "cc0edba5-9b47-5d8e-9ce4-a94388064300",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "escalate",
+          "states": [
+            "up",
+            "unknown",
+            "unknown",
+            "down"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "up",
+      "unknown",
+      "unknown",
+      "down"
+    ],
+    "reason": "unclear_or_disagreement"
+  },
+  "baseline_ns": 23798542,
+  "retrieval_ns": 6180708,
+  "gate_ns": 2252250,
+  "body_ns": 950208,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"up\",\"down\",\"unknown\",\"down\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 466,
+          "total_tokens": 478,
+          "prompt_tokens_details": {
+            "cached_tokens": 214
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "unknown",
+          "unknown",
+          "down"
+        ],
+        "raw_states": [
+          "up",
+          "down",
+          "unknown",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the recycling-credit request succeeded. the correct credit confirmation appeared",
+            "retained_text": "the recycling-credit request succeeded. the correct credit confirmation appeared",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the recycling-credit request returned a blank response rather than the requested confirmation. this attempt failed",
+            "retained_text": "the recycling-credit request returned a blank response rather than the requested confirmation. this attempt failed",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the recycling-credit team is investigating the request, and there is no verified outcome yet",
+            "retained_text": "the recycling-credit team is investigating the request, and there is no verified outcome yet",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the recycling-credit-alternate endpoint never included the required credit receipt in its response",
+            "retained_text": "the recycling-credit-alternate endpoint never included the required credit receipt in its response",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [
+          1
+        ],
+        "routes": {
+          "operations": "available",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3042820957,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\":[\"up\",\"down\",\"unknown\",\"down\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 466,
+          "total_tokens": 478,
+          "prompt_tokens_details": {
+            "cached_tokens": 465
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "unknown",
+          "unknown",
+          "down"
+        ],
+        "raw_states": [
+          "up",
+          "down",
+          "unknown",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the recycling-credit request succeeded. the correct credit confirmation appeared",
+            "retained_text": "the recycling-credit request succeeded. the correct credit confirmation appeared",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the recycling-credit request returned a blank response rather than the requested confirmation. this attempt failed",
+            "retained_text": "the recycling-credit request returned a blank response rather than the requested confirmation. this attempt failed",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the recycling-credit team is investigating the request, and there is no verified outcome yet",
+            "retained_text": "the recycling-credit team is investigating the request, and there is no verified outcome yet",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the recycling-credit-alternate endpoint never included the required credit receipt in its response",
+            "retained_text": "the recycling-credit-alternate endpoint never included the required credit receipt in its response",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [
+          1
+        ],
+        "routes": {
+          "operations": "available",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1031973541,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 4069868791
+}

@@ -1,0 +1,230 @@
+{
+  "case_id": "cascade-fresh-02",
+  "input_sha256": "d3e323588e804a2d3e5841975b14b0543344dde88075bb3b2dbed64dcd15396c",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 283667
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 3863959
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 2501416
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1683042
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the room-booking request succeeded",
+      "category": "up"
+    },
+    {
+      "current_text": "the room-booking portal is unavailable. the current request returned an error",
+      "category": "down"
+    },
+    {
+      "current_text": "the room-booking service is no longer responding to the current query",
+      "category": "down"
+    },
+    {
+      "current_text": "the endpoint is not unavailable",
+      "category": "up"
+    },
+    {
+      "current_text": "current check: the service is unavailable",
+      "category": "down"
+    },
+    {
+      "current_text": "the room-booking check failed",
+      "category": "down"
+    }
+  ],
+  "selection": {
+    "escalate": false,
+    "states": [
+      "down",
+      "down",
+      "up",
+      "up"
+    ],
+    "reason": "clear_agreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 1,
+      "escalated_count": 0,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [],
+      "decisions": [
+        {
+          "signal_id": "90d1a320-fedd-5279-aef9-c1313481a7e1",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "classify",
+          "states": [
+            "down",
+            "down",
+            "up",
+            "up"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": false,
+    "states": [
+      "down",
+      "down",
+      "up",
+      "up"
+    ],
+    "reason": "clear_agreement"
+  },
+  "baseline_ns": 8834959,
+  "retrieval_ns": 1285416,
+  "gate_ns": 556875,
+  "body_ns": 236875,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"down\", \"down\", \"up\", \"up\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 423,
+          "total_tokens": 439,
+          "prompt_tokens_details": {
+            "cached_tokens": 206
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "down",
+          "up",
+          "up"
+        ],
+        "raw_states": [
+          "down",
+          "down",
+          "up",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the lunch-booking endpoint is not responding",
+            "retained_text": "the lunch-booking endpoint is not responding",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the lunch-booking service is currently unavailable",
+            "retained_text": "the lunch-booking service is currently unavailable",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current lunch-booking request returned the expected result",
+            "retained_text": "the current lunch-booking request returned the expected result",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the latest lunch-booking check succeeded",
+            "retained_text": "the latest lunch-booking check succeeded",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3380621583,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "status": "completed",
+        "states": [
+          "down",
+          "down",
+          "up",
+          "up"
+        ],
+        "origin": "deterministic",
+        "routes": {
+          "operations": "review",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 0,
+      "latency_ns": 26294416,
+      "skipped_by_gate": true
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 3405958500
+}

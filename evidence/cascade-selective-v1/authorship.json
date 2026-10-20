@@ -1,0 +1,139 @@
+{
+  "recorded_at": "2026-10-20T20:49:25.433663+00:00",
+  "strata": [
+    {
+      "case_id": "cascade-fresh-01",
+      "stratum": "straightforward"
+    },
+    {
+      "case_id": "cascade-fresh-02",
+      "stratum": "straightforward"
+    },
+    {
+      "case_id": "cascade-fresh-03",
+      "stratum": "straightforward"
+    },
+    {
+      "case_id": "cascade-fresh-04",
+      "stratum": "straightforward"
+    },
+    {
+      "case_id": "cascade-fresh-05",
+      "stratum": "straightforward"
+    },
+    {
+      "case_id": "cascade-fresh-06",
+      "stratum": "straightforward"
+    },
+    {
+      "case_id": "cascade-fresh-07",
+      "stratum": "straightforward"
+    },
+    {
+      "case_id": "cascade-fresh-08",
+      "stratum": "straightforward"
+    },
+    {
+      "case_id": "cascade-fresh-09",
+      "stratum": "straightforward"
+    },
+    {
+      "case_id": "cascade-fresh-10",
+      "stratum": "straightforward"
+    },
+    {
+      "case_id": "cascade-fresh-11",
+      "stratum": "straightforward"
+    },
+    {
+      "case_id": "cascade-fresh-12",
+      "stratum": "straightforward"
+    },
+    {
+      "case_id": "cascade-fresh-13",
+      "stratum": "context"
+    },
+    {
+      "case_id": "cascade-fresh-14",
+      "stratum": "context"
+    },
+    {
+      "case_id": "cascade-fresh-15",
+      "stratum": "context"
+    },
+    {
+      "case_id": "cascade-fresh-16",
+      "stratum": "context"
+    },
+    {
+      "case_id": "cascade-fresh-17",
+      "stratum": "context"
+    },
+    {
+      "case_id": "cascade-fresh-18",
+      "stratum": "context"
+    },
+    {
+      "case_id": "cascade-fresh-19",
+      "stratum": "context"
+    },
+    {
+      "case_id": "cascade-fresh-20",
+      "stratum": "context"
+    },
+    {
+      "case_id": "cascade-fresh-21",
+      "stratum": "context"
+    },
+    {
+      "case_id": "cascade-fresh-22",
+      "stratum": "context"
+    },
+    {
+      "case_id": "cascade-fresh-23",
+      "stratum": "context"
+    },
+    {
+      "case_id": "cascade-fresh-24",
+      "stratum": "context"
+    },
+    {
+      "case_id": "cascade-fresh-25",
+      "stratum": "mixed"
+    },
+    {
+      "case_id": "cascade-fresh-26",
+      "stratum": "mixed"
+    },
+    {
+      "case_id": "cascade-fresh-27",
+      "stratum": "mixed"
+    },
+    {
+      "case_id": "cascade-fresh-28",
+      "stratum": "mixed"
+    },
+    {
+      "case_id": "cascade-fresh-29",
+      "stratum": "mixed"
+    },
+    {
+      "case_id": "cascade-fresh-30",
+      "stratum": "mixed"
+    },
+    {
+      "case_id": "cascade-fresh-31",
+      "stratum": "mixed"
+    },
+    {
+      "case_id": "cascade-fresh-32",
+      "stratum": "mixed"
+    }
+  ],
+  "cases": 32,
+  "records": 128,
+  "exact_overlap_with_prior_cases_or_training": 0,
+  "predictions_seen": false,
+  "case_replacements": 0,
+  "source": "New synthetic authored challenge; no production data; related scenario families are not independent workload distribution."
+}

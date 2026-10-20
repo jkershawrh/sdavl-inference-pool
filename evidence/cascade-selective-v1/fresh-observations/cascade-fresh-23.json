@@ -1,0 +1,325 @@
+{
+  "case_id": "cascade-fresh-23",
+  "input_sha256": "dabe6dfec89e3658716292318b6413345134f2797dbbfeeecf2b016b9e12ee85",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "unknown",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1637667
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "review"
+      },
+      "latency_ns": 195506833
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "review"
+      },
+      "latency_ns": 34383250
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "review"
+      },
+      "latency_ns": 14528750
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the session service rejected the current test session request",
+      "category": "down"
+    },
+    {
+      "current_text": "the session service returned an internal error to the current probe",
+      "category": "down"
+    },
+    {
+      "current_text": "the endpoint is healthy",
+      "category": "up"
+    },
+    {
+      "current_text": "the enrollment api cannot complete the request from my current session",
+      "category": "down"
+    },
+    {
+      "current_text": "the export endpoint is not working",
+      "category": "down"
+    },
+    {
+      "current_text": "the profile endpoint could not complete my request",
+      "category": "down"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "up",
+      "down"
+    ],
+    "reason": "unclear_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "4a3b7318-44cd-5bc9-a661-427d27c317e5"
+      ],
+      "decisions": [
+        {
+          "signal_id": "4a3b7318-44cd-5bc9-a661-427d27c317e5",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "escalate",
+          "states": [
+            "unknown",
+            "unknown",
+            "up",
+            "down"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "up",
+      "down"
+    ],
+    "reason": "unclear_or_disagreement"
+  },
+  "baseline_ns": 256268876,
+  "retrieval_ns": 6508541,
+  "gate_ns": 1581250,
+  "body_ns": 753958,
+  "arms": {
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\": [\"unknown\", \"unknown\", \"up\", \"down\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 425,
+          "total_tokens": 441,
+          "prompt_tokens_details": {
+            "cached_tokens": 214
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "unknown",
+          "up",
+          "down"
+        ],
+        "raw_states": [
+          "unknown",
+          "unknown",
+          "up",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the pool-session endpoint is working on this session query. has not yet finished it",
+            "retained_text": "the pool-session endpoint is working on this session query. has not yet finished it",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the pool-session endpoint is working on this session query",
+                "reason": "unfinished_observation"
+              },
+              {
+                "text": "has not yet finished it",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "a transcript of a conversation about pool-session-alternate says the service is available, without a verified current check",
+                "reason": "quoted_conversation"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the pool-session endpoint is healthy",
+            "retained_text": "the pool-session endpoint is healthy. the technician is working on a separate investigation",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the technician is working on a separate investigation",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "up",
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the latest pool-session session request could not complete. the endpoint returned an error",
+            "retained_text": "the latest pool-session session request could not complete. the endpoint returned an error",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "available",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3445860708,
+      "skipped_by_gate": false
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"unknown\", \"unknown\", \"up\", \"down\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 425,
+          "total_tokens": 441,
+          "prompt_tokens_details": {
+            "cached_tokens": 424
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "unknown",
+          "up",
+          "down"
+        ],
+        "raw_states": [
+          "unknown",
+          "unknown",
+          "up",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the pool-session endpoint is working on this session query. has not yet finished it",
+            "retained_text": "the pool-session endpoint is working on this session query. has not yet finished it",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the pool-session endpoint is working on this session query",
+                "reason": "unfinished_observation"
+              },
+              {
+                "text": "has not yet finished it",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "a transcript of a conversation about pool-session-alternate says the service is available, without a verified current check",
+                "reason": "quoted_conversation"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the pool-session endpoint is healthy",
+            "retained_text": "the pool-session endpoint is healthy. the technician is working on a separate investigation",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the technician is working on a separate investigation",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "up",
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the latest pool-session session request could not complete. the endpoint returned an error",
+            "retained_text": "the latest pool-session session request could not complete. the endpoint returned an error",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "available",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1259531915,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 4711945333
+}

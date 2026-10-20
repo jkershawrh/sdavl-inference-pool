@@ -1,0 +1,297 @@
+{
+  "case_id": "cascade-fresh-29",
+  "input_sha256": "7a81219359e95513b6cdbfcd898a2ac7f4ae25aa190efa6dfb96d1e991c59b56",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1914541
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 26172708
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 10476041
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 12396833
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the companion-route-permit endpoint closed the connection before returning the requested permit record",
+      "category": "down"
+    },
+    {
+      "current_text": "the harbor-gate connection closed without returning the required data",
+      "category": "down"
+    },
+    {
+      "current_text": "the shift-roster connection closed without returning the required data",
+      "category": "down"
+    },
+    {
+      "current_text": "the timetable-export connection closed before returning the required file",
+      "category": "down"
+    },
+    {
+      "current_text": "the current archive-export download contains the entire requested collection and opens correctly",
+      "category": "up"
+    },
+    {
+      "current_text": "the rental-index connection closed without returning the required data",
+      "category": "down"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "up",
+      "down",
+      "up"
+    ],
+    "reason": "unclear_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "0db51883-5077-5586-bf76-7a92e0d490d7"
+      ],
+      "decisions": [
+        {
+          "signal_id": "0db51883-5077-5586-bf76-7a92e0d490d7",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "escalate",
+          "states": [
+            "unknown",
+            "up",
+            "down",
+            "up"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "up",
+      "down",
+      "up"
+    ],
+    "reason": "unclear_or_disagreement"
+  },
+  "baseline_ns": 53380000,
+  "retrieval_ns": 4872500,
+  "gate_ns": 2108125,
+  "body_ns": 2011958,
+  "arms": {
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\":[\"unknown\",\"up\",\"down\",\"up\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 469,
+          "total_tokens": 481,
+          "prompt_tokens_details": {
+            "cached_tokens": 214
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "up",
+          "down",
+          "up"
+        ],
+        "raw_states": [
+          "unknown",
+          "up",
+          "down",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the permit-drawing service is working on the drawing download without reporting any errors",
+            "retained_text": "the permit-drawing service is working on the drawing download without reporting any errors",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the permit-drawing service is working on the drawing download without reporting any errors",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the permit-drawing-alternate reply included the complete requested drawing with the correct sheet count",
+            "retained_text": "the permit-drawing-alternate reply included the complete requested drawing with the correct sheet count",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the permit-drawing connection closed before returning the required drawing file",
+            "retained_text": "the permit-drawing connection closed before returning the required drawing file",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the permit-drawing download supplied the entire requested drawing, including the final sheet",
+            "retained_text": "the permit-drawing download supplied the entire requested drawing, including the final sheet",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3276169041,
+      "skipped_by_gate": false
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"unknown\",\"up\",\"down\",\"up\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 469,
+          "total_tokens": 481,
+          "prompt_tokens_details": {
+            "cached_tokens": 468
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "up",
+          "down",
+          "up"
+        ],
+        "raw_states": [
+          "unknown",
+          "up",
+          "down",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the permit-drawing service is working on the drawing download without reporting any errors",
+            "retained_text": "the permit-drawing service is working on the drawing download without reporting any errors",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the permit-drawing service is working on the drawing download without reporting any errors",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the permit-drawing-alternate reply included the complete requested drawing with the correct sheet count",
+            "retained_text": "the permit-drawing-alternate reply included the complete requested drawing with the correct sheet count",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the permit-drawing connection closed before returning the required drawing file",
+            "retained_text": "the permit-drawing connection closed before returning the required drawing file",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the permit-drawing download supplied the entire requested drawing, including the final sheet",
+            "retained_text": "the permit-drawing download supplied the entire requested drawing, including the final sheet",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1002421374,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 4274162500
+}

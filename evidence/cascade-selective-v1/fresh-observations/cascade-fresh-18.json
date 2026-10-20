@@ -1,0 +1,317 @@
+{
+  "case_id": "cascade-fresh-18",
+  "input_sha256": "3b572b1de26174eeeeae6ebe245f252114941e96b61d703c7c05717d473de125",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1385584
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 19684875
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 7523666
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 6359375
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the test passed",
+      "category": "up"
+    },
+    {
+      "current_text": "the endpoint is not unavailable",
+      "category": "up"
+    },
+    {
+      "current_text": "the fuel-card lookup has just returned the requested card entry",
+      "category": "up"
+    },
+    {
+      "current_text": "current check: the service is unavailable",
+      "category": "down"
+    },
+    {
+      "current_text": "the identity-card service returned an unavailable response in this test",
+      "category": "down"
+    },
+    {
+      "current_text": "the stock-count request is still queued with no finished observation",
+      "category": "unknown"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "down",
+      "unknown",
+      "up",
+      "unknown"
+    ],
+    "reason": "unclear_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "68edafc4-c2c0-5553-b5be-2882577efba7"
+      ],
+      "decisions": [
+        {
+          "signal_id": "68edafc4-c2c0-5553-b5be-2882577efba7",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "escalate",
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "unknown"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "down",
+      "unknown",
+      "up",
+      "unknown"
+    ],
+    "reason": "unclear_or_disagreement"
+  },
+  "baseline_ns": 36846459,
+  "retrieval_ns": 8475666,
+  "gate_ns": 3500375,
+  "body_ns": 1103209,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"down\", \"unknown\", \"up\", \"unknown\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 430,
+          "total_tokens": 446,
+          "prompt_tokens_details": {
+            "cached_tokens": 213
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "unknown",
+          "up",
+          "unknown"
+        ],
+        "raw_states": [
+          "down",
+          "unknown",
+          "up",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "the residence-card endpoint is unavailable",
+            "retained_text": "the residence-card endpoint is unavailable. the operator is working on a card investigation",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the operator is working on a card investigation",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "down",
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the residence-card operator is working on this check, which has not yet finished",
+            "retained_text": "the residence-card operator is working on this check, which has not yet finished",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the residence-card operator is working on this check, which has not yet finished",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the current check passed. the card was issued",
+            "retained_text": "the current check passed. the card was issued",
+            "excluded": [
+              {
+                "text": "the residence-card report said the endpoint was unavailable",
+                "reason": "superseded_within_record"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "one current residence-card observation says the card request passed and failed simultaneously",
+            "retained_text": "one current residence-card observation says the card request passed and failed simultaneously",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3383382708,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\": [\"down\", \"unknown\", \"up\", \"unknown\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 430,
+          "total_tokens": 446,
+          "prompt_tokens_details": {
+            "cached_tokens": 429
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "unknown",
+          "up",
+          "unknown"
+        ],
+        "raw_states": [
+          "down",
+          "unknown",
+          "up",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "the residence-card endpoint is unavailable",
+            "retained_text": "the residence-card endpoint is unavailable. the operator is working on a card investigation",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the operator is working on a card investigation",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "down",
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the residence-card operator is working on this check, which has not yet finished",
+            "retained_text": "the residence-card operator is working on this check, which has not yet finished",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the residence-card operator is working on this check, which has not yet finished",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the current check passed. the card was issued",
+            "retained_text": "the current check passed. the card was issued",
+            "excluded": [
+              {
+                "text": "the residence-card report said the endpoint was unavailable",
+                "reason": "superseded_within_record"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "one current residence-card observation says the card request passed and failed simultaneously",
+            "retained_text": "one current residence-card observation says the card request passed and failed simultaneously",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1345061501,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 4720617792
+}

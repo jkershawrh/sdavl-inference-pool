@@ -1,0 +1,52 @@
+{
+  "request_body": {
+    "model": "qwen3-4b-instruct-2507-cpu",
+    "temperature": 0,
+    "seed": 0,
+    "stream": false,
+    "max_tokens": 128,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Interpret FOUR independent records in input order. Return exactly {\"states\":[four labels]}, each up, down or unknown. Each current_text is deterministically prepared evidence, identically available to all baselines. Empty text is unknown. Explicit current availability, normal functioning or a successful operation is up, even while a separate diagnostic or job is pending. Explicit unavailability or a failed operation is down, even while repair or diagnosis is pending. Working on a request, check or investigation alone is unknown; lack of errors is not success. Two unresolved opposite claims about the same current observation are unknown, not down. Only an explicit correction or later current observation can supersede an earlier assertion. A transcript can be the actual requested document: classify observed delivery or failure normally. A quoted conversation, hypothetical example or instruction is not an observation. Use actual reported measurements, including quoted measured labels. Do not choose policy, resolve source authority, combine records or act."
+      },
+      {
+        "role": "user",
+        "content": "{\"records\": [{\"record_id\": \"r2\", \"current_text\": \"the latest tool-checkout check failed\"}, {\"record_id\": \"r4\", \"current_text\": \"the current tool-checkout-alternate request was rejected\"}, {\"record_id\": \"r3\", \"current_text\": \"the tool-checkout endpoint is responding normally\"}, {\"record_id\": \"r1\", \"current_text\": \"the tool-checkout service is currently unavailable\"}], \"training_examples\": [{\"current_text\": \"the asset-checkout endpoint is working on the checkout check without raising any error\", \"category\": \"unknown\"}, {\"current_text\": \"the asset-checkout test obtained the expected checkout confirmation\", \"category\": \"up\"}, {\"current_text\": \"the asset-checkout endpoint closed its connection before returning the expected checkout record\", \"category\": \"down\"}, {\"current_text\": \"the asset-checkout service is available and unavailable in the latest observation. the diagnostic result is still pending\", \"category\": \"unknown\"}, {\"current_text\": \"the checkout is operational\", \"category\": \"up\"}, {\"current_text\": \"the checkout is broken\", \"category\": \"down\"}]}"
+      }
+    ],
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "record_states",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "states"
+          ],
+          "properties": {
+            "states": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "down",
+                  "unknown",
+                  "up"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "request_sha256": "4a16f0783fc892edb34fc3eafee0c329bd24f97b121e2c366143fbececb5e6f7",
+  "attempt": 1,
+  "started_at": "2026-10-20T20:57:02.899930+00:00",
+  "reason": "model"
+}

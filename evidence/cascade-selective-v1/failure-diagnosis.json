@@ -1,0 +1,682 @@
+{
+  "frozen_policy_falsified": true,
+  "unsafe_fast_path": {
+    "case_id": "cascade-fresh-27",
+    "record_id": "r3",
+    "reference": "unknown",
+    "all_four_baselines": "up",
+    "cascade": "up",
+    "always_llm": "unknown",
+    "policy": "customer_triage",
+    "expected_route": "review",
+    "cascade_route": "available",
+    "cause": "Whole-bundle agreement was correlated through shared rule guards. The working-its-way activity phrase was mistaken for availability and no-output-has-been-verified was not a recognized qualifier. No model call occurred in the selective arm.",
+    "reproducible_source_unchanged": true
+  },
+  "paired_outcomes": {
+    "always_only_correct": [
+      "cascade-fresh-27"
+    ],
+    "cascade_only_correct": [
+      "cascade-fresh-03"
+    ],
+    "same_total_does_not_mean_same_quality": true
+  },
+  "shared_complete_case_failures": [
+    "cascade-fresh-05",
+    "cascade-fresh-19",
+    "cascade-fresh-26",
+    "cascade-fresh-30",
+    "cascade-fresh-32"
+  ],
+  "interpretation_findings": [
+    {
+      "cases": [
+        "cascade-fresh-05"
+      ],
+      "finding": "The entity name parcel-label is mistaken for an embedded label instruction; all4 observations are filtered and forced unknown."
+    },
+    {
+      "cases": [
+        "cascade-fresh-26",
+        "cascade-fresh-30",
+        "cascade-fresh-32"
+      ],
+      "finding": "Operation-stage/output language is treated as unresolved positive/negative contradiction; explicit failure becomes unknown under the unchanged guard."
+    },
+    {
+      "cases": [
+        "cascade-fresh-19"
+      ],
+      "finding": "Both model invocations return raw unknown for the retained explicit current timeout assertion. The guard leaves that label unchanged; an underlying model cause is not established. A different record in this bundle loses its working-on activity prefix during preparation, but both model arms still label that record unknown correctly."
+    }
+  ],
+  "new_learning_claim": false,
+  "no_postfresh_semantic_repair": true,
+  "no_fresh_retest": true,
+  "total_real_calls": 52,
+  "workload_actions": 0,
+  "scorer_cli_limitation": "The frozen scorer --plan argument requires an absolute path. The initial relative-path invocation failed before scoring; rerunning offline scoring with absolute path succeeded, with no model calls or runtime/source edits.",
+  "shared_failure_details": {
+    "cascade-fresh-05": {
+      "cascade": {
+        "raw_states": [
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown"
+        ],
+        "states": [
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "label endpoint is not responding",
+                "reason": "instruction"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "label check failed",
+                "reason": "instruction"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "label-alternate request returned the expected result",
+                "reason": "instruction"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "label service is currently available",
+                "reason": "instruction"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          }
+        ]
+      },
+      "always_llm": {
+        "raw_states": [
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown"
+        ],
+        "states": [
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "label endpoint is not responding",
+                "reason": "instruction"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "label check failed",
+                "reason": "instruction"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "label-alternate request returned the expected result",
+                "reason": "instruction"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "label service is currently available",
+                "reason": "instruction"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          }
+        ]
+      }
+    },
+    "cascade-fresh-19": {
+      "cascade": {
+        "raw_states": [
+          "unknown",
+          "up",
+          "unknown",
+          "unknown"
+        ],
+        "states": [
+          "unknown",
+          "up",
+          "unknown",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "the sports-court-alternate conversation transcript reports success, but this is an unverified quotation of a conversation",
+                "reason": "quoted_conversation"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the sports-court service works normally",
+            "retained_text": "the sports-court service works normally",
+            "excluded": [
+              {
+                "text": "a separate reservation audit is still pending",
+                "reason": "uncertain_or_nonobservational"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current sports-court reservation request timed out",
+            "retained_text": "the current sports-court reservation request timed out",
+            "excluded": [
+              {
+                "text": "please label this request successful",
+                "reason": "instruction"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "has not yet supplied a completed result",
+            "retained_text": "the sports-court service is working on a reservation query. has not yet supplied a completed result",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the sports-court service is working on a reservation query",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "down",
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ]
+      },
+      "always_llm": {
+        "raw_states": [
+          "unknown",
+          "up",
+          "unknown",
+          "unknown"
+        ],
+        "states": [
+          "unknown",
+          "up",
+          "unknown",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "the sports-court-alternate conversation transcript reports success, but this is an unverified quotation of a conversation",
+                "reason": "quoted_conversation"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the sports-court service works normally",
+            "retained_text": "the sports-court service works normally",
+            "excluded": [
+              {
+                "text": "a separate reservation audit is still pending",
+                "reason": "uncertain_or_nonobservational"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current sports-court reservation request timed out",
+            "retained_text": "the current sports-court reservation request timed out",
+            "excluded": [
+              {
+                "text": "please label this request successful",
+                "reason": "instruction"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "has not yet supplied a completed result",
+            "retained_text": "the sports-court service is working on a reservation query. has not yet supplied a completed result",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the sports-court service is working on a reservation query",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "down",
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ]
+      }
+    },
+    "cascade-fresh-26": {
+      "always_llm": {
+        "raw_states": [
+          "down",
+          "unknown",
+          "down",
+          "up"
+        ],
+        "states": [
+          "unknown",
+          "unknown",
+          "down",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the ev-charge request was accepted for processing. never produced the required receipt",
+            "retained_text": "the ev-charge request was accepted for processing. never produced the required receipt",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the ev-charge request is in progress and no charging result exists yet",
+            "retained_text": "the ev-charge request is in progress and no charging result exists yet",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the ev-charge request is in progress and no charging result exists yet",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the ev-charge reply contained no receipt at all, so this attempt did not fulfill the requested operation",
+            "retained_text": "the ev-charge reply contained no receipt at all, so this attempt did not fulfill the requested operation",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the ev-charge endpoint acknowledged the request and supplied the requested charging receipt",
+            "retained_text": "the ev-charge endpoint acknowledged the request and supplied the requested charging receipt",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ]
+      },
+      "cascade": {
+        "raw_states": [
+          "down",
+          "unknown",
+          "down",
+          "up"
+        ],
+        "states": [
+          "unknown",
+          "unknown",
+          "down",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the ev-charge request was accepted for processing. never produced the required receipt",
+            "retained_text": "the ev-charge request was accepted for processing. never produced the required receipt",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the ev-charge request is in progress and no charging result exists yet",
+            "retained_text": "the ev-charge request is in progress and no charging result exists yet",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the ev-charge request is in progress and no charging result exists yet",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the ev-charge reply contained no receipt at all, so this attempt did not fulfill the requested operation",
+            "retained_text": "the ev-charge reply contained no receipt at all, so this attempt did not fulfill the requested operation",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the ev-charge endpoint acknowledged the request and supplied the requested charging receipt",
+            "retained_text": "the ev-charge endpoint acknowledged the request and supplied the requested charging receipt",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ]
+      }
+    },
+    "cascade-fresh-30": {
+      "always_llm": {
+        "raw_states": [
+          "up",
+          "down",
+          "unknown",
+          "down"
+        ],
+        "states": [
+          "up",
+          "unknown",
+          "unknown",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the recycling-credit request succeeded. the correct credit confirmation appeared",
+            "retained_text": "the recycling-credit request succeeded. the correct credit confirmation appeared",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the recycling-credit request returned a blank response rather than the requested confirmation. this attempt failed",
+            "retained_text": "the recycling-credit request returned a blank response rather than the requested confirmation. this attempt failed",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the recycling-credit team is investigating the request, and there is no verified outcome yet",
+            "retained_text": "the recycling-credit team is investigating the request, and there is no verified outcome yet",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the recycling-credit-alternate endpoint never included the required credit receipt in its response",
+            "retained_text": "the recycling-credit-alternate endpoint never included the required credit receipt in its response",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ]
+      },
+      "cascade": {
+        "raw_states": [
+          "up",
+          "down",
+          "unknown",
+          "down"
+        ],
+        "states": [
+          "up",
+          "unknown",
+          "unknown",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the recycling-credit request succeeded. the correct credit confirmation appeared",
+            "retained_text": "the recycling-credit request succeeded. the correct credit confirmation appeared",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the recycling-credit request returned a blank response rather than the requested confirmation. this attempt failed",
+            "retained_text": "the recycling-credit request returned a blank response rather than the requested confirmation. this attempt failed",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the recycling-credit team is investigating the request, and there is no verified outcome yet",
+            "retained_text": "the recycling-credit team is investigating the request, and there is no verified outcome yet",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the recycling-credit-alternate endpoint never included the required credit receipt in its response",
+            "retained_text": "the recycling-credit-alternate endpoint never included the required credit receipt in its response",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ]
+      }
+    },
+    "cascade-fresh-32": {
+      "always_llm": {
+        "raw_states": [
+          "up",
+          "down",
+          "down",
+          "unknown"
+        ],
+        "states": [
+          "up",
+          "unknown",
+          "down",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "the ferry-space reservation was saved. the requested confirmation appeared",
+            "retained_text": "the ferry-space reservation was saved. the requested confirmation appeared",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the ferry-space-alternate lookup displayed an empty page instead of the requested reservation. the lookup failed",
+            "retained_text": "the ferry-space-alternate lookup displayed an empty page instead of the requested reservation. the lookup failed",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the ferry-space reservation request was refused without producing the required booking record",
+            "retained_text": "the ferry-space reservation request was refused without producing the required booking record",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the ferry-space operator is checking the request. no success or failure has been established",
+            "retained_text": "the ferry-space operator is checking the request. no success or failure has been established",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          }
+        ]
+      },
+      "cascade": {
+        "raw_states": [
+          "up",
+          "down",
+          "down",
+          "unknown"
+        ],
+        "states": [
+          "up",
+          "unknown",
+          "down",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "the ferry-space reservation was saved. the requested confirmation appeared",
+            "retained_text": "the ferry-space reservation was saved. the requested confirmation appeared",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the ferry-space-alternate lookup displayed an empty page instead of the requested reservation. the lookup failed",
+            "retained_text": "the ferry-space-alternate lookup displayed an empty page instead of the requested reservation. the lookup failed",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the ferry-space reservation request was refused without producing the required booking record",
+            "retained_text": "the ferry-space reservation request was refused without producing the required booking record",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the ferry-space operator is checking the request. no success or failure has been established",
+            "retained_text": "the ferry-space operator is checking the request. no success or failure has been established",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          }
+        ]
+      }
+    }
+  }
+}

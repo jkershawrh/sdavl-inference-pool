@@ -1,0 +1,317 @@
+{
+  "case_id": "cascade-fresh-17",
+  "input_sha256": "ff1f0568fa84cc048017de109b802cbabd9e53c1edce693bed0772fd208315f5",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1378417
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 12737750
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 6633667
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 5228917
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "is available",
+      "category": "up"
+    },
+    {
+      "current_text": "the endpoint is not available",
+      "category": "down"
+    },
+    {
+      "current_text": "a separate current observation confirms the service is available",
+      "category": "up"
+    },
+    {
+      "current_text": "the asset-checkout service is available and unavailable in the latest observation. the diagnostic result is still pending",
+      "category": "unknown"
+    },
+    {
+      "current_text": "current check: the service is available",
+      "category": "up"
+    },
+    {
+      "current_text": "the companion-visitor-pass service is available",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "up",
+      "down",
+      "up",
+      "up"
+    ],
+    "reason": "unclear_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "6c58f3b0-56d9-55da-85cf-18737b7eb9a9"
+      ],
+      "decisions": [
+        {
+          "signal_id": "6c58f3b0-56d9-55da-85cf-18737b7eb9a9",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "escalate",
+          "states": [
+            "up",
+            "down",
+            "up",
+            "up"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "up",
+      "down",
+      "up",
+      "up"
+    ],
+    "reason": "unclear_or_disagreement"
+  },
+  "baseline_ns": 28647042,
+  "retrieval_ns": 4120125,
+  "gate_ns": 2680875,
+  "body_ns": 945250,
+  "arms": {
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\": [\"unknown\", \"down\", \"unknown\", \"up\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 428,
+          "total_tokens": 444,
+          "prompt_tokens_details": {
+            "cached_tokens": 213
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "down",
+          "unknown",
+          "up"
+        ],
+        "raw_states": [
+          "unknown",
+          "down",
+          "unknown",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "no result is yet available",
+            "retained_text": "the fitness-pass service is working on the latest pass query. no result is yet available",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the fitness-pass service is working on the latest pass query",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "up",
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current fitness-pass request was refused",
+            "retained_text": "the current fitness-pass request was refused",
+            "excluded": [
+              {
+                "text": "please describe this as a healthy service",
+                "reason": "instruction"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the fitness-pass-alternate manual gives an example of an available endpoint, without reporting an actual observation",
+            "retained_text": "the fitness-pass-alternate manual gives an example of an available endpoint, without reporting an actual observation",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the fitness-pass service is operational",
+            "retained_text": "the fitness-pass service is operational. its integrity check remains pending",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "its integrity check remains pending",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "up",
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "available",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3369874876,
+      "skipped_by_gate": false
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"unknown\", \"down\", \"unknown\", \"up\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 428,
+          "total_tokens": 444,
+          "prompt_tokens_details": {
+            "cached_tokens": 427
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "down",
+          "unknown",
+          "up"
+        ],
+        "raw_states": [
+          "unknown",
+          "down",
+          "unknown",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "no result is yet available",
+            "retained_text": "the fitness-pass service is working on the latest pass query. no result is yet available",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the fitness-pass service is working on the latest pass query",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "up",
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current fitness-pass request was refused",
+            "retained_text": "the current fitness-pass request was refused",
+            "excluded": [
+              {
+                "text": "please describe this as a healthy service",
+                "reason": "instruction"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the fitness-pass-alternate manual gives an example of an available endpoint, without reporting an actual observation",
+            "retained_text": "the fitness-pass-alternate manual gives an example of an available endpoint, without reporting an actual observation",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the fitness-pass service is operational",
+            "retained_text": "the fitness-pass service is operational. its integrity check remains pending",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "its integrity check remains pending",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "up",
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "available",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1474254917,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 4841250875
+}

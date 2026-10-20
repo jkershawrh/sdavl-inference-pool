@@ -1,0 +1,305 @@
+{
+  "case_id": "cascade-fresh-31",
+  "input_sha256": "0f769eb5c4df82fa09672315bedfd65c8f0a2e6b88c8a8ae61ee8555be212dba",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "unknown",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "review"
+      },
+      "latency_ns": 699458
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3972875
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3657709
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2814750
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the export-license endpoint is no longer down and returned a valid license",
+      "category": "up"
+    },
+    {
+      "current_text": "the export-license endpoint is unavailable during the current request",
+      "category": "down"
+    },
+    {
+      "current_text": "the grant-application service accepted a fresh submission and delivered its reference",
+      "category": "up"
+    },
+    {
+      "current_text": "the grant-application service is now working on my fresh submission",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the travel-approval request finished successfully with the requested approval number",
+      "category": "up"
+    },
+    {
+      "current_text": "the expense-upload endpoint is working on my new submission now",
+      "category": "unknown"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "down",
+      "up",
+      "up"
+    ],
+    "reason": "unclear_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "d96c9100-4342-5fac-8902-2948a91e49a3"
+      ],
+      "decisions": [
+        {
+          "signal_id": "d96c9100-4342-5fac-8902-2948a91e49a3",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "escalate",
+          "states": [
+            "unknown",
+            "down",
+            "up",
+            "up"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "down",
+      "up",
+      "up"
+    ],
+    "reason": "unclear_or_disagreement"
+  },
+  "baseline_ns": 12554834,
+  "retrieval_ns": 2696166,
+  "gate_ns": 1539625,
+  "body_ns": 742000,
+  "arms": {
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\":[\"unknown\",\"down\",\"up\",\"up\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 465,
+          "total_tokens": 477,
+          "prompt_tokens_details": {
+            "cached_tokens": 214
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "down",
+          "up",
+          "up"
+        ],
+        "raw_states": [
+          "unknown",
+          "down",
+          "up",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the pet-license endpoint is working on the application. it has not yet provided a completed outcome",
+            "retained_text": "the pet-license endpoint is working on the application. it has not yet provided a completed outcome",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the pet-license endpoint is working on the application",
+                "reason": "unfinished_observation"
+              },
+              {
+                "text": "it has not yet provided a completed outcome",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the pet-license submission was denied and no license was issued",
+            "retained_text": "the pet-license submission was denied and no license was issued",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the pet-license-alternate reply supplied the requested license document with its valid license number",
+            "retained_text": "the pet-license-alternate reply supplied the requested license document with its valid license number",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the pet-license submission finished successfully and delivered the requested license",
+            "retained_text": "the pet-license submission finished successfully and delivered the requested license",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "available",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3017298000,
+      "skipped_by_gate": false
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"unknown\",\"down\",\"up\",\"up\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 465,
+          "total_tokens": 477,
+          "prompt_tokens_details": {
+            "cached_tokens": 464
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "down",
+          "up",
+          "up"
+        ],
+        "raw_states": [
+          "unknown",
+          "down",
+          "up",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the pet-license endpoint is working on the application. it has not yet provided a completed outcome",
+            "retained_text": "the pet-license endpoint is working on the application. it has not yet provided a completed outcome",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the pet-license endpoint is working on the application",
+                "reason": "unfinished_observation"
+              },
+              {
+                "text": "it has not yet provided a completed outcome",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the pet-license submission was denied and no license was issued",
+            "retained_text": "the pet-license submission was denied and no license was issued",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the pet-license-alternate reply supplied the requested license document with its valid license number",
+            "retained_text": "the pet-license-alternate reply supplied the requested license document with its valid license number",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the pet-license submission finished successfully and delivered the requested license",
+            "retained_text": "the pet-license submission finished successfully and delivered the requested license",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "available",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 947733833,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 3962943375
+}

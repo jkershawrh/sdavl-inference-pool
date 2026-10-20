@@ -1,0 +1,230 @@
+{
+  "case_id": "cascade-fresh-12",
+  "input_sha256": "a5bcd4d8821f14e4ff0f934136933e3e01f1f574c66c698baec31c64eb095aba",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1648458
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 8554667
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 7780208
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 4471458
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the asset-checkout endpoint is working on the checkout check without raising any error",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the asset-checkout test obtained the expected checkout confirmation",
+      "category": "up"
+    },
+    {
+      "current_text": "the asset-checkout endpoint closed its connection before returning the expected checkout record",
+      "category": "down"
+    },
+    {
+      "current_text": "the asset-checkout service is available and unavailable in the latest observation. the diagnostic result is still pending",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the checkout is operational",
+      "category": "up"
+    },
+    {
+      "current_text": "the checkout is broken",
+      "category": "down"
+    }
+  ],
+  "selection": {
+    "escalate": false,
+    "states": [
+      "down",
+      "down",
+      "up",
+      "down"
+    ],
+    "reason": "clear_agreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 1,
+      "escalated_count": 0,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [],
+      "decisions": [
+        {
+          "signal_id": "bcd6343e-8240-5b3c-8973-1332fe558818",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "classify",
+          "states": [
+            "down",
+            "down",
+            "up",
+            "down"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": false,
+    "states": [
+      "down",
+      "down",
+      "up",
+      "down"
+    ],
+    "reason": "clear_agreement"
+  },
+  "baseline_ns": 24296125,
+  "retrieval_ns": 6865500,
+  "gate_ns": 5332750,
+  "body_ns": 1075292,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"down\",\"down\",\"up\",\"down\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 440,
+          "total_tokens": 452,
+          "prompt_tokens_details": {
+            "cached_tokens": 215
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "down",
+          "up",
+          "down"
+        ],
+        "raw_states": [
+          "down",
+          "down",
+          "up",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the latest tool-checkout check failed",
+            "retained_text": "the latest tool-checkout check failed",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current tool-checkout-alternate request was rejected",
+            "retained_text": "the current tool-checkout-alternate request was rejected",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the tool-checkout endpoint is responding normally",
+            "retained_text": "the tool-checkout endpoint is responding normally",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the tool-checkout service is currently unavailable",
+            "retained_text": "the tool-checkout service is currently unavailable",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "unavailable",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3120705751,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "status": "completed",
+        "states": [
+          "down",
+          "down",
+          "up",
+          "down"
+        ],
+        "origin": "deterministic",
+        "routes": {
+          "operations": "unavailable",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 0,
+      "latency_ns": 61968959,
+      "skipped_by_gate": true
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 3176927875
+}

@@ -1,0 +1,297 @@
+{
+  "case_id": "cascade-fresh-28",
+  "input_sha256": "af552482bffe64022ef6c622458df8d7b8e7afddbea18a7c7ed069bf0fc85fe3",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "up",
+        "down",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1132625
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "down",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "review"
+      },
+      "latency_ns": 6671750
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "down",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "review"
+      },
+      "latency_ns": 4440417
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "review"
+      },
+      "latency_ns": 4088917
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the lab calendar did not complete the booking i just attempted",
+      "category": "down"
+    },
+    {
+      "current_text": "the primary calendar api returned the requested events",
+      "category": "up"
+    },
+    {
+      "current_text": "the secondary calendar api failed its latest probe",
+      "category": "down"
+    },
+    {
+      "current_text": "the hearing-calendar service returned the requested listing in the operator test",
+      "category": "up"
+    },
+    {
+      "current_text": "the primary calendar api refused the next connection",
+      "category": "down"
+    },
+    {
+      "current_text": "our current lab-calendar probe returned a service error",
+      "category": "down"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "up",
+      "down",
+      "down",
+      "unknown"
+    ],
+    "reason": "unclear_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "3b7474db-7cd4-54a1-80ed-3f66190b3214"
+      ],
+      "decisions": [
+        {
+          "signal_id": "3b7474db-7cd4-54a1-80ed-3f66190b3214",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "escalate",
+          "states": [
+            "up",
+            "down",
+            "down",
+            "unknown"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "up",
+      "down",
+      "down",
+      "unknown"
+    ],
+    "reason": "unclear_or_disagreement"
+  },
+  "baseline_ns": 18294666,
+  "retrieval_ns": 3613959,
+  "gate_ns": 1891209,
+  "body_ns": 753000,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"up\",\"down\",\"down\",\"unknown\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 449,
+          "total_tokens": 461,
+          "prompt_tokens_details": {
+            "cached_tokens": 214
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "down",
+          "down",
+          "unknown"
+        ],
+        "raw_states": [
+          "up",
+          "down",
+          "down",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "the bin-calendar lookup served the complete requested calendar without any missing dates",
+            "retained_text": "the bin-calendar lookup served the complete requested calendar without any missing dates",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the bin-calendar-alternate reply left out every requested collection date and did not provide the calendar",
+            "retained_text": "the bin-calendar-alternate reply left out every requested collection date and did not provide the calendar",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the bin-calendar lookup could not load the requested collection calendar",
+            "retained_text": "the bin-calendar lookup could not load the requested collection calendar",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the bin-calendar request has been scheduled for a check later",
+            "retained_text": "the bin-calendar request has been scheduled for a check later",
+            "excluded": [
+              {
+                "text": "its present state is unverified",
+                "reason": "quoted_conversation"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "unavailable",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3000389459,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\":[\"up\",\"down\",\"down\",\"unknown\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 449,
+          "total_tokens": 461,
+          "prompt_tokens_details": {
+            "cached_tokens": 448
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "down",
+          "down",
+          "unknown"
+        ],
+        "raw_states": [
+          "up",
+          "down",
+          "down",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "the bin-calendar lookup served the complete requested calendar without any missing dates",
+            "retained_text": "the bin-calendar lookup served the complete requested calendar without any missing dates",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the bin-calendar-alternate reply left out every requested collection date and did not provide the calendar",
+            "retained_text": "the bin-calendar-alternate reply left out every requested collection date and did not provide the calendar",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the bin-calendar lookup could not load the requested collection calendar",
+            "retained_text": "the bin-calendar lookup could not load the requested collection calendar",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the bin-calendar request has been scheduled for a check later",
+            "retained_text": "the bin-calendar request has been scheduled for a check later",
+            "excluded": [
+              {
+                "text": "its present state is unverified",
+                "reason": "quoted_conversation"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "unavailable",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 999608293,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 3997495375
+}

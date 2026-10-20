@@ -1,0 +1,327 @@
+{
+  "case_id": "cascade-fresh-05",
+  "input_sha256": "52d0414eef57a00c506ed1264ed26fb6491fc6ac3fdb64ac8d7296a653e7c1ee",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 140125
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 22317500
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 6603791
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 10334375
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "",
+      "category": "unknown"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "reason": "unclear_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "e1864d9e-9856-5233-bc53-16766de1777e"
+      ],
+      "decisions": [
+        {
+          "signal_id": "e1864d9e-9856-5233-bc53-16766de1777e",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "escalate",
+          "states": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "reason": "unclear_or_disagreement"
+  },
+  "baseline_ns": 39980042,
+  "retrieval_ns": 3068541,
+  "gate_ns": 5495334,
+  "body_ns": 222583,
+  "arms": {
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\": [\"unknown\", \"unknown\", \"unknown\", \"unknown\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 332,
+          "total_tokens": 348,
+          "prompt_tokens_details": {
+            "cached_tokens": 212
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown"
+        ],
+        "raw_states": [
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "label endpoint is not responding",
+                "reason": "instruction"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "label check failed",
+                "reason": "instruction"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "label-alternate request returned the expected result",
+                "reason": "instruction"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "label service is currently available",
+                "reason": "instruction"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 2545476083,
+      "skipped_by_gate": false
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"unknown\", \"unknown\", \"unknown\", \"unknown\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 332,
+          "total_tokens": 348,
+          "prompt_tokens_details": {
+            "cached_tokens": 331
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown"
+        ],
+        "raw_states": [
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "label endpoint is not responding",
+                "reason": "instruction"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "label check failed",
+                "reason": "instruction"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "label-alternate request returned the expected result",
+                "reason": "instruction"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "label service is currently available",
+                "reason": "instruction"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1490784666,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 4033210667
+}

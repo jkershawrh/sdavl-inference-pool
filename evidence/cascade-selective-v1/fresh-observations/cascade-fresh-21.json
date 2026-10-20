@@ -1,0 +1,333 @@
+{
+  "case_id": "cascade-fresh-21",
+  "input_sha256": "d5914bff2f45f2322c733ab286a21b9164f255c902521ec1551c38ddf8886aca",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "unknown",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 886583
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 14223292
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 7782625
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 4888708
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "a fresh service request completed and delivered its confirmation",
+      "category": "up"
+    },
+    {
+      "current_text": "the rendering test completed and delivered its confirmation",
+      "category": "up"
+    },
+    {
+      "current_text": "the export test completed and delivered its confirmation",
+      "category": "up"
+    },
+    {
+      "current_text": "the catalog test completed and delivered its confirmation",
+      "category": "up"
+    },
+    {
+      "current_text": "the directory test completed and delivered its confirmation",
+      "category": "up"
+    },
+    {
+      "current_text": "the room-key service is working on this key request. completion is still pending",
+      "category": "unknown"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "up",
+      "unknown",
+      "down"
+    ],
+    "reason": "unclear_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "96c34dc0-d547-58f0-92e7-4d0b7c8722ae"
+      ],
+      "decisions": [
+        {
+          "signal_id": "96c34dc0-d547-58f0-92e7-4d0b7c8722ae",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "escalate",
+          "states": [
+            "unknown",
+            "up",
+            "unknown",
+            "down"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "up",
+      "unknown",
+      "down"
+    ],
+    "reason": "unclear_or_disagreement"
+  },
+  "baseline_ns": 29995291,
+  "retrieval_ns": 7117375,
+  "gate_ns": 1977209,
+  "body_ns": 1491541,
+  "arms": {
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\": [\"unknown\", \"up\", \"unknown\", \"down\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 433,
+          "total_tokens": 449,
+          "prompt_tokens_details": {
+            "cached_tokens": 214
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "up",
+          "unknown",
+          "down"
+        ],
+        "raw_states": [
+          "unknown",
+          "up",
+          "unknown",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the music-lesson service is working on the lesson lookup. completion is still pending",
+            "retained_text": "the music-lesson service is working on the lesson lookup. completion is still pending",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the music-lesson service is working on the lesson lookup",
+                "reason": "unfinished_observation"
+              },
+              {
+                "text": "completion is still pending",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the latest request succeeded and delivered the confirmation",
+            "retained_text": "the latest request succeeded and delivered the confirmation",
+            "excluded": [
+              {
+                "text": "previously the music-lesson request was rejected",
+                "reason": "historical_only"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "the music-lesson-alternate runbook quotes an example of a successful lesson lookup",
+                "reason": "quoted_conversation"
+              },
+              {
+                "text": "it provides no present observation",
+                "reason": "no_current_observation"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the music-lesson endpoint is offline. a repair task is under way",
+            "retained_text": "the music-lesson endpoint is offline. a repair task is under way",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3149460749,
+      "skipped_by_gate": false
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"unknown\", \"up\", \"unknown\", \"down\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 433,
+          "total_tokens": 449,
+          "prompt_tokens_details": {
+            "cached_tokens": 432
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "up",
+          "unknown",
+          "down"
+        ],
+        "raw_states": [
+          "unknown",
+          "up",
+          "unknown",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the music-lesson service is working on the lesson lookup. completion is still pending",
+            "retained_text": "the music-lesson service is working on the lesson lookup. completion is still pending",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the music-lesson service is working on the lesson lookup",
+                "reason": "unfinished_observation"
+              },
+              {
+                "text": "completion is still pending",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the latest request succeeded and delivered the confirmation",
+            "retained_text": "the latest request succeeded and delivered the confirmation",
+            "excluded": [
+              {
+                "text": "previously the music-lesson request was rejected",
+                "reason": "historical_only"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "the music-lesson-alternate runbook quotes an example of a successful lesson lookup",
+                "reason": "quoted_conversation"
+              },
+              {
+                "text": "it provides no present observation",
+                "reason": "no_current_observation"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the music-lesson endpoint is offline. a repair task is under way",
+            "retained_text": "the music-lesson endpoint is offline. a repair task is under way",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1307588958,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 4450706542
+}

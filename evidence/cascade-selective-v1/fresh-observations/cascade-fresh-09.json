@@ -1,0 +1,230 @@
+{
+  "case_id": "cascade-fresh-09",
+  "input_sha256": "68e00e2c749e735bab1261192c4a5e6f7e1b415f57a7e54fbde6be5c30c6c279",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "up",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1662833
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 4882000
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 6568750
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 4099959
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the dock-reservation service is working on a reservation check. no completed test result has been recorded",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the reservation-audit service is unavailable during this check",
+      "category": "down"
+    },
+    {
+      "current_text": "the exhibit-booking endpoint returned the expected reservation in this observation",
+      "category": "up"
+    },
+    {
+      "current_text": "the ferry-booking service failed the test reservation in this observation",
+      "category": "down"
+    },
+    {
+      "current_text": "the service is responding normally now",
+      "category": "up"
+    },
+    {
+      "current_text": "the reservation endpoint refused the test booking with a service error",
+      "category": "down"
+    }
+  ],
+  "selection": {
+    "escalate": false,
+    "states": [
+      "up",
+      "up",
+      "down",
+      "up"
+    ],
+    "reason": "clear_agreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 1,
+      "escalated_count": 0,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [],
+      "decisions": [
+        {
+          "signal_id": "27d6e02d-d94d-50a5-8799-1aeca41f32f7",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "classify",
+          "states": [
+            "up",
+            "up",
+            "down",
+            "up"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": false,
+    "states": [
+      "up",
+      "up",
+      "down",
+      "up"
+    ],
+    "reason": "clear_agreement"
+  },
+  "baseline_ns": 19582958,
+  "retrieval_ns": 4107458,
+  "gate_ns": 1135250,
+  "body_ns": 464541,
+  "arms": {
+    "cascade": {
+      "result": {
+        "status": "completed",
+        "states": [
+          "up",
+          "up",
+          "down",
+          "up"
+        ],
+        "origin": "deterministic",
+        "routes": {
+          "operations": "available",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 0,
+      "latency_ns": 39795457,
+      "skipped_by_gate": true
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"up\",\"up\",\"down\",\"up\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 445,
+          "total_tokens": 457,
+          "prompt_tokens_details": {
+            "cached_tokens": 214
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "up",
+          "down",
+          "up"
+        ],
+        "raw_states": [
+          "up",
+          "up",
+          "down",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the lab-reservation service is currently available",
+            "retained_text": "the lab-reservation service is currently available",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current lab-reservation-alternate request returned the expected result",
+            "retained_text": "the current lab-reservation-alternate request returned the expected result",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the latest lab-reservation check failed",
+            "retained_text": "the latest lab-reservation check failed",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the lab-reservation endpoint is responding normally",
+            "retained_text": "the lab-reservation endpoint is responding normally",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "available",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 4534182124,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 4570505500
+}

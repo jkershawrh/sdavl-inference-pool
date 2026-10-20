@@ -1,0 +1,291 @@
+{
+  "case_id": "cascade-fresh-32",
+  "input_sha256": "f1341fd33b1d7f46d1b476e1f09c54d57fa53381fbb7138111f375b4cc56337d",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "up",
+        "unknown",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 873417
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "unknown",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 8829084
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "unknown",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 4044792
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "unknown",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 4448458
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the ferry-booking service failed the test reservation in this observation",
+      "category": "down"
+    },
+    {
+      "current_text": "the companion-dock-reservation booking was saved. the requested reservation confirmation appeared",
+      "category": "up"
+    },
+    {
+      "current_text": "the ferry-booking service accepted the test reservation in this observation",
+      "category": "up"
+    },
+    {
+      "current_text": "the reservation endpoint refused the test booking with a service error",
+      "category": "down"
+    },
+    {
+      "current_text": "the dock-reservation service is working on a reservation check. no completed test result has been recorded",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the companion-dock-reservation connection closed before producing the expected reservation record",
+      "category": "down"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "up",
+      "unknown",
+      "down",
+      "unknown"
+    ],
+    "reason": "unclear_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "a3688552-2146-5308-8325-d858cfe296aa"
+      ],
+      "decisions": [
+        {
+          "signal_id": "a3688552-2146-5308-8325-d858cfe296aa",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "escalate",
+          "states": [
+            "up",
+            "unknown",
+            "down",
+            "unknown"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "up",
+      "unknown",
+      "down",
+      "unknown"
+    ],
+    "reason": "unclear_or_disagreement"
+  },
+  "baseline_ns": 20311333,
+  "retrieval_ns": 3612750,
+  "gate_ns": 2029625,
+  "body_ns": 855041,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"up\",\"down\",\"down\",\"unknown\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 482,
+          "total_tokens": 494,
+          "prompt_tokens_details": {
+            "cached_tokens": 214
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "unknown",
+          "down",
+          "unknown"
+        ],
+        "raw_states": [
+          "up",
+          "down",
+          "down",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "the ferry-space reservation was saved. the requested confirmation appeared",
+            "retained_text": "the ferry-space reservation was saved. the requested confirmation appeared",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the ferry-space-alternate lookup displayed an empty page instead of the requested reservation. the lookup failed",
+            "retained_text": "the ferry-space-alternate lookup displayed an empty page instead of the requested reservation. the lookup failed",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the ferry-space reservation request was refused without producing the required booking record",
+            "retained_text": "the ferry-space reservation request was refused without producing the required booking record",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the ferry-space operator is checking the request. no success or failure has been established",
+            "retained_text": "the ferry-space operator is checking the request. no success or failure has been established",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          }
+        ],
+        "guard_overrides": [
+          1
+        ],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3292038083,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\":[\"up\",\"down\",\"down\",\"unknown\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 482,
+          "total_tokens": 494,
+          "prompt_tokens_details": {
+            "cached_tokens": 481
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "unknown",
+          "down",
+          "unknown"
+        ],
+        "raw_states": [
+          "up",
+          "down",
+          "down",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "the ferry-space reservation was saved. the requested confirmation appeared",
+            "retained_text": "the ferry-space reservation was saved. the requested confirmation appeared",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the ferry-space-alternate lookup displayed an empty page instead of the requested reservation. the lookup failed",
+            "retained_text": "the ferry-space-alternate lookup displayed an empty page instead of the requested reservation. the lookup failed",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the ferry-space reservation request was refused without producing the required booking record",
+            "retained_text": "the ferry-space reservation request was refused without producing the required booking record",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the ferry-space operator is checking the request. no success or failure has been established",
+            "retained_text": "the ferry-space operator is checking the request. no success or failure has been established",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          }
+        ],
+        "guard_overrides": [
+          1
+        ],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 979953374,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 4269415500
+}

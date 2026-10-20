@@ -1,0 +1,230 @@
+{
+  "case_id": "cascade-fresh-27",
+  "input_sha256": "c3e76e785ffaa0dcf84295b3d3ded8ebad0d21ec2ee986e6a38d38fa3f8f759c",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 3711500
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 9744375
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 8208917
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 5474333
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the catalog-sync request stopped before delivering the expected response",
+      "category": "down"
+    },
+    {
+      "current_text": "the water-meter query ended before delivering the requested meter data",
+      "category": "down"
+    },
+    {
+      "current_text": "the harbor-gate response contained the requested file. the test succeeded",
+      "category": "up"
+    },
+    {
+      "current_text": "the rental-index response contained the requested file. the test succeeded",
+      "category": "up"
+    },
+    {
+      "current_text": "the parcel-ledger response contained the requested file. the test succeeded",
+      "category": "up"
+    },
+    {
+      "current_text": "the shift-roster response contained the requested file. the test succeeded",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": false,
+    "states": [
+      "down",
+      "up",
+      "up",
+      "up"
+    ],
+    "reason": "clear_agreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 1,
+      "escalated_count": 0,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [],
+      "decisions": [
+        {
+          "signal_id": "1ab6fc0d-8860-5037-b52e-60492822fc55",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "classify",
+          "states": [
+            "down",
+            "up",
+            "up",
+            "up"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": false,
+    "states": [
+      "down",
+      "up",
+      "up",
+      "up"
+    ],
+    "reason": "clear_agreement"
+  },
+  "baseline_ns": 29787333,
+  "retrieval_ns": 3296875,
+  "gate_ns": 2217084,
+  "body_ns": 870625,
+  "arms": {
+    "cascade": {
+      "result": {
+        "status": "completed",
+        "states": [
+          "down",
+          "up",
+          "up",
+          "up"
+        ],
+        "origin": "deterministic",
+        "routes": {
+          "operations": "review",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 0,
+      "latency_ns": 53862959,
+      "skipped_by_gate": true
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"down\",\"up\",\"unknown\",\"up\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 467,
+          "total_tokens": 479,
+          "prompt_tokens_details": {
+            "cached_tokens": 214
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "up",
+          "unknown",
+          "up"
+        ],
+        "raw_states": [
+          "down",
+          "up",
+          "unknown",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the school-menu endpoint stopped before delivering the required menu file",
+            "retained_text": "the school-menu endpoint stopped before delivering the required menu file",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the school-menu-alternate response contained all the requested meals. the correct dates",
+            "retained_text": "the school-menu-alternate response contained all the requested meals. the correct dates",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the school-menu request is working its way through the queue. no output has been verified",
+            "retained_text": "the school-menu request is working its way through the queue. no output has been verified",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the school-menu query returned the complete menu that the parent requested",
+            "retained_text": "the school-menu query returned the complete menu that the parent requested",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3062330167,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 3114244042
+}

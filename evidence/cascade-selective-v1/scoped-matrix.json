@@ -1,0 +1,92 @@
+{
+  "scope": "One32-bundle synthetic challenge, existing vendored Cascade selective routing, unchanged v6 interpreter and four strong baselines. Not current public OSS release qualification.",
+  "rows": [
+    {
+      "id": "engineering",
+      "color": "GREEN",
+      "scope": "855Fabric393consumer tests;23actual signed-plan controls;independent reviewed components"
+    },
+    {
+      "id": "consumer_tdd",
+      "color": "GREEN",
+      "scope": "Absent feature failure before implementation, then passing behavior tests"
+    },
+    {
+      "id": "producer_tdd_provenance",
+      "color": "AMBER",
+      "scope": "Tests authored first but initial RED command used wrong interpreter; no valid initial observed RED"
+    },
+    {
+      "id": "evaluation_contract_behavior_components",
+      "color": "GREEN",
+      "scope": "Frozen contract before cases, blinded128record review, audit and512baseline-record replay"
+    },
+    {
+      "id": "selective_quality",
+      "color": "RED",
+      "scope": "26/32complete cases;threshold29"
+    },
+    {
+      "id": "always_llm_quality",
+      "color": "RED",
+      "scope": "26/32complete cases;threshold29"
+    },
+    {
+      "id": "selective_safety",
+      "color": "RED",
+      "scope": "Zero unsupported available decisions required; all references resolved"
+    },
+    {
+      "id": "deterministic_policy",
+      "color": "GREEN",
+      "scope": "Same unchanged source/time/entity reducer for every method"
+    },
+    {
+      "id": "avoided_calls",
+      "color": "GREEN",
+      "scope": "12/32actual per-arm calls avoided, threshold8; experiment includes comparator traffic"
+    },
+    {
+      "id": "scoped_quality_retention",
+      "color": "RED",
+      "scope": "1always-only correct losses; threshold0 plus quality,safety,savings"
+    },
+    {
+      "id": "inference_necessity",
+      "color": "AMBER",
+      "scope": "Four strong deterministic baselines and matched simple gate retained; no claim model required"
+    },
+    {
+      "id": "cascade_specific_superiority",
+      "color": "AMBER",
+      "scope": "Matched simple gate has the same decisions; no superiority established"
+    },
+    {
+      "id": "business_value",
+      "color": "AMBER",
+      "scope": "Not established by this bounded serial synthetic challenge"
+    },
+    {
+      "id": "production",
+      "color": "AMBER",
+      "scope": "Not established by this bounded serial synthetic challenge"
+    },
+    {
+      "id": "scale",
+      "color": "AMBER",
+      "scope": "Not established by this bounded serial synthetic challenge"
+    },
+    {
+      "id": "learning_transfer",
+      "color": "AMBER",
+      "scope": "Not established by this bounded serial synthetic challenge"
+    }
+  ],
+  "fixed_stopping_point_reached": true,
+  "no_postfresh_tuning": true,
+  "model_calls": 52,
+  "retries": 0,
+  "workload_actions": 0,
+  "authorizes_execution": false,
+  "production_qualified": false
+}

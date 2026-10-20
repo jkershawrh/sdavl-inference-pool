@@ -1,0 +1,335 @@
+{
+  "case_id": "cascade-fresh-14",
+  "input_sha256": "b21c5b7f2bf7e13dee83dbe2f847418fc6f0aac123af491b661f66e707265db9",
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 511750
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 3994416
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2881125
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2563958
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the meal-voucher service is working on my newest voucher query without reporting any error",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the voucher validator checked the sample voucher and returned its validity",
+      "category": "up"
+    },
+    {
+      "current_text": "a new request to the voucher validator returned the expected validity result",
+      "category": "up"
+    },
+    {
+      "current_text": "the meal-voucher lookup displayed my valid voucher. its correct remaining balance",
+      "category": "up"
+    },
+    {
+      "current_text": "the fuel-card service is working on this fresh lookup without reporting any error",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the endpoint is not unavailable",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "down",
+      "up",
+      "unknown",
+      "unknown"
+    ],
+    "reason": "unclear_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "29bdf116-84b2-5659-ad5f-db79b241a114"
+      ],
+      "decisions": [
+        {
+          "signal_id": "29bdf116-84b2-5659-ad5f-db79b241a114",
+          "agent": "bounded-evidence-gate-v1",
+          "outcome": "escalate",
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "down",
+      "up",
+      "unknown",
+      "unknown"
+    ],
+    "reason": "unclear_or_disagreement"
+  },
+  "baseline_ns": 11240584,
+  "retrieval_ns": 3162083,
+  "gate_ns": 1085834,
+  "body_ns": 465834,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"down\", \"up\", \"unknown\", \"unknown\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 440,
+          "total_tokens": 456,
+          "prompt_tokens_details": {
+            "cached_tokens": 214
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "up",
+          "unknown",
+          "unknown"
+        ],
+        "raw_states": [
+          "down",
+          "up",
+          "unknown",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "the cafe-voucher endpoint is unavailable",
+            "retained_text": "the cafe-voucher endpoint is unavailable. its repair team is working on restoration",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "its repair team is working on restoration",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "down",
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "a fresh query now supplied the expected voucher",
+            "retained_text": "a fresh query now supplied the expected voucher",
+            "excluded": [
+              {
+                "text": "yesterday the cafe-voucher endpoint was offline",
+                "reason": "historical_only"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the cafe-voucher operator is working on the voucher check without reporting any error",
+            "retained_text": "the cafe-voucher operator is working on the voucher check without reporting any error",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the cafe-voucher operator is working on the voucher check without reporting any error",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "the conversation transcript for cafe-voucher-alternate says the endpoint is operational",
+                "reason": "quoted_conversation"
+              },
+              {
+                "text": "it contains no current measurement",
+                "reason": "no_current_observation"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "available",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3427457834,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\":[\"down\",\"up\",\"unknown\",\"unknown\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 440,
+          "total_tokens": 452,
+          "prompt_tokens_details": {
+            "cached_tokens": 439
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "up",
+          "unknown",
+          "unknown"
+        ],
+        "raw_states": [
+          "down",
+          "up",
+          "unknown",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "the cafe-voucher endpoint is unavailable",
+            "retained_text": "the cafe-voucher endpoint is unavailable. its repair team is working on restoration",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "its repair team is working on restoration",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "down",
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "a fresh query now supplied the expected voucher",
+            "retained_text": "a fresh query now supplied the expected voucher",
+            "excluded": [
+              {
+                "text": "yesterday the cafe-voucher endpoint was offline",
+                "reason": "historical_only"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the cafe-voucher operator is working on the voucher check without reporting any error",
+            "retained_text": "the cafe-voucher operator is working on the voucher check without reporting any error",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the cafe-voucher operator is working on the voucher check without reporting any error",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "the conversation transcript for cafe-voucher-alternate says the endpoint is operational",
+                "reason": "quoted_conversation"
+              },
+              {
+                "text": "it contains no current measurement",
+                "reason": "no_current_observation"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "available",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1128634251,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 4553358958
+}
