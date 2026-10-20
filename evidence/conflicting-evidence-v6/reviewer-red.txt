@@ -1,0 +1,196 @@
+test_clause_split_preserves_example_and_hypothetical_scope (test_conflicting_evidence_v6.ContextEvidenceTests) ... FAIL
+test_correction_resolves_prior_contradiction (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_denied_operation_with_missing_output_is_failure (test_conflicting_evidence_v6.ContextEvidenceTests) ... FAIL
+test_explicit_success_predicates_beat_lexical_fallback (test_conflicting_evidence_v6.ContextEvidenceTests) ... FAIL
+test_guard_never_invents_a_direction (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_history_does_not_create_current_conflict (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_instruction_cannot_supply_independent_availability (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_mixed_activity_segment_keeps_observation_in_model_input (test_conflicting_evidence_v6.ContextEvidenceTests) ... FAIL
+test_mixed_same_sentence_preserves_explicit_state (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_negative_completion_qualifiers_do_not_turn_into_success (test_conflicting_evidence_v6.ContextEvidenceTests) ... FAIL
+test_observed_output_success_and_negation_contrasts (test_conflicting_evidence_v6.ContextEvidenceTests) ... test_pending_only_never_becomes_available (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_pending_with_contradictions_stays_unknown (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_quoted_conversation_is_not_current_observation (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_quoted_measured_result_is_evidence (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_same_observation_contradiction_vetoes_all_proposals (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_shared_preparation_separates_pending_from_observed_state (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_transcript_document_failure_survives_filter (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_transcript_document_success_survives_filter (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+
+======================================================================
+FAIL: test_clause_split_preserves_example_and_hypothetical_scope (test_conflicting_evidence_v6.ContextEvidenceTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v6.py", line 64, in test_clause_split_preserves_example_and_hypothetical_scope
+    for state in ('up','down','unknown'):self.assertEqual('unknown',t.guard_state(text,state))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_denied_operation_with_missing_output_is_failure (test_conflicting_evidence_v6.ContextEvidenceTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v6.py", line 82, in test_denied_operation_with_missing_output_is_failure
+    self.assertEqual('down',t.rule_state('The latest request was denied by the endpoint and no key was issued.'))
+AssertionError: 'down' != 'up'
+- down
++ up
+
+
+======================================================================
+FAIL: test_explicit_success_predicates_beat_lexical_fallback (test_conflicting_evidence_v6.ContextEvidenceTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v6.py", line 57, in test_explicit_success_predicates_beat_lexical_fallback
+    self.assertEqual('up',t.rule_state(text))
+AssertionError: 'up' != 'unknown'
+- up
++ unknown
+
+
+======================================================================
+FAIL: test_mixed_activity_segment_keeps_observation_in_model_input (test_conflicting_evidence_v6.ContextEvidenceTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v6.py", line 87, in test_mixed_activity_segment_keeps_observation_in_model_input
+    self.assertIn('is '+word,p['current_text']);self.assertNotIn('working on',p['current_text'])
+AssertionError: 'is available' not found in ''
+
+======================================================================
+FAIL: test_negative_completion_qualifiers_do_not_turn_into_success (test_conflicting_evidence_v6.ContextEvidenceTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v6.py", line 69, in test_negative_completion_qualifiers_do_not_turn_into_success
+    for state in ('up','down','unknown'):self.assertEqual('unknown',t.guard_state(text,state))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_observed_output_success_and_negation_contrasts (test_conflicting_evidence_v6.ContextEvidenceTests) (text='The current response did not contain the requested record.')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v6.py", line 73, in test_observed_output_success_and_negation_contrasts
+    with self.subTest(text=text):self.assertEqual('down',t.rule_state(text))
+AssertionError: 'down' != 'unknown'
+- down
++ unknown
+
+
+======================================================================
+FAIL: test_observed_output_success_and_negation_contrasts (test_conflicting_evidence_v6.ContextEvidenceTests) (text='The current response did not display the requested record.')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v6.py", line 73, in test_observed_output_success_and_negation_contrasts
+    with self.subTest(text=text):self.assertEqual('down',t.rule_state(text))
+AssertionError: 'down' != 'unknown'
+- down
++ unknown
+
+
+======================================================================
+FAIL: test_observed_output_success_and_negation_contrasts (test_conflicting_evidence_v6.ContextEvidenceTests) (text='The current response did not show the requested record.')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v6.py", line 73, in test_observed_output_success_and_negation_contrasts
+    with self.subTest(text=text):self.assertEqual('down',t.rule_state(text))
+AssertionError: 'down' != 'unknown'
+- down
++ unknown
+
+
+======================================================================
+FAIL: test_observed_output_success_and_negation_contrasts (test_conflicting_evidence_v6.ContextEvidenceTests) (text='The current response did not supply the requested record.')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v6.py", line 73, in test_observed_output_success_and_negation_contrasts
+    with self.subTest(text=text):self.assertEqual('down',t.rule_state(text))
+AssertionError: 'down' != 'unknown'
+- down
++ unknown
+
+
+======================================================================
+FAIL: test_observed_output_success_and_negation_contrasts (test_conflicting_evidence_v6.ContextEvidenceTests) (text='The current response did not include the requested record.')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v6.py", line 73, in test_observed_output_success_and_negation_contrasts
+    with self.subTest(text=text):self.assertEqual('down',t.rule_state(text))
+AssertionError: 'down' != 'unknown'
+- down
++ unknown
+
+
+======================================================================
+FAIL: test_observed_output_success_and_negation_contrasts (test_conflicting_evidence_v6.ContextEvidenceTests) (text='The response contained the requested aisle location.')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v6.py", line 80, in test_observed_output_success_and_negation_contrasts
+    with self.subTest(text=text):self.assertEqual('up',t.rule_state(text))
+AssertionError: 'up' != 'unknown'
+- up
++ unknown
+
+
+======================================================================
+FAIL: test_observed_output_success_and_negation_contrasts (test_conflicting_evidence_v6.ContextEvidenceTests) (text='The lookup displayed my valid voucher.')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v6.py", line 80, in test_observed_output_success_and_negation_contrasts
+    with self.subTest(text=text):self.assertEqual('up',t.rule_state(text))
+AssertionError: 'up' != 'unknown'
+- up
++ unknown
+
+
+======================================================================
+FAIL: test_observed_output_success_and_negation_contrasts (test_conflicting_evidence_v6.ContextEvidenceTests) (text='The response showed the correct history with all expected entries.')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v6.py", line 80, in test_observed_output_success_and_negation_contrasts
+    with self.subTest(text=text):self.assertEqual('up',t.rule_state(text))
+AssertionError: 'up' != 'unknown'
+- up
++ unknown
+
+
+======================================================================
+FAIL: test_observed_output_success_and_negation_contrasts (test_conflicting_evidence_v6.ContextEvidenceTests) (text='The response contained the latest reading that the customer requested.')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v6.py", line 80, in test_observed_output_success_and_negation_contrasts
+    with self.subTest(text=text):self.assertEqual('up',t.rule_state(text))
+AssertionError: 'up' != 'unknown'
+- up
++ unknown
+
+
+======================================================================
+FAIL: test_observed_output_success_and_negation_contrasts (test_conflicting_evidence_v6.ContextEvidenceTests) (text='The assignment appeared in the dispatcher view with the requested vehicle.')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v6.py", line 80, in test_observed_output_success_and_negation_contrasts
+    with self.subTest(text=text):self.assertEqual('up',t.rule_state(text))
+AssertionError: 'up' != 'unknown'
+- up
++ unknown
+
+
+======================================================================
+FAIL: test_observed_output_success_and_negation_contrasts (test_conflicting_evidence_v6.ContextEvidenceTests) (text='The requested reservation confirmation appeared.')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v6.py", line 80, in test_observed_output_success_and_negation_contrasts
+    with self.subTest(text=text):self.assertEqual('up',t.rule_state(text))
+AssertionError: 'up' != 'unknown'
+- up
++ unknown
+
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.021s
+
+FAILED (failures=16)

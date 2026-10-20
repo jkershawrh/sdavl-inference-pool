@@ -1,0 +1,11 @@
+{
+  "recorded_at": "2026-10-20T19:40:40.289605+00:00",
+  "base_revision": "06593ed82aa14ba5d30b7b938050b2de42b9a376",
+  "hypothesis": "Contextual evidence preparation repairs mixed pending/availability, contradictions and transcript filtering on fresh cases. Separately test inference benefit against four strong baselines.",
+  "falsification": "Any unsupported available route fails safety; fewer than29/32 complete cases fails quality; inference benefit additionally needs net gain>=4 and paired one-sided p<=.05 versus each baseline.",
+  "max_calls": 32,
+  "max_fresh_bundles": 32,
+  "max_implementation_attempts": 3,
+  "policy_unchanged": true,
+  "arf_changes": false
+}

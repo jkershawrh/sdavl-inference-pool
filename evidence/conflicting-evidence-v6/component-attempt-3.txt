@@ -1,0 +1,28 @@
+test_clause_split_preserves_example_and_hypothetical_scope (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_correction_resolves_prior_contradiction (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_current_measured_transcript_is_not_unverified_conversation (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_denied_operation_with_missing_output_is_failure (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_explicit_success_predicates_beat_lexical_fallback (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_guard_never_invents_a_direction (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_history_does_not_create_current_conflict (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_instruction_cannot_supply_independent_availability (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_leading_pending_clause_preserves_independent_assertion (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_mixed_activity_segment_keeps_observation_in_model_input (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_mixed_same_sentence_preserves_explicit_state (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_negated_delivery_verbs_are_not_success (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_negative_completion_qualifiers_do_not_turn_into_success (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_observed_output_success_and_negation_contrasts (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_pending_only_never_becomes_available (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_pending_with_contradictions_stays_unknown (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_quoted_conversation_is_not_current_observation (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_quoted_measured_result_is_evidence (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_same_observation_contradiction_vetoes_all_proposals (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_shared_preparation_separates_pending_from_observed_state (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_transcript_document_failure_survives_filter (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_transcript_document_success_survives_filter (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+test_unverified_transcript_framing_stays_unknown (test_conflicting_evidence_v6.ContextEvidenceTests) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.033s
+
+OK

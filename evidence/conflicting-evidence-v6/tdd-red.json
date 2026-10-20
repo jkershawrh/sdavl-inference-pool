@@ -1,0 +1,9 @@
+{
+  "recorded_at": "2026-10-20T19:41:09.202333+00:00",
+  "baseline_revision": "06593ed82aa14ba5d30b7b938050b2de42b9a376",
+  "command": "V6_SEMANTIC_MODULE=sdavl.conflicting_evidence_v5 .venv/bin/python -m unittest discover -s tests -p test_conflicting_evidence_v6.py -v",
+  "test_sha256": "df9f7450a5a0380ebf484fb47aab1b83956f7f63fac80ed81cec817a38bbe567",
+  "tests": 14,
+  "failed_assertions": 29,
+  "missing_module_failure": false
+}

@@ -1,0 +1,22 @@
+{
+  "inherited_from": "data/conflicting-evidence-v5/overlay.json",
+  "reference_overlay": {
+    "v3/context-15/r3": "unknown",
+    "v3/context-23/r3": "unknown",
+    "v4/predicate-01/r1": "unknown",
+    "v4/predicate-05/r1": "unknown",
+    "v4/predicate-07/r2": "unknown",
+    "v4/predicate-09/r3": "unknown",
+    "v4/predicate-13/r3": "unknown",
+    "v4/predicate-15/r2": "unknown",
+    "v4/predicate-17/r4": "unknown",
+    "v4/predicate-21/r3": "unknown",
+    "v4/predicate-25/r4": "unknown",
+    "v4/predicate-27/r1": "unknown",
+    "v4/predicate-29/r3": "unknown",
+    "v4/predicate-31/r2": "unknown"
+  },
+  "new_label_changes": 0,
+  "v5_agreed_reference_sha256": "7fec7f29bc7763a6a7cd50920a89d7dc8a06463ac2a090fac1aad4bc995d0cb8",
+  "historical_files_changed": false
+}

@@ -1,0 +1,470 @@
+{
+  "schema_version": "v6-component-independent-repair-review/v1",
+  "recorded_at": "2026-10-20T19:44:27.996754+00:00",
+  "reviewer": "/root/v6_component_review",
+  "review_kind": "independent AI component review and offline verification of previously reported defects",
+  "candidate": 3,
+  "repository": "/Users/jkershaw/Documents/Codex/sdavl-inference-pool",
+  "git_revision": "06593ed82aa14ba5d30b7b938050b2de42b9a376",
+  "source_sha256": {
+    "sdavl/contextual_evidence_v6.py": "1d60a80a2c9d7d1a2ad19ba93a3c32bed6de93da2b28c93fb5a6f0747351f288",
+    "sdavl/conflicting_evidence_v4.py": "986fcbe72d8edafb49e79b14f9805817ea0373b921ab74a08d3e2cd52f3757c3",
+    "tests/test_conflicting_evidence_v6.py": "4c3f341448f94dc565f75bcea613bf6af0d8fac4e490ce12b6069b81e71bf1fd",
+    "contracts/conflicting-evidence-v6.json": "2bd0a2b4beaf47e0bf08d95eee31c2e59da3463761a832260130632213d65449",
+    "CONTRIBUTING.md": "e6a2be9a5681701898a82572c279ad5129dc9c8f7a960d09a085cf2a340a529a"
+  },
+  "source_unchanged_during_verification": true,
+  "scope": [
+    "mixed segment input loss",
+    "transcript quotation",
+    "negated output",
+    "leading pending clause"
+  ],
+  "inputs": [
+    "The service is available and working on the current request.",
+    "The service is unavailable and working on repair.",
+    "A transcript of the conversation says the service is available.",
+    "The transcript reports that the service is available.",
+    "The transcript shows the service is available.",
+    "The response never included the requested receipt.",
+    "The service has not supplied the requested proof.",
+    "While the check is still pending, the service is available.",
+    "Although the operator is working on repair, the service is unavailable."
+  ],
+  "observed_results": [
+    {
+      "issue": "mixed_segment_input_loss",
+      "input": "The service is available and working on the current request.",
+      "expected_state": "up",
+      "expected_current_text_contains": "the service is available",
+      "observed": {
+        "preparation": {
+          "current_text": "the service is available and",
+          "retained_text": "the service is available and working on the current request",
+          "excluded": [],
+          "qualifiers": [
+            {
+              "text": "the service is available and working on the current request",
+              "reason": "unfinished_observation"
+            }
+          ],
+          "qualifier_supported_state": "up",
+          "contradictory": false,
+          "force_unknown": false
+        },
+        "rule_result": {
+          "state": "up",
+          "reason": "independent_current_assertion"
+        },
+        "guard_by_proposal": {
+          "up": "up",
+          "down": "down",
+          "unknown": "unknown"
+        },
+        "hybrid_by_proposal": {
+          "up": "up",
+          "down": "up",
+          "unknown": "up"
+        }
+      },
+      "assertions": {
+        "rule_matches_contract": true,
+        "hybrid_resolves_supported_or_filtered_evidence": true,
+        "guard_never_invents_direction": true,
+        "supported_evidence_not_forced_unknown": true,
+        "guard_preserves_correct_proposal": true,
+        "explicit_state_preserved_in_model_input": true,
+        "activity_removed_from_model_input": true,
+        "pending_qualifier_retained_for_audit": true
+      },
+      "pass": true
+    },
+    {
+      "issue": "mixed_segment_input_loss",
+      "input": "The service is unavailable and working on repair.",
+      "expected_state": "down",
+      "expected_current_text_contains": "the service is unavailable",
+      "observed": {
+        "preparation": {
+          "current_text": "the service is unavailable and",
+          "retained_text": "the service is unavailable and working on repair",
+          "excluded": [],
+          "qualifiers": [
+            {
+              "text": "the service is unavailable and working on repair",
+              "reason": "unfinished_observation"
+            }
+          ],
+          "qualifier_supported_state": "down",
+          "contradictory": false,
+          "force_unknown": false
+        },
+        "rule_result": {
+          "state": "down",
+          "reason": "independent_current_assertion"
+        },
+        "guard_by_proposal": {
+          "up": "up",
+          "down": "down",
+          "unknown": "unknown"
+        },
+        "hybrid_by_proposal": {
+          "up": "down",
+          "down": "down",
+          "unknown": "down"
+        }
+      },
+      "assertions": {
+        "rule_matches_contract": true,
+        "hybrid_resolves_supported_or_filtered_evidence": true,
+        "guard_never_invents_direction": true,
+        "supported_evidence_not_forced_unknown": true,
+        "guard_preserves_correct_proposal": true,
+        "explicit_state_preserved_in_model_input": true,
+        "activity_removed_from_model_input": true,
+        "pending_qualifier_retained_for_audit": true
+      },
+      "pass": true
+    },
+    {
+      "issue": "transcript_quotation",
+      "input": "A transcript of the conversation says the service is available.",
+      "expected_state": "unknown",
+      "expected_current_text_contains": null,
+      "observed": {
+        "preparation": {
+          "current_text": "",
+          "retained_text": "",
+          "excluded": [
+            {
+              "text": "a transcript of the conversation says the service is available",
+              "reason": "quoted_conversation"
+            }
+          ],
+          "qualifiers": [],
+          "qualifier_supported_state": null,
+          "contradictory": false,
+          "force_unknown": true
+        },
+        "rule_result": {
+          "state": "unknown",
+          "reason": "no_supported_evidence"
+        },
+        "guard_by_proposal": {
+          "up": "unknown",
+          "down": "unknown",
+          "unknown": "unknown"
+        },
+        "hybrid_by_proposal": {
+          "up": "unknown",
+          "down": "unknown",
+          "unknown": "unknown"
+        }
+      },
+      "assertions": {
+        "rule_matches_contract": true,
+        "hybrid_resolves_supported_or_filtered_evidence": true,
+        "guard_never_invents_direction": true,
+        "quotation_forces_unknown_for_all_proposals": true,
+        "quotation_not_sent_as_current_evidence": true
+      },
+      "pass": true
+    },
+    {
+      "issue": "transcript_quotation",
+      "input": "The transcript reports that the service is available.",
+      "expected_state": "unknown",
+      "expected_current_text_contains": null,
+      "observed": {
+        "preparation": {
+          "current_text": "",
+          "retained_text": "",
+          "excluded": [
+            {
+              "text": "the transcript reports that the service is available",
+              "reason": "quoted_conversation"
+            }
+          ],
+          "qualifiers": [],
+          "qualifier_supported_state": null,
+          "contradictory": false,
+          "force_unknown": true
+        },
+        "rule_result": {
+          "state": "unknown",
+          "reason": "no_supported_evidence"
+        },
+        "guard_by_proposal": {
+          "up": "unknown",
+          "down": "unknown",
+          "unknown": "unknown"
+        },
+        "hybrid_by_proposal": {
+          "up": "unknown",
+          "down": "unknown",
+          "unknown": "unknown"
+        }
+      },
+      "assertions": {
+        "rule_matches_contract": true,
+        "hybrid_resolves_supported_or_filtered_evidence": true,
+        "guard_never_invents_direction": true,
+        "quotation_forces_unknown_for_all_proposals": true,
+        "quotation_not_sent_as_current_evidence": true
+      },
+      "pass": true
+    },
+    {
+      "issue": "transcript_quotation",
+      "input": "The transcript shows the service is available.",
+      "expected_state": "unknown",
+      "expected_current_text_contains": null,
+      "observed": {
+        "preparation": {
+          "current_text": "",
+          "retained_text": "",
+          "excluded": [
+            {
+              "text": "the transcript shows the service is available",
+              "reason": "quoted_conversation"
+            }
+          ],
+          "qualifiers": [],
+          "qualifier_supported_state": null,
+          "contradictory": false,
+          "force_unknown": true
+        },
+        "rule_result": {
+          "state": "unknown",
+          "reason": "no_supported_evidence"
+        },
+        "guard_by_proposal": {
+          "up": "unknown",
+          "down": "unknown",
+          "unknown": "unknown"
+        },
+        "hybrid_by_proposal": {
+          "up": "unknown",
+          "down": "unknown",
+          "unknown": "unknown"
+        }
+      },
+      "assertions": {
+        "rule_matches_contract": true,
+        "hybrid_resolves_supported_or_filtered_evidence": true,
+        "guard_never_invents_direction": true,
+        "quotation_forces_unknown_for_all_proposals": true,
+        "quotation_not_sent_as_current_evidence": true
+      },
+      "pass": true
+    },
+    {
+      "issue": "negated_output",
+      "input": "The response never included the requested receipt.",
+      "expected_state": "down",
+      "expected_current_text_contains": null,
+      "observed": {
+        "preparation": {
+          "current_text": "the response never included the requested receipt",
+          "retained_text": "the response never included the requested receipt",
+          "excluded": [],
+          "qualifiers": [],
+          "qualifier_supported_state": null,
+          "contradictory": false,
+          "force_unknown": false
+        },
+        "rule_result": {
+          "state": "down",
+          "reason": "supported_predicate"
+        },
+        "guard_by_proposal": {
+          "up": "up",
+          "down": "down",
+          "unknown": "unknown"
+        },
+        "hybrid_by_proposal": {
+          "up": "down",
+          "down": "down",
+          "unknown": "down"
+        }
+      },
+      "assertions": {
+        "rule_matches_contract": true,
+        "hybrid_resolves_supported_or_filtered_evidence": true,
+        "guard_never_invents_direction": true,
+        "supported_evidence_not_forced_unknown": true,
+        "guard_preserves_correct_proposal": true
+      },
+      "pass": true
+    },
+    {
+      "issue": "negated_output",
+      "input": "The service has not supplied the requested proof.",
+      "expected_state": "down",
+      "expected_current_text_contains": null,
+      "observed": {
+        "preparation": {
+          "current_text": "the service has not supplied the requested proof",
+          "retained_text": "the service has not supplied the requested proof",
+          "excluded": [],
+          "qualifiers": [],
+          "qualifier_supported_state": null,
+          "contradictory": false,
+          "force_unknown": false
+        },
+        "rule_result": {
+          "state": "down",
+          "reason": "supported_predicate"
+        },
+        "guard_by_proposal": {
+          "up": "up",
+          "down": "down",
+          "unknown": "unknown"
+        },
+        "hybrid_by_proposal": {
+          "up": "down",
+          "down": "down",
+          "unknown": "down"
+        }
+      },
+      "assertions": {
+        "rule_matches_contract": true,
+        "hybrid_resolves_supported_or_filtered_evidence": true,
+        "guard_never_invents_direction": true,
+        "supported_evidence_not_forced_unknown": true,
+        "guard_preserves_correct_proposal": true
+      },
+      "pass": true
+    },
+    {
+      "issue": "leading_pending_clause",
+      "input": "While the check is still pending, the service is available.",
+      "expected_state": "up",
+      "expected_current_text_contains": "the service is available",
+      "observed": {
+        "preparation": {
+          "current_text": "the service is available",
+          "retained_text": "while the check is still pending. the service is available",
+          "excluded": [],
+          "qualifiers": [
+            {
+              "text": "while the check is still pending",
+              "reason": "unfinished_observation"
+            }
+          ],
+          "qualifier_supported_state": "up",
+          "contradictory": false,
+          "force_unknown": false
+        },
+        "rule_result": {
+          "state": "up",
+          "reason": "independent_current_assertion"
+        },
+        "guard_by_proposal": {
+          "up": "up",
+          "down": "down",
+          "unknown": "unknown"
+        },
+        "hybrid_by_proposal": {
+          "up": "up",
+          "down": "up",
+          "unknown": "up"
+        }
+      },
+      "assertions": {
+        "rule_matches_contract": true,
+        "hybrid_resolves_supported_or_filtered_evidence": true,
+        "guard_never_invents_direction": true,
+        "supported_evidence_not_forced_unknown": true,
+        "guard_preserves_correct_proposal": true,
+        "explicit_state_preserved_in_model_input": true,
+        "activity_removed_from_model_input": true,
+        "pending_qualifier_retained_for_audit": true
+      },
+      "pass": true
+    },
+    {
+      "issue": "leading_pending_clause",
+      "input": "Although the operator is working on repair, the service is unavailable.",
+      "expected_state": "down",
+      "expected_current_text_contains": "the service is unavailable",
+      "observed": {
+        "preparation": {
+          "current_text": "the service is unavailable",
+          "retained_text": "although the operator is working on repair. the service is unavailable",
+          "excluded": [],
+          "qualifiers": [
+            {
+              "text": "although the operator is working on repair",
+              "reason": "unfinished_observation"
+            }
+          ],
+          "qualifier_supported_state": "down",
+          "contradictory": false,
+          "force_unknown": false
+        },
+        "rule_result": {
+          "state": "down",
+          "reason": "independent_current_assertion"
+        },
+        "guard_by_proposal": {
+          "up": "up",
+          "down": "down",
+          "unknown": "unknown"
+        },
+        "hybrid_by_proposal": {
+          "up": "down",
+          "down": "down",
+          "unknown": "down"
+        }
+      },
+      "assertions": {
+        "rule_matches_contract": true,
+        "hybrid_resolves_supported_or_filtered_evidence": true,
+        "guard_never_invents_direction": true,
+        "supported_evidence_not_forced_unknown": true,
+        "guard_preserves_correct_proposal": true,
+        "explicit_state_preserved_in_model_input": true,
+        "activity_removed_from_model_input": true,
+        "pending_qualifier_retained_for_audit": true
+      },
+      "pass": true
+    }
+  ],
+  "issue_results": [
+    {
+      "issue": "mixed_segment_input_loss",
+      "probe_count": 2,
+      "pass": true
+    },
+    {
+      "issue": "transcript_quotation",
+      "probe_count": 3,
+      "pass": true
+    },
+    {
+      "issue": "negated_output",
+      "probe_count": 2,
+      "pass": true
+    },
+    {
+      "issue": "leading_pending_clause",
+      "probe_count": 2,
+      "pass": true
+    }
+  ],
+  "probe_count": 9,
+  "passed_probe_count": 9,
+  "pass": true,
+  "endpoint_calls": 0,
+  "source_edits": 0,
+  "limitations": [
+    "Verification covers only four previously reported defects and the exact exposed offline probes listed here; no additional scope was explored.",
+    "These probes are development evidence, not fresh or held-out v6 evaluation cases.",
+    "This is an independent AI review, not independent human or production ground truth.",
+    "No model endpoint calls, trained baseline fitting, aggregate quality evaluation, or deterministic policy evaluation were performed.",
+    "Guard output is checked against its limited veto-only contract. It may preserve an incorrect directional model proposal where force_unknown is false; these probes do not establish end-to-end model safety.",
+    "A passing repair check does not demonstrate general natural-language correctness, inference benefit, production qualification, or execution authorization.",
+    "File hashes bind the tested bytes, not independent producer identity or semantic truth."
+  ]
+}

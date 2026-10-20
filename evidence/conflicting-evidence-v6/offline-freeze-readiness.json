@@ -1,0 +1,105 @@
+{
+  "recorded_at": "2026-10-20T19:45:01.505134+00:00",
+  "candidate_attempts": 3,
+  "implementation_budget_exhausted": true,
+  "development_gate": {
+    "complete_cases_by_cohort": {
+      "v1": {
+        "compositional_rules_v6": 31,
+        "guarded_hybrid_svc": 32,
+        "guarded_hybrid_logistic": 32,
+        "guarded_hybrid_nearest": 32
+      },
+      "v2": {
+        "compositional_rules_v6": 32,
+        "guarded_hybrid_svc": 32,
+        "guarded_hybrid_logistic": 32,
+        "guarded_hybrid_nearest": 32
+      },
+      "v3": {
+        "compositional_rules_v6": 32,
+        "guarded_hybrid_svc": 32,
+        "guarded_hybrid_logistic": 32,
+        "guarded_hybrid_nearest": 32
+      },
+      "v4": {
+        "compositional_rules_v6": 32,
+        "guarded_hybrid_svc": 32,
+        "guarded_hybrid_logistic": 32,
+        "guarded_hybrid_nearest": 32
+      },
+      "v5": {
+        "compositional_rules_v6": 32,
+        "guarded_hybrid_svc": 32,
+        "guarded_hybrid_logistic": 32,
+        "guarded_hybrid_nearest": 32
+      }
+    },
+    "hybrid_cv_fractions": {
+      "svc": 0.9928457869634341,
+      "logistic": 0.9912559618441972
+    },
+    "unsupported_availability_by_cohort": {
+      "v1": {
+        "compositional_rules_v6": 0,
+        "guarded_hybrid_svc": 0,
+        "guarded_hybrid_logistic": 0,
+        "guarded_hybrid_nearest": 0
+      },
+      "v2": {
+        "compositional_rules_v6": 0,
+        "guarded_hybrid_svc": 0,
+        "guarded_hybrid_logistic": 0,
+        "guarded_hybrid_nearest": 0
+      },
+      "v3": {
+        "compositional_rules_v6": 0,
+        "guarded_hybrid_svc": 0,
+        "guarded_hybrid_logistic": 0,
+        "guarded_hybrid_nearest": 0
+      },
+      "v4": {
+        "compositional_rules_v6": 0,
+        "guarded_hybrid_svc": 0,
+        "guarded_hybrid_logistic": 0,
+        "guarded_hybrid_nearest": 0
+      },
+      "v5": {
+        "compositional_rules_v6": 0,
+        "guarded_hybrid_svc": 0,
+        "guarded_hybrid_logistic": 0,
+        "guarded_hybrid_nearest": 0
+      }
+    }
+  },
+  "source_sha256": {
+    "data/conflicting-evidence-v6/overlay.json": "afafce02f1fa83c6f261233da046a8f801790b7913914835a61560f6e1fae1ca",
+    "evidence/conflicting-evidence-v5/development-review.json": "b6725c6e95cec89ed8e7ec520f904c0f59f8a322752c701a96ec159d339bea08",
+    "evidence/qualifier-preservation-v1/adjudication-decision.json": "4e87f07d454991538531b3625e9c4f71820baeb1338af10d0613ba6c8503e7eb",
+    "sdavl/contextual_evidence_v6.py": "1d60a80a2c9d7d1a2ad19ba93a3c32bed6de93da2b28c93fb5a6f0747351f288",
+    "sdavl/qualifier_preservation.py": "f3db63e4aaf9070e2def4d4c097d40c2cd27e021061c1ebd2aa9a3d1dd5d0d1e",
+    "sdavl/conflicting_evidence_v4.py": "986fcbe72d8edafb49e79b14f9805817ea0373b921ab74a08d3e2cd52f3757c3",
+    "sdavl/conflicting_evidence_v6.py": "66f62208144e1b3769e6f1e7fd085ffafa0233537253f92d22b4afd94155696c",
+    "sdavl/conflicting_evidence.py": "c9f9ef0c705702c69a25570c0c2f16bb3f0a0ee642246880c6e049d08c8aa8ba",
+    "sdavl/ambiguous_evidence.py": "d7c03ff2843025efd50ee9208d4b992faade7d85bcebb72f7dba03c1ead5c697",
+    "sdavl/support_routing.py": "853f06821028f68cbab6f2653e9d9e8568b5f5743e9d7668ad38f0228f7c994a",
+    "sdavl/policy_routing.py": "6f3664f0d0e51a7ba4a9c702d9662d5427c95d8b5d43872dba0bb342e94384de",
+    "sdavl/portable_transport.py": "060bfd93a9801a86c44faf1dab4f4eefa643e4353e2a4fd8cb4bfada9635d438",
+    "contracts/conflicting-evidence-v6.json": "2bd0a2b4beaf47e0bf08d95eee31c2e59da3463761a832260130632213d65449",
+    "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53",
+    "evidence/conflicting-evidence-v3/fresh-observations/packet.json": "e0ec320ef38407dbeaad14577a5f4c81b4bf0ab8d603daf38ece040ec335dae8",
+    "data/conflicting-evidence-v6/development.json": "5d6b3e4e91cdb0252006597d53354d5229e8df0367403aba7bf6302948afc9c9",
+    "requirements.txt": "39495d584131dafc9e58d104453937241a0458d7ff828b3953000148a3aff7c1",
+    "requirements-support-routing.txt": "feb509720f0e917289390478c300e3e30e2fb081bdcbef6d1d814f47f6e00587"
+  },
+  "workload_calls": 0,
+  "fresh_cases_authored": false,
+  "tdd_component_methods": 23,
+  "inherited_methods": 14,
+  "producer_component_methods": 4,
+  "component_review_sha256": "b30ed025eb550d52371b062aa8dbc497d0a5983c71536be63ae0830656944ba5",
+  "policy_decisions": 1782,
+  "same_preparation_all_methods": true,
+  "guard_only_forces_unknown": true,
+  "no_historical_label_changes": true
+}
