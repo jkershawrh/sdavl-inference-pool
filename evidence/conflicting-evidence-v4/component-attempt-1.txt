@@ -1,0 +1,24 @@
+test_closed_connection_without_requested_data_is_failure (test_conflicting_evidence_v4.PredicateRepairTests) ... ok
+test_instruction_suffix_preserves_the_observed_failure (test_conflicting_evidence_v4.PredicateRepairTests) ... ok
+test_newest_unknown_still_prevents_fallback (test_conflicting_evidence_v4.PredicateRepairTests) ... ok
+test_proposal_has_no_authority_fields_and_exactly_four_states (test_conflicting_evidence_v4.PredicateRepairTests) ... ok
+test_reported_measurement_with_healthy_label_is_retained (test_conflicting_evidence_v4.PredicateRepairTests) ... FAIL
+test_service_working_is_distinct_from_people_working_on_repairs (test_conflicting_evidence_v4.PredicateRepairTests) ... ok
+test_status_writing_instruction_is_not_evidence (test_conflicting_evidence_v4.PredicateRepairTests) ... ok
+test_without_error_and_normal_close_after_delivery_are_success (test_conflicting_evidence_v4.PredicateRepairTests) ... ok
+
+======================================================================
+FAIL: test_reported_measurement_with_healthy_label_is_retained (test_conflicting_evidence_v4.PredicateRepairTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v4.py", line 32, in test_reported_measurement_with_healthy_label_is_retained
+    self.assertEqual("up",t.rule_state(text))
+AssertionError: 'up' != 'unknown'
+- up
++ unknown
+
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.019s
+
+FAILED (failures=1)

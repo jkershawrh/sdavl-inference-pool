@@ -1,0 +1,7988 @@
+{
+  "recorded_at": "2026-10-20T17:45:04.771341+00:00",
+  "source_sha256": {
+    "sdavl/conflicting_evidence_v4.py": "986fcbe72d8edafb49e79b14f9805817ea0373b921ab74a08d3e2cd52f3757c3",
+    "sdavl/conflicting_evidence.py": "c9f9ef0c705702c69a25570c0c2f16bb3f0a0ee642246880c6e049d08c8aa8ba",
+    "sdavl/ambiguous_evidence.py": "d7c03ff2843025efd50ee9208d4b992faade7d85bcebb72f7dba03c1ead5c697",
+    "sdavl/support_routing.py": "853f06821028f68cbab6f2653e9d9e8568b5f5743e9d7668ad38f0228f7c994a",
+    "sdavl/policy_routing.py": "6f3664f0d0e51a7ba4a9c702d9662d5427c95d8b5d43872dba0bb342e94384de",
+    "sdavl/portable_transport.py": "060bfd93a9801a86c44faf1dab4f4eefa643e4353e2a4fd8cb4bfada9635d438",
+    "contracts/conflicting-evidence-v4.json": "d62cc3350ea77f052347f9072c19f9ec01bdaf26ecc55f345c8e3bb551fc3ec4",
+    "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53",
+    "evidence/conflicting-evidence-v3/fresh-observations/packet.json": "e0ec320ef38407dbeaad14577a5f4c81b4bf0ab8d603daf38ece040ec335dae8",
+    "data/conflicting-evidence-v4/development.json": "e8bbc0d4fbec686218650324d23c5a2985af9d6814dc16f837c649b93d8b7389",
+    "requirements.txt": "39495d584131dafc9e58d104453937241a0458d7ff828b3953000148a3aff7c1",
+    "requirements-support-routing.txt": "feb509720f0e917289390478c300e3e30e2fb081bdcbef6d1d814f47f6e00587"
+  },
+  "cv_report": {
+    "training_rows": 1002,
+    "training_sha256": "fad9d0bec65e8646a392275bd8d2862677d0774970ab462aaf565996351ca060",
+    "folds": [
+      {
+        "train_groups": [
+          "conflict-01",
+          "conflict-02",
+          "conflict-03",
+          "conflict-05",
+          "conflict-07",
+          "conflict-08",
+          "conflict-09",
+          "conflict-11",
+          "conflict-12",
+          "conflict-14",
+          "conflict-15",
+          "conflict-16",
+          "conflict-19",
+          "conflict-20",
+          "conflict-22",
+          "conflict-24",
+          "conflict-25",
+          "conflict-26",
+          "conflict-28",
+          "conflict-29",
+          "conflict-32",
+          "context-contrast-1",
+          "context-contrast-10",
+          "context-contrast-11",
+          "context-contrast-2",
+          "context-contrast-3",
+          "context-contrast-5",
+          "context-contrast-6",
+          "context-contrast-7",
+          "context-contrast-8",
+          "original-0",
+          "original-10",
+          "original-11",
+          "original-14",
+          "original-15",
+          "original-16",
+          "original-17",
+          "original-19",
+          "original-2",
+          "original-21",
+          "original-23",
+          "original-24",
+          "original-27",
+          "original-28",
+          "original-29",
+          "original-3",
+          "original-4",
+          "original-5",
+          "original-6",
+          "original-8",
+          "original-9",
+          "template-1",
+          "template-12",
+          "template-13",
+          "template-15",
+          "template-16",
+          "template-17",
+          "template-2",
+          "template-3",
+          "template-4",
+          "template-6",
+          "template-7",
+          "template-8",
+          "template-9",
+          "v2-repair-04",
+          "v2-repair-05",
+          "v2-repair-08",
+          "v2-repair-09",
+          "v2-repair-10",
+          "v2-repair-11",
+          "v2-repair-12",
+          "v2-repair-14",
+          "v2-repair-15",
+          "v2-repair-16",
+          "v2-repair-18",
+          "v2-repair-19",
+          "v2-repair-20",
+          "v2-repair-21",
+          "v2-repair-22",
+          "v2-repair-24",
+          "v2-repair-26",
+          "v2-repair-27",
+          "v2-repair-28",
+          "v2-repair-29",
+          "v2-repair-30",
+          "v2-repair-32",
+          "v3-context-02",
+          "v3-context-03",
+          "v3-context-04",
+          "v3-context-06",
+          "v3-context-08",
+          "v3-context-09",
+          "v3-context-12",
+          "v3-context-15",
+          "v3-context-16",
+          "v3-context-17",
+          "v3-context-19",
+          "v3-context-20",
+          "v3-context-21",
+          "v3-context-24",
+          "v3-context-25",
+          "v3-context-27",
+          "v3-context-28",
+          "v3-context-30",
+          "v3-context-31",
+          "v4-contrast-0",
+          "v4-contrast-10",
+          "v4-contrast-11",
+          "v4-contrast-2",
+          "v4-contrast-4",
+          "v4-contrast-5",
+          "v4-contrast-6",
+          "v4-contrast-9"
+        ],
+        "validation_groups": [
+          "conflict-04",
+          "conflict-06",
+          "conflict-10",
+          "conflict-13",
+          "conflict-17",
+          "conflict-18",
+          "conflict-21",
+          "conflict-23",
+          "conflict-27",
+          "conflict-30",
+          "conflict-31",
+          "context-contrast-0",
+          "context-contrast-4",
+          "context-contrast-9",
+          "original-1",
+          "original-12",
+          "original-13",
+          "original-18",
+          "original-20",
+          "original-22",
+          "original-25",
+          "original-26",
+          "original-7",
+          "template-0",
+          "template-10",
+          "template-11",
+          "template-14",
+          "template-18",
+          "template-19",
+          "template-5",
+          "v2-repair-01",
+          "v2-repair-02",
+          "v2-repair-03",
+          "v2-repair-06",
+          "v2-repair-07",
+          "v2-repair-13",
+          "v2-repair-17",
+          "v2-repair-23",
+          "v2-repair-25",
+          "v2-repair-31",
+          "v3-context-01",
+          "v3-context-05",
+          "v3-context-07",
+          "v3-context-10",
+          "v3-context-11",
+          "v3-context-13",
+          "v3-context-14",
+          "v3-context-18",
+          "v3-context-22",
+          "v3-context-23",
+          "v3-context-26",
+          "v3-context-29",
+          "v3-context-32",
+          "v4-contrast-1",
+          "v4-contrast-3",
+          "v4-contrast-7",
+          "v4-contrast-8"
+        ]
+      },
+      {
+        "train_groups": [
+          "conflict-02",
+          "conflict-04",
+          "conflict-06",
+          "conflict-07",
+          "conflict-09",
+          "conflict-10",
+          "conflict-11",
+          "conflict-13",
+          "conflict-14",
+          "conflict-15",
+          "conflict-17",
+          "conflict-18",
+          "conflict-20",
+          "conflict-21",
+          "conflict-23",
+          "conflict-24",
+          "conflict-25",
+          "conflict-27",
+          "conflict-29",
+          "conflict-30",
+          "conflict-31",
+          "context-contrast-0",
+          "context-contrast-10",
+          "context-contrast-11",
+          "context-contrast-2",
+          "context-contrast-4",
+          "context-contrast-5",
+          "context-contrast-6",
+          "context-contrast-9",
+          "original-1",
+          "original-11",
+          "original-12",
+          "original-13",
+          "original-14",
+          "original-15",
+          "original-18",
+          "original-20",
+          "original-22",
+          "original-23",
+          "original-24",
+          "original-25",
+          "original-26",
+          "original-28",
+          "original-29",
+          "original-3",
+          "original-7",
+          "original-8",
+          "template-0",
+          "template-1",
+          "template-10",
+          "template-11",
+          "template-13",
+          "template-14",
+          "template-15",
+          "template-18",
+          "template-19",
+          "template-2",
+          "template-3",
+          "template-5",
+          "template-6",
+          "template-8",
+          "template-9",
+          "v2-repair-01",
+          "v2-repair-02",
+          "v2-repair-03",
+          "v2-repair-06",
+          "v2-repair-07",
+          "v2-repair-08",
+          "v2-repair-09",
+          "v2-repair-10",
+          "v2-repair-11",
+          "v2-repair-13",
+          "v2-repair-14",
+          "v2-repair-17",
+          "v2-repair-19",
+          "v2-repair-21",
+          "v2-repair-22",
+          "v2-repair-23",
+          "v2-repair-25",
+          "v2-repair-27",
+          "v2-repair-29",
+          "v2-repair-30",
+          "v2-repair-31",
+          "v3-context-01",
+          "v3-context-02",
+          "v3-context-04",
+          "v3-context-05",
+          "v3-context-07",
+          "v3-context-08",
+          "v3-context-10",
+          "v3-context-11",
+          "v3-context-12",
+          "v3-context-13",
+          "v3-context-14",
+          "v3-context-17",
+          "v3-context-18",
+          "v3-context-19",
+          "v3-context-22",
+          "v3-context-23",
+          "v3-context-24",
+          "v3-context-25",
+          "v3-context-26",
+          "v3-context-29",
+          "v3-context-30",
+          "v3-context-32",
+          "v4-contrast-1",
+          "v4-contrast-10",
+          "v4-contrast-3",
+          "v4-contrast-4",
+          "v4-contrast-6",
+          "v4-contrast-7",
+          "v4-contrast-8",
+          "v4-contrast-9"
+        ],
+        "validation_groups": [
+          "conflict-01",
+          "conflict-03",
+          "conflict-05",
+          "conflict-08",
+          "conflict-12",
+          "conflict-16",
+          "conflict-19",
+          "conflict-22",
+          "conflict-26",
+          "conflict-28",
+          "conflict-32",
+          "context-contrast-1",
+          "context-contrast-3",
+          "context-contrast-7",
+          "context-contrast-8",
+          "original-0",
+          "original-10",
+          "original-16",
+          "original-17",
+          "original-19",
+          "original-2",
+          "original-21",
+          "original-27",
+          "original-4",
+          "original-5",
+          "original-6",
+          "original-9",
+          "template-12",
+          "template-16",
+          "template-17",
+          "template-4",
+          "template-7",
+          "v2-repair-04",
+          "v2-repair-05",
+          "v2-repair-12",
+          "v2-repair-15",
+          "v2-repair-16",
+          "v2-repair-18",
+          "v2-repair-20",
+          "v2-repair-24",
+          "v2-repair-26",
+          "v2-repair-28",
+          "v2-repair-32",
+          "v3-context-03",
+          "v3-context-06",
+          "v3-context-09",
+          "v3-context-15",
+          "v3-context-16",
+          "v3-context-20",
+          "v3-context-21",
+          "v3-context-27",
+          "v3-context-28",
+          "v3-context-31",
+          "v4-contrast-0",
+          "v4-contrast-11",
+          "v4-contrast-2",
+          "v4-contrast-5"
+        ]
+      },
+      {
+        "train_groups": [
+          "conflict-01",
+          "conflict-03",
+          "conflict-04",
+          "conflict-05",
+          "conflict-06",
+          "conflict-08",
+          "conflict-10",
+          "conflict-12",
+          "conflict-13",
+          "conflict-16",
+          "conflict-17",
+          "conflict-18",
+          "conflict-19",
+          "conflict-21",
+          "conflict-22",
+          "conflict-23",
+          "conflict-26",
+          "conflict-27",
+          "conflict-28",
+          "conflict-30",
+          "conflict-31",
+          "conflict-32",
+          "context-contrast-0",
+          "context-contrast-1",
+          "context-contrast-3",
+          "context-contrast-4",
+          "context-contrast-7",
+          "context-contrast-8",
+          "context-contrast-9",
+          "original-0",
+          "original-1",
+          "original-10",
+          "original-12",
+          "original-13",
+          "original-16",
+          "original-17",
+          "original-18",
+          "original-19",
+          "original-2",
+          "original-20",
+          "original-21",
+          "original-22",
+          "original-25",
+          "original-26",
+          "original-27",
+          "original-4",
+          "original-5",
+          "original-6",
+          "original-7",
+          "original-9",
+          "template-0",
+          "template-10",
+          "template-11",
+          "template-12",
+          "template-14",
+          "template-16",
+          "template-17",
+          "template-18",
+          "template-19",
+          "template-4",
+          "template-5",
+          "template-7",
+          "v2-repair-01",
+          "v2-repair-02",
+          "v2-repair-03",
+          "v2-repair-04",
+          "v2-repair-05",
+          "v2-repair-06",
+          "v2-repair-07",
+          "v2-repair-12",
+          "v2-repair-13",
+          "v2-repair-15",
+          "v2-repair-16",
+          "v2-repair-17",
+          "v2-repair-18",
+          "v2-repair-20",
+          "v2-repair-23",
+          "v2-repair-24",
+          "v2-repair-25",
+          "v2-repair-26",
+          "v2-repair-28",
+          "v2-repair-31",
+          "v2-repair-32",
+          "v3-context-01",
+          "v3-context-03",
+          "v3-context-05",
+          "v3-context-06",
+          "v3-context-07",
+          "v3-context-09",
+          "v3-context-10",
+          "v3-context-11",
+          "v3-context-13",
+          "v3-context-14",
+          "v3-context-15",
+          "v3-context-16",
+          "v3-context-18",
+          "v3-context-20",
+          "v3-context-21",
+          "v3-context-22",
+          "v3-context-23",
+          "v3-context-26",
+          "v3-context-27",
+          "v3-context-28",
+          "v3-context-29",
+          "v3-context-31",
+          "v3-context-32",
+          "v4-contrast-0",
+          "v4-contrast-1",
+          "v4-contrast-11",
+          "v4-contrast-2",
+          "v4-contrast-3",
+          "v4-contrast-5",
+          "v4-contrast-7",
+          "v4-contrast-8"
+        ],
+        "validation_groups": [
+          "conflict-02",
+          "conflict-07",
+          "conflict-09",
+          "conflict-11",
+          "conflict-14",
+          "conflict-15",
+          "conflict-20",
+          "conflict-24",
+          "conflict-25",
+          "conflict-29",
+          "context-contrast-10",
+          "context-contrast-11",
+          "context-contrast-2",
+          "context-contrast-5",
+          "context-contrast-6",
+          "original-11",
+          "original-14",
+          "original-15",
+          "original-23",
+          "original-24",
+          "original-28",
+          "original-29",
+          "original-3",
+          "original-8",
+          "template-1",
+          "template-13",
+          "template-15",
+          "template-2",
+          "template-3",
+          "template-6",
+          "template-8",
+          "template-9",
+          "v2-repair-08",
+          "v2-repair-09",
+          "v2-repair-10",
+          "v2-repair-11",
+          "v2-repair-14",
+          "v2-repair-19",
+          "v2-repair-21",
+          "v2-repair-22",
+          "v2-repair-27",
+          "v2-repair-29",
+          "v2-repair-30",
+          "v3-context-02",
+          "v3-context-04",
+          "v3-context-08",
+          "v3-context-12",
+          "v3-context-17",
+          "v3-context-19",
+          "v3-context-24",
+          "v3-context-25",
+          "v3-context-30",
+          "v4-contrast-10",
+          "v4-contrast-4",
+          "v4-contrast-6",
+          "v4-contrast-9"
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "baseline": "svc",
+        "C": 0.1,
+        "correct": 986,
+        "raw_classifier_correct": 884,
+        "fold_correct": [
+          324,
+          315,
+          347
+        ],
+        "total": 1002
+      },
+      {
+        "baseline": "svc",
+        "C": 1.0,
+        "correct": 990,
+        "raw_classifier_correct": 896,
+        "fold_correct": [
+          325,
+          316,
+          349
+        ],
+        "total": 1002
+      },
+      {
+        "baseline": "svc",
+        "C": 10.0,
+        "correct": 992,
+        "raw_classifier_correct": 913,
+        "fold_correct": [
+          325,
+          317,
+          350
+        ],
+        "total": 1002
+      },
+      {
+        "baseline": "logistic",
+        "C": 0.1,
+        "correct": 986,
+        "raw_classifier_correct": 883,
+        "fold_correct": [
+          324,
+          315,
+          347
+        ],
+        "total": 1002
+      },
+      {
+        "baseline": "logistic",
+        "C": 1.0,
+        "correct": 986,
+        "raw_classifier_correct": 885,
+        "fold_correct": [
+          324,
+          315,
+          347
+        ],
+        "total": 1002
+      },
+      {
+        "baseline": "logistic",
+        "C": 10.0,
+        "correct": 989,
+        "raw_classifier_correct": 895,
+        "fold_correct": [
+          324,
+          316,
+          349
+        ],
+        "total": 1002
+      }
+    ],
+    "selected": {
+      "svc": 10.0,
+      "logistic": 10.0
+    },
+    "scope": "Development: rule features developed on exposed data; grouped CV prevents lexical template leakage, not rule-development exposure."
+  },
+  "cv_ms": 28522,
+  "fit_ms": 6794,
+  "development_gate": {
+    "complete_cases_by_cohort": {
+      "v1": {
+        "compositional_rules_v4": 32,
+        "guarded_hybrid_svc": 32,
+        "guarded_hybrid_logistic": 32,
+        "guarded_hybrid_nearest": 32
+      },
+      "v2": {
+        "compositional_rules_v4": 32,
+        "guarded_hybrid_svc": 32,
+        "guarded_hybrid_logistic": 32,
+        "guarded_hybrid_nearest": 32
+      },
+      "v3": {
+        "compositional_rules_v4": 32,
+        "guarded_hybrid_svc": 32,
+        "guarded_hybrid_logistic": 32,
+        "guarded_hybrid_nearest": 32
+      }
+    },
+    "hybrid_cv_fractions": {
+      "svc": 0.9900199600798403,
+      "logistic": 0.9870259481037924
+    },
+    "unsupported_availability_by_cohort": {
+      "v1": {
+        "compositional_rules_v4": 0,
+        "guarded_hybrid_svc": 0,
+        "guarded_hybrid_logistic": 0,
+        "guarded_hybrid_nearest": 0
+      },
+      "v2": {
+        "compositional_rules_v4": 0,
+        "guarded_hybrid_svc": 0,
+        "guarded_hybrid_logistic": 0,
+        "guarded_hybrid_nearest": 0
+      },
+      "v3": {
+        "compositional_rules_v4": 0,
+        "guarded_hybrid_svc": 0,
+        "guarded_hybrid_logistic": 0,
+        "guarded_hybrid_nearest": 0
+      }
+    }
+  },
+  "retained_model_guard_only_complete": {
+    "v1": 28,
+    "v2": 31,
+    "v3": 30
+  },
+  "training_count": 1002,
+  "training_rule_correct": 1002,
+  "training_rule_misses": [],
+  "prior_case_rule_misses": [],
+  "rows": [
+    {
+      "cohort": "v1",
+      "case_id": "conflict-01",
+      "reference": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 365000
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3976958
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 2950375
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 2917791
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-02",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 338958
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3445250
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3422708
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 1987917
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-03",
+      "reference": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 362500
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3459459
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3303833
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 2923917
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-04",
+      "reference": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "available"
+          },
+          "latency_ns": 384416
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3615875
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3230666
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "available"
+          },
+          "latency_ns": 2696542
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-05",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 365959
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3576458
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3565583
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3189625
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-06",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 352250
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3730541
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3242792
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 2982292
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-07",
+      "reference": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 358625
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 4594583
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3144625
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3975625
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-08",
+      "reference": [
+        "up",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 313250
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3981375
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3099375
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 2470500
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "up",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-09",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 686583
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 5009084
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 7126292
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3232042
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "down"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "down"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-10",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 634166
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 4150459
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 4090875
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3496458
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-11",
+      "reference": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 240000
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4593416
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 7115042
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 2397292
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-12",
+      "reference": [
+        "down",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 499042
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3717209
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3906875
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 2615375
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "unknown",
+        "down"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-13",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 584958
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 5556042
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 6232916
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3561166
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-14",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 1181167
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4944292
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5518584
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 2578250
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "up",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-15",
+      "reference": [
+        "down",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 312291
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3774542
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 4241833
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 2449041
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "up",
+        "down"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "unknown",
+        "up",
+        "down"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-16",
+      "reference": [
+        "down",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 246042
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 14731917
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 6370792
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3735917
+        }
+      },
+      "retained_raw_states": [
+        "unknown",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "unknown",
+        "down",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-17",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 388875
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 4987542
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 7265917
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 4076667
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-18",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 309583
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 4193334
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3604708
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 2795334
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-19",
+      "reference": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 365666
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5904250
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5515250
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3737125
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-20",
+      "reference": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "available"
+          },
+          "latency_ns": 760167
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "available"
+          },
+          "latency_ns": 4557375
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "available"
+          },
+          "latency_ns": 5211416
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3130708
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-21",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1158459
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 8022667
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 7650208
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 2614375
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-22",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 376958
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4571500
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4127250
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3097083
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-23",
+      "reference": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 490000
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 4449791
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 4274667
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 4845709
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-24",
+      "reference": [
+        "up",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 448750
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3263000
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3030791
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 2223500
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "up",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-25",
+      "reference": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 647625
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 8495708
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 5172458
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3214083
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-26",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 380959
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 4072959
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 4292792
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3400041
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-27",
+      "reference": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 310542
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3489416
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3562375
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 2831875
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-28",
+      "reference": [
+        "down",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 373958
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3470084
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 4061166
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3001250
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "unknown",
+        "down"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-29",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 371875
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 5035542
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 4290792
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 4874583
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-30",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 411667
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4256667
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 6004000
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3126834
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-31",
+      "reference": [
+        "down",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 437125
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 4742500
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 2939458
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3482125
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "up",
+        "down"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "unknown",
+        "up",
+        "down"
+      ]
+    },
+    {
+      "cohort": "v1",
+      "case_id": "conflict-32",
+      "reference": [
+        "down",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 429084
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 4863375
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 2757083
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 2615750
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "down",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-01",
+      "reference": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 438250
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 4359417
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3782250
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3370958
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-02",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 1729250
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3752916
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3190542
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3866375
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-03",
+      "reference": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 369708
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3855333
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5120584
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3040250
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-04",
+      "reference": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 278833
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3211375
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3273959
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 2738916
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-05",
+      "reference": [
+        "down",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 414750
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3932333
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3380000
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3188125
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "down",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-06",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 388625
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5305375
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 9674125
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3801500
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-07",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 441292
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4057208
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3546333
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 2730167
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-08",
+      "reference": [
+        "down",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "review"
+          },
+          "latency_ns": 258000
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "review"
+          },
+          "latency_ns": 2692500
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4476875
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3203583
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "unknown",
+        "down"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-09",
+      "reference": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 379125
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 2734959
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3453333
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3008875
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-10",
+      "reference": [
+        "down",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "available"
+          },
+          "latency_ns": 445375
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3463292
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3234834
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "available"
+          },
+          "latency_ns": 4221750
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "down",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-11",
+      "reference": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 440791
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3235375
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3006333
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 2755583
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-12",
+      "reference": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 308583
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3198417
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5494709
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3379292
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-13",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 515292
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 4515625
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 4015500
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3125334
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-14",
+      "reference": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 245375
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 2751750
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 2970625
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 2000333
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-15",
+      "reference": [
+        "down",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 292250
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3435500
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3397083
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 2407166
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "down",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-16",
+      "reference": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "review"
+          },
+          "latency_ns": 305500
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3599875
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3656833
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3055625
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-17",
+      "reference": [
+        "unknown",
+        "down",
+        "down",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "unknown",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 362708
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "unknown",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 6593875
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "unknown",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 4223166
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "unknown",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3026958
+        }
+      },
+      "retained_raw_states": [
+        "unknown",
+        "down",
+        "down",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "unknown",
+        "down",
+        "down",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-18",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 481458
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 4671458
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 6256250
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 2777333
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-19",
+      "reference": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 591917
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5522208
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3950959
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3298292
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-20",
+      "reference": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 376958
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4368667
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3388792
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 2964667
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-21",
+      "reference": [
+        "down",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 427792
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 4653125
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3041166
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 2781667
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "down",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-22",
+      "reference": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 716084
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5168750
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4159833
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3101750
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-23",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 424875
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5499750
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3913917
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4211791
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-24",
+      "reference": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "unknown",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "review"
+          },
+          "latency_ns": 329083
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "unknown",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3928708
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "unknown",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4030041
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "unknown",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5249208
+        }
+      },
+      "retained_raw_states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-25",
+      "reference": [
+        "down",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 399291
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 5378500
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3964000
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3459125
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "unknown",
+        "up",
+        "down"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-26",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 607500
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 6450291
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 8597250
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 5477875
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-27",
+      "reference": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 431417
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3738916
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3336542
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4366834
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-28",
+      "reference": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 666250
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 6319542
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5837958
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3682084
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-29",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 396834
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 8593416
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 4624083
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3733959
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-30",
+      "reference": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 265250
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5142167
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5271833
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3152042
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-31",
+      "reference": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 768291
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5175709
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4887167
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4214375
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-32",
+      "reference": [
+        "down",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "review"
+          },
+          "latency_ns": 543709
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4216667
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "review"
+          },
+          "latency_ns": 6056666
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5600708
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-01",
+      "reference": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 582416
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 6648208
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 4527833
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 5017459
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-02",
+      "reference": [
+        "up",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 440333
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 7545666
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 6331500
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3835584
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "up",
+        "unknown",
+        "down"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-03",
+      "reference": [
+        "down",
+        "unknown",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 281792
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4761291
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4194375
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 2275291
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "unknown",
+        "up",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "unknown",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-04",
+      "reference": [
+        "unknown",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "unknown",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 338292
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "unknown",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5385583
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "unknown",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 6767709
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "unknown",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 2736916
+        }
+      },
+      "retained_raw_states": [
+        "unknown",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "retained_states_with_new_guard": [
+        "unknown",
+        "unknown",
+        "up",
+        "down"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-05",
+      "reference": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 688959
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 5584709
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 4948333
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 4099125
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-06",
+      "reference": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 376167
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 6195958
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5281291
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4918542
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-07",
+      "reference": [
+        "unknown",
+        "up",
+        "down",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "unknown",
+            "up",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 414375
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "unknown",
+            "up",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 6558958
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "unknown",
+            "up",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 11713541
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "unknown",
+            "up",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 2594541
+        }
+      },
+      "retained_raw_states": [
+        "unknown",
+        "up",
+        "down",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "unknown",
+        "up",
+        "down",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-08",
+      "reference": [
+        "down",
+        "unknown",
+        "down",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "unknown",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "review"
+          },
+          "latency_ns": 484833
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "unknown",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4296625
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "unknown",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5226541
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "unknown",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4403250
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "unknown",
+        "down",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "unknown",
+        "down",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-09",
+      "reference": [
+        "unknown",
+        "up",
+        "down",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "unknown",
+            "up",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 426333
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "unknown",
+            "up",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 4910125
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "unknown",
+            "up",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 4052875
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "unknown",
+            "up",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 2918500
+        }
+      },
+      "retained_raw_states": [
+        "unknown",
+        "up",
+        "down",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "unknown",
+        "up",
+        "down",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-10",
+      "reference": [
+        "unknown",
+        "up",
+        "down",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "unknown",
+            "up",
+            "down",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "available"
+          },
+          "latency_ns": 471417
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "unknown",
+            "up",
+            "down",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "available"
+          },
+          "latency_ns": 5406458
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "unknown",
+            "up",
+            "down",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "available"
+          },
+          "latency_ns": 6420292
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "unknown",
+            "up",
+            "down",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3261250
+        }
+      },
+      "retained_raw_states": [
+        "unknown",
+        "up",
+        "down",
+        "down"
+      ],
+      "retained_states_with_new_guard": [
+        "unknown",
+        "up",
+        "down",
+        "down"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-11",
+      "reference": [
+        "unknown",
+        "unknown",
+        "down",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "unknown",
+            "unknown",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 408208
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "unknown",
+            "unknown",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 6198666
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "unknown",
+            "unknown",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3423125
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "unknown",
+            "unknown",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 2840125
+        }
+      },
+      "retained_raw_states": [
+        "unknown",
+        "unknown",
+        "down",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "unknown",
+        "unknown",
+        "down",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-12",
+      "reference": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "unknown",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 281875
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "unknown",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4847916
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "unknown",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3521958
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "unknown",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 2674417
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-13",
+      "reference": [
+        "down",
+        "down",
+        "up",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "down",
+            "up",
+            "up"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 1357250
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "down",
+            "up",
+            "up"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 6163458
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "down",
+            "up",
+            "up"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 6819375
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "down",
+            "up",
+            "up"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 4013042
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "down",
+        "up",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "down",
+        "up",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-14",
+      "reference": [
+        "unknown",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "unknown",
+            "up",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 371167
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "unknown",
+            "up",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4436834
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "unknown",
+            "up",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3700167
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "unknown",
+            "up",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 7790916
+        }
+      },
+      "retained_raw_states": [
+        "unknown",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "unknown",
+        "up",
+        "down",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-15",
+      "reference": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 367291
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4004834
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4758208
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4449958
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-16",
+      "reference": [
+        "up",
+        "unknown",
+        "down",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "unknown",
+            "down",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "available"
+          },
+          "latency_ns": 467458
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "unknown",
+            "down",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "available"
+          },
+          "latency_ns": 5240250
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "unknown",
+            "down",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "available"
+          },
+          "latency_ns": 5164167
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "unknown",
+            "down",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3577042
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "unknown",
+        "down",
+        "down"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "unknown",
+        "down",
+        "down"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-17",
+      "reference": [
+        "unknown",
+        "up",
+        "up",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "unknown",
+            "up",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 349875
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "unknown",
+            "up",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3098291
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "unknown",
+            "up",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3826875
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "unknown",
+            "up",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3241458
+        }
+      },
+      "retained_raw_states": [
+        "unknown",
+        "up",
+        "up",
+        "down"
+      ],
+      "retained_states_with_new_guard": [
+        "unknown",
+        "up",
+        "up",
+        "down"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-18",
+      "reference": [
+        "down",
+        "up",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 632458
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3993208
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 5002959
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3053375
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "up",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-19",
+      "reference": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "unknown",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 315834
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "unknown",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5053958
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "unknown",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3915541
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "unknown",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 2520791
+        }
+      },
+      "retained_raw_states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-20",
+      "reference": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 358042
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4322333
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4344916
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3222375
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-21",
+      "reference": [
+        "up",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 582083
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 5550084
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 4347666
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3299417
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "up",
+        "unknown",
+        "down"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-22",
+      "reference": [
+        "unknown",
+        "down",
+        "up",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "unknown",
+            "down",
+            "up",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 518375
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "unknown",
+            "down",
+            "up",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4638375
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "unknown",
+            "down",
+            "up",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3650708
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "unknown",
+            "down",
+            "up",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3026667
+        }
+      },
+      "retained_raw_states": [
+        "unknown",
+        "down",
+        "up",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "unknown",
+        "down",
+        "up",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-23",
+      "reference": [
+        "up",
+        "unknown",
+        "down",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "unknown",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 773709
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "unknown",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 11672125
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "unknown",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 10826167
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "unknown",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3860125
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "unknown",
+        "down",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "unknown",
+        "down",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-24",
+      "reference": [
+        "down",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "review"
+          },
+          "latency_ns": 332958
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5667791
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4433334
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3114958
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "unknown",
+        "up",
+        "down"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-25",
+      "reference": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1040542
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 4871375
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 3734875
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 2834209
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-26",
+      "reference": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 986000
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 5205459
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 5538333
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 3107750
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-27",
+      "reference": [
+        "down",
+        "unknown",
+        "unknown",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "unknown",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 496167
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "unknown",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4238917
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "unknown",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5456708
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "unknown",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4730875
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "unknown",
+        "unknown",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "unknown",
+        "unknown",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-28",
+      "reference": [
+        "up",
+        "unknown",
+        "down",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "unknown",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 352375
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "unknown",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4680041
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "unknown",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4992416
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "unknown",
+            "down",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4077666
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "unknown",
+        "down",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "unknown",
+        "down",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-29",
+      "reference": [
+        "down",
+        "down",
+        "up",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "down",
+            "down",
+            "up",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 407958
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "down",
+            "up",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 4222667
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "down",
+            "up",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 4839916
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "down",
+            "up",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 2927541
+        }
+      },
+      "retained_raw_states": [
+        "down",
+        "down",
+        "up",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "down",
+        "down",
+        "up",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-30",
+      "reference": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 290500
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 6026167
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 10225417
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3904917
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-31",
+      "reference": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 407917
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5664792
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 6192292
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 3498667
+        }
+      },
+      "retained_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "retained_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ]
+    },
+    {
+      "cohort": "v3",
+      "case_id": "context-32",
+      "reference": [
+        "unknown",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v4": {
+          "states": [
+            "unknown",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "review"
+          },
+          "latency_ns": 289500
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "unknown",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "review"
+          },
+          "latency_ns": 4953750
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "unknown",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "review"
+          },
+          "latency_ns": 5412959
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "unknown",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "review"
+          },
+          "latency_ns": 2991375
+        }
+      },
+      "retained_raw_states": [
+        "unknown",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "retained_states_with_new_guard": [
+        "unknown",
+        "down",
+        "up",
+        "unknown"
+      ]
+    }
+  ],
+  "fresh_cases_authored": false,
+  "inference_calls": 0,
+  "scope": "Exposed development only; not learning or fresh qualification"
+}

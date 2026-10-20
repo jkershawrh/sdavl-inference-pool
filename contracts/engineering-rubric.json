@@ -108,6 +108,10 @@
     "evidence_context_repair_tests": {
       "prefix": "test_conflicting_evidence_v3.ContextRepairTests.",
       "minimum": 14
+    },
+    "predicate_repair_tests": {
+      "prefix": "test_conflicting_evidence_v4.PredicateRepairTests.",
+      "minimum": 8
     }
   },
   "gates": [
@@ -453,6 +457,21 @@
       "scope": "Optional v3 record-qualifier preservation, recognized outcome-rewrite removal, contradiction-preserving hybrid baselines and development/fresh admission. Does not establish arbitrary instruction resistance or production readiness.",
       "required_checks": [
         "evidence_context_repair_tests"
+      ]
+    },
+    {
+      "id": "conflicting-evidence-predicate-repair",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "EDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Optional v4 negated-output and instruction predicates with unchanged deterministic policy. Research quality, scoped repair, comparative value and production remain separate.",
+      "required_checks": [
+        "predicate_repair_tests"
       ]
     }
   ]
