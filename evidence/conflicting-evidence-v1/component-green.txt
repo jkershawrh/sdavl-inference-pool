@@ -1,0 +1,17 @@
+test_bad_envelope_stops_and_bad_proposal_does_not (test_conflicting_evidence.ConflictingEvidenceTests) ... ok
+test_compositional_baseline_handles_correction_negation_and_uncertainty (test_conflicting_evidence.ConflictingEvidenceTests) ... ok
+test_exact_proposal_schema_rejects_policy_and_duplicate_keys (test_conflicting_evidence.ConflictingEvidenceTests) ... ok
+test_inclusive_freshness_and_future_timestamp_rejection (test_conflicting_evidence.ConflictingEvidenceTests) ... ok
+test_input_binding_duplicate_record_and_reference_leak_rejected (test_conflicting_evidence.ConflictingEvidenceTests) ... ok
+test_latest_not_array_order_and_tie_conflict_requires_review (test_conflicting_evidence.ConflictingEvidenceTests) ... ok
+test_mechanical_stop_retains_denominator_and_permanent_claim (test_conflicting_evidence.ConflictingEvidenceTests) ... {"case_id": "fixture", "status": "mechanical_error"}
+{"case_id": "second", "status": "unrun"}
+ok
+test_metadata_policy_is_exclusive_and_unknown_does_not_reuse_old_success (test_conflicting_evidence.ConflictingEvidenceTests) ... ok
+test_request_never_contains_policy_or_reference (test_conflicting_evidence.ConflictingEvidenceTests) ... ok
+test_train_only_cv_and_fixed_prediction_replay (test_conflicting_evidence.ConflictingEvidenceTests) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 3.058s
+
+OK

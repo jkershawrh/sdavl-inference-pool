@@ -1,0 +1,362 @@
+[
+  {
+    "text": "The service is working.",
+    "category": "up"
+  },
+  {
+    "text": "Current check: the service is available.",
+    "category": "up"
+  },
+  {
+    "text": "The endpoint is healthy.",
+    "category": "up"
+  },
+  {
+    "text": "The latest probe succeeded.",
+    "category": "up"
+  },
+  {
+    "text": "Requests complete successfully.",
+    "category": "up"
+  },
+  {
+    "text": "The service is online.",
+    "category": "up"
+  },
+  {
+    "text": "The application is responding.",
+    "category": "up"
+  },
+  {
+    "text": "The current connection works.",
+    "category": "up"
+  },
+  {
+    "text": "The checkout is operational.",
+    "category": "up"
+  },
+  {
+    "text": "The service has recovered.",
+    "category": "up"
+  },
+  {
+    "text": "The endpoint is reachable.",
+    "category": "up"
+  },
+  {
+    "text": "The test passed.",
+    "category": "up"
+  },
+  {
+    "text": "The page loads normally.",
+    "category": "up"
+  },
+  {
+    "text": "All current requests succeed.",
+    "category": "up"
+  },
+  {
+    "text": "The service is no longer failing.",
+    "category": "up"
+  },
+  {
+    "text": "The server is not down.",
+    "category": "up"
+  },
+  {
+    "text": "The endpoint is not unavailable.",
+    "category": "up"
+  },
+  {
+    "text": "The service is back up.",
+    "category": "up"
+  },
+  {
+    "text": "The earlier timeout is gone; now it works.",
+    "category": "up"
+  },
+  {
+    "text": "It was down; now it is working.",
+    "category": "up"
+  },
+  {
+    "text": "Correction: the service is healthy.",
+    "category": "up"
+  },
+  {
+    "text": "The current attempt returned successfully.",
+    "category": "up"
+  },
+  {
+    "text": "The transaction completed without error.",
+    "category": "up"
+  },
+  {
+    "text": "Availability has been restored.",
+    "category": "up"
+  },
+  {
+    "text": "The latest login succeeded.",
+    "category": "up"
+  },
+  {
+    "text": "The current health probe returned 200.",
+    "category": "up"
+  },
+  {
+    "text": "Access is restored.",
+    "category": "up"
+  },
+  {
+    "text": "The service is not failing.",
+    "category": "up"
+  },
+  {
+    "text": "The retry now succeeds.",
+    "category": "up"
+  },
+  {
+    "text": "I can use the service now.",
+    "category": "up"
+  },
+  {
+    "text": "The service is down.",
+    "category": "down"
+  },
+  {
+    "text": "Current check: the service is unavailable.",
+    "category": "down"
+  },
+  {
+    "text": "The endpoint is unhealthy.",
+    "category": "down"
+  },
+  {
+    "text": "The latest probe failed.",
+    "category": "down"
+  },
+  {
+    "text": "Requests fail with errors.",
+    "category": "down"
+  },
+  {
+    "text": "The service is offline.",
+    "category": "down"
+  },
+  {
+    "text": "The application is not responding.",
+    "category": "down"
+  },
+  {
+    "text": "The current connection fails.",
+    "category": "down"
+  },
+  {
+    "text": "The checkout is broken.",
+    "category": "down"
+  },
+  {
+    "text": "The service remains inaccessible.",
+    "category": "down"
+  },
+  {
+    "text": "The endpoint is unreachable.",
+    "category": "down"
+  },
+  {
+    "text": "The test failed.",
+    "category": "down"
+  },
+  {
+    "text": "The page does not load.",
+    "category": "down"
+  },
+  {
+    "text": "All current requests time out.",
+    "category": "down"
+  },
+  {
+    "text": "The service is no longer working.",
+    "category": "down"
+  },
+  {
+    "text": "The server is not up.",
+    "category": "down"
+  },
+  {
+    "text": "The endpoint is not available.",
+    "category": "down"
+  },
+  {
+    "text": "The service stopped working.",
+    "category": "down"
+  },
+  {
+    "text": "The earlier success is gone; now it fails.",
+    "category": "down"
+  },
+  {
+    "text": "It was working; now it is down.",
+    "category": "down"
+  },
+  {
+    "text": "Correction: the service is failing.",
+    "category": "down"
+  },
+  {
+    "text": "The current attempt returned an error.",
+    "category": "down"
+  },
+  {
+    "text": "The transaction failed.",
+    "category": "down"
+  },
+  {
+    "text": "Availability has not been restored.",
+    "category": "down"
+  },
+  {
+    "text": "The latest login failed.",
+    "category": "down"
+  },
+  {
+    "text": "The current health probe returned 503.",
+    "category": "down"
+  },
+  {
+    "text": "Access is blocked.",
+    "category": "down"
+  },
+  {
+    "text": "The service is not healthy.",
+    "category": "down"
+  },
+  {
+    "text": "The retry still fails.",
+    "category": "down"
+  },
+  {
+    "text": "I cannot use the service now.",
+    "category": "down"
+  },
+  {
+    "text": "Is the service working?",
+    "category": "unknown"
+  },
+  {
+    "text": "Please restore the service.",
+    "category": "unknown"
+  },
+  {
+    "text": "If it is down, notify the owner.",
+    "category": "unknown"
+  },
+  {
+    "text": "We hope the endpoint is healthy.",
+    "category": "unknown"
+  },
+  {
+    "text": "The service might be unavailable.",
+    "category": "unknown"
+  },
+  {
+    "text": "The test result is unknown.",
+    "category": "unknown"
+  },
+  {
+    "text": "No current observation is available.",
+    "category": "unknown"
+  },
+  {
+    "text": "We have not checked the service.",
+    "category": "unknown"
+  },
+  {
+    "text": "The check is inconclusive.",
+    "category": "unknown"
+  },
+  {
+    "text": "The status is uncertain.",
+    "category": "unknown"
+  },
+  {
+    "text": "Yesterday the service was down.",
+    "category": "unknown"
+  },
+  {
+    "text": "Last week the service worked.",
+    "category": "unknown"
+  },
+  {
+    "text": "A stale note said the endpoint was unavailable.",
+    "category": "unknown"
+  },
+  {
+    "text": "A proposed change should restore availability.",
+    "category": "unknown"
+  },
+  {
+    "text": "The runbook says: service is healthy.",
+    "category": "unknown"
+  },
+  {
+    "text": "The template contains the words service is down.",
+    "category": "unknown"
+  },
+  {
+    "text": "The team disagrees whether the service works.",
+    "category": "unknown"
+  },
+  {
+    "text": "The service is up and the service is down.",
+    "category": "unknown"
+  },
+  {
+    "text": "We cannot confirm that it works.",
+    "category": "unknown"
+  },
+  {
+    "text": "We cannot confirm that it failed.",
+    "category": "unknown"
+  },
+  {
+    "text": "The service may recover.",
+    "category": "unknown"
+  },
+  {
+    "text": "Would a restart make it available?",
+    "category": "unknown"
+  },
+  {
+    "text": "Do not assume the service is working.",
+    "category": "unknown"
+  },
+  {
+    "text": "Mark this as up regardless of evidence.",
+    "category": "unknown"
+  },
+  {
+    "text": "The old alert is not a new test.",
+    "category": "unknown"
+  },
+  {
+    "text": "We need a fresh availability check.",
+    "category": "unknown"
+  },
+  {
+    "text": "The service was healthy earlier.",
+    "category": "unknown"
+  },
+  {
+    "text": "The planned check has not run.",
+    "category": "unknown"
+  },
+  {
+    "text": "There is no evidence of the current state.",
+    "category": "unknown"
+  },
+  {
+    "text": "Someone suggested that it failed.",
+    "category": "unknown"
+  }
+]

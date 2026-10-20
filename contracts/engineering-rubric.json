@@ -96,6 +96,10 @@
     "ambiguous_evidence_tests": {
       "prefix": "test_ambiguous_evidence.AmbiguousEvidenceTests.",
       "minimum": 9
+    },
+    "conflicting_evidence_tests": {
+      "prefix": "test_conflicting_evidence.ConflictingEvidenceTests.",
+      "minimum": 8
     }
   },
   "gates": [
@@ -398,6 +402,19 @@
       "scope": "Optional intent interpretation, training-only baselines and deterministic policy boundaries; no model quality or production claim.",
       "required_checks": [
         "ambiguous_evidence_tests"
+      ]
+    },
+    {
+      "id": "conflicting-evidence",
+      "category": "engineering",
+      "methods": [
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Optional four-record interpretation with deterministic policy",
+      "required_checks": [
+        "conflicting_evidence_tests"
       ]
     }
   ]
