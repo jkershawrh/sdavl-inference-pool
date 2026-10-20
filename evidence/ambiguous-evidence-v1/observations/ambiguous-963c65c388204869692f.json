@@ -1,0 +1,136 @@
+{
+  "case_id": "ambiguous-963c65c388204869692f",
+  "input_sha256": "4e8b7ec15e95ab5f9655bde691a7ab859cb33a15242eed8c633069f59d1d8a4d",
+  "model": {
+    "raw_content": "{\"intent\": \"transaction_charged_twice\"}",
+    "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 496,
+      "total_tokens": 507,
+      "prompt_tokens_details": {
+        "cached_tokens": 253
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "intent": "transaction_charged_twice",
+    "routes": {
+      "standard-v1": {
+        "queue": "specialist-review",
+        "rule_id": "aging-duplicate"
+      },
+      "accelerated-v2": {
+        "queue": "specialist-review",
+        "rule_id": "aging-duplicate"
+      }
+    }
+  },
+  "model_calls": 1,
+  "inference_and_policy_ms": 2983,
+  "retrieval_ns": 2368208,
+  "latency_ms": 2986,
+  "baselines": {
+    "original_svc": {
+      "intent": "transaction_charged_twice",
+      "latency_ns": 18150626,
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    "nearest_neighbor": {
+      "intent": "transaction_charged_twice",
+      "latency_ns": 19243875,
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    "keyword_rules": {
+      "intent": "transaction_charged_twice",
+      "latency_ns": 193042,
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    "tuned_svc": {
+      "intent": "transaction_charged_twice",
+      "latency_ns": 8529625,
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    "tuned_logistic": {
+      "intent": "transaction_charged_twice",
+      "latency_ns": 3062584,
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I am concerned that I am being doubled charged for several items purchased in the past week.  Please review my statement and correct.",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "I have noticed that my account was double charged for a couple of items this week. Please review and refund the double charged items back.",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "Why am i being double charged for something?",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "Several items I have charged this week are appearing twice.  Please review my statement and remove any duplicate charges.",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "I have been double charged",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "I have been charged twice this week for a couple of things on my card. Can you please check this out for me and return the double charged items back?",
+      "category": "transaction_charged_twice"
+    }
+  ],
+  "original_svc_margin": 1.216056570438,
+  "finished_at": "2026-10-20T16:00:05.256379+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

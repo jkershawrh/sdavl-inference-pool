@@ -1,0 +1,136 @@
+{
+  "case_id": "ambiguous-efdd14ad1b7db520d8ac",
+  "input_sha256": "e6df6731ad699635d59e6142482e39a46c0fb842fd8525c00d2bb120d7994c6f",
+  "model": {
+    "raw_content": "{\"intent\": \"card_payment_not_recognised\"}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 442,
+      "total_tokens": 454,
+      "prompt_tokens_details": {
+        "cached_tokens": 253
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "intent": "card_payment_not_recognised",
+    "routes": {
+      "standard-v1": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      },
+      "accelerated-v2": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      }
+    }
+  },
+  "model_calls": 1,
+  "inference_and_policy_ms": 2425,
+  "retrieval_ns": 1271875,
+  "latency_ms": 2427,
+  "baselines": {
+    "original_svc": {
+      "intent": "card_payment_not_recognised",
+      "latency_ns": 2304876,
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    "nearest_neighbor": {
+      "intent": "card_payment_not_recognised",
+      "latency_ns": 2839749,
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    "keyword_rules": {
+      "intent": "review",
+      "latency_ns": 27042,
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    "tuned_svc": {
+      "intent": "card_payment_not_recognised",
+      "latency_ns": 1525125,
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    "tuned_logistic": {
+      "intent": "card_payment_not_recognised",
+      "latency_ns": 1340999,
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I did not do this payment",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "What is this strange payment in my account?",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "There is a payment in the app that I did not approve",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "I just checked my account on the App and there is a payment on there that I did not make.",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "There is a payment in the app I did not make",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "I do not recongize a payment in my account.",
+      "category": "card_payment_not_recognised"
+    }
+  ],
+  "original_svc_margin": 1.143052334947,
+  "finished_at": "2026-10-20T15:59:51.526604+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

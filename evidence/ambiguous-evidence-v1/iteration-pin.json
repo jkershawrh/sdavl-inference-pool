@@ -1,0 +1,74 @@
+{
+  "schema_version": "ambiguous-evidence-iteration-pin/v1",
+  "recorded_at": "2026-10-20T16:03:33.439419+00:00",
+  "producer_source": {
+    "revision": "fb0cc7f1c0e68cc5db6bd0918cf01773ae452bd4",
+    "sha256": {
+      "ambiguous_evidence.py": "8c96c0667fc333097675aa465194fde0dca52da1f46b2eda434b5acab59e2f7b",
+      "contracts/ambiguous-evidence-v1.json": "2e3ab65ab8ea04db202cbb14881c793de747ef8fbedd129b069a3d0f3dd7b3a8",
+      "evidence/policy-routing-v1/plan/packet.json": "f5a971394c54c086427db04bac37d3fd58a31d9d9c399a70063e949c60d2b8b3",
+      "policy_routing.py": "7b40fa52658838b416c9ec945f30c66b2539073f6fe6682b7707c5e7d9b5f03e",
+      "contracts/policy-routing-v1.json": "49ca07e472b7308a07bdefe3756b1cf510672ff6b971114c2728ce4b8d5c4d63",
+      "evidence/support-routing-v1/plan/packet.json": "a374bdca287bf118d07d4504ebe0091fc9ea72c3ac3f9c0820e2480bf3e201ba",
+      "support_routing.py": "34b6c1caaad08321638ce3d025fd407db62e8483665cc8ebe34fdd52162340c6",
+      "portable_workflow.py": "0465e43f64578001c1322184b820474f592410573b810d7e071abbb0317b43cf",
+      "proxy_inference.py": "c24886c59689fca613dabf08cd437068b8f238fa9b1cf2caae87baa1e1634611",
+      "requirements.txt": "2ecaf02c17ff544771f49ed3299bd5e1dc5101ba1c7a0e0d215bf8232c706c43",
+      "contracts/support-routing-v1.json": "52a3e46d05918885a5685f1084122948ffd3003837b9222b429fb8b4707150f3",
+      "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53",
+      "data/support-routing-v1/train.csv": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+      "data/support-routing-v1/test.csv": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+      "data/support-routing-v1/source-manifest.json": "1f590eb0a97f72f6d0109d40630df4bbff533fded9e81cbfae5f2843d2c93ac8",
+      "data/support-routing-v1/LICENSE": "7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661"
+    }
+  },
+  "consumer_source": {
+    "revision": "0139f40ecbcfd51fc6b101e5391c6a5120f2aea1",
+    "sha256": {
+      "sdavl/ambiguous_evidence.py": "d7c03ff2843025efd50ee9208d4b992faade7d85bcebb72f7dba03c1ead5c697",
+      "contracts/ambiguous-evidence-v1.json": "2e3ab65ab8ea04db202cbb14881c793de747ef8fbedd129b069a3d0f3dd7b3a8",
+      "sdavl/policy_routing.py": "6f3664f0d0e51a7ba4a9c702d9662d5427c95d8b5d43872dba0bb342e94384de",
+      "sdavl/support_routing.py": "853f06821028f68cbab6f2653e9d9e8568b5f5743e9d7668ad38f0228f7c994a",
+      "sdavl/portable_transport.py": "060bfd93a9801a86c44faf1dab4f4eefa643e4353e2a4fd8cb4bfada9635d438",
+      "requirements.txt": "39495d584131dafc9e58d104453937241a0458d7ff828b3953000148a3aff7c1",
+      "requirements-support-routing.txt": "feb509720f0e917289390478c300e3e30e2fb081bdcbef6d1d814f47f6e00587",
+      "contracts/policy-routing-v1.json": "49ca07e472b7308a07bdefe3756b1cf510672ff6b971114c2728ce4b8d5c4d63",
+      "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53"
+    }
+  },
+  "frozen_plan_commit": "3da3ff2919208bb3aa05c51e145a0f4312c07c34",
+  "producer_artifacts": {
+    "candidate-pool.json": "d39dbf628c03610968c9d43390f0e5a7540c1dc2184a3eeb0cc4d80102dcd767",
+    "plan/packet.json": "1a3929b6849404d6aaff6e52090dd30d99ee92cb46cb95f258108fc62866c718",
+    "plan/references.json": "887bc7aa8fe45d83e7567fc14baf4cc49e3283a766d8314763c9438fc7480f48",
+    "plan/selection.json": "c8c0872945703d696307507916a60b82fabea4b34252dd43a1cfa3998d7300d5",
+    "policy-grid-check.json": "b67ac3a4285326f0ffb4c5ed2e2dbcc7934bf50872253c5d6ae8619684af4f89",
+    "score.json": "017e35c6df3125db03b34890e249e97c0fb79fe31c5d622ee0795e6e376af1bf",
+    "postrun-audit.json": "86e838a13d5592a2eb2fc1b5522812ac679fd05cfea3c09e1c281234c70f75a0",
+    "case-analysis.json": "ba66190dc6529383fad3052a0ac3d6f4c8db34d2e9bc83adcdd5466e5e55bf3c",
+    "audit.py": "408114b19ce32d029f9ba29c129fd17bfbdd4d89371de446fb246d128466af48",
+    "analyze_cases.py": "d8866b6fbd9cd2372858bf8df7160c1e7e6af6b55c978976348fc177ce53a32b",
+    "full-suite.txt": "03d7724a5194cfc014c0fcc448df9d7ae86947ce881fad51776d538287eb5536",
+    "development.json": "0c966e9a4d1295acb043e83efc9470f8d980fbba058c2787b97d25cc99bc82e4"
+  },
+  "consumer_artifacts": {
+    "ranking.json": "5850b12f1e48dcfccfd4b1b3969c7eb3d288a68a830a3de7ece96a607741188e",
+    "policy-grid.json": "7b5ec076860144be0beb42e748b0d8b2ba36bcb359c012d0f6c0442c2d5980a8",
+    "offline-controls.json": "4c9888fd3cb3111bd980a282489f496d82da4e5870ae6c59087717c4c645153a",
+    "controls.py": "47203c8e9516976ccded0452e2c613a0150aae304e8a0443371454d3f73d94ed",
+    "observations/summary.json": "676162b0efdc0b3115184e2597db0cab10bac32cbfe0a9441d6e0248c472b85e",
+    "baseline-replay.json": "7a60f44e0d2ccb3772b23703603f01dfd3d9d43c3765ede4a8b92b1cfebd0027",
+    "replay.py": "b6320d89c8344e7308f3ad5eb522760052dddf2ca4ad6a7018c328df14b857ea",
+    "engineering/matrix.json": "3eeeef0a5b9aaae0b0da766d99c34e05eaabd1c8ec77e1a006e5742132056d5e"
+  },
+  "planned_cases": 48,
+  "model_calls": 48,
+  "quality_gate": "GREEN",
+  "policy_enforcement_gate": "GREEN",
+  "incremental_value_gate": "AMBER",
+  "business_value_gate": "AMBER",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0,
+  "boundary": "Separate optional research adapters; model proposes intent only, consumer enforces policy; no core selector or application host change."
+}

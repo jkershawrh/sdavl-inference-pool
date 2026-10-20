@@ -68,3 +68,5 @@ Frozen source-bound documents and raw evidence remain unchanged. Later decisions
 - [Policy-routing results: 52/120 decisions, 18/60 pairs; value RED](policy-routing-results-v1.md).
 
 - [Uncertain evidence interpretation with deterministic policy: prospective protocol v1](ambiguous-evidence-protocol-v1.md).
+
+- [Uncertain evidence interpretation: 47/48, deterministic policy GREEN; added value AMBER](ambiguous-evidence-results-v1.md).

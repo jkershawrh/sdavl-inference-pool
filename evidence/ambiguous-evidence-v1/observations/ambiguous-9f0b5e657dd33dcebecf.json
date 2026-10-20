@@ -1,0 +1,136 @@
+{
+  "case_id": "ambiguous-9f0b5e657dd33dcebecf",
+  "input_sha256": "7c830096d69b026b86314d2402ce12a6945d7f4103c57cfaed85089de738f4be",
+  "model": {
+    "raw_content": "{\"intent\": \"declined_card_payment\"}",
+    "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 419,
+      "total_tokens": 429,
+      "prompt_tokens_details": {
+        "cached_tokens": 253
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "intent": "declined_card_payment",
+    "routes": {
+      "standard-v1": {
+        "queue": "payment-assistance",
+        "rule_id": "default-declined"
+      },
+      "accelerated-v2": {
+        "queue": "payment-assistance",
+        "rule_id": "default-declined"
+      }
+    }
+  },
+  "model_calls": 1,
+  "inference_and_policy_ms": 2228,
+  "retrieval_ns": 2842250,
+  "latency_ms": 2231,
+  "baselines": {
+    "original_svc": {
+      "intent": "declined_card_payment",
+      "latency_ns": 7365625,
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-assistance",
+          "rule_id": "default-declined"
+        },
+        "accelerated-v2": {
+          "queue": "payment-assistance",
+          "rule_id": "default-declined"
+        }
+      }
+    },
+    "nearest_neighbor": {
+      "intent": "declined_card_payment",
+      "latency_ns": 9058042,
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-assistance",
+          "rule_id": "default-declined"
+        },
+        "accelerated-v2": {
+          "queue": "payment-assistance",
+          "rule_id": "default-declined"
+        }
+      }
+    },
+    "keyword_rules": {
+      "intent": "declined_card_payment",
+      "latency_ns": 54750,
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-assistance",
+          "rule_id": "default-declined"
+        },
+        "accelerated-v2": {
+          "queue": "payment-assistance",
+          "rule_id": "default-declined"
+        }
+      }
+    },
+    "tuned_svc": {
+      "intent": "declined_card_payment",
+      "latency_ns": 3180334,
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-assistance",
+          "rule_id": "default-declined"
+        },
+        "accelerated-v2": {
+          "queue": "payment-assistance",
+          "rule_id": "default-declined"
+        }
+      }
+    },
+    "tuned_logistic": {
+      "intent": "declined_card_payment",
+      "latency_ns": 2827542,
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-assistance",
+          "rule_id": "default-declined"
+        },
+        "accelerated-v2": {
+          "queue": "payment-assistance",
+          "rule_id": "default-declined"
+        }
+      }
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I have enough money in my account, so why is my card being declined?",
+      "category": "declined_card_payment"
+    },
+    {
+      "text": "Why am I being declined?",
+      "category": "declined_card_payment"
+    },
+    {
+      "text": "Why are all my card payments being declined?",
+      "category": "declined_card_payment"
+    },
+    {
+      "text": "Why is it saying my card payment is declined when I made it?",
+      "category": "declined_card_payment"
+    },
+    {
+      "text": "Why has my card declined",
+      "category": "declined_card_payment"
+    },
+    {
+      "text": "My card payment is being declined and I've tried several times.",
+      "category": "declined_card_payment"
+    }
+  ],
+  "original_svc_margin": 1.288602524152,
+  "finished_at": "2026-10-20T16:00:13.078897+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

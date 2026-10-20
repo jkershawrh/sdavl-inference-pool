@@ -1,0 +1,136 @@
+{
+  "case_id": "ambiguous-54a2fc77a7b1628fec81",
+  "input_sha256": "1b39faef984904487806c4a77743f016386a9189e5ad46a62eaee8a906c2b6ec",
+  "model": {
+    "raw_content": "{\"intent\": \"card_payment_not_recognised\"}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 506,
+      "total_tokens": 518,
+      "prompt_tokens_details": {
+        "cached_tokens": 255
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "intent": "card_payment_not_recognised",
+    "routes": {
+      "standard-v1": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      },
+      "accelerated-v2": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      }
+    }
+  },
+  "model_calls": 1,
+  "inference_and_policy_ms": 2961,
+  "retrieval_ns": 1981041,
+  "latency_ms": 2963,
+  "baselines": {
+    "original_svc": {
+      "intent": "card_payment_not_recognised",
+      "latency_ns": 3602583,
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    "nearest_neighbor": {
+      "intent": "card_payment_not_recognised",
+      "latency_ns": 4490250,
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    "keyword_rules": {
+      "intent": "review",
+      "latency_ns": 49458,
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    "tuned_svc": {
+      "intent": "card_payment_not_recognised",
+      "latency_ns": 1975833,
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    "tuned_logistic": {
+      "intent": "card_payment_not_recognised",
+      "latency_ns": 1787750,
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I do not recognize the card payment.",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "There is a payment on my card that I do not recognize.  I've never seen the name on the transaction before.",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "There is a payment on my card that I do not recognize.",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "I think that there is a payment on my card that I did not authorize.  I don't recognize the name attached to the transaction.",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "There was a purchase on my card recently to a name that I don't recognize at all. What can be done about this? I need my money back.",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "What is this card payment, I do not recognize it.",
+      "category": "card_payment_not_recognised"
+    }
+  ],
+  "original_svc_margin": 0.842300935326,
+  "finished_at": "2026-10-20T15:59:09.883411+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

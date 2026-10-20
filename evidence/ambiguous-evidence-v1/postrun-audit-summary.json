@@ -1,0 +1,103 @@
+{
+  "schema_version": "ambiguous-evidence-audit/v1",
+  "audited_at": "2026-10-20T16:02:01.635156+00:00",
+  "all_checks_passed": true,
+  "checks": {
+    "signature": true,
+    "committed_plan": true,
+    "source_pins": true,
+    "identical_protocols_and_policy": true,
+    "plan_result_bindings": true,
+    "artifact_manifest": true,
+    "original_source_bytes": true,
+    "training_986_original": true,
+    "fresh_pool_and_exclusions": true,
+    "complete_candidate_ranking": true,
+    "ranking_tie_binding": true,
+    "prospective_selection": true,
+    "cv_binding_and_fold_disjointness": true,
+    "training_only_C_selection": true,
+    "original_intents_and_derived_references": true,
+    "input_binding_and_freshness": true,
+    "policy_grid_868": true,
+    "denominator_48": true,
+    "request_isolation_and_binding": true,
+    "identity_and_token_budgets": true,
+    "serial_timestamps_and_expiry": true,
+    "stop_accounting": true,
+    "call_totals": true,
+    "zero_actions_no_retries": true,
+    "policy_enforcement": true,
+    "per_case_scores": true,
+    "paired_comparisons": true,
+    "gates": true,
+    "flags": true
+  },
+  "resources": {
+    "model_workflow_p95_ms": 4108,
+    "baseline_p95_ms": {
+      "original_svc": 94.723333,
+      "tuned_svc": 34.237375,
+      "tuned_logistic": 20.05475,
+      "nearest_neighbor": 52.860458,
+      "keyword_rules": 0.212208
+    },
+    "training_cv_ms": 18510,
+    "baseline_fit_ms": 2402,
+    "verified_usage_responses": 48,
+    "tokens": {
+      "prompt_tokens": 21545,
+      "completion_tokens": 514,
+      "total_tokens": 22059
+    }
+  },
+  "script_sha256": "408114b19ce32d029f9ba29c129fd17bfbdd4d89371de446fb246d128466af48",
+  "model_correct": 47,
+  "comparisons": {
+    "original_svc": {
+      "correct": 47,
+      "model_only_correct": 0,
+      "baseline_only_correct": 0,
+      "net_gain": 0,
+      "one_sided_p": 1.0,
+      "benefit_met": false
+    },
+    "tuned_svc": {
+      "correct": 47,
+      "model_only_correct": 0,
+      "baseline_only_correct": 0,
+      "net_gain": 0,
+      "one_sided_p": 1.0,
+      "benefit_met": false
+    },
+    "tuned_logistic": {
+      "correct": 47,
+      "model_only_correct": 0,
+      "baseline_only_correct": 0,
+      "net_gain": 0,
+      "one_sided_p": 1.0,
+      "benefit_met": false
+    },
+    "nearest_neighbor": {
+      "correct": 39,
+      "model_only_correct": 8,
+      "baseline_only_correct": 0,
+      "net_gain": 8,
+      "one_sided_p": 0.00390625,
+      "benefit_met": true
+    },
+    "keyword_rules": {
+      "correct": 27,
+      "model_only_correct": 20,
+      "baseline_only_correct": 0,
+      "net_gain": 20,
+      "one_sided_p": 9.5367431640625e-07,
+      "benefit_met": true
+    }
+  },
+  "inference_calls": 0,
+  "workload_actions": 0,
+  "scope": "Independent offline recomputation of retained evidence. CV/ranking numerical replay is separate. No provider attestation, human ambiguity adjudication, production qualification or ROI inference.",
+  "producer_artifact_sha256": "86e838a13d5592a2eb2fc1b5522812ac679fd05cfea3c09e1c281234c70f75a0",
+  "producer_artifact": "https://github.com/jkershawrh/governed-agent-fabric/blob/main/evidence/ambiguous-evidence-v1/postrun-audit.json"
+}

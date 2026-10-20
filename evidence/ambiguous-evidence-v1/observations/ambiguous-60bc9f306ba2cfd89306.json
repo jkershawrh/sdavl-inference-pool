@@ -1,0 +1,136 @@
+{
+  "case_id": "ambiguous-60bc9f306ba2cfd89306",
+  "input_sha256": "f43c78822d66103807a0b9dc7068c206aeb8f11d8d09e5d21e8fb01a95ead982",
+  "model": {
+    "raw_content": "{\"intent\": \"request_refund\"}",
+    "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 413,
+      "total_tokens": 422,
+      "prompt_tokens_details": {
+        "cached_tokens": 253
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "intent": "request_refund",
+    "routes": {
+      "standard-v1": {
+        "queue": "refund-intake",
+        "rule_id": "default-refund-request"
+      },
+      "accelerated-v2": {
+        "queue": "specialist-review",
+        "rule_id": "aging-refund-request"
+      }
+    }
+  },
+  "model_calls": 1,
+  "inference_and_policy_ms": 2065,
+  "retrieval_ns": 2996625,
+  "latency_ms": 2068,
+  "baselines": {
+    "original_svc": {
+      "intent": "request_refund",
+      "latency_ns": 5127667,
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    "nearest_neighbor": {
+      "intent": "request_refund",
+      "latency_ns": 6235583,
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    "keyword_rules": {
+      "intent": "request_refund",
+      "latency_ns": 82750,
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    "tuned_svc": {
+      "intent": "request_refund",
+      "latency_ns": 3012791,
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    "tuned_logistic": {
+      "intent": "request_refund",
+      "latency_ns": 2452833,
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "Can I get a refund?",
+      "category": "request_refund"
+    },
+    {
+      "text": "i bought the wrong size and would like a refund",
+      "category": "request_refund"
+    },
+    {
+      "text": "I bought an item and now I want a refund.",
+      "category": "request_refund"
+    },
+    {
+      "text": "I would like my refund for this item I bought.",
+      "category": "request_refund"
+    },
+    {
+      "text": "How do I get a refund for an item I bought?",
+      "category": "request_refund"
+    },
+    {
+      "text": "Can I get a refund on an item?",
+      "category": "request_refund"
+    }
+  ],
+  "original_svc_margin": 0.774287654267,
+  "finished_at": "2026-10-20T15:59:04.437319+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

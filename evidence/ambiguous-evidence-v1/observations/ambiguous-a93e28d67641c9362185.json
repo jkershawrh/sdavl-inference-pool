@@ -1,0 +1,136 @@
+{
+  "case_id": "ambiguous-a93e28d67641c9362185",
+  "input_sha256": "e7d8b3551c821972c4f8ccabd742414ef29b6ce9331eddfa20ece751c13394f1",
+  "model": {
+    "raw_content": "{\"intent\": \"pending_card_payment\"}",
+    "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 407,
+      "total_tokens": 416,
+      "prompt_tokens_details": {
+        "cached_tokens": 253
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "intent": "pending_card_payment",
+    "routes": {
+      "standard-v1": {
+        "queue": "payment-status",
+        "rule_id": "default-pending"
+      },
+      "accelerated-v2": {
+        "queue": "specialist-review",
+        "rule_id": "aging-pending"
+      }
+    }
+  },
+  "model_calls": 1,
+  "inference_and_policy_ms": 2431,
+  "retrieval_ns": 155625334,
+  "latency_ms": 2587,
+  "baselines": {
+    "original_svc": {
+      "intent": "pending_card_payment",
+      "latency_ns": 17287541,
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-status",
+          "rule_id": "default-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    "nearest_neighbor": {
+      "intent": "pending_card_payment",
+      "latency_ns": 17226999,
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-status",
+          "rule_id": "default-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    "keyword_rules": {
+      "intent": "pending_card_payment",
+      "latency_ns": 77875,
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-status",
+          "rule_id": "default-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    "tuned_svc": {
+      "intent": "pending_card_payment",
+      "latency_ns": 90396959,
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-status",
+          "rule_id": "default-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    "tuned_logistic": {
+      "intent": "pending_card_payment",
+      "latency_ns": 12903542,
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-status",
+          "rule_id": "default-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "pending transaction?",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "Why is my card payment still a pending transaction?",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "A transaction on my card shows as pending.",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "There is a pending transaction on my account, what does this mean?",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "Why is there are there two of the same transaction?",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "I notice there's a pending payment on my card.",
+      "category": "pending_card_payment"
+    }
+  ],
+  "original_svc_margin": 1.364600175197,
+  "finished_at": "2026-10-20T16:00:24.828289+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

@@ -1,0 +1,136 @@
+{
+  "case_id": "ambiguous-e9053257be5d09d3d136",
+  "input_sha256": "4d63905994e5263e327a2ff638731cc6c954294ae8d86ef6d3f06fcdf745f4c8",
+  "model": {
+    "raw_content": "{\"intent\": \"transaction_charged_twice\"}",
+    "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 452,
+      "total_tokens": 463,
+      "prompt_tokens_details": {
+        "cached_tokens": 254
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "intent": "transaction_charged_twice",
+    "routes": {
+      "standard-v1": {
+        "queue": "payment-investigation",
+        "rule_id": "default-duplicate"
+      },
+      "accelerated-v2": {
+        "queue": "specialist-review",
+        "rule_id": "aging-duplicate"
+      }
+    }
+  },
+  "model_calls": 1,
+  "inference_and_policy_ms": 2736,
+  "retrieval_ns": 4688459,
+  "latency_ms": 2741,
+  "baselines": {
+    "original_svc": {
+      "intent": "transaction_charged_twice",
+      "latency_ns": 6535917,
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-investigation",
+          "rule_id": "default-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    "nearest_neighbor": {
+      "intent": "transaction_charged_twice",
+      "latency_ns": 7618667,
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-investigation",
+          "rule_id": "default-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    "keyword_rules": {
+      "intent": "transaction_charged_twice",
+      "latency_ns": 155292,
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-investigation",
+          "rule_id": "default-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    "tuned_svc": {
+      "intent": "transaction_charged_twice",
+      "latency_ns": 3975791,
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-investigation",
+          "rule_id": "default-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    "tuned_logistic": {
+      "intent": "transaction_charged_twice",
+      "latency_ns": 4475458,
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-investigation",
+          "rule_id": "default-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "Why have I been charged more than once for the same transaction?",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "There is the same transaction showing more than once.",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "You charged me more than once for the same transaction!",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "I was charged more than once in a single transaction",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "My bill shows the same charge more than once",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "I was charged more than once for a card payment I made.",
+      "category": "transaction_charged_twice"
+    }
+  ],
+  "original_svc_margin": 0.917729514144,
+  "finished_at": "2026-10-20T15:59:20.246894+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

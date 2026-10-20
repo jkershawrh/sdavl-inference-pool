@@ -1,0 +1,136 @@
+{
+  "case_id": "ambiguous-30c1dac4065534516d34",
+  "input_sha256": "d567aa16f3c0e3a0241141a1d66985db71db31b923c3e740c071b54faf7a1cc6",
+  "model": {
+    "raw_content": "{\"intent\": \"pending_card_payment\"}",
+    "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 537,
+      "total_tokens": 546,
+      "prompt_tokens_details": {
+        "cached_tokens": 254
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "intent": "pending_card_payment",
+    "routes": {
+      "standard-v1": {
+        "queue": "specialist-review",
+        "rule_id": "aging-pending"
+      },
+      "accelerated-v2": {
+        "queue": "specialist-review",
+        "rule_id": "aging-pending"
+      }
+    }
+  },
+  "model_calls": 1,
+  "inference_and_policy_ms": 3199,
+  "retrieval_ns": 2957958,
+  "latency_ms": 3202,
+  "baselines": {
+    "original_svc": {
+      "intent": "pending_card_payment",
+      "latency_ns": 16319084,
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    "nearest_neighbor": {
+      "intent": "pending_card_payment",
+      "latency_ns": 18550334,
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    "keyword_rules": {
+      "intent": "pending_card_payment",
+      "latency_ns": 104875,
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    "tuned_svc": {
+      "intent": "pending_card_payment",
+      "latency_ns": 11551500,
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    "tuned_logistic": {
+      "intent": "pending_card_payment",
+      "latency_ns": 3469792,
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I did a card payment but its status is still coming as pending. Please check and inform when it would complete.",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "I made a card payment by my card but it failed. Please let me know when the payment will get completed as its still pending.",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "Hi, status of one of my card payment is still pending from a while. Please let e know how much time it will take to complete.",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "Hi,  One of payment is still coming as pending for which i have already paid by card. I guess it did not processed, could you please check and update me.",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "I have made a card payment but it did not completed still showing as pending. Please tell me when it will be completed.",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "I have made a payment by my card, and its still pending since a long time. Could you please tell me when it will process.",
+      "category": "pending_card_payment"
+    }
+  ],
+  "original_svc_margin": 1.211474098406,
+  "finished_at": "2026-10-20T16:00:02.221419+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

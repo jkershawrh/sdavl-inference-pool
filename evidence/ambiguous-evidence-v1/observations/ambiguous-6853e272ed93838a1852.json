@@ -1,0 +1,136 @@
+{
+  "case_id": "ambiguous-6853e272ed93838a1852",
+  "input_sha256": "d019b925b3d455146ebe9d67daf52e804bb99b6de2c105e0ad55261741535fab",
+  "model": {
+    "raw_content": "{\"intent\": \"Refund_not_showing_up\"}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 617,
+      "total_tokens": 629,
+      "prompt_tokens_details": {
+        "cached_tokens": 254
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "intent": "Refund_not_showing_up",
+    "routes": {
+      "standard-v1": {
+        "queue": "priority-review",
+        "rule_id": "priority-customer"
+      },
+      "accelerated-v2": {
+        "queue": "priority-review",
+        "rule_id": "priority-customer"
+      }
+    }
+  },
+  "model_calls": 1,
+  "inference_and_policy_ms": 4631,
+  "retrieval_ns": 5749709,
+  "latency_ms": 4637,
+  "baselines": {
+    "original_svc": {
+      "intent": "Refund_not_showing_up",
+      "latency_ns": 6043293,
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    "nearest_neighbor": {
+      "intent": "Refund_not_showing_up",
+      "latency_ns": 7285750,
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    "keyword_rules": {
+      "intent": "Refund_not_showing_up",
+      "latency_ns": 59500,
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    "tuned_svc": {
+      "intent": "Refund_not_showing_up",
+      "latency_ns": 2538667,
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    "tuned_logistic": {
+      "intent": "Refund_not_showing_up",
+      "latency_ns": 4581167,
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I contacted the seller for a direct refund last week but he still hasn't give me my money. What should I do?",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "I requested a refund directly from the seller but I still don't have it. I just want you to send me my money back. I did what you said to do and I still don't have it.",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "Im not sure if a seller is giving me my money back! I asked them to refund my money for the item but It's been a week now and still nothing has been given back to me. Can you resolve this for me?",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "I contacted the seller and he won't respond.  Please just refund me my  money.",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "Hi, Last week I have contacted the seller for a refund as directed by you, but i have not received the money yet. Please look into this issue with seller and help me in getting the refund.",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "I did all that was asked of me and I am rather frustrated. I don't understand why you just won't credit me my money back. I have contacted the seller and nothing has been done. It's been a week!",
+      "category": "Refund_not_showing_up"
+    }
+  ],
+  "original_svc_margin": 1.077231897146,
+  "finished_at": "2026-10-20T15:59:41.733855+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

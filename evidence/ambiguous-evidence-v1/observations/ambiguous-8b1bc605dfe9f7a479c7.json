@@ -1,0 +1,136 @@
+{
+  "case_id": "ambiguous-8b1bc605dfe9f7a479c7",
+  "input_sha256": "635aaded9086ba83a66faadbea9faaace81616a35fc8a3c9ed640527a502c1ab",
+  "model": {
+    "raw_content": "{\"intent\": \"request_refund\"}",
+    "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 595,
+      "total_tokens": 604,
+      "prompt_tokens_details": {
+        "cached_tokens": 254
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "intent": "request_refund",
+    "routes": {
+      "standard-v1": {
+        "queue": "refund-intake",
+        "rule_id": "default-refund-request"
+      },
+      "accelerated-v2": {
+        "queue": "refund-intake",
+        "rule_id": "default-refund-request"
+      }
+    }
+  },
+  "model_calls": 1,
+  "inference_and_policy_ms": 4106,
+  "retrieval_ns": 1519417,
+  "latency_ms": 4108,
+  "baselines": {
+    "original_svc": {
+      "intent": "request_refund",
+      "latency_ns": 1857500,
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        }
+      }
+    },
+    "nearest_neighbor": {
+      "intent": "request_refund",
+      "latency_ns": 2407501,
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        }
+      }
+    },
+    "keyword_rules": {
+      "intent": "request_refund",
+      "latency_ns": 43001,
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        }
+      }
+    },
+    "tuned_svc": {
+      "intent": "request_refund",
+      "latency_ns": 1761333,
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        }
+      }
+    },
+    "tuned_logistic": {
+      "intent": "request_refund",
+      "latency_ns": 1384083,
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        }
+      }
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I want to talk about an order that I placed a long time ago and have yet to receive. I demand a refund due to lack of delivery of the product!  I refuse to pay for something I never got.",
+      "category": "request_refund"
+    },
+    {
+      "text": "I bought something online a week ago and i never got it in the mail.Can I just get my money back now I don't want to keep waiting on something that isn't going to show up.",
+      "category": "request_refund"
+    },
+    {
+      "text": "How do I get my money back for something I bought?",
+      "category": "request_refund"
+    },
+    {
+      "text": "Give me back my money, I'm not paying the sellers. It has been a long time ago that I made an order and it just isn't coming.",
+      "category": "request_refund"
+    },
+    {
+      "text": "It's been some time ago that I placed an order and it just isn't coming. At this point just give me back my money because I'm not paying them.",
+      "category": "request_refund"
+    },
+    {
+      "text": "I have checked my statements multiple times, but my refund that I requested a while back is not showing on my account. Is there a reason for this? Can I get some help getting my money back from this transaction?",
+      "category": "Refund_not_showing_up"
+    }
+  ],
+  "original_svc_margin": 0.705031945699,
+  "finished_at": "2026-10-20T15:58:59.378715+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

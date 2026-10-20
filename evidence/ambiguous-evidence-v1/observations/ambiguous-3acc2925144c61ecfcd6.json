@@ -1,0 +1,136 @@
+{
+  "case_id": "ambiguous-3acc2925144c61ecfcd6",
+  "input_sha256": "c01c167590ef1b935b205942bf15ec314d55bec95b99f5a511ef1b832696cd9d",
+  "model": {
+    "raw_content": "{\"intent\": \"Refund_not_showing_up\"}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 485,
+      "total_tokens": 497,
+      "prompt_tokens_details": {
+        "cached_tokens": 253
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "intent": "Refund_not_showing_up",
+    "routes": {
+      "standard-v1": {
+        "queue": "refund-tracing",
+        "rule_id": "default-refund-missing"
+      },
+      "accelerated-v2": {
+        "queue": "refund-tracing",
+        "rule_id": "default-refund-missing"
+      }
+    }
+  },
+  "model_calls": 1,
+  "inference_and_policy_ms": 2934,
+  "retrieval_ns": 3356667,
+  "latency_ms": 2938,
+  "baselines": {
+    "original_svc": {
+      "intent": "Refund_not_showing_up",
+      "latency_ns": 2104541,
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        }
+      }
+    },
+    "nearest_neighbor": {
+      "intent": "Refund_not_showing_up",
+      "latency_ns": 2952542,
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        }
+      }
+    },
+    "keyword_rules": {
+      "intent": "request_refund",
+      "latency_ns": 55292,
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        }
+      }
+    },
+    "tuned_svc": {
+      "intent": "Refund_not_showing_up",
+      "latency_ns": 2618291,
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        }
+      }
+    },
+    "tuned_logistic": {
+      "intent": "Refund_not_showing_up",
+      "latency_ns": 2237791,
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        }
+      }
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I was supposed to get a refund but I do not see it.",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "I was supposed to get a refund but it is not showing up on my card",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "I don't see a refund in my account.",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "I was supposed to get a refund but I do not see it on my statement. When is it going to be updated?",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "I'm supposed to have a refund but it isn't there",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "I requested a refund from a merchant but don't see the money in my account.  Are you able to check with the merchant or process the refund manually?",
+      "category": "Refund_not_showing_up"
+    }
+  ],
+  "original_svc_margin": 1.294499420422,
+  "finished_at": "2026-10-20T16:00:16.034978+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

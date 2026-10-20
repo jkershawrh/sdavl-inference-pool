@@ -1,0 +1,136 @@
+{
+  "case_id": "ambiguous-7fb0d2655d71eb74a74e",
+  "input_sha256": "c57d0b5bd13e39d5da0ce7e2a7875b7574dea4db619f34dabc4184d5fc2b8ad7",
+  "model": {
+    "raw_content": "{\"intent\": \"card_payment_not_recognised\"}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 458,
+      "total_tokens": 470,
+      "prompt_tokens_details": {
+        "cached_tokens": 254
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "intent": "card_payment_not_recognised",
+    "routes": {
+      "standard-v1": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      },
+      "accelerated-v2": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      }
+    }
+  },
+  "model_calls": 1,
+  "inference_and_policy_ms": 2739,
+  "retrieval_ns": 2041833,
+  "latency_ms": 2742,
+  "baselines": {
+    "original_svc": {
+      "intent": "card_payment_not_recognised",
+      "latency_ns": 11248584,
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    "nearest_neighbor": {
+      "intent": "card_payment_not_recognised",
+      "latency_ns": 12264750,
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    "keyword_rules": {
+      "intent": "review",
+      "latency_ns": 54334,
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    "tuned_svc": {
+      "intent": "card_payment_not_recognised",
+      "latency_ns": 3473500,
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    "tuned_logistic": {
+      "intent": "card_payment_not_recognised",
+      "latency_ns": 2382084,
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "What do I do if I see a transaction on my card that I don't recall making?",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "My statement has a payment that I do not recall making",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "I'm worried that my card has been compromised because I see a payment that I didn't make.",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "I don't see a refund in my account.",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "I can't see my refund on my account",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "There is a duplicate charge on my account.",
+      "category": "transaction_charged_twice"
+    }
+  ],
+  "original_svc_margin": 0.972549257718,
+  "finished_at": "2026-10-20T15:59:23.024797+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

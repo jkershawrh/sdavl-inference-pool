@@ -1,0 +1,136 @@
+{
+  "case_id": "ambiguous-7e466a41c9b087cda82c",
+  "input_sha256": "6ef5513d1ca9f6a66c1ec1fe51f0a7549c228c22771a845c3e00ca816044d163",
+  "model": {
+    "raw_content": "{\"intent\": \"card_payment_not_recognised\"}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 514,
+      "total_tokens": 526,
+      "prompt_tokens_details": {
+        "cached_tokens": 253
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "intent": "card_payment_not_recognised",
+    "routes": {
+      "standard-v1": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      },
+      "accelerated-v2": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      }
+    }
+  },
+  "model_calls": 1,
+  "inference_and_policy_ms": 3659,
+  "retrieval_ns": 86237041,
+  "latency_ms": 3746,
+  "baselines": {
+    "original_svc": {
+      "intent": "card_payment_not_recognised",
+      "latency_ns": 216060833,
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    "nearest_neighbor": {
+      "intent": "transaction_charged_twice",
+      "latency_ns": 405857250,
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    "keyword_rules": {
+      "intent": "card_payment_not_recognised",
+      "latency_ns": 79168,
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    "tuned_svc": {
+      "intent": "card_payment_not_recognised",
+      "latency_ns": 38779292,
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    "tuned_logistic": {
+      "intent": "card_payment_not_recognised",
+      "latency_ns": 25788333,
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "How can I fix this?  There is a double charge on my account.",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "There are duplicate transactions on my account",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "I need some help now please! There are some transactions on my account that I do not remember purchasing. Can they be reversed? Can you please cancel or freeze my card so I don't keep getting charged?!",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "I need to freeze my card as soon as possible. I just checked my account and saw that there have been several payments that I don't recognize over the course of a few days. Can we investigate and get my money back?",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "There is  a charge I don't recognize.",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "There is a payment I don't recognize",
+      "category": "card_payment_not_recognised"
+    }
+  ],
+  "original_svc_margin": 1.371311159347,
+  "finished_at": "2026-10-20T16:00:29.118692+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

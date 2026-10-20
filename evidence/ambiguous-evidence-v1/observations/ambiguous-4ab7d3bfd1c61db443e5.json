@@ -1,0 +1,136 @@
+{
+  "case_id": "ambiguous-4ab7d3bfd1c61db443e5",
+  "input_sha256": "bfc80377a1cc0f36e228df0d5218e6612f56f75c524f4b45a373ff7f88181fb6",
+  "model": {
+    "raw_content": "{\"intent\": \"transaction_charged_twice\"}",
+    "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 523,
+      "total_tokens": 534,
+      "prompt_tokens_details": {
+        "cached_tokens": 253
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "intent": "transaction_charged_twice",
+    "routes": {
+      "standard-v1": {
+        "queue": "specialist-review",
+        "rule_id": "aging-duplicate"
+      },
+      "accelerated-v2": {
+        "queue": "specialist-review",
+        "rule_id": "aging-duplicate"
+      }
+    }
+  },
+  "model_calls": 1,
+  "inference_and_policy_ms": 3824,
+  "retrieval_ns": 2687542,
+  "latency_ms": 3827,
+  "baselines": {
+    "original_svc": {
+      "intent": "transaction_charged_twice",
+      "latency_ns": 2202332,
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    "nearest_neighbor": {
+      "intent": "transaction_charged_twice",
+      "latency_ns": 3270040,
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    "keyword_rules": {
+      "intent": "transaction_charged_twice",
+      "latency_ns": 53792,
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    "tuned_svc": {
+      "intent": "transaction_charged_twice",
+      "latency_ns": 2590543,
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    "tuned_logistic": {
+      "intent": "transaction_charged_twice",
+      "latency_ns": 3343292,
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I was double charged at a restaurant can you take the second charge off?",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "I went to the store and tried to make a purchase.  The first time, it was declined, but the second one went through.  But my App shows me that I've already been charged once and the second charge is still pending.  Can you make sure that I'm not charged twice?",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "I was charged twice for a restaurant, can you take the second charge off?",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "Why was I double charged?",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "After I make a payment, how long will it be before it transitions from \"pending\" to complete?",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "I initiated a payment a while ago and it is still showing as \"pending\", how long will it take to clear?",
+      "category": "pending_card_payment"
+    }
+  ],
+  "original_svc_margin": 1.038192429197,
+  "finished_at": "2026-10-20T15:59:33.707004+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

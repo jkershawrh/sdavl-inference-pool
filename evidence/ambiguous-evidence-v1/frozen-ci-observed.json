@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-10-20T16:05:06.023603+00:00",
+  "scope": "Hosted CI snapshot for frozen pre-inference commits; full local suites already passed. In-progress is not a pass; final evidence commits have separate hosted runs.",
+  "runs": [
+    {
+      "repository": "governed-agent-fabric",
+      "head_sha": "3da3ff2919208bb3aa05c51e145a0f4312c07c34",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/jkershawrh/governed-agent-fabric/actions/runs/39453227243"
+    },
+    {
+      "repository": "sdavl-inference-pool",
+      "head_sha": "ca8947ad00cbe4aed541d324fc91a1d24cdee2cd",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/jkershawrh/sdavl-inference-pool/actions/runs/39453245495"
+    }
+  ]
+}

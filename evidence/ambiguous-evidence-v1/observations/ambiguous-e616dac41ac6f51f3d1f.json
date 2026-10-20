@@ -1,0 +1,136 @@
+{
+  "case_id": "ambiguous-e616dac41ac6f51f3d1f",
+  "input_sha256": "055629629a7fff54f31bf4df5e4d5d976ede3f3280a8977336971ddd3178655d",
+  "model": {
+    "raw_content": "{\"intent\": \"Refund_not_showing_up\"}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 467,
+      "total_tokens": 479,
+      "prompt_tokens_details": {
+        "cached_tokens": 253
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "intent": "Refund_not_showing_up",
+    "routes": {
+      "standard-v1": {
+        "queue": "priority-review",
+        "rule_id": "priority-customer"
+      },
+      "accelerated-v2": {
+        "queue": "priority-review",
+        "rule_id": "priority-customer"
+      }
+    }
+  },
+  "model_calls": 1,
+  "inference_and_policy_ms": 2763,
+  "retrieval_ns": 3105500,
+  "latency_ms": 2767,
+  "baselines": {
+    "original_svc": {
+      "intent": "Refund_not_showing_up",
+      "latency_ns": 4120876,
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    "nearest_neighbor": {
+      "intent": "Refund_not_showing_up",
+      "latency_ns": 5105083,
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    "keyword_rules": {
+      "intent": "Refund_not_showing_up",
+      "latency_ns": 88333,
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    "tuned_svc": {
+      "intent": "Refund_not_showing_up",
+      "latency_ns": 5922208,
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    "tuned_logistic": {
+      "intent": "Refund_not_showing_up",
+      "latency_ns": 3166001,
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I was supposed to get a refund but I do not see it.",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "I was supposed to get a refund but it is not showing up on my card",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "I'm supposed to have a refund but it isn't there",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "I was supposed to get a refund but I do not see it on my statement. When is it going to be updated?",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "I'm supposed to be getting a refund but it hasn't shown up, now what?",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "My card payment says pending and it hasn't changed",
+      "category": "pending_card_payment"
+    }
+  ],
+  "original_svc_margin": 1.222063842076,
+  "finished_at": "2026-10-20T16:00:08.053058+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

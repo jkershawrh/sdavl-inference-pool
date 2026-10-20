@@ -1,0 +1,136 @@
+{
+  "case_id": "ambiguous-5510584e8b901b598d07",
+  "input_sha256": "3a42bf167e3a538858851044940b43faa3ec507765b067784def3959e0ff806d",
+  "model": {
+    "raw_content": "{\"intent\": \"pending_card_payment\"}",
+    "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 480,
+      "total_tokens": 489,
+      "prompt_tokens_details": {
+        "cached_tokens": 253
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "intent": "pending_card_payment",
+    "routes": {
+      "standard-v1": {
+        "queue": "priority-review",
+        "rule_id": "priority-customer"
+      },
+      "accelerated-v2": {
+        "queue": "priority-review",
+        "rule_id": "priority-customer"
+      }
+    }
+  },
+  "model_calls": 1,
+  "inference_and_policy_ms": 2746,
+  "retrieval_ns": 6269583,
+  "latency_ms": 2753,
+  "baselines": {
+    "original_svc": {
+      "intent": "pending_card_payment",
+      "latency_ns": 2434083,
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    "nearest_neighbor": {
+      "intent": "Refund_not_showing_up",
+      "latency_ns": 3101666,
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    "keyword_rules": {
+      "intent": "pending_card_payment",
+      "latency_ns": 84500,
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    "tuned_svc": {
+      "intent": "pending_card_payment",
+      "latency_ns": 3036459,
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    "tuned_logistic": {
+      "intent": "pending_card_payment",
+      "latency_ns": 5063333,
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "what is the status of my refund",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "Hi, status of one of my card payment is still pending from a while. Please let e know how much time it will take to complete.",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "Please help me get a refund?",
+      "category": "request_refund"
+    },
+    {
+      "text": "I made a card payment by my card but it failed. Please let me know when the payment will get completed as its still pending.",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "I have made a payment by my card, and its still pending since a long time. Could you please tell me when it will process.",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "I did a card payment but its status is still coming as pending. Please check and inform when it would complete.",
+      "category": "pending_card_payment"
+    }
+  ],
+  "original_svc_margin": 1.286738350579,
+  "finished_at": "2026-10-20T16:00:10.824278+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

@@ -1,0 +1,136 @@
+{
+  "case_id": "ambiguous-4025664e8472ae218e6c",
+  "input_sha256": "d698eee21fcc842ede0d33068e2426cc0ebfd797aae6143cba89b208376908d0",
+  "model": {
+    "raw_content": "{\"intent\": \"Refund_not_showing_up\"}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 431,
+      "total_tokens": 443,
+      "prompt_tokens_details": {
+        "cached_tokens": 253
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "intent": "Refund_not_showing_up",
+    "routes": {
+      "standard-v1": {
+        "queue": "refund-tracing",
+        "rule_id": "default-refund-missing"
+      },
+      "accelerated-v2": {
+        "queue": "refund-tracing",
+        "rule_id": "default-refund-missing"
+      }
+    }
+  },
+  "model_calls": 1,
+  "inference_and_policy_ms": 2462,
+  "retrieval_ns": 2296291,
+  "latency_ms": 2465,
+  "baselines": {
+    "original_svc": {
+      "intent": "Refund_not_showing_up",
+      "latency_ns": 3545501,
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        }
+      }
+    },
+    "nearest_neighbor": {
+      "intent": "Refund_not_showing_up",
+      "latency_ns": 4568083,
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        }
+      }
+    },
+    "keyword_rules": {
+      "intent": "request_refund",
+      "latency_ns": 62375,
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        }
+      }
+    },
+    "tuned_svc": {
+      "intent": "Refund_not_showing_up",
+      "latency_ns": 2761501,
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        }
+      }
+    },
+    "tuned_logistic": {
+      "intent": "Refund_not_showing_up",
+      "latency_ns": 2761375,
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        }
+      }
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "How long will it take to refund me",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "How long will it take for my payment to go through?",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "How long does it take to get a refund on something I bought?",
+      "category": "request_refund"
+    },
+    {
+      "text": "How long does it take for a refund to appear?",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "How long will my payment be pending?",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "I initiated a payment a while ago and it is still showing as \"pending\", how long will it take to clear?",
+      "category": "pending_card_payment"
+    }
+  ],
+  "original_svc_margin": 1.301826714775,
+  "finished_at": "2026-10-20T16:00:18.517562+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

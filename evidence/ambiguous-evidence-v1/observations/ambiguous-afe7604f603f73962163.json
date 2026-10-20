@@ -1,0 +1,136 @@
+{
+  "case_id": "ambiguous-afe7604f603f73962163",
+  "input_sha256": "eb3a2ee9b8ce238831a1da2b984f0e067632d1fb787084c77da4253f45799029",
+  "model": {
+    "raw_content": "{\"intent\": \"declined_card_payment\"}",
+    "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 417,
+      "total_tokens": 427,
+      "prompt_tokens_details": {
+        "cached_tokens": 253
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "intent": "declined_card_payment",
+    "routes": {
+      "standard-v1": {
+        "queue": "specialist-review",
+        "rule_id": "aging-declined"
+      },
+      "accelerated-v2": {
+        "queue": "specialist-review",
+        "rule_id": "aging-declined"
+      }
+    }
+  },
+  "model_calls": 1,
+  "inference_and_policy_ms": 2551,
+  "retrieval_ns": 8147333,
+  "latency_ms": 2560,
+  "baselines": {
+    "original_svc": {
+      "intent": "declined_card_payment",
+      "latency_ns": 26480625,
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    "nearest_neighbor": {
+      "intent": "declined_card_payment",
+      "latency_ns": 31128167,
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    "keyword_rules": {
+      "intent": "review",
+      "latency_ns": 72917,
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    "tuned_svc": {
+      "intent": "declined_card_payment",
+      "latency_ns": 33065041,
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    "tuned_logistic": {
+      "intent": "declined_card_payment",
+      "latency_ns": 17751500,
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "Do you know why my card payment has been declined?",
+      "category": "declined_card_payment"
+    },
+    {
+      "text": "Why have you declined my card payment?",
+      "category": "declined_card_payment"
+    },
+    {
+      "text": "my card payment has been declined, do you know why?",
+      "category": "declined_card_payment"
+    },
+    {
+      "text": "Card payment was declined, do you know why?",
+      "category": "declined_card_payment"
+    },
+    {
+      "text": "Do you know the reason why my card payment was declined?",
+      "category": "declined_card_payment"
+    },
+    {
+      "text": "How do I find the refund on my statement?",
+      "category": "Refund_not_showing_up"
+    }
+  ],
+  "original_svc_margin": 0.773106966691,
+  "finished_at": "2026-10-20T15:59:02.346885+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}
