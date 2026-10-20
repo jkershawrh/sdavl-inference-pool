@@ -1,0 +1,5 @@
+{
+  "baseline_module": "sdavl.conflicting_evidence_v4",
+  "test_sha256": "e1e56d7d213b41a65fd17482d0111e71859eeb05ca4354c52670895cd1e6191c",
+  "command": "V5_SEMANTIC_MODULE=sdavl.conflicting_evidence_v4 .venv/bin/python -m unittest discover -s tests -p test_conflicting_evidence_v5.py -v"
+}

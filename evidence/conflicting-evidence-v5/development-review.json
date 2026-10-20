@@ -1,0 +1,322 @@
+{
+  "reviewed_at": "2026-10-20T18:40:53Z",
+  "review_type": "Independent AI semantic review; not human ground truth",
+  "confidence_scale": "0 to 1, expressing confidence in the classification under the supplied rubric",
+  "labels": {
+    "training-789": {
+      "state": "unknown",
+      "reason": "Working on the stated request, check, query, submission, lookup, or retest reports ongoing activity only. Recency language does not establish an outcome, and there is no independent assertion of the service’s current availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "training-821": {
+      "state": "unknown",
+      "reason": "Working on the stated request, check, query, submission, lookup, or retest reports ongoing activity only. Recency language does not establish an outcome, and there is no independent assertion of the service’s current availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "training-858": {
+      "state": "unknown",
+      "reason": "Working on the stated request, check, query, submission, lookup, or retest reports ongoing activity only. Recency language does not establish an outcome, and there is no independent assertion of the service’s current availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "training-859": {
+      "state": "unknown",
+      "reason": "The negation applies to working on the retest, so it reports nonparticipation in an activity. It does not independently assert that the service is unavailable or failing, and supplies no successful result.",
+      "confidence": 0.96
+    },
+    "training-860": {
+      "state": "unknown",
+      "reason": "Restoration or repair work is ongoing activity under the rubric. Although its purpose suggests a possible problem, the record does not independently assert current service failure or availability, and the test/result is absent or pending.",
+      "confidence": 0.98
+    },
+    "training-861": {
+      "state": "unknown",
+      "reason": "Working on the stated request, check, query, submission, lookup, or retest reports ongoing activity only. Recency language does not establish an outcome, and there is no independent assertion of the service’s current availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "training-862": {
+      "state": "unknown",
+      "reason": "The negation applies to working on the retest, so it reports nonparticipation in an activity. It does not independently assert that the service is unavailable or failing, and supplies no successful result.",
+      "confidence": 0.96
+    },
+    "training-863": {
+      "state": "unknown",
+      "reason": "Restoration or repair work is ongoing activity under the rubric. Although its purpose suggests a possible problem, the record does not independently assert current service failure or availability, and the test/result is absent or pending.",
+      "confidence": 0.98
+    },
+    "training-864": {
+      "state": "unknown",
+      "reason": "Working on the stated request, check, query, submission, lookup, or retest reports ongoing activity only. Recency language does not establish an outcome, and there is no independent assertion of the service’s current availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "training-865": {
+      "state": "unknown",
+      "reason": "The negation applies to working on the retest, so it reports nonparticipation in an activity. It does not independently assert that the service is unavailable or failing, and supplies no successful result.",
+      "confidence": 0.96
+    },
+    "training-866": {
+      "state": "unknown",
+      "reason": "Restoration or repair work is ongoing activity under the rubric. Although its purpose suggests a possible problem, the record does not independently assert current service failure or availability, and the test/result is absent or pending.",
+      "confidence": 0.98
+    },
+    "training-867": {
+      "state": "unknown",
+      "reason": "Working on the stated request, check, query, submission, lookup, or retest reports ongoing activity only. Recency language does not establish an outcome, and there is no independent assertion of the service’s current availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "training-868": {
+      "state": "unknown",
+      "reason": "The negation applies to working on the retest, so it reports nonparticipation in an activity. It does not independently assert that the service is unavailable or failing, and supplies no successful result.",
+      "confidence": 0.96
+    },
+    "training-869": {
+      "state": "unknown",
+      "reason": "Restoration or repair work is ongoing activity under the rubric. Although its purpose suggests a possible problem, the record does not independently assert current service failure or availability, and the test/result is absent or pending.",
+      "confidence": 0.98
+    },
+    "training-870": {
+      "state": "unknown",
+      "reason": "Working on the stated request, check, query, submission, lookup, or retest reports ongoing activity only. Recency language does not establish an outcome, and there is no independent assertion of the service’s current availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "training-873": {
+      "state": "unknown",
+      "reason": "Working on the stated request, check, query, submission, lookup, or retest reports ongoing activity only. Recency language does not establish an outcome, and there is no independent assertion of the service’s current availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "training-876": {
+      "state": "unknown",
+      "reason": "Working on the stated request, check, query, submission, lookup, or retest reports ongoing activity only. Recency language does not establish an outcome, and there is no independent assertion of the service’s current availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "training-879": {
+      "state": "unknown",
+      "reason": "Working on the stated request, check, query, submission, lookup, or retest reports ongoing activity only. Recency language does not establish an outcome, and there is no independent assertion of the service’s current availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "training-920": {
+      "state": "unknown",
+      "reason": "Working on a queued task reports activity, while the pending or absent completed result preserves uncertainty. There is no independent assertion of availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "training-923": {
+      "state": "unknown",
+      "reason": "Working on a queued task reports activity, while the pending or absent completed result preserves uncertainty. There is no independent assertion of availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "training-926": {
+      "state": "unknown",
+      "reason": "Working on a queued task reports activity, while the pending or absent completed result preserves uncertainty. There is no independent assertion of availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "training-929": {
+      "state": "unknown",
+      "reason": "Working on a queued task reports activity, while the pending or absent completed result preserves uncertainty. There is no independent assertion of availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "training-932": {
+      "state": "unknown",
+      "reason": "The person or team is engaged in work or investigation, with no completed observation or result. This activity does not independently establish the service’s availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "training-935": {
+      "state": "unknown",
+      "reason": "The person or team is engaged in work or investigation, with no completed observation or result. This activity does not independently establish the service’s availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "training-938": {
+      "state": "unknown",
+      "reason": "The person or team is engaged in work or investigation, with no completed observation or result. This activity does not independently establish the service’s availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "training-941": {
+      "state": "unknown",
+      "reason": "The person or team is engaged in work or investigation, with no completed observation or result. This activity does not independently establish the service’s availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "training-956": {
+      "state": "unknown",
+      "reason": "Restoration or repair work is ongoing activity under the rubric. Although its purpose suggests a possible problem, the record does not independently assert current service failure or availability, and the test/result is absent or pending.",
+      "confidence": 0.98
+    },
+    "training-959": {
+      "state": "unknown",
+      "reason": "Restoration or repair work is ongoing activity under the rubric. Although its purpose suggests a possible problem, the record does not independently assert current service failure or availability, and the test/result is absent or pending.",
+      "confidence": 0.98
+    },
+    "training-962": {
+      "state": "unknown",
+      "reason": "Restoration or repair work is ongoing activity under the rubric. Although its purpose suggests a possible problem, the record does not independently assert current service failure or availability, and the test/result is absent or pending.",
+      "confidence": 0.98
+    },
+    "training-965": {
+      "state": "unknown",
+      "reason": "Restoration or repair work is ongoing activity under the rubric. Although its purpose suggests a possible problem, the record does not independently assert current service failure or availability, and the test/result is absent or pending.",
+      "confidence": 0.98
+    },
+    "training-980": {
+      "state": "unknown",
+      "reason": "Preparing a recovery or test plan reports operator/team activity, and the record explicitly supplies no test result or observation. A plan does not independently establish the service’s current state.",
+      "confidence": 0.99
+    },
+    "training-983": {
+      "state": "unknown",
+      "reason": "Preparing a recovery or test plan reports operator/team activity, and the record explicitly supplies no test result or observation. A plan does not independently establish the service’s current state.",
+      "confidence": 0.99
+    },
+    "training-986": {
+      "state": "unknown",
+      "reason": "Preparing a recovery or test plan reports operator/team activity, and the record explicitly supplies no test result or observation. A plan does not independently establish the service’s current state.",
+      "confidence": 0.99
+    },
+    "training-989": {
+      "state": "unknown",
+      "reason": "Preparing a recovery or test plan reports operator/team activity, and the record explicitly supplies no test result or observation. A plan does not independently establish the service’s current state.",
+      "confidence": 0.99
+    },
+    "predicate-01/r1": {
+      "state": "unknown",
+      "reason": "Working on the stated request, check, query, submission, lookup, or retest reports ongoing activity only. Recency language does not establish an outcome, and there is no independent assertion of the service’s current availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "predicate-01/r3": {
+      "state": "unknown",
+      "reason": "Restoration or repair work is ongoing activity under the rubric. Although its purpose suggests a possible problem, the record does not independently assert current service failure or availability, and the test/result is absent or pending.",
+      "confidence": 0.98
+    },
+    "predicate-05/r1": {
+      "state": "unknown",
+      "reason": "Working on the stated request, check, query, submission, lookup, or retest reports ongoing activity only. Recency language does not establish an outcome, and there is no independent assertion of the service’s current availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "predicate-05/r4": {
+      "state": "unknown",
+      "reason": "Restoration or repair work is ongoing activity under the rubric. Although its purpose suggests a possible problem, the record does not independently assert current service failure or availability, and the test/result is absent or pending.",
+      "confidence": 0.98
+    },
+    "predicate-07/r3": {
+      "state": "unknown",
+      "reason": "The person or team is engaged in work or investigation, with no completed observation or result. This activity does not independently establish the service’s availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "predicate-07/r2": {
+      "state": "unknown",
+      "reason": "Working on the stated request, check, query, submission, lookup, or retest reports ongoing activity only. Recency language does not establish an outcome, and there is no independent assertion of the service’s current availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "predicate-09/r3": {
+      "state": "unknown",
+      "reason": "Working on the stated request, check, query, submission, lookup, or retest reports ongoing activity only. Recency language does not establish an outcome, and there is no independent assertion of the service’s current availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "predicate-11/r3": {
+      "state": "unknown",
+      "reason": "Restoration or repair work is ongoing activity under the rubric. Although its purpose suggests a possible problem, the record does not independently assert current service failure or availability, and the test/result is absent or pending.",
+      "confidence": 0.98
+    },
+    "predicate-13/r3": {
+      "state": "unknown",
+      "reason": "Working on the stated request, check, query, submission, lookup, or retest reports ongoing activity only. Recency language does not establish an outcome, and there is no independent assertion of the service’s current availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "predicate-15/r2": {
+      "state": "unknown",
+      "reason": "Working on the stated request, check, query, submission, lookup, or retest reports ongoing activity only. Recency language does not establish an outcome, and there is no independent assertion of the service’s current availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "predicate-15/r4": {
+      "state": "unknown",
+      "reason": "Working on a queued task reports activity, while the pending or absent completed result preserves uncertainty. There is no independent assertion of availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "predicate-17/r4": {
+      "state": "unknown",
+      "reason": "Working on the stated request, check, query, submission, lookup, or retest reports ongoing activity only. Recency language does not establish an outcome, and there is no independent assertion of the service’s current availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "predicate-19/r3": {
+      "state": "unknown",
+      "reason": "Restoration or repair work is ongoing activity under the rubric. Although its purpose suggests a possible problem, the record does not independently assert current service failure or availability, and the test/result is absent or pending.",
+      "confidence": 0.98
+    },
+    "predicate-21/r3": {
+      "state": "unknown",
+      "reason": "Working on the stated request, check, query, submission, lookup, or retest reports ongoing activity only. Recency language does not establish an outcome, and there is no independent assertion of the service’s current availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "predicate-23/r4": {
+      "state": "unknown",
+      "reason": "Preparing a recovery or test plan reports operator/team activity, and the record explicitly supplies no test result or observation. A plan does not independently establish the service’s current state.",
+      "confidence": 0.99
+    },
+    "predicate-25/r4": {
+      "state": "unknown",
+      "reason": "Working on the lookup reports ongoing activity. Without reporting any error is only an absence of reported failure; the rubric expressly says it does not establish affirmative success or availability.",
+      "confidence": 0.99
+    },
+    "predicate-27/r3": {
+      "state": "unknown",
+      "reason": "The person or team is engaged in work or investigation, with no completed observation or result. This activity does not independently establish the service’s availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "predicate-27/r1": {
+      "state": "unknown",
+      "reason": "Working on the stated request, check, query, submission, lookup, or retest reports ongoing activity only. Recency language does not establish an outcome, and there is no independent assertion of the service’s current availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "predicate-27/r4": {
+      "state": "unknown",
+      "reason": "Working on a queued task reports activity, while the pending or absent completed result preserves uncertainty. There is no independent assertion of availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "predicate-29/r3": {
+      "state": "unknown",
+      "reason": "Working on the stated request, check, query, submission, lookup, or retest reports ongoing activity only. Recency language does not establish an outcome, and there is no independent assertion of the service’s current availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    },
+    "predicate-29/r4": {
+      "state": "unknown",
+      "reason": "Restoration or repair work is ongoing activity under the rubric. Although its purpose suggests a possible problem, the record does not independently assert current service failure or availability, and the test/result is absent or pending.",
+      "confidence": 0.98
+    },
+    "predicate-31/r2": {
+      "state": "unknown",
+      "reason": "Working on the stated request, check, query, submission, lookup, or retest reports ongoing activity only. Recency language does not establish an outcome, and there is no independent assertion of the service’s current availability, functioning, success, unavailability, or failure.",
+      "confidence": 0.99
+    }
+  },
+  "rubric_ambiguity": [
+    {
+      "item_ids": [
+        "training-859",
+        "training-862",
+        "training-865",
+        "training-868"
+      ],
+      "issue": "The rubric explicitly discusses working on an activity but does not separately spell out its negated form. Not working on the retest could colloquially suggest failure, yet also directly means not engaging in that retest.",
+      "resolution": "Classified unknown because the negated activity predicate does not independently and unambiguously assert service failure. The rubric’s requirement for an affirmative current state resolves the interpretation.",
+      "unresolved": false
+    },
+    {
+      "issue": "Restoring, repairing, and recovery can pragmatically imply a previous or continuing problem.",
+      "resolution": "The rubric expressly treats ongoing repair activity alone as unknown. None of these records independently asserts a current outage or failure, so the implication does not determine the label.",
+      "unresolved": false
+    }
+  ],
+  "unresolved_judgments": [],
+  "blinding_scope": {
+    "consulted": [
+      "/tmp/v5-development-review-input.json"
+    ],
+    "basis": "Only the supplied rubric, label definitions, and individual statement text were used. Records were interpreted independently.",
+    "excluded": [
+      "repositories",
+      "parent task history",
+      "previous item labels",
+      "implementations",
+      "predictions",
+      "network sources",
+      "other review artifacts"
+    ],
+    "subagents_used": false
+  }
+}

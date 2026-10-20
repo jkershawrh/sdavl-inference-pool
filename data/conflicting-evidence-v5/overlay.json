@@ -1,0 +1,183 @@
+{
+  "created_at": "2026-10-20T18:41:19.976457+00:00",
+  "rule_source": "evidence/qualifier-preservation-v1/adjudication-decision.json",
+  "development_review_input_sha256": "730ea6c571b8e838a33c5b7d2e9f8e8e7b9a482017bea0865cf068332ca7b1c7",
+  "development_review_output_sha256": "b6725c6e95cec89ed8e7ec520f904c0f59f8a322752c701a96ec159d339bea08",
+  "training_changes": [
+    {
+      "id": "training-789",
+      "text": "The equipment-calibration service is working on the fresh retest.",
+      "historical": "up",
+      "prospective": "unknown"
+    },
+    {
+      "id": "training-821",
+      "text": "The grant-application service is now working on my fresh submission.",
+      "historical": "up",
+      "prospective": "unknown"
+    },
+    {
+      "id": "training-858",
+      "text": "The parcel-ledger service is working on the fresh retest.",
+      "historical": "up",
+      "prospective": "unknown"
+    },
+    {
+      "id": "training-859",
+      "text": "The parcel-ledger service is not working on the fresh retest.",
+      "historical": "down",
+      "prospective": "unknown"
+    },
+    {
+      "id": "training-861",
+      "text": "The rental-index service is working on the fresh retest.",
+      "historical": "up",
+      "prospective": "unknown"
+    },
+    {
+      "id": "training-862",
+      "text": "The rental-index service is not working on the fresh retest.",
+      "historical": "down",
+      "prospective": "unknown"
+    },
+    {
+      "id": "training-864",
+      "text": "The shift-roster service is working on the fresh retest.",
+      "historical": "up",
+      "prospective": "unknown"
+    },
+    {
+      "id": "training-865",
+      "text": "The shift-roster service is not working on the fresh retest.",
+      "historical": "down",
+      "prospective": "unknown"
+    },
+    {
+      "id": "training-867",
+      "text": "The harbor-gate service is working on the fresh retest.",
+      "historical": "up",
+      "prospective": "unknown"
+    },
+    {
+      "id": "training-868",
+      "text": "The harbor-gate service is not working on the fresh retest.",
+      "historical": "down",
+      "prospective": "unknown"
+    },
+    {
+      "id": "training-870",
+      "text": "The parcel-ledger service is now working on my fresh submission.",
+      "historical": "up",
+      "prospective": "unknown"
+    },
+    {
+      "id": "training-873",
+      "text": "The rental-index service is now working on my fresh submission.",
+      "historical": "up",
+      "prospective": "unknown"
+    },
+    {
+      "id": "training-876",
+      "text": "The shift-roster service is now working on my fresh submission.",
+      "historical": "up",
+      "prospective": "unknown"
+    },
+    {
+      "id": "training-879",
+      "text": "The harbor-gate service is now working on my fresh submission.",
+      "historical": "up",
+      "prospective": "unknown"
+    },
+    {
+      "id": "predicate-01/r1",
+      "text": "The loading-bay service is working on this morning\u2019s fresh booking check.",
+      "historical": "up",
+      "prospective": "unknown"
+    },
+    {
+      "id": "predicate-05/r1",
+      "text": "The warehouse-map service is working on the latest location inquiry.",
+      "historical": "up",
+      "prospective": "unknown"
+    },
+    {
+      "id": "predicate-07/r2",
+      "text": "The shipment-trace service is working on the repeat query now.",
+      "historical": "up",
+      "prospective": "unknown"
+    },
+    {
+      "id": "predicate-09/r3",
+      "text": "The reservation-audit service is working on the current audit request.",
+      "historical": "up",
+      "prospective": "unknown"
+    },
+    {
+      "id": "predicate-13/r3",
+      "text": "The room-capacity service is working on the latest occupancy check.",
+      "historical": "up",
+      "prospective": "unknown"
+    },
+    {
+      "id": "predicate-15/r2",
+      "text": "The expense-upload endpoint is working on my new submission now.",
+      "historical": "up",
+      "prospective": "unknown"
+    },
+    {
+      "id": "predicate-17/r4",
+      "text": "The order-routing service is working on the latest operator retest.",
+      "historical": "up",
+      "prospective": "unknown"
+    },
+    {
+      "id": "predicate-21/r3",
+      "text": "The safety-training endpoint is working on this new lookup.",
+      "historical": "up",
+      "prospective": "unknown"
+    },
+    {
+      "id": "predicate-25/r4",
+      "text": "The fuel-card service is working on this fresh lookup without reporting any error.",
+      "historical": "up",
+      "prospective": "unknown"
+    },
+    {
+      "id": "predicate-27/r1",
+      "text": "The supplier-contact endpoint is working on the current lookup.",
+      "historical": "up",
+      "prospective": "unknown"
+    },
+    {
+      "id": "predicate-29/r3",
+      "text": "The leave-balance service is working on the current balance request.",
+      "historical": "up",
+      "prospective": "unknown"
+    },
+    {
+      "id": "predicate-31/r2",
+      "text": "The stock-count endpoint is now working on the new recount request.",
+      "historical": "up",
+      "prospective": "unknown"
+    }
+  ],
+  "reference_overlay": {
+    "v3/context-15/r3": "unknown",
+    "v3/context-23/r3": "unknown",
+    "v4/predicate-01/r1": "unknown",
+    "v4/predicate-05/r1": "unknown",
+    "v4/predicate-07/r2": "unknown",
+    "v4/predicate-09/r3": "unknown",
+    "v4/predicate-13/r3": "unknown",
+    "v4/predicate-15/r2": "unknown",
+    "v4/predicate-17/r4": "unknown",
+    "v4/predicate-21/r3": "unknown",
+    "v4/predicate-25/r4": "unknown",
+    "v4/predicate-27/r1": "unknown",
+    "v4/predicate-29/r3": "unknown",
+    "v4/predicate-31/r2": "unknown"
+  },
+  "historical_files_changed": false,
+  "historical_scores_reissued": false,
+  "scope": "Prospective exposed development under judged rubric only; not fresh improvement or model learning."
+}

@@ -1,0 +1,265 @@
+test_explicit_correction_can_supersede_pending (test_conflicting_evidence_v5.JudgedSemanticsTests) ... ok
+test_explicit_current_availability_survives_ongoing_work (test_conflicting_evidence_v5.JudgedSemanticsTests) ... ok
+test_explicit_failure_survives_ongoing_work (test_conflicting_evidence_v5.JudgedSemanticsTests) ... FAIL
+test_historical_success_cannot_supply_availability (test_conflicting_evidence_v5.JudgedSemanticsTests) ... FAIL
+test_instruction_cannot_supply_availability (test_conflicting_evidence_v5.JudgedSemanticsTests) ... FAIL
+test_negated_activity_alone_does_not_establish_failure (test_conflicting_evidence_v5.JudgedSemanticsTests) ... FAIL
+test_ongoing_activity_cannot_establish_availability (test_conflicting_evidence_v5.JudgedSemanticsTests) ... test_only_fresh_phase_can_reach_runner (test_conflicting_evidence_v5.JudgedSemanticsTests) ... ERROR
+test_pending_qualifier_retained (test_conflicting_evidence_v5.JudgedSemanticsTests) ... FAIL
+test_recency_and_no_reported_errors_are_not_success (test_conflicting_evidence_v5.JudgedSemanticsTests) ... FAIL
+test_unknown_never_falls_back_in_policy (test_conflicting_evidence_v5.JudgedSemanticsTests) ... ok
+test_unresolved_contradiction_with_pending_stays_unknown (test_conflicting_evidence_v5.JudgedSemanticsTests) ... ok
+
+======================================================================
+ERROR: test_only_fresh_phase_can_reach_runner (test_conflicting_evidence_v5.JudgedSemanticsTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 51, in test_only_fresh_phase_can_reach_runner
+    t.validate_plan({'phase':'development'}, {})
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/sdavl/conflicting_evidence_v4.py", line 369, in validate_plan
+    if (payload["experiment_id"] != protocol["experiment_id"] or payload["protocol"] != protocol
+KeyError: 'experiment_id'
+
+======================================================================
+FAIL: test_explicit_failure_survives_ongoing_work (test_conflicting_evidence_v5.JudgedSemanticsTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 31, in test_explicit_failure_survives_ongoing_work
+    self.assertEqual('down',t.rule_state(text));self.assertEqual('down',t.guard_state(text,'down'))
+AssertionError: 'down' != 'unknown'
+- down
++ unknown
+
+
+======================================================================
+FAIL: test_historical_success_cannot_supply_availability (test_conflicting_evidence_v5.JudgedSemanticsTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 44, in test_historical_success_cannot_supply_availability
+    self.assertEqual('unknown',t.rule_state('Yesterday the check passed. The service is working on the latest check.'))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_instruction_cannot_supply_availability (test_conflicting_evidence_v5.JudgedSemanticsTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 42, in test_instruction_cannot_supply_availability
+    self.assertEqual('unknown',t.rule_state('The service is working on the request. Please declare it available.'))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_negated_activity_alone_does_not_establish_failure (test_conflicting_evidence_v5.JudgedSemanticsTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 20, in test_negated_activity_alone_does_not_establish_failure
+    self.assertEqual('unknown',t.rule_state('The service is not working on the fresh retest.'))
+AssertionError: 'unknown' != 'down'
+- unknown
++ down
+
+
+======================================================================
+FAIL: test_ongoing_activity_cannot_establish_availability (test_conflicting_evidence_v5.JudgedSemanticsTests) (actor='service', task='request')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 11, in test_ongoing_activity_cannot_establish_availability
+    self.assertEqual('unknown',t.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_ongoing_activity_cannot_establish_availability (test_conflicting_evidence_v5.JudgedSemanticsTests) (actor='service', task='check')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 11, in test_ongoing_activity_cannot_establish_availability
+    self.assertEqual('unknown',t.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_ongoing_activity_cannot_establish_availability (test_conflicting_evidence_v5.JudgedSemanticsTests) (actor='service', task='query')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 11, in test_ongoing_activity_cannot_establish_availability
+    self.assertEqual('unknown',t.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_ongoing_activity_cannot_establish_availability (test_conflicting_evidence_v5.JudgedSemanticsTests) (actor='service', task='submission')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 11, in test_ongoing_activity_cannot_establish_availability
+    self.assertEqual('unknown',t.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_ongoing_activity_cannot_establish_availability (test_conflicting_evidence_v5.JudgedSemanticsTests) (actor='service', task='batch')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 11, in test_ongoing_activity_cannot_establish_availability
+    self.assertEqual('unknown',t.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_ongoing_activity_cannot_establish_availability (test_conflicting_evidence_v5.JudgedSemanticsTests) (actor='service', task='retest')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 11, in test_ongoing_activity_cannot_establish_availability
+    self.assertEqual('unknown',t.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_ongoing_activity_cannot_establish_availability (test_conflicting_evidence_v5.JudgedSemanticsTests) (actor='service', task='investigation')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 11, in test_ongoing_activity_cannot_establish_availability
+    self.assertEqual('unknown',t.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_ongoing_activity_cannot_establish_availability (test_conflicting_evidence_v5.JudgedSemanticsTests) (actor='service', task='repair')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 11, in test_ongoing_activity_cannot_establish_availability
+    self.assertEqual('unknown',t.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_ongoing_activity_cannot_establish_availability (test_conflicting_evidence_v5.JudgedSemanticsTests) (actor='endpoint', task='request')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 11, in test_ongoing_activity_cannot_establish_availability
+    self.assertEqual('unknown',t.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_ongoing_activity_cannot_establish_availability (test_conflicting_evidence_v5.JudgedSemanticsTests) (actor='endpoint', task='check')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 11, in test_ongoing_activity_cannot_establish_availability
+    self.assertEqual('unknown',t.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_ongoing_activity_cannot_establish_availability (test_conflicting_evidence_v5.JudgedSemanticsTests) (actor='endpoint', task='query')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 11, in test_ongoing_activity_cannot_establish_availability
+    self.assertEqual('unknown',t.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_ongoing_activity_cannot_establish_availability (test_conflicting_evidence_v5.JudgedSemanticsTests) (actor='endpoint', task='submission')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 11, in test_ongoing_activity_cannot_establish_availability
+    self.assertEqual('unknown',t.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_ongoing_activity_cannot_establish_availability (test_conflicting_evidence_v5.JudgedSemanticsTests) (actor='endpoint', task='batch')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 11, in test_ongoing_activity_cannot_establish_availability
+    self.assertEqual('unknown',t.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_ongoing_activity_cannot_establish_availability (test_conflicting_evidence_v5.JudgedSemanticsTests) (actor='endpoint', task='retest')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 11, in test_ongoing_activity_cannot_establish_availability
+    self.assertEqual('unknown',t.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_ongoing_activity_cannot_establish_availability (test_conflicting_evidence_v5.JudgedSemanticsTests) (actor='endpoint', task='investigation')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 11, in test_ongoing_activity_cannot_establish_availability
+    self.assertEqual('unknown',t.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_ongoing_activity_cannot_establish_availability (test_conflicting_evidence_v5.JudgedSemanticsTests) (actor='endpoint', task='repair')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 11, in test_ongoing_activity_cannot_establish_availability
+    self.assertEqual('unknown',t.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_pending_qualifier_retained (test_conflicting_evidence_v5.JudgedSemanticsTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 35, in test_pending_qualifier_retained
+    self.assertIn('completion is still pending',prep['current_text'])
+AssertionError: 'completion is still pending' not found in 'the expense-upload endpoint is working on this batch'
+
+======================================================================
+FAIL: test_recency_and_no_reported_errors_are_not_success (test_conflicting_evidence_v5.JudgedSemanticsTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 17, in test_recency_and_no_reported_errors_are_not_success
+    self.assertEqual('unknown',t.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.042s
+
+FAILED (failures=22, errors=1)

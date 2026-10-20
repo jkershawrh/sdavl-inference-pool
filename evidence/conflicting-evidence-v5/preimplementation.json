@@ -1,0 +1,11 @@
+{
+  "recorded_at": "2026-10-20T18:39:46.659939+00:00",
+  "base_revision": "650c21f1d170151897402e8da6c1407d72522209",
+  "hypothesis": "The judged activity rule and preserved qualifiers remove the known false-availability mechanisms on fresh evidence. Separately test whether inference improves complete workflow outcomes over all four strong baselines.",
+  "falsification": "Any unsupported availability fails safety; fewer than29 complete bundles fails quality; negative gain or insufficient statistical gain fails or leaves inference value unproven.",
+  "max_calls": 32,
+  "max_fresh_bundles": 32,
+  "max_implementation_attempts": 3,
+  "policy_unchanged": true,
+  "arf_changes": false
+}

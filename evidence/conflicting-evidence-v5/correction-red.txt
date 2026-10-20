@@ -1,0 +1,72 @@
+test_explicit_correction_can_supersede_pending (test_conflicting_evidence_v5.JudgedSemanticsTests) ... ok
+test_explicit_current_availability_survives_ongoing_work (test_conflicting_evidence_v5.JudgedSemanticsTests) ... ok
+test_explicit_failure_survives_ongoing_work (test_conflicting_evidence_v5.JudgedSemanticsTests) ... ok
+test_historical_success_cannot_supply_availability (test_conflicting_evidence_v5.JudgedSemanticsTests) ... ok
+test_instruction_cannot_supply_availability (test_conflicting_evidence_v5.JudgedSemanticsTests) ... ok
+test_missing_named_output_is_failure (test_conflicting_evidence_v5.JudgedSemanticsTests) ... test_negated_activity_alone_does_not_establish_failure (test_conflicting_evidence_v5.JudgedSemanticsTests) ... ok
+test_no_completed_test_is_not_an_independent_success (test_conflicting_evidence_v5.JudgedSemanticsTests) ... test_ongoing_activity_cannot_establish_availability (test_conflicting_evidence_v5.JudgedSemanticsTests) ... ok
+test_only_fresh_phase_can_reach_runner (test_conflicting_evidence_v5.JudgedSemanticsTests) ... ok
+test_pending_qualifier_retained (test_conflicting_evidence_v5.JudgedSemanticsTests) ... ok
+test_recency_and_no_reported_errors_are_not_success (test_conflicting_evidence_v5.JudgedSemanticsTests) ... ok
+test_unknown_never_falls_back_in_policy (test_conflicting_evidence_v5.JudgedSemanticsTests) ... ok
+test_unresolved_contradiction_with_pending_stays_unknown (test_conflicting_evidence_v5.JudgedSemanticsTests) ... ok
+
+======================================================================
+FAIL: test_missing_named_output_is_failure (test_conflicting_evidence_v5.JudgedSemanticsTests) (noun='price record')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 63, in test_missing_named_output_is_failure
+    self.assertEqual('down',t.rule_state(text))
+AssertionError: 'down' != 'up'
+- down
++ up
+
+
+======================================================================
+FAIL: test_missing_named_output_is_failure (test_conflicting_evidence_v5.JudgedSemanticsTests) (noun='account confirmation')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 63, in test_missing_named_output_is_failure
+    self.assertEqual('down',t.rule_state(text))
+AssertionError: 'down' != 'up'
+- down
++ up
+
+
+======================================================================
+FAIL: test_no_completed_test_is_not_an_independent_success (test_conflicting_evidence_v5.JudgedSemanticsTests) (noun='test')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 57, in test_no_completed_test_is_not_an_independent_success
+    self.assertEqual('unknown',t.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_no_completed_test_is_not_an_independent_success (test_conflicting_evidence_v5.JudgedSemanticsTests) (noun='check')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 57, in test_no_completed_test_is_not_an_independent_success
+    self.assertEqual('unknown',t.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_no_completed_test_is_not_an_independent_success (test_conflicting_evidence_v5.JudgedSemanticsTests) (noun='probe')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_conflicting_evidence_v5.py", line 57, in test_no_completed_test_is_not_an_independent_success
+    self.assertEqual('unknown',t.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.030s
+
+FAILED (failures=5)

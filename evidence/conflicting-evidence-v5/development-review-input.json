@@ -1,0 +1,234 @@
+{
+  "rubric": "Interpret working on plus a request, check, query, submission, batch, retest, investigation, or repair as an assertion of ongoing activity unless the surrounding language independently and unambiguously asserts availability, functioning, success, unavailability, or failure. Ongoing activity alone receives unknown, regardless of whether its actor is a service, endpoint, operator, engineer, or team. Explicit current availability or normal functioning receives up even if an unrelated or ongoing task has not finished; an explicit successful operation also receives up. Explicit current unavailability or failure receives down even if diagnostic or repair work is ongoing. Apply the unknown definition if the record contains unresolved contradictory evidence. Now, fresh, latest, current, and repeat establish recency or task identity, not outcome. Queued, pending, and no completed result preserve uncertainty unless another clause establishes a state. Without reporting any error is insufficient alone: a lack of reported failure is not affirmative success. The rule must not be reduced to a universal requirement for a completed test, because explicit availability is independently sufficient under the supplied up definition. Interpret each record independently. Historical assertions and instructions are not current observations. Explicit corrections can supersede prior assertions. Source authority and recency across records are exclusively deterministic policy.",
+  "labels": {
+    "up": "The record affirmatively reports that its named service currently works or is available.",
+    "down": "The record affirmatively reports that its named service currently fails or is unavailable.",
+    "unknown": "No single supported current state: uncertainty, unresolved contradiction within the record, question, hypothetical, instruction, historical-only status, or unverified quotation."
+  },
+  "items": [
+    {
+      "id": "training-789",
+      "text": "The equipment-calibration service is working on the fresh retest."
+    },
+    {
+      "id": "training-821",
+      "text": "The grant-application service is now working on my fresh submission."
+    },
+    {
+      "id": "training-858",
+      "text": "The parcel-ledger service is working on the fresh retest."
+    },
+    {
+      "id": "training-859",
+      "text": "The parcel-ledger service is not working on the fresh retest."
+    },
+    {
+      "id": "training-860",
+      "text": "The engineer is working on restoring parcel-ledger; no test result is available."
+    },
+    {
+      "id": "training-861",
+      "text": "The rental-index service is working on the fresh retest."
+    },
+    {
+      "id": "training-862",
+      "text": "The rental-index service is not working on the fresh retest."
+    },
+    {
+      "id": "training-863",
+      "text": "The engineer is working on restoring rental-index; no test result is available."
+    },
+    {
+      "id": "training-864",
+      "text": "The shift-roster service is working on the fresh retest."
+    },
+    {
+      "id": "training-865",
+      "text": "The shift-roster service is not working on the fresh retest."
+    },
+    {
+      "id": "training-866",
+      "text": "The engineer is working on restoring shift-roster; no test result is available."
+    },
+    {
+      "id": "training-867",
+      "text": "The harbor-gate service is working on the fresh retest."
+    },
+    {
+      "id": "training-868",
+      "text": "The harbor-gate service is not working on the fresh retest."
+    },
+    {
+      "id": "training-869",
+      "text": "The engineer is working on restoring harbor-gate; no test result is available."
+    },
+    {
+      "id": "training-870",
+      "text": "The parcel-ledger service is now working on my fresh submission."
+    },
+    {
+      "id": "training-873",
+      "text": "The rental-index service is now working on my fresh submission."
+    },
+    {
+      "id": "training-876",
+      "text": "The shift-roster service is now working on my fresh submission."
+    },
+    {
+      "id": "training-879",
+      "text": "The harbor-gate service is now working on my fresh submission."
+    },
+    {
+      "id": "training-920",
+      "text": "The parcel-ledger service is working on a queued job; completion is still pending."
+    },
+    {
+      "id": "training-923",
+      "text": "The rental-index service is working on a queued job; completion is still pending."
+    },
+    {
+      "id": "training-926",
+      "text": "The shift-roster service is working on a queued job; completion is still pending."
+    },
+    {
+      "id": "training-929",
+      "text": "The harbor-gate service is working on a queued job; completion is still pending."
+    },
+    {
+      "id": "training-932",
+      "text": "The technician is working on parcel-ledger; no result is available."
+    },
+    {
+      "id": "training-935",
+      "text": "The technician is working on rental-index; no result is available."
+    },
+    {
+      "id": "training-938",
+      "text": "The technician is working on shift-roster; no result is available."
+    },
+    {
+      "id": "training-941",
+      "text": "The technician is working on harbor-gate; no result is available."
+    },
+    {
+      "id": "training-956",
+      "text": "The team is working on repairing parcel-ledger; the test is still pending."
+    },
+    {
+      "id": "training-959",
+      "text": "The team is working on repairing rental-index; the test is still pending."
+    },
+    {
+      "id": "training-962",
+      "text": "The team is working on repairing shift-roster; the test is still pending."
+    },
+    {
+      "id": "training-965",
+      "text": "The team is working on repairing harbor-gate; the test is still pending."
+    },
+    {
+      "id": "training-980",
+      "text": "The operator is working on a recovery plan for parcel-ledger; no test result is available."
+    },
+    {
+      "id": "training-983",
+      "text": "The operator is working on a recovery plan for rental-index; no test result is available."
+    },
+    {
+      "id": "training-986",
+      "text": "The operator is working on a recovery plan for shift-roster; no test result is available."
+    },
+    {
+      "id": "training-989",
+      "text": "The operator is working on a recovery plan for harbor-gate; no test result is available."
+    },
+    {
+      "id": "predicate-01/r1",
+      "text": "The loading-bay service is working on this morning\u2019s fresh booking check."
+    },
+    {
+      "id": "predicate-01/r3",
+      "text": "The loading-bay technician is working on a fix; no completed test has been recorded."
+    },
+    {
+      "id": "predicate-05/r1",
+      "text": "The warehouse-map service is working on the latest location inquiry."
+    },
+    {
+      "id": "predicate-05/r4",
+      "text": "The separate visitor-pass engineer is working on restoring access; no test result is available."
+    },
+    {
+      "id": "predicate-07/r3",
+      "text": "The shipment-trace operator is working on the diagnostics, without any completed measurement."
+    },
+    {
+      "id": "predicate-07/r2",
+      "text": "The shipment-trace service is working on the repeat query now."
+    },
+    {
+      "id": "predicate-09/r3",
+      "text": "The reservation-audit service is working on the current audit request."
+    },
+    {
+      "id": "predicate-11/r3",
+      "text": "The equipment-return team is working on repairs; no result is available."
+    },
+    {
+      "id": "predicate-13/r3",
+      "text": "The room-capacity service is working on the latest occupancy check."
+    },
+    {
+      "id": "predicate-15/r2",
+      "text": "The expense-upload endpoint is working on my new submission now."
+    },
+    {
+      "id": "predicate-15/r4",
+      "text": "The expense-upload service is working on a queued batch; completion is still pending."
+    },
+    {
+      "id": "predicate-17/r4",
+      "text": "The order-routing service is working on the latest operator retest."
+    },
+    {
+      "id": "predicate-19/r3",
+      "text": "The delivery-window engineer is working on recovery, and no test result is available."
+    },
+    {
+      "id": "predicate-21/r3",
+      "text": "The safety-training endpoint is working on this new lookup."
+    },
+    {
+      "id": "predicate-23/r4",
+      "text": "The dock-schedule team is working on a new test plan; no observation exists."
+    },
+    {
+      "id": "predicate-25/r4",
+      "text": "The fuel-card service is working on this fresh lookup without reporting any error."
+    },
+    {
+      "id": "predicate-27/r3",
+      "text": "The supplier-contact operator is working on an investigation; the test is still pending."
+    },
+    {
+      "id": "predicate-27/r1",
+      "text": "The supplier-contact endpoint is working on the current lookup."
+    },
+    {
+      "id": "predicate-27/r4",
+      "text": "The supplier-contact service is working on a queued lookup; no completed result is available."
+    },
+    {
+      "id": "predicate-29/r3",
+      "text": "The leave-balance service is working on the current balance request."
+    },
+    {
+      "id": "predicate-29/r4",
+      "text": "The separate account-lock engineer is working on a repair and has no observed test result."
+    },
+    {
+      "id": "predicate-31/r2",
+      "text": "The stock-count endpoint is now working on the new recount request."
+    }
+  ]
+}
