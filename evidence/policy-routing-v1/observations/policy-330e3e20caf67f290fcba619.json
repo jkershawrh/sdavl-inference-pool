@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-330e3e20caf67f290fcba619",
+  "message_id": "banking-3db3f8b4919fe70aa4c2",
+  "policy_version": "standard-v1",
+  "input_sha256": "330e3e20caf67f290fcba619cdd5d05503c8f52d77305408d86488ac916080da",
+  "model": {
+    "usage": {
+      "completion_tokens": 22,
+      "prompt_tokens": 828,
+      "total_tokens": 850,
+      "prompt_tokens_details": {
+        "cached_tokens": 287
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"specialist-review\",\n  \"rule_id\": \"aging-duplicate\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "specialist-review",
+      "rule_id": "aging-duplicate"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 7136,
+  "retrieval_ns": 2195333,
+  "latency_ms": 7139,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "transaction_charged_twice",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-duplicate"
+      },
+      "latency_ns": 1610791
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "transaction_charged_twice",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-duplicate"
+      },
+      "latency_ns": 2204833
+    },
+    "keyword_rules": {
+      "intent": "transaction_charged_twice",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-duplicate"
+      },
+      "latency_ns": 41166
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I received duplicate charges.",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "There is a duplicate charge on my account.",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "I have duplicate charges for the same transaction",
+      "category": "transaction_charged_twice"
+    }
+  ],
+  "finished_at": "2026-10-20T15:17:45.208217+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

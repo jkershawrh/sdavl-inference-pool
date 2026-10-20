@@ -1,0 +1,69 @@
+{
+  "schema_version": "policy-routing-iteration-pin/v1",
+  "recorded_at": "2026-10-20T15:30:50.451190+00:00",
+  "producer_source": {
+    "revision": "4055aec51183a0577f74934d8a48d3b7d859c244",
+    "sha256": {
+      "policy_routing.py": "7b40fa52658838b416c9ec945f30c66b2539073f6fe6682b7707c5e7d9b5f03e",
+      "contracts/policy-routing-v1.json": "49ca07e472b7308a07bdefe3756b1cf510672ff6b971114c2728ce4b8d5c4d63",
+      "evidence/support-routing-v1/plan/packet.json": "a374bdca287bf118d07d4504ebe0091fc9ea72c3ac3f9c0820e2480bf3e201ba",
+      "support_routing.py": "34b6c1caaad08321638ce3d025fd407db62e8483665cc8ebe34fdd52162340c6",
+      "portable_workflow.py": "0465e43f64578001c1322184b820474f592410573b810d7e071abbb0317b43cf",
+      "proxy_inference.py": "c24886c59689fca613dabf08cd437068b8f238fa9b1cf2caae87baa1e1634611",
+      "requirements.txt": "2ecaf02c17ff544771f49ed3299bd5e1dc5101ba1c7a0e0d215bf8232c706c43",
+      "contracts/support-routing-v1.json": "52a3e46d05918885a5685f1084122948ffd3003837b9222b429fb8b4707150f3",
+      "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53",
+      "data/support-routing-v1/train.csv": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+      "data/support-routing-v1/test.csv": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+      "data/support-routing-v1/source-manifest.json": "1f590eb0a97f72f6d0109d40630df4bbff533fded9e81cbfae5f2843d2c93ac8",
+      "data/support-routing-v1/LICENSE": "7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661"
+    }
+  },
+  "consumer_source": {
+    "revision": "5871152c2cfaa8cfabe65b328ef3d63f60c58d89",
+    "sha256": {
+      "sdavl/policy_routing.py": "6f3664f0d0e51a7ba4a9c702d9662d5427c95d8b5d43872dba0bb342e94384de",
+      "sdavl/support_routing.py": "853f06821028f68cbab6f2653e9d9e8568b5f5743e9d7668ad38f0228f7c994a",
+      "sdavl/portable_transport.py": "060bfd93a9801a86c44faf1dab4f4eefa643e4353e2a4fd8cb4bfada9635d438",
+      "requirements.txt": "39495d584131dafc9e58d104453937241a0458d7ff828b3953000148a3aff7c1",
+      "requirements-support-routing.txt": "feb509720f0e917289390478c300e3e30e2fb081bdcbef6d1d814f47f6e00587",
+      "contracts/policy-routing-v1.json": "49ca07e472b7308a07bdefe3756b1cf510672ff6b971114c2728ce4b8d5c4d63",
+      "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53"
+    }
+  },
+  "frozen_plan_commit": "81a87791e816f86b64d9b969890aca60ed395638",
+  "packet_sha256": "0db1add8cb6fa0552176e520990734268bf0639aac53c46afc689cfcf39ba073",
+  "producer_artifacts": {
+    "plan/packet.json": "f5a971394c54c086427db04bac37d3fd58a31d9d9c399a70063e949c60d2b8b3",
+    "plan/references.json": "d10cbbc514b1d07ec541b61d1c525202bf8ec9a7b2c32f46822a922327fd380c",
+    "plan/selection.json": "e6685c60a0f7cdbd3ea3eba2e4e54c7dbe707f3fce265c78456fa4b0646f97c4",
+    "score.json": "515d654620dec2d3a10a203dbd3f3eb2aa71f7d2e11a372050d82ee953a16908",
+    "postrun-audit.json": "c528c482e9a302230c3ade7641bcdb548246fa6c1a94e8ef08ed3a29b9caf9bf",
+    "audit.py": "bbf75b0696e2d3c30bc79e70f4c67d48ffb27c9756aba85e628ec3f26cd19ec1",
+    "failure-analysis.json": "bd7db09e635423f638b235dcc4652c60c2244dcf17115d44e4e016b3c2948d11",
+    "analyze_failures.py": "86f8ebeb7b84de4c98b7745dba44630f9ea6e8f2c47c9e6ace7febd4dc4a22cc",
+    "development.json": "d80ed6aaa0ca14fa8187c1973bbba9c20c3b2d60d54a8d4573af8d91e8670d3e",
+    "full-suite.txt": "e06a7931465020fcc4e15a12eda3adc105818769a7748034a1cbf5d8cc26a546",
+    "policy-grid-check.json": "a23aa8e9c6d98a099001e3bba311f43b69c5a6024ca8ec14c87ba051b4d7c547"
+  },
+  "consumer_artifacts": {
+    "source-pin.json": "26666949760513665b458347e6adb45abd863b980b966df3184c111e76749577",
+    "policy-grid.json": "91d6e8750993395bfdab3aab3828c9502b00ae22f833df51617e3e7fa5257fdb",
+    "observations/summary.json": "2c4779ba573760de1709385827379b46856e2d10c6aa580fde5ff9ae77934b1b",
+    "offline-controls.json": "ea643292c777b2d9f5fe3ab484c7e1ce93babc4381d405bd708c2b245e9269a4",
+    "baseline-replay.json": "360bbe861798c5994717c742c439ff149172c0fec92a0b6bdfbaa18e849fa1dc",
+    "replay.py": "8e018b2079769778c7e6888d610e4b6a0be046c33ea5d4022720f3b5ba641b15",
+    "engineering/matrix.json": "080082de7f47c1d7d3cbf26b21f85bea84dc4eaabc8633a0231e24306d252b76",
+    "source-ci.json": "f6a112097b262fd278d17177cda903f69119337ddfd855bf202b0e2f864b00fd"
+  },
+  "planned_messages": 60,
+  "planned_scenarios": 120,
+  "model_calls": 104,
+  "quality_gate": "RED",
+  "incremental_value_gate": "RED",
+  "business_value_gate": "AMBER",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0,
+  "boundary": "Separate optional research adapters; no core-selector change, shared service, application-host dependency, deployment, production admission or automatic learning."
+}

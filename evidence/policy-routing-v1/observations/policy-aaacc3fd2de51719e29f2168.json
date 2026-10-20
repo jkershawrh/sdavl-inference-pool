@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-aaacc3fd2de51719e29f2168",
+  "message_id": "banking-6615ebbc4d5b93556745",
+  "policy_version": "standard-v1",
+  "input_sha256": "aaacc3fd2de51719e29f216870ea3796823413eb69df728ef595096e26084071",
+  "model": {
+    "usage": {
+      "completion_tokens": 23,
+      "prompt_tokens": 854,
+      "total_tokens": 877,
+      "prompt_tokens_details": {
+        "cached_tokens": 252
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"payment-assistance\",\n  \"rule_id\": \"default-declined\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "payment-assistance",
+      "rule_id": "default-declined"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 7253,
+  "retrieval_ns": 9652834,
+  "latency_ms": 7263,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "declined_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-declined"
+      },
+      "latency_ns": 9257042
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "declined_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-declined"
+      },
+      "latency_ns": 9665251
+    },
+    "keyword_rules": {
+      "intent": "declined_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-declined"
+      },
+      "latency_ns": 168958
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "My latest payment was declined! What happened! I was told everything had been resolved and was back to working order again.",
+      "category": "declined_card_payment"
+    },
+    {
+      "text": "My payment was declined",
+      "category": "declined_card_payment"
+    },
+    {
+      "text": "Please explain why my payment was declined? I thought everything was good.",
+      "category": "declined_card_payment"
+    }
+  ],
+  "finished_at": "2026-10-20T15:25:06.525715+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

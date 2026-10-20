@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-9345170e175c57a796b76f08",
+  "message_id": "banking-a8daa3e984483c1e05c0",
+  "policy_version": "accelerated-v2",
+  "input_sha256": "9345170e175c57a796b76f0874dda8b6328aea0df63aabb3759254e7353a2b87",
+  "model": {
+    "usage": {
+      "completion_tokens": 23,
+      "prompt_tokens": 814,
+      "total_tokens": 837,
+      "prompt_tokens_details": {
+        "cached_tokens": 253
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"refund-intake\",\n  \"rule_id\": \"default-refund-request\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "refund-intake",
+      "rule_id": "default-refund-request"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 8208,
+  "retrieval_ns": 26284541,
+  "latency_ms": 8235,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "request_refund",
+      "answer": {
+        "queue": "refund-intake",
+        "rule_id": "default-refund-request"
+      },
+      "latency_ns": 24817625
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "request_refund",
+      "answer": {
+        "queue": "refund-intake",
+        "rule_id": "default-refund-request"
+      },
+      "latency_ns": 26299083
+    },
+    "keyword_rules": {
+      "intent": "review",
+      "answer": {
+        "queue": "review",
+        "rule_id": "unresolved"
+      },
+      "latency_ns": 76166
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I want to cancel my purchase",
+      "category": "request_refund"
+    },
+    {
+      "text": "Can you refund my purchase?",
+      "category": "request_refund"
+    },
+    {
+      "text": "Can i cancel this purchase?",
+      "category": "request_refund"
+    }
+  ],
+  "finished_at": "2026-10-20T15:23:29.743269+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

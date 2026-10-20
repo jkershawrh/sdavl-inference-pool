@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-1c117d39ae6ca0cd3dd22ad1",
+  "message_id": "banking-4a0b17c6e9dc67cb1bad",
+  "policy_version": "accelerated-v2",
+  "input_sha256": "1c117d39ae6ca0cd3dd22ad19bd8ecb6878d8c17b1abf26261bdd0cc9cc4dc95",
+  "model": {
+    "usage": {
+      "completion_tokens": 20,
+      "prompt_tokens": 878,
+      "total_tokens": 898,
+      "prompt_tokens_details": {
+        "cached_tokens": 252
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"risk-review\",\n  \"rule_id\": \"unrecognized\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "risk-review",
+      "rule_id": "unrecognized"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 7020,
+  "retrieval_ns": 7589250,
+  "latency_ms": 7028,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "card_payment_not_recognised",
+      "answer": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      },
+      "latency_ns": 6572292
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "card_payment_not_recognised",
+      "answer": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      },
+      "latency_ns": 7600333
+    },
+    "keyword_rules": {
+      "intent": "review",
+      "answer": {
+        "queue": "review",
+        "rule_id": "unresolved"
+      },
+      "latency_ns": 58542
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "There has been a payment  in the App that has not be done by me.",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "I think there's a purchase at a store that I didn't go to.",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "Just today there was a purchase on my card that wasn't done by me. Can this be reversed and my card be frozen? I can't have this continue!",
+      "category": "card_payment_not_recognised"
+    }
+  ],
+  "finished_at": "2026-10-20T15:17:00.017205+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

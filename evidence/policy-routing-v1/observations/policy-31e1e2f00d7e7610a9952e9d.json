@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-31e1e2f00d7e7610a9952e9d",
+  "message_id": "banking-3db3f8b4919fe70aa4c2",
+  "policy_version": "accelerated-v2",
+  "input_sha256": "31e1e2f00d7e7610a9952e9d2ee520e1a1370a49273c78e46c7f520aec54fc5b",
+  "model": {
+    "usage": {
+      "completion_tokens": 22,
+      "prompt_tokens": 828,
+      "total_tokens": 850,
+      "prompt_tokens_details": {
+        "cached_tokens": 252
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"specialist-review\",\n  \"rule_id\": \"aging-duplicate\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "specialist-review",
+      "rule_id": "aging-duplicate"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 6736,
+  "retrieval_ns": 4773999,
+  "latency_ms": 6741,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "transaction_charged_twice",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-duplicate"
+      },
+      "latency_ns": 4036666
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "transaction_charged_twice",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-duplicate"
+      },
+      "latency_ns": 4784665
+    },
+    "keyword_rules": {
+      "intent": "transaction_charged_twice",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-duplicate"
+      },
+      "latency_ns": 38041
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I received duplicate charges.",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "There is a duplicate charge on my account.",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "I have duplicate charges for the same transaction",
+      "category": "transaction_charged_twice"
+    }
+  ],
+  "finished_at": "2026-10-20T15:17:38.063947+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

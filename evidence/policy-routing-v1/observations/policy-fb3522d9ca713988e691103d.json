@@ -1,0 +1,58 @@
+{
+  "case_id": "policy-fb3522d9ca713988e691103d",
+  "message_id": "banking-53b33debf0b184088207",
+  "policy_version": "standard-v1",
+  "input_sha256": "fb3522d9ca713988e691103dbce0ef900ee65eab5c5df3a2e2e309c349d5661f",
+  "model": {
+    "status": "unrun",
+    "reason": "transport_ValueError"
+  },
+  "model_calls": 0,
+  "inference_latency_ms": 0,
+  "retrieval_ns": 6701709,
+  "latency_ms": 0,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "card_payment_not_recognised",
+      "answer": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      },
+      "latency_ns": 3929334
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "declined_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-declined"
+      },
+      "latency_ns": 6726250
+    },
+    "keyword_rules": {
+      "intent": "review",
+      "answer": {
+        "queue": "review",
+        "rule_id": "unresolved"
+      },
+      "latency_ns": 237166
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "How do I check to see why my card payment was declined?",
+      "category": "declined_card_payment"
+    },
+    {
+      "text": "How do I cancel a purchase?",
+      "category": "request_refund"
+    },
+    {
+      "text": "How do I find the refund on my statement?",
+      "category": "Refund_not_showing_up"
+    }
+  ],
+  "finished_at": "2026-10-20T15:28:53.147471+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

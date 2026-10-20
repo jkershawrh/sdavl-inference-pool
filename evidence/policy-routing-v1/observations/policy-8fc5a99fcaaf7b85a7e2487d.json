@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-8fc5a99fcaaf7b85a7e2487d",
+  "message_id": "banking-65dbe0a380e9388169be",
+  "policy_version": "accelerated-v2",
+  "input_sha256": "8fc5a99fcaaf7b85a7e2487d6dd2a3a419dc1b3d8c32d00a14ea0cd434043e8a",
+  "model": {
+    "usage": {
+      "completion_tokens": 24,
+      "prompt_tokens": 837,
+      "total_tokens": 861,
+      "prompt_tokens_details": {
+        "cached_tokens": 253
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"refund-tracing\",\n  \"rule_id\": \"default-refund-missing\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "refund-tracing",
+      "rule_id": "default-refund-missing"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 9497,
+  "retrieval_ns": 19230876,
+  "latency_ms": 9517,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "Refund_not_showing_up",
+      "answer": {
+        "queue": "refund-tracing",
+        "rule_id": "default-refund-missing"
+      },
+      "latency_ns": 19715375
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "Refund_not_showing_up",
+      "answer": {
+        "queue": "refund-tracing",
+        "rule_id": "default-refund-missing"
+      },
+      "latency_ns": 19247668
+    },
+    "keyword_rules": {
+      "intent": "request_refund",
+      "answer": {
+        "queue": "refund-intake",
+        "rule_id": "default-refund-request"
+      },
+      "latency_ns": 81041
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "Why isn't my refund on my statement?",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "Why isn't a refund showing on my statement?",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "Why isn't my refund shown on my statement?",
+      "category": "Refund_not_showing_up"
+    }
+  ],
+  "finished_at": "2026-10-20T15:23:21.490060+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

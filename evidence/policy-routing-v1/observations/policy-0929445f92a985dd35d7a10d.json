@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-0929445f92a985dd35d7a10d",
+  "message_id": "banking-349eb10bde1f3a4b6538",
+  "policy_version": "accelerated-v2",
+  "input_sha256": "0929445f92a985dd35d7a10dcbafbd3471a77b5184a7235850012d6d852b20b5",
+  "model": {
+    "usage": {
+      "completion_tokens": 20,
+      "prompt_tokens": 957,
+      "total_tokens": 977,
+      "prompt_tokens_details": {
+        "cached_tokens": 252
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"risk-review\",\n  \"rule_id\": \"unrecognized\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "risk-review",
+      "rule_id": "unrecognized"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 9293,
+  "retrieval_ns": 11612750,
+  "latency_ms": 9305,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "card_payment_not_recognised",
+      "answer": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      },
+      "latency_ns": 10679958
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "card_payment_not_recognised",
+      "answer": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      },
+      "latency_ns": 11624291
+    },
+    "keyword_rules": {
+      "intent": "card_payment_not_recognised",
+      "answer": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      },
+      "latency_ns": 69999
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I'm worried that my card has been compromised because I see a payment that I didn't make.",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "I just saw some charges on my card from the past days that I dont recognize, I need to freeze the card asap! Will I be able to get my money back?",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "I think my card is being used by someone else to make purchases that I didn't authorize! I checked my account and see that there have been quite a few purchases over the last two days that I have no idea where they came from. We need to freeze my card now! And I need to find a way to get my money back.",
+      "category": "card_payment_not_recognised"
+    }
+  ],
+  "finished_at": "2026-10-20T15:16:08.688749+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

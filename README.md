@@ -8,7 +8,9 @@ This repository, `sdavl-inference-pool`, develops that approach through **SDAVL:
 
 **Current status:** an executable research prototype, with original offline experiments and an opt-in [portable document onboarding pilot](docs/portable-workflow-v2.md). Capability selection, task-specific verification, bounded candidate memory and a local capacity-reservation ledger are implemented as experiments. The [validation rubric](docs/engineering-validation.md) reports engineering checks separately from unproven product claims. A [bounded standalone document workflow](docs/portable-workflow-v2-results.md) has completed live qualification and execution: eight verified model extractions and four deterministic reviews across 12 separate inputs. General workflow onboarding, hardware sizing, production admission, broad scalability and measurable business benefit remain to be validated.
 
-The latest [fresh payment-support evaluation](docs/support-routing-results-v1.md) completed a second workload shape through separate research adapters: **72/72 correct model proposals, tied with the trained deterministic classifier**. It beat keyword rules but did not establish incremental value over the strongest comparator. The result supports keeping deterministic processing for this bounded task; production, scale and broad business-value gates remain AMBER.
+The latest [policy-dependent routing evaluation](docs/policy-routing-results-v1.md) used **60 new public messages across two policies (120 scenarios)**. The model scored **52/120 decisions and 18/60 complete pairs**; the trained deterministic classifier plus policy engine scored **116/120 and 58/60**. Model quality is **RED** and incremental value is **RED**. The tested model procedure did not establish added value over the trained classifier plus explicit policy engine. Policies and case facts are authored test conditions. The separate repositories completed the research handoff; general workload sizing, production readiness, scale and full business value remain unproved.
+
+The earlier [message-only support-routing study](docs/support-routing-results-v1.md) remains unchanged: model and strongest trained baseline both scored **72/72**, leaving incremental value AMBER.
 
 ## The business problem
 
@@ -39,7 +41,7 @@ The shared selector accepts task and rubric identifiers, capability records, inp
 Each workload supplies an adapter and a definition of success:
 
 - **Document processing:** extract a requested fact and verify its value and source citation. Implemented in offline scenarios and the separate bounded live document pilot.
-- **Support routing:** propose a queue from a customer's message using an optional classifier/retrieval/inference adapter. Tested on 72 previously unused public cases; semantic correctness is scored against separate original labels afterward, not inferred from valid JSON.
+- **Support routing:** interpret a customer message and propose a queue under the active policy and structured case facts. Optional classifier, retrieval, policy and inference adapters have separate [message-only](docs/support-routing-results-v1.md) and [policy-dependent](docs/policy-routing-results-v1.md) evaluations. Original intent labels and explicitly derived policy references establish correctness; valid JSON alone does not.
 - **Operations and provisioning:** distinguish insufficient evidence from an observed failure, evaluate diagnostic hypotheses and choose a permitted next read. Implemented in the original VM, build and workflow experiments.
 - **Structured data processing:** select against a schema/rubric and input-size contract. A record-normalization contract test exercises the unchanged selector; a complete processing adapter is still future work.
 - **Software development:** select an implementation or review capability, then validate through tests and task acceptance criteria. Proposed application.

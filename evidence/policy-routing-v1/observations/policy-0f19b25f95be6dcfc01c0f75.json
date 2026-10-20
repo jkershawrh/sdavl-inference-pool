@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-0f19b25f95be6dcfc01c0f75",
+  "message_id": "banking-765b98e926973aa5403b",
+  "policy_version": "accelerated-v2",
+  "input_sha256": "0f19b25f95be6dcfc01c0f7592b6393258976936641cb78c0ced01cce927afa4",
+  "model": {
+    "usage": {
+      "completion_tokens": 20,
+      "prompt_tokens": 835,
+      "total_tokens": 855,
+      "prompt_tokens_details": {
+        "cached_tokens": 253
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"risk-review\",\n  \"rule_id\": \"unrecognized\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "risk-review",
+      "rule_id": "unrecognized"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 6796,
+  "retrieval_ns": 6980250,
+  "latency_ms": 6803,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "card_payment_not_recognised",
+      "answer": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      },
+      "latency_ns": 5909791
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "card_payment_not_recognised",
+      "answer": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      },
+      "latency_ns": 6992125
+    },
+    "keyword_rules": {
+      "intent": "transaction_charged_twice",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-duplicate"
+      },
+      "latency_ns": 125417
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I have a charge for something I didn't buy.",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "I didn't make this payment!",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "I was charged twice, when I didn't purchase anything twice.",
+      "category": "transaction_charged_twice"
+    }
+  ],
+  "finished_at": "2026-10-20T15:16:37.533674+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

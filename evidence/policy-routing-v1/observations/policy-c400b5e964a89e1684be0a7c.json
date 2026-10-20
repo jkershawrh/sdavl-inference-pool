@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-c400b5e964a89e1684be0a7c",
+  "message_id": "banking-f908f664359444cf593a",
+  "policy_version": "standard-v1",
+  "input_sha256": "c400b5e964a89e1684be0a7c9a0a74451826b31bb86fde73e2c2bae41a405043",
+  "model": {
+    "usage": {
+      "completion_tokens": 23,
+      "prompt_tokens": 862,
+      "total_tokens": 885,
+      "prompt_tokens_details": {
+        "cached_tokens": 252
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"refund-intake\",\n  \"rule_id\": \"default-refund-request\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "refund-intake",
+      "rule_id": "default-refund-request"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 8064,
+  "retrieval_ns": 22768125,
+  "latency_ms": 8087,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "request_refund",
+      "answer": {
+        "queue": "refund-intake",
+        "rule_id": "default-refund-request"
+      },
+      "latency_ns": 16884833
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "request_refund",
+      "answer": {
+        "queue": "refund-intake",
+        "rule_id": "default-refund-request"
+      },
+      "latency_ns": 22784791
+    },
+    "keyword_rules": {
+      "intent": "review",
+      "answer": {
+        "queue": "review",
+        "rule_id": "unresolved"
+      },
+      "latency_ns": 94292
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I would like to cancel a purchase.",
+      "category": "request_refund"
+    },
+    {
+      "text": "I would like to cancel my purchase.",
+      "category": "request_refund"
+    },
+    {
+      "text": "I need to cancel a payment. Something i purchased a while ago still has not arrived and i'm not going to pay them if they won't send me what I purchased.",
+      "category": "request_refund"
+    }
+  ],
+  "finished_at": "2026-10-20T15:27:36.490855+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

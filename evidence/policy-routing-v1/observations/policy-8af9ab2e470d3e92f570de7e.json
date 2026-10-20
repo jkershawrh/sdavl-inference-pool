@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-8af9ab2e470d3e92f570de7e",
+  "message_id": "banking-90b36aa16e5a4a470b93",
+  "policy_version": "standard-v1",
+  "input_sha256": "8af9ab2e470d3e92f570de7eba0461b168388b3c910a855b3c67f317bdf507f6",
+  "model": {
+    "usage": {
+      "completion_tokens": 23,
+      "prompt_tokens": 821,
+      "total_tokens": 844,
+      "prompt_tokens_details": {
+        "cached_tokens": 252
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"payment-assistance\",\n  \"rule_id\": \"default-declined\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "payment-assistance",
+      "rule_id": "default-declined"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 7575,
+  "retrieval_ns": 13313667,
+  "latency_ms": 7589,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "declined_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-declined"
+      },
+      "latency_ns": 12179292
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "declined_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-declined"
+      },
+      "latency_ns": 13329625
+    },
+    "keyword_rules": {
+      "intent": "declined_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-declined"
+      },
+      "latency_ns": 77709
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "Why did my card payment get declined?",
+      "category": "declined_card_payment"
+    },
+    {
+      "text": "Why would a card payment be declined?",
+      "category": "declined_card_payment"
+    },
+    {
+      "text": "Why was the payment on my card declined?",
+      "category": "declined_card_payment"
+    }
+  ],
+  "finished_at": "2026-10-20T15:22:56.417553+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

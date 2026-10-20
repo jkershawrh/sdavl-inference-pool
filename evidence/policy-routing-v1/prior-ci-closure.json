@@ -1,0 +1,19 @@
+{
+  "fabric_prior_main": {
+    "revision": "3b267452ec837187ba21c1ea08527c125e4233cb",
+    "conclusion": "success",
+    "url": "https://github.com/jkershawrh/governed-agent-fabric/actions/runs/39297784260"
+  },
+  "fabric_current_baseline": {
+    "revision": "3cf5c51d07459cebb15ad81d9cfac1402372b690",
+    "conclusion": "success",
+    "url": "https://github.com/jkershawrh/governed-agent-fabric/actions/runs/39349581429",
+    "concurrent_evidence_preserved": true
+  },
+  "consumer_prior_main": {
+    "revision": "363b7e25eeaff5d94f1ec9df4d732412a6a485f0",
+    "conclusion": "success",
+    "url": "https://github.com/jkershawrh/sdavl-inference-pool/actions/runs/39297810195"
+  },
+  "scope": "Closes CI statuses left pending in the prior turn; no change to historical measured outcomes."
+}

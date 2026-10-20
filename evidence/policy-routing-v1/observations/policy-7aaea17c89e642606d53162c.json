@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-7aaea17c89e642606d53162c",
+  "message_id": "banking-ced918ed4c9d9c68315a",
+  "policy_version": "standard-v1",
+  "input_sha256": "7aaea17c89e642606d53162c7df34c34f432efea17d12e6441e4107aafde46d0",
+  "model": {
+    "usage": {
+      "completion_tokens": 20,
+      "prompt_tokens": 855,
+      "total_tokens": 875,
+      "prompt_tokens_details": {
+        "cached_tokens": 297
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"risk-review\",\n  \"rule_id\": \"unrecognized\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "risk-review",
+      "rule_id": "unrecognized"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 7340,
+  "retrieval_ns": 5015250,
+  "latency_ms": 7346,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "transaction_charged_twice",
+      "answer": {
+        "queue": "priority-review",
+        "rule_id": "priority-customer"
+      },
+      "latency_ns": 3726875
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "transaction_charged_twice",
+      "answer": {
+        "queue": "priority-review",
+        "rule_id": "priority-customer"
+      },
+      "latency_ns": 5030541
+    },
+    "keyword_rules": {
+      "intent": "review",
+      "answer": {
+        "queue": "review",
+        "rule_id": "unresolved"
+      },
+      "latency_ns": 53042
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "How can I fix this?  There is a double charge on my account.",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "Can I receive a refund for an item I purchased?",
+      "category": "request_refund"
+    },
+    {
+      "text": "How can I get a refund for an item I purchased but has not yet arrived?",
+      "category": "request_refund"
+    }
+  ],
+  "finished_at": "2026-10-20T15:22:18.843595+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

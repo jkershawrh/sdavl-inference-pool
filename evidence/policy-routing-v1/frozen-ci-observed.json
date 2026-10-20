@@ -1,0 +1,20 @@
+{
+  "recorded_at": "2026-10-20T15:28:22.905825+00:00",
+  "scope": "Observed hosted CI of frozen source/plan revisions; later documentation/evidence commits have separate runs.",
+  "runs": [
+    {
+      "repository": "jkershawrh/governed-agent-fabric",
+      "head_sha": "81a87791e816f86b64d9b969890aca60ed395638",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/jkershawrh/governed-agent-fabric/actions/runs/39446649690"
+    },
+    {
+      "repository": "jkershawrh/sdavl-inference-pool",
+      "head_sha": "5871152c2cfaa8cfabe65b328ef3d63f60c58d89",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/jkershawrh/sdavl-inference-pool/actions/runs/39445368200"
+    }
+  ]
+}

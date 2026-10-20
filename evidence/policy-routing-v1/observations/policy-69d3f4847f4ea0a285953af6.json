@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-69d3f4847f4ea0a285953af6",
+  "message_id": "banking-21d45c117334d2465fec",
+  "policy_version": "accelerated-v2",
+  "input_sha256": "69d3f4847f4ea0a285953af6bda3e10d1c78e5cc52f9b3de6b0d56685fb60cb4",
+  "model": {
+    "usage": {
+      "completion_tokens": 23,
+      "prompt_tokens": 821,
+      "total_tokens": 844,
+      "prompt_tokens_details": {
+        "cached_tokens": 253
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"payment-assistance\",\n  \"rule_id\": \"default-declined\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "payment-assistance",
+      "rule_id": "default-declined"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 7547,
+  "retrieval_ns": 2469375,
+  "latency_ms": 7550,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "declined_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-declined"
+      },
+      "latency_ns": 1938250
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "declined_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-declined"
+      },
+      "latency_ns": 2476583
+    },
+    "keyword_rules": {
+      "intent": "declined_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-declined"
+      },
+      "latency_ns": 63541
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "Why was my card declined?",
+      "category": "declined_card_payment"
+    },
+    {
+      "text": "Why was my new card declined?",
+      "category": "declined_card_payment"
+    },
+    {
+      "text": "Why was the payment on my card declined?",
+      "category": "declined_card_payment"
+    }
+  ],
+  "finished_at": "2026-10-20T15:20:59.681674+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

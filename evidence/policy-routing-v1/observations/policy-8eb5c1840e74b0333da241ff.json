@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-8eb5c1840e74b0333da241ff",
+  "message_id": "banking-3d31e56fb93e292e45cc",
+  "policy_version": "standard-v1",
+  "input_sha256": "8eb5c1840e74b0333da241ffebf278f7dac5179f2764468afc5ca9664a8c5d94",
+  "model": {
+    "usage": {
+      "completion_tokens": 23,
+      "prompt_tokens": 829,
+      "total_tokens": 852,
+      "prompt_tokens_details": {
+        "cached_tokens": 252
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"payment-investigation\",\n  \"rule_id\": \"default-duplicate\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "payment-investigation",
+      "rule_id": "default-duplicate"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 7289,
+  "retrieval_ns": 7996541,
+  "latency_ms": 7297,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "transaction_charged_twice",
+      "answer": {
+        "queue": "payment-investigation",
+        "rule_id": "default-duplicate"
+      },
+      "latency_ns": 5638208
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "transaction_charged_twice",
+      "answer": {
+        "queue": "payment-investigation",
+        "rule_id": "default-duplicate"
+      },
+      "latency_ns": 8012499
+    },
+    "keyword_rules": {
+      "intent": "review",
+      "answer": {
+        "queue": "review",
+        "rule_id": "unresolved"
+      },
+      "latency_ns": 54375
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "My transaction is showing several times.",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "There is a transaction showing up several times.",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "I was charged several times for something",
+      "category": "transaction_charged_twice"
+    }
+  ],
+  "finished_at": "2026-10-20T15:23:11.945856+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

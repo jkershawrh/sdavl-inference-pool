@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-0c6d07e6f2d26b9bb3723a31",
+  "message_id": "banking-a767df8e4ed10d444a79",
+  "policy_version": "standard-v1",
+  "input_sha256": "0c6d07e6f2d26b9bb3723a31b3fd70406ee4e0196bb2886c1f3a5a95ea16ed6d",
+  "model": {
+    "usage": {
+      "completion_tokens": 22,
+      "prompt_tokens": 885,
+      "total_tokens": 907,
+      "prompt_tokens_details": {
+        "cached_tokens": 252
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"specialist-review\",\n  \"rule_id\": \"aging-pending\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "specialist-review",
+      "rule_id": "aging-pending"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 7363,
+  "retrieval_ns": 2554500,
+  "latency_ms": 7366,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "pending_card_payment",
+      "answer": {
+        "queue": "payment-status",
+        "rule_id": "default-pending"
+      },
+      "latency_ns": 1912125
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "pending_card_payment",
+      "answer": {
+        "queue": "payment-status",
+        "rule_id": "default-pending"
+      },
+      "latency_ns": 2565250
+    },
+    "keyword_rules": {
+      "intent": "review",
+      "answer": {
+        "queue": "review",
+        "rule_id": "unresolved"
+      },
+      "latency_ns": 34876
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I have a card payment that has been pending for some time and would like to know when it is going to go through.",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "Hello, I made a payment with my card and it's not working. It's been a while and still says its pending. Can you tell when this will go through?",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "I would like to cancel a purchase.",
+      "category": "request_refund"
+    }
+  ],
+  "finished_at": "2026-10-20T15:16:22.957302+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-3b2c5456b12b92361f33826a",
+  "message_id": "banking-8d960f0c39db346a7260",
+  "policy_version": "accelerated-v2",
+  "input_sha256": "3b2c5456b12b92361f33826a7eaa7b968a11e8932290d3db8669d72489e18238",
+  "model": {
+    "usage": {
+      "completion_tokens": 20,
+      "prompt_tokens": 880,
+      "total_tokens": 900,
+      "prompt_tokens_details": {
+        "cached_tokens": 253
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"risk-review\",\n  \"rule_id\": \"unrecognized\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "risk-review",
+      "rule_id": "unrecognized"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 7751,
+  "retrieval_ns": 2414667,
+  "latency_ms": 7754,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "transaction_charged_twice",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-duplicate"
+      },
+      "latency_ns": 1700832
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "transaction_charged_twice",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-duplicate"
+      },
+      "latency_ns": 2423542
+    },
+    "keyword_rules": {
+      "intent": "transaction_charged_twice",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-duplicate"
+      },
+      "latency_ns": 35709
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I have duplicated transactions on my statement",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "There are duplicate transactions on my account",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "Can you please advise if there is something wrong with my card? I have had multiple rejections and do not know the reason. Thanks!",
+      "category": "declined_card_payment"
+    }
+  ],
+  "finished_at": "2026-10-20T15:18:28.233255+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

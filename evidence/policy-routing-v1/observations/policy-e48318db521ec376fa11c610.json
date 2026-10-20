@@ -1,0 +1,58 @@
+{
+  "case_id": "policy-e48318db521ec376fa11c610",
+  "message_id": "banking-a767df8e4ed10d444a79",
+  "policy_version": "accelerated-v2",
+  "input_sha256": "e48318db521ec376fa11c6104e62d7a9e8972fff3253f17e84257893bea64439",
+  "model": {
+    "status": "unrun",
+    "reason": "transport_ValueError"
+  },
+  "model_calls": 0,
+  "inference_latency_ms": 0,
+  "retrieval_ns": 6887667,
+  "latency_ms": 0,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "pending_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-pending"
+      },
+      "latency_ns": 5178000
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "pending_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-pending"
+      },
+      "latency_ns": 6903209
+    },
+    "keyword_rules": {
+      "intent": "review",
+      "answer": {
+        "queue": "review",
+        "rule_id": "unresolved"
+      },
+      "latency_ns": 119291
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I have a card payment that has been pending for some time and would like to know when it is going to go through.",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "Hello, I made a payment with my card and it's not working. It's been a while and still says its pending. Can you tell when this will go through?",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "I would like to cancel a purchase.",
+      "category": "request_refund"
+    }
+  ],
+  "finished_at": "2026-10-20T15:28:52.898142+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

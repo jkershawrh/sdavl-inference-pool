@@ -1,0 +1,58 @@
+{
+  "case_id": "policy-d94a2066f88f5a60e6ec93d3",
+  "message_id": "banking-6de9780dab438f552bba",
+  "policy_version": "accelerated-v2",
+  "input_sha256": "d94a2066f88f5a60e6ec93d3bce9f3828bd61cdc7f69cb98918979cd95d72402",
+  "model": {
+    "status": "mechanical_error",
+    "reason": "transport_ValueError"
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 119,
+  "retrieval_ns": 91418958,
+  "latency_ms": 211,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "declined_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-declined"
+      },
+      "latency_ns": 102884916
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "pending_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-pending"
+      },
+      "latency_ns": 91434875
+    },
+    "keyword_rules": {
+      "intent": "review",
+      "answer": {
+        "queue": "review",
+        "rule_id": "unresolved"
+      },
+      "latency_ns": 158375
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I have a payment that has not gone through yet",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "Is there an issue with my card payment as it has not gone through.",
+      "category": "declined_card_payment"
+    },
+    {
+      "text": "I don't know why my card payment did not work",
+      "category": "declined_card_payment"
+    }
+  ],
+  "finished_at": "2026-10-20T15:28:52.827502+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

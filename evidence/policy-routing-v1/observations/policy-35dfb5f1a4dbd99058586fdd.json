@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-35dfb5f1a4dbd99058586fdd",
+  "message_id": "banking-4caab28407b8d9c9923c",
+  "policy_version": "accelerated-v2",
+  "input_sha256": "35dfb5f1a4dbd99058586fdd094edc34ae465bd8c437c7084109fe09d6442b21",
+  "model": {
+    "usage": {
+      "completion_tokens": 20,
+      "prompt_tokens": 839,
+      "total_tokens": 859,
+      "prompt_tokens_details": {
+        "cached_tokens": 286
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"risk-review\",\n  \"rule_id\": \"unrecognized\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "risk-review",
+      "rule_id": "unrecognized"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 7136,
+  "retrieval_ns": 8911583,
+  "latency_ms": 7145,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "card_payment_not_recognised",
+      "answer": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      },
+      "latency_ns": 6814250
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "card_payment_not_recognised",
+      "answer": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      },
+      "latency_ns": 8921083
+    },
+    "keyword_rules": {
+      "intent": "card_payment_not_recognised",
+      "answer": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      },
+      "latency_ns": 109292
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "There is a fraudulent payment!",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "I've never been to that store.  That's a fraudulent charge.",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "The App shows a fraudulent payment made on my account.",
+      "category": "card_payment_not_recognised"
+    }
+  ],
+  "finished_at": "2026-10-20T15:18:13.326544+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

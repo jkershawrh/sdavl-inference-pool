@@ -1,0 +1,58 @@
+{
+  "case_id": "policy-f53406e6d908fb4c98c7bb02",
+  "message_id": "banking-4a0b17c6e9dc67cb1bad",
+  "policy_version": "standard-v1",
+  "input_sha256": "f53406e6d908fb4c98c7bb027de5687595c333f5576fcf5fd4f4e3ee6fbd71d8",
+  "model": {
+    "status": "unrun",
+    "reason": "transport_ValueError"
+  },
+  "model_calls": 0,
+  "inference_latency_ms": 0,
+  "retrieval_ns": 4889666,
+  "latency_ms": 0,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "card_payment_not_recognised",
+      "answer": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      },
+      "latency_ns": 3466167
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "card_payment_not_recognised",
+      "answer": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      },
+      "latency_ns": 4904666
+    },
+    "keyword_rules": {
+      "intent": "review",
+      "answer": {
+        "queue": "review",
+        "rule_id": "unresolved"
+      },
+      "latency_ns": 47708
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "There has been a payment  in the App that has not be done by me.",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "I think there's a purchase at a store that I didn't go to.",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "Just today there was a purchase on my card that wasn't done by me. Can this be reversed and my card be frozen? I can't have this continue!",
+      "category": "card_payment_not_recognised"
+    }
+  ],
+  "finished_at": "2026-10-20T15:28:53.123817+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

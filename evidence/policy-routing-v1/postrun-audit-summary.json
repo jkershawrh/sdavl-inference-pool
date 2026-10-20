@@ -1,0 +1,82 @@
+{
+  "schema_version": "policy-routing-audit/v1",
+  "audited_at": "2026-10-20T15:30:08.717163+00:00",
+  "all_checks_passed": true,
+  "checks": {
+    "signature": true,
+    "committed_plan": true,
+    "source_bytes": true,
+    "protocol_bytes": true,
+    "packet_and_references": true,
+    "artifact_manifest": true,
+    "original_source_hashes": true,
+    "training_986_original": true,
+    "prospective_fresh_selection": true,
+    "separate_reference_oracle": true,
+    "prior_training_disjoint": true,
+    "balanced_original_intents": true,
+    "policy_grid_744": true,
+    "all_120_scenarios": true,
+    "requests_and_input_bindings": true,
+    "timestamps_serial_expiry": true,
+    "reported_model_and_budget": true,
+    "zero_actions_and_single_attempt": true,
+    "baseline_decisions_within_deadline": true,
+    "60_complete_message_pairs": true,
+    "model_scores": true,
+    "comparison_word_char_tfidf_linear_svc": true,
+    "comparison_word_char_tfidf_nearest_neighbor": true,
+    "comparison_keyword_rules": true,
+    "gates": true
+  },
+  "model_correct": 52,
+  "model_complete_pairs": 18,
+  "comparisons": {
+    "word_char_tfidf_linear_svc": {
+      "correct": 116,
+      "complete_pairs": 58,
+      "model_only_complete_pairs": 0,
+      "baseline_only_complete_pairs": 40,
+      "net_complete_pair_gain": -40,
+      "one_sided_p": 1.0
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "correct": 112,
+      "complete_pairs": 56,
+      "model_only_complete_pairs": 0,
+      "baseline_only_complete_pairs": 38,
+      "net_complete_pair_gain": -38,
+      "one_sided_p": 1.0
+    },
+    "keyword_rules": {
+      "correct": 72,
+      "complete_pairs": 36,
+      "model_only_complete_pairs": 11,
+      "baseline_only_complete_pairs": 29,
+      "net_complete_pair_gain": -18,
+      "one_sided_p": 0.9988892831133853
+    }
+  },
+  "resources": {
+    "baseline_fit_ms": 167,
+    "model_workflow_p95_ms": 10494,
+    "baseline_p95_ms": {
+      "word_char_tfidf_linear_svc": 109.919001,
+      "word_char_tfidf_nearest_neighbor": 134.638459,
+      "keyword_rules": 0.409875
+    },
+    "tokens": {
+      "prompt_tokens": 87624,
+      "completion_tokens": 2268,
+      "total_tokens": 89892
+    },
+    "limitations": "Local baseline vs remote API. No equal-hardware cost, provider utilization, reviewer effort or ROI measurement."
+  },
+  "script_sha256": "bbf75b0696e2d3c30bc79e70f4c67d48ffb27c9756aba85e628ec3f26cd19ec1",
+  "inference_calls": 0,
+  "workload_actions": 0,
+  "production_qualified": false,
+  "scope": "Offline recomputation of locally retained evidence. Authored policy/context references are not independent production outcomes; no independent provider attestation.",
+  "full_producer_artifact_sha256": "c528c482e9a302230c3ade7641bcdb548246fa6c1a94e8ef08ed3a29b9caf9bf",
+  "full_producer_artifact": "https://github.com/jkershawrh/governed-agent-fabric/blob/main/evidence/policy-routing-v1/postrun-audit.json"
+}

@@ -1,0 +1,58 @@
+{
+  "case_id": "policy-ef1cf3ac3e65f2f409c0b6a3",
+  "message_id": "banking-c6b886df19349fc04c11",
+  "policy_version": "standard-v1",
+  "input_sha256": "ef1cf3ac3e65f2f409c0b6a35aa927ade079a87c7509cbe4bc0292d59068e65f",
+  "model": {
+    "status": "unrun",
+    "reason": "transport_ValueError"
+  },
+  "model_calls": 0,
+  "inference_latency_ms": 0,
+  "retrieval_ns": 10698417,
+  "latency_ms": 0,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "Refund_not_showing_up",
+      "answer": {
+        "queue": "refund-tracing",
+        "rule_id": "default-refund-missing"
+      },
+      "latency_ns": 11222833
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "Refund_not_showing_up",
+      "answer": {
+        "queue": "refund-tracing",
+        "rule_id": "default-refund-missing"
+      },
+      "latency_ns": 10715792
+    },
+    "keyword_rules": {
+      "intent": "Refund_not_showing_up",
+      "answer": {
+        "queue": "refund-tracing",
+        "rule_id": "default-refund-missing"
+      },
+      "latency_ns": 68750
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "A while ago i requested a refund from a seller. I keep checking my statement but I have not been refunded yet. I'm confused why i haven't gotten my money back yet but I need your help getting it please.",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "I keep checking my statements but nothing shows up. I requested a refund a long time ago but seems it's not reaching my account for some reason. Would you please help me get the money back from the seller.",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "I keep checking my statements but nothing shows up! I requested a refund a long time ago but seems it's not reaching my account for some reason. Can you please help me get the money back from the seller for me",
+      "category": "Refund_not_showing_up"
+    }
+  ],
+  "finished_at": "2026-10-20T15:28:53.040839+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

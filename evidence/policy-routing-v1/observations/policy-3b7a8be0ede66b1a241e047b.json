@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-3b7a8be0ede66b1a241e047b",
+  "message_id": "banking-078308c5356f172e3e9f",
+  "policy_version": "standard-v1",
+  "input_sha256": "3b7a8be0ede66b1a241e047bc411c9c2809540eb60ba45f59214975214357a08",
+  "model": {
+    "usage": {
+      "completion_tokens": 21,
+      "prompt_tokens": 813,
+      "total_tokens": 834,
+      "prompt_tokens_details": {
+        "cached_tokens": 254
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"payment-status\",\n  \"rule_id\": \"default-pending\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "payment-status",
+      "rule_id": "default-pending"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 7368,
+  "retrieval_ns": 36978959,
+  "latency_ms": 7405,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "pending_card_payment",
+      "answer": {
+        "queue": "priority-review",
+        "rule_id": "priority-customer"
+      },
+      "latency_ns": 27254584
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "pending_card_payment",
+      "answer": {
+        "queue": "priority-review",
+        "rule_id": "priority-customer"
+      },
+      "latency_ns": 36990918
+    },
+    "keyword_rules": {
+      "intent": "pending_card_payment",
+      "answer": {
+        "queue": "priority-review",
+        "rule_id": "priority-customer"
+      },
+      "latency_ns": 1400208
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "A payment is pending",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "Card payment still pending.",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "Why is my card payment pending?",
+      "category": "pending_card_payment"
+    }
+  ],
+  "finished_at": "2026-10-20T15:18:35.673064+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

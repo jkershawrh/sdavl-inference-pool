@@ -1,0 +1,68 @@
+{
+  "case_id": "policy-6d942601d3e720fb2aecc5a5",
+  "message_id": "banking-c1ceff4ff3a9a5b117f9",
+  "policy_version": "accelerated-v2",
+  "input_sha256": "6d942601d3e720fb2aecc5a52f02312b6c34f3549f43dc28a6aa218c693d196e",
+  "model": {
+    "usage": {
+      "completion_tokens": 24,
+      "prompt_tokens": 889,
+      "total_tokens": 913,
+      "prompt_tokens_details": {
+        "cached_tokens": 296
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"refund-tracing\",\n  \"rule_id\": \"aging-refund-missing\"\n}",
+    "status": "invalid_proposal"
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 7336,
+  "retrieval_ns": 7366625,
+  "latency_ms": 7344,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "Refund_not_showing_up",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-refund-missing"
+      },
+      "latency_ns": 6455834
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "Refund_not_showing_up",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-refund-missing"
+      },
+      "latency_ns": 7374375
+    },
+    "keyword_rules": {
+      "intent": "Refund_not_showing_up",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-refund-missing"
+      },
+      "latency_ns": 47626
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "Are the funds I requested from a merchant a few days ago in my account? I do not see them.",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "I requested a refund from a merchant but don't see the money in my account.  Are you able to check with the merchant or process the refund manually?",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "I requested a refund but am unable to see it in my account. Why is that?",
+      "category": "Refund_not_showing_up"
+    }
+  ],
+  "finished_at": "2026-10-20T15:21:21.440469+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

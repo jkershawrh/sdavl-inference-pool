@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-6da3a5ad452b9af82650c18e",
+  "message_id": "banking-06a9057a2454b7481f22",
+  "policy_version": "standard-v1",
+  "input_sha256": "6da3a5ad452b9af82650c18e584ae3a4dac144367f574108ed17f7205daab034",
+  "model": {
+    "usage": {
+      "completion_tokens": 21,
+      "prompt_tokens": 844,
+      "total_tokens": 865,
+      "prompt_tokens_details": {
+        "cached_tokens": 292
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"payment-status\",\n  \"rule_id\": \"default-pending\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "payment-status",
+      "rule_id": "default-pending"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 7230,
+  "retrieval_ns": 2090333,
+  "latency_ms": 7233,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "pending_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-pending"
+      },
+      "latency_ns": 1469959
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "pending_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-pending"
+      },
+      "latency_ns": 2099791
+    },
+    "keyword_rules": {
+      "intent": "pending_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-pending"
+      },
+      "latency_ns": 28666
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I bought some things in the morning but the payment shows as pending",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "Why is the payment showing as pending from things I bought this morning?",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "I got some items this morning but the payment says pending",
+      "category": "pending_card_payment"
+    }
+  ],
+  "finished_at": "2026-10-20T15:21:28.678156+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

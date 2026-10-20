@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-70fccccf19e3246613af44b7",
+  "message_id": "banking-71ce6d16f92b770d963d",
+  "policy_version": "accelerated-v2",
+  "input_sha256": "70fccccf19e3246613af44b71991306550b1e32ff9fa9f2bd01493088e627b45",
+  "model": {
+    "usage": {
+      "completion_tokens": 20,
+      "prompt_tokens": 853,
+      "total_tokens": 873,
+      "prompt_tokens_details": {
+        "cached_tokens": 255
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"risk-review\",\n  \"rule_id\": \"unrecognized\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "risk-review",
+      "rule_id": "unrecognized"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 7010,
+  "retrieval_ns": 5642167,
+  "latency_ms": 7016,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "card_payment_not_recognised",
+      "answer": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      },
+      "latency_ns": 5045167
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "card_payment_not_recognised",
+      "answer": {
+        "queue": "risk-review",
+        "rule_id": "unrecognized"
+      },
+      "latency_ns": 5650833
+    },
+    "keyword_rules": {
+      "intent": "review",
+      "answer": {
+        "queue": "review",
+        "rule_id": "unresolved"
+      },
+      "latency_ns": 45583
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "There is a payment in the app I did not make",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "I have a charge I did not make.",
+      "category": "card_payment_not_recognised"
+    },
+    {
+      "text": "I just checked my account on the App and there is a payment on there that I did not make.",
+      "category": "card_payment_not_recognised"
+    }
+  ],
+  "finished_at": "2026-10-20T15:21:56.444979+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

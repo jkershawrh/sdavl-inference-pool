@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-c97a124cd05ab0f412125de0",
+  "message_id": "banking-e38d49462b674d427fe4",
+  "policy_version": "accelerated-v2",
+  "input_sha256": "c97a124cd05ab0f412125de037d6ccb08093acb265d04073f20e16553b17f74c",
+  "model": {
+    "usage": {
+      "completion_tokens": 21,
+      "prompt_tokens": 823,
+      "total_tokens": 844,
+      "prompt_tokens_details": {
+        "cached_tokens": 253
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"payment-status\",\n  \"rule_id\": \"default-pending\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "payment-status",
+      "rule_id": "default-pending"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 7707,
+  "retrieval_ns": 69080792,
+  "latency_ms": 7777,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "pending_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-pending"
+      },
+      "latency_ns": 63651791
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "pending_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-pending"
+      },
+      "latency_ns": 69170625
+    },
+    "keyword_rules": {
+      "intent": "pending_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-pending"
+      },
+      "latency_ns": 108708
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "Why are my payments not working and show pending?",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "Is there a reason my payments are pending?",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "Why is my purchase showing as pending?",
+      "category": "pending_card_payment"
+    }
+  ],
+  "finished_at": "2026-10-20T15:28:00.342037+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

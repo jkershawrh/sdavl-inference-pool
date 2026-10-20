@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-1851d219d918c274b58a8c63",
+  "message_id": "banking-e069b7213ee599657fea",
+  "policy_version": "accelerated-v2",
+  "input_sha256": "1851d219d918c274b58a8c6371e818caaec9f092b6b7876418e605eceb50e40f",
+  "model": {
+    "usage": {
+      "completion_tokens": 21,
+      "prompt_tokens": 823,
+      "total_tokens": 844,
+      "prompt_tokens_details": {
+        "cached_tokens": 253
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"payment-status\",\n  \"rule_id\": \"default-pending\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "payment-status",
+      "rule_id": "default-pending"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 7741,
+  "retrieval_ns": 7975917,
+  "latency_ms": 7749,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "pending_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-pending"
+      },
+      "latency_ns": 6855042
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "pending_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-pending"
+      },
+      "latency_ns": 7987375
+    },
+    "keyword_rules": {
+      "intent": "pending_card_payment",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-pending"
+      },
+      "latency_ns": 56792
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "What does it mean if my payment is pending?",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "What does it mean when a payment is pending?",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "What does pending payment mean?",
+      "category": "pending_card_payment"
+    }
+  ],
+  "finished_at": "2026-10-20T15:16:52.979128+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

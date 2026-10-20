@@ -1,0 +1,26 @@
+{
+  "schema_version": "policy-routing-baseline-replay/v1",
+  "recorded_at": "2026-10-20T15:30:30.560195+00:00",
+  "source_pin": {
+    "revision": "5871152c2cfaa8cfabe65b328ef3d63f60c58d89",
+    "sha256": {
+      "sdavl/policy_routing.py": "6f3664f0d0e51a7ba4a9c702d9662d5427c95d8b5d43872dba0bb342e94384de",
+      "sdavl/support_routing.py": "853f06821028f68cbab6f2653e9d9e8568b5f5743e9d7668ad38f0228f7c994a",
+      "sdavl/portable_transport.py": "060bfd93a9801a86c44faf1dab4f4eefa643e4353e2a4fd8cb4bfada9635d438",
+      "requirements.txt": "39495d584131dafc9e58d104453937241a0458d7ff828b3953000148a3aff7c1",
+      "requirements-support-routing.txt": "feb509720f0e917289390478c300e3e30e2fb081bdcbef6d1d814f47f6e00587",
+      "contracts/policy-routing-v1.json": "49ca07e472b7308a07bdefe3756b1cf510672ff6b971114c2728ce4b8d5c4d63",
+      "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53"
+    }
+  },
+  "packet_sha256": "0db1add8cb6fa0552176e520990734268bf0639aac53c46afc689cfcf39ba073",
+  "observations_summary_sha256": "2c4779ba573760de1709385827379b46856e2d10c6aa580fde5ff9ae77934b1b",
+  "script_sha256": "8e018b2079769778c7e6888d610e4b6a0be046c33ea5d4022720f3b5ba641b15",
+  "cases": 120,
+  "prediction_and_decision_matches": 360,
+  "retrieval_matches": 120,
+  "inference_calls": 0,
+  "workload_actions": 0,
+  "production_qualified": false,
+  "scope": "Replay of the same frozen local deterministic implementation; the producer audit independently checks source labels, policy references and scoring."
+}

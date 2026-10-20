@@ -1,0 +1,68 @@
+{
+  "case_id": "policy-5ecfad262551dab040ac338b",
+  "message_id": "banking-b07ca69fd7215e45052d",
+  "policy_version": "accelerated-v2",
+  "input_sha256": "5ecfad262551dab040ac338bbc35338067360b71e7599e78613299203b6a0581",
+  "model": {
+    "usage": {
+      "completion_tokens": 24,
+      "prompt_tokens": 909,
+      "total_tokens": 933,
+      "prompt_tokens_details": {
+        "cached_tokens": 291
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"refund-tracing\",\n  \"rule_id\": \"aging-refund-missing\"\n}",
+    "status": "invalid_proposal"
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 7642,
+  "retrieval_ns": 35686417,
+  "latency_ms": 7678,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "Refund_not_showing_up",
+      "answer": {
+        "queue": "priority-review",
+        "rule_id": "priority-customer"
+      },
+      "latency_ns": 15732209
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "Refund_not_showing_up",
+      "answer": {
+        "queue": "priority-review",
+        "rule_id": "priority-customer"
+      },
+      "latency_ns": 35695917
+    },
+    "keyword_rules": {
+      "intent": "request_refund",
+      "answer": {
+        "queue": "priority-review",
+        "rule_id": "priority-customer"
+      },
+      "latency_ns": 66792
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I requested a refund but can't see it.",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "I requested a refund from a seller a while ago, but when I check my statements it doesn't show up. Can you help me get my refund.",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "I've been checking my statement to see if I've received a refund I requested from a seller a while ago has arrived. But it has not. This should have come back to me already. Can you help me figure out why it's not here and get my money back?",
+      "category": "Refund_not_showing_up"
+    }
+  ],
+  "finished_at": "2026-10-20T15:20:29.521686+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

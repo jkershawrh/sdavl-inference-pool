@@ -1,0 +1,68 @@
+{
+  "case_id": "policy-995c4ac387426b1736872550",
+  "message_id": "banking-1792fa3c75551940892c",
+  "policy_version": "accelerated-v2",
+  "input_sha256": "995c4ac387426b173687255095af612c7dd8ae578bdb587aa6802fc8fdfdfa86",
+  "model": {
+    "usage": {
+      "completion_tokens": 24,
+      "prompt_tokens": 840,
+      "total_tokens": 864,
+      "prompt_tokens_details": {
+        "cached_tokens": 254
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"refund-tracing\",\n  \"rule_id\": \"aging-refund-missing\"\n}",
+    "status": "invalid_proposal"
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 7417,
+  "retrieval_ns": 311468417,
+  "latency_ms": 7729,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "Refund_not_showing_up",
+      "answer": {
+        "queue": "refund-tracing",
+        "rule_id": "default-refund-missing"
+      },
+      "latency_ns": 109919001
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "Refund_not_showing_up",
+      "answer": {
+        "queue": "refund-tracing",
+        "rule_id": "default-refund-missing"
+      },
+      "latency_ns": 311485084
+    },
+    "keyword_rules": {
+      "intent": "Refund_not_showing_up",
+      "answer": {
+        "queue": "refund-tracing",
+        "rule_id": "default-refund-missing"
+      },
+      "latency_ns": 21981834
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "The refund isn't appearing in my account",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "my refund has not hit my account yet",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "My refund has not shown up in my account.   Where is it?",
+      "category": "Refund_not_showing_up"
+    }
+  ],
+  "finished_at": "2026-10-20T15:23:46.347263+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

@@ -1,0 +1,68 @@
+{
+  "case_id": "policy-1d00c1b8b5532fddeb7f041c",
+  "message_id": "banking-6cac2765c9a358fccf82",
+  "policy_version": "standard-v1",
+  "input_sha256": "1d00c1b8b5532fddeb7f041c943f244f2964c39048249f30644bb68d409118a7",
+  "model": {
+    "usage": {
+      "completion_tokens": 24,
+      "prompt_tokens": 982,
+      "total_tokens": 1006,
+      "prompt_tokens_details": {
+        "cached_tokens": 329
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"refund-tracing\",\n  \"rule_id\": \"aging-refund-missing\"\n}",
+    "status": "invalid_proposal"
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 8060,
+  "retrieval_ns": 5989417,
+  "latency_ms": 8066,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "Refund_not_showing_up",
+      "answer": {
+        "queue": "refund-tracing",
+        "rule_id": "default-refund-missing"
+      },
+      "latency_ns": 6285708
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "Refund_not_showing_up",
+      "answer": {
+        "queue": "refund-tracing",
+        "rule_id": "default-refund-missing"
+      },
+      "latency_ns": 6001417
+    },
+    "keyword_rules": {
+      "intent": "Refund_not_showing_up",
+      "answer": {
+        "queue": "refund-tracing",
+        "rule_id": "default-refund-missing"
+      },
+      "latency_ns": 58666
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "I keep checking my statements but nothing shows up. I requested a refund a long time ago but seems it's not reaching my account for some reason. Would you please help me get the money back from the seller.",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "I keep checking my statements but nothing shows up.I requested a refund a long time ago but seems like it's not submitting my account for some reason. Can you please help me get the money back from the seller for me",
+      "category": "Refund_not_showing_up"
+    },
+    {
+      "text": "I have checked my statements multiple times, but my refund that I requested a while back is not showing on my account. Is there a reason for this? Can I get some help getting my money back from this transaction?",
+      "category": "Refund_not_showing_up"
+    }
+  ],
+  "finished_at": "2026-10-20T15:17:08.091785+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

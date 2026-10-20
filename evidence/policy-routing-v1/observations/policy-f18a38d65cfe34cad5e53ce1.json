@@ -1,0 +1,58 @@
+{
+  "case_id": "policy-f18a38d65cfe34cad5e53ce1",
+  "message_id": "banking-75b242be5e1f996fa623",
+  "policy_version": "standard-v1",
+  "input_sha256": "f18a38d65cfe34cad5e53ce124ac8eef59187ec5c31bd442ef965cfdf80fe2c4",
+  "model": {
+    "status": "unrun",
+    "reason": "transport_ValueError"
+  },
+  "model_calls": 0,
+  "inference_latency_ms": 0,
+  "retrieval_ns": 3583375,
+  "latency_ms": 0,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "request_refund",
+      "answer": {
+        "queue": "refund-intake",
+        "rule_id": "default-refund-request"
+      },
+      "latency_ns": 2841333
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "request_refund",
+      "answer": {
+        "queue": "refund-intake",
+        "rule_id": "default-refund-request"
+      },
+      "latency_ns": 3597917
+    },
+    "keyword_rules": {
+      "intent": "request_refund",
+      "answer": {
+        "queue": "refund-intake",
+        "rule_id": "default-refund-request"
+      },
+      "latency_ns": 34750
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "Can I get an item refunded?",
+      "category": "request_refund"
+    },
+    {
+      "text": "I would like to get an item refunded",
+      "category": "request_refund"
+    },
+    {
+      "text": "Can I get a refund on an item?",
+      "category": "request_refund"
+    }
+  ],
+  "finished_at": "2026-10-20T15:28:53.096390+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

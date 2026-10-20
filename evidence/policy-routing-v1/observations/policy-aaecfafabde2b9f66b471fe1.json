@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-aaecfafabde2b9f66b471fe1",
+  "message_id": "banking-078308c5356f172e3e9f",
+  "policy_version": "accelerated-v2",
+  "input_sha256": "aaecfafabde2b9f66b471fe1b90768cabe565fa2070eff7007c42d600204df8a",
+  "model": {
+    "usage": {
+      "completion_tokens": 21,
+      "prompt_tokens": 813,
+      "total_tokens": 834,
+      "prompt_tokens_details": {
+        "cached_tokens": 253
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"payment-status\",\n  \"rule_id\": \"default-pending\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "payment-status",
+      "rule_id": "default-pending"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 8936,
+  "retrieval_ns": 14082541,
+  "latency_ms": 8951,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "pending_card_payment",
+      "answer": {
+        "queue": "priority-review",
+        "rule_id": "priority-customer"
+      },
+      "latency_ns": 12503041
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "pending_card_payment",
+      "answer": {
+        "queue": "priority-review",
+        "rule_id": "priority-customer"
+      },
+      "latency_ns": 14097916
+    },
+    "keyword_rules": {
+      "intent": "pending_card_payment",
+      "answer": {
+        "queue": "priority-review",
+        "rule_id": "priority-customer"
+      },
+      "latency_ns": 79084
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "A payment is pending",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "Card payment still pending.",
+      "category": "pending_card_payment"
+    },
+    {
+      "text": "Why is my card payment pending?",
+      "category": "pending_card_payment"
+    }
+  ],
+  "finished_at": "2026-10-20T15:25:15.507034+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

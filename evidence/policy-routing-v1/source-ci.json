@@ -1,0 +1,8 @@
+{
+  "observed_at": "2026-10-20T15:07:36.506172+00:00",
+  "head_sha": "5871152c2cfaa8cfabe65b328ef3d63f60c58d89",
+  "status": "completed",
+  "conclusion": "success",
+  "url": "https://github.com/jkershawrh/sdavl-inference-pool/actions/runs/39445368200",
+  "scope": "Exact consumer source before fresh policy-routing measurement"
+}

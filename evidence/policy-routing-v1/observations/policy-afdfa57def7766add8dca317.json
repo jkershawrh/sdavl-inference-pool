@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-afdfa57def7766add8dca317",
+  "message_id": "banking-3f8aebe7dc6eb70c6377",
+  "policy_version": "accelerated-v2",
+  "input_sha256": "afdfa57def7766add8dca3171799cb5bbf2c15113e6acabdf404ea82a0c3a197",
+  "model": {
+    "usage": {
+      "completion_tokens": 23,
+      "prompt_tokens": 837,
+      "total_tokens": 860,
+      "prompt_tokens_details": {
+        "cached_tokens": 252
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"refund-intake\",\n  \"rule_id\": \"default-refund-request\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "refund-intake",
+      "rule_id": "default-refund-request"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 10042,
+  "retrieval_ns": 115634959,
+  "latency_ms": 10158,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "request_refund",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-refund-request"
+      },
+      "latency_ns": 103573042
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "request_refund",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-refund-request"
+      },
+      "latency_ns": 115651834
+    },
+    "keyword_rules": {
+      "intent": "request_refund",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-refund-request"
+      },
+      "latency_ns": 94708
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "Am I able to get a refund for something I bought?",
+      "category": "request_refund"
+    },
+    {
+      "text": "How do I get a refund for something I bought?",
+      "category": "request_refund"
+    },
+    {
+      "text": "tell me how to get a refund for something I bought.",
+      "category": "request_refund"
+    }
+  ],
+  "finished_at": "2026-10-20T15:25:57.323008+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

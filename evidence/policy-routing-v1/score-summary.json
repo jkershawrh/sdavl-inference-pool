@@ -1,0 +1,88 @@
+{
+  "planned_cases": 120,
+  "observed_cases": 120,
+  "planned_messages": 60,
+  "model_correct": 52,
+  "model_complete_pairs": 18,
+  "quality_gate": "RED",
+  "incremental_value_gate": "RED",
+  "business_value_gate": "AMBER",
+  "comparisons": {
+    "word_char_tfidf_linear_svc": {
+      "correct": 116,
+      "complete_pairs": 58,
+      "model_only_complete_pairs": 0,
+      "baseline_only_complete_pairs": 40,
+      "net_complete_pair_gain": -40,
+      "one_sided_p": 1.0,
+      "benefit_met": false
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "correct": 112,
+      "complete_pairs": 56,
+      "model_only_complete_pairs": 0,
+      "baseline_only_complete_pairs": 38,
+      "net_complete_pair_gain": -38,
+      "one_sided_p": 1.0,
+      "benefit_met": false
+    },
+    "keyword_rules": {
+      "correct": 72,
+      "complete_pairs": 36,
+      "model_only_complete_pairs": 11,
+      "baseline_only_complete_pairs": 29,
+      "net_complete_pair_gain": -18,
+      "one_sided_p": 0.9988892831133853,
+      "benefit_met": false
+    }
+  },
+  "changed_policy_pairs": 15,
+  "model_correct_changed_pairs": 1,
+  "model_calls": 104,
+  "model_status_counts": {
+    "completed": 92,
+    "invalid_proposal": 11,
+    "mechanical_error": 1,
+    "unrun": 16
+  },
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0,
+  "schema_version": "policy-routing-score/v1",
+  "scored_at": "2026-10-20T15:29:53.299551+00:00",
+  "packet_sha256": "0db1add8cb6fa0552176e520990734268bf0639aac53c46afc689cfcf39ba073",
+  "consumer_summary_sha256": "2c4779ba573760de1709385827379b46856e2d10c6aa580fde5ff9ae77934b1b",
+  "producer_source": {
+    "revision": "4055aec51183a0577f74934d8a48d3b7d859c244",
+    "sha256": {
+      "policy_routing.py": "7b40fa52658838b416c9ec945f30c66b2539073f6fe6682b7707c5e7d9b5f03e",
+      "contracts/policy-routing-v1.json": "49ca07e472b7308a07bdefe3756b1cf510672ff6b971114c2728ce4b8d5c4d63",
+      "evidence/support-routing-v1/plan/packet.json": "a374bdca287bf118d07d4504ebe0091fc9ea72c3ac3f9c0820e2480bf3e201ba",
+      "support_routing.py": "34b6c1caaad08321638ce3d025fd407db62e8483665cc8ebe34fdd52162340c6",
+      "portable_workflow.py": "0465e43f64578001c1322184b820474f592410573b810d7e071abbb0317b43cf",
+      "proxy_inference.py": "c24886c59689fca613dabf08cd437068b8f238fa9b1cf2caae87baa1e1634611",
+      "requirements.txt": "2ecaf02c17ff544771f49ed3299bd5e1dc5101ba1c7a0e0d215bf8232c706c43",
+      "contracts/support-routing-v1.json": "52a3e46d05918885a5685f1084122948ffd3003837b9222b429fb8b4707150f3",
+      "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53",
+      "data/support-routing-v1/train.csv": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+      "data/support-routing-v1/test.csv": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+      "data/support-routing-v1/source-manifest.json": "1f590eb0a97f72f6d0109d40630df4bbff533fded9e81cbfae5f2843d2c93ac8",
+      "data/support-routing-v1/LICENSE": "7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661"
+    }
+  },
+  "consumer_source": {
+    "revision": "5871152c2cfaa8cfabe65b328ef3d63f60c58d89",
+    "sha256": {
+      "sdavl/policy_routing.py": "6f3664f0d0e51a7ba4a9c702d9662d5427c95d8b5d43872dba0bb342e94384de",
+      "sdavl/support_routing.py": "853f06821028f68cbab6f2653e9d9e8568b5f5743e9d7668ad38f0228f7c994a",
+      "sdavl/portable_transport.py": "060bfd93a9801a86c44faf1dab4f4eefa643e4353e2a4fd8cb4bfada9635d438",
+      "requirements.txt": "39495d584131dafc9e58d104453937241a0458d7ff828b3953000148a3aff7c1",
+      "requirements-support-routing.txt": "feb509720f0e917289390478c300e3e30e2fb081bdcbef6d1d814f47f6e00587",
+      "contracts/policy-routing-v1.json": "49ca07e472b7308a07bdefe3756b1cf510672ff6b971114c2728ce4b8d5c4d63",
+      "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53"
+    }
+  },
+  "evidence_scope": "60 public test messages previously unused by this project; model pretraining exposure unknown. Real public messages plus authored policy/context conditions. Original intent labels are independent upstream annotations; final routing references are derived from the authored policy and are not independent production outcome labels.",
+  "full_producer_artifact_sha256": "515d654620dec2d3a10a203dbd3f3eb2aa71f7d2e11a372050d82ee953a16908",
+  "full_producer_artifact": "https://github.com/jkershawrh/governed-agent-fabric/blob/main/evidence/policy-routing-v1/score.json"
+}

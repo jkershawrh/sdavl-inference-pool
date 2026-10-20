@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-2f94536c7294ae9187f87a49",
+  "message_id": "banking-75b242be5e1f996fa623",
+  "policy_version": "accelerated-v2",
+  "input_sha256": "2f94536c7294ae9187f87a49ff151a8d0f9b7904435fbd7a3a9b95d47d79c361",
+  "model": {
+    "usage": {
+      "completion_tokens": 23,
+      "prompt_tokens": 819,
+      "total_tokens": 842,
+      "prompt_tokens_details": {
+        "cached_tokens": 252
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"refund-intake\",\n  \"rule_id\": \"default-refund-request\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "refund-intake",
+      "rule_id": "default-refund-request"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 7698,
+  "retrieval_ns": 3388792,
+  "latency_ms": 7702,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "request_refund",
+      "answer": {
+        "queue": "refund-intake",
+        "rule_id": "default-refund-request"
+      },
+      "latency_ns": 2744292
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "request_refund",
+      "answer": {
+        "queue": "refund-intake",
+        "rule_id": "default-refund-request"
+      },
+      "latency_ns": 3401959
+    },
+    "keyword_rules": {
+      "intent": "request_refund",
+      "answer": {
+        "queue": "refund-intake",
+        "rule_id": "default-refund-request"
+      },
+      "latency_ns": 36334
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "Can I get an item refunded?",
+      "category": "request_refund"
+    },
+    {
+      "text": "I would like to get an item refunded",
+      "category": "request_refund"
+    },
+    {
+      "text": "Can I get a refund on an item?",
+      "category": "request_refund"
+    }
+  ],
+  "finished_at": "2026-10-20T15:17:31.313568+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

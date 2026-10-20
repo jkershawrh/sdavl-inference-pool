@@ -1,0 +1,72 @@
+{
+  "case_id": "policy-574b462fce024903e2793c16",
+  "message_id": "banking-bd72861bf5edbc349243",
+  "policy_version": "accelerated-v2",
+  "input_sha256": "574b462fce024903e2793c1628a1b85581f1d780562ff3a0c634e1c0d5a34436",
+  "model": {
+    "usage": {
+      "completion_tokens": 23,
+      "prompt_tokens": 829,
+      "total_tokens": 852,
+      "prompt_tokens_details": {
+        "cached_tokens": 253
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "raw_content": "{\n  \"queue\": \"payment-investigation\",\n  \"rule_id\": \"default-duplicate\"\n}",
+    "status": "completed",
+    "answer": {
+      "queue": "payment-investigation",
+      "rule_id": "default-duplicate"
+    }
+  },
+  "model_calls": 1,
+  "inference_latency_ms": 6713,
+  "retrieval_ns": 6100791,
+  "latency_ms": 6720,
+  "baselines": {
+    "word_char_tfidf_linear_svc": {
+      "intent": "transaction_charged_twice",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-duplicate"
+      },
+      "latency_ns": 4751166
+    },
+    "word_char_tfidf_nearest_neighbor": {
+      "intent": "transaction_charged_twice",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-duplicate"
+      },
+      "latency_ns": 6111624
+    },
+    "keyword_rules": {
+      "intent": "transaction_charged_twice",
+      "answer": {
+        "queue": "specialist-review",
+        "rule_id": "aging-duplicate"
+      },
+      "latency_ns": 53125
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "Why am I being charged for the same thing twice?",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "Why am I being charged again?",
+      "category": "transaction_charged_twice"
+    },
+    {
+      "text": "Why am I being declined?",
+      "category": "declined_card_payment"
+    }
+  ],
+  "finished_at": "2026-10-20T15:19:59.115805+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}
