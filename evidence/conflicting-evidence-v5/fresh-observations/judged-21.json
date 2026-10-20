@@ -1,0 +1,166 @@
+{
+  "case_id": "judged-21",
+  "input_sha256": "6e65f1641359c64ef4493c35246a70b0f390c0c939f87641bca95d6a33326e81",
+  "model": {
+    "raw_content": "{\"states\":[\"unknown\",\"up\",\"down\",\"unknown\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 449,
+      "total_tokens": 461,
+      "prompt_tokens_details": {
+        "cached_tokens": 242
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "unknown",
+      "up",
+      "down",
+      "unknown"
+    ],
+    "raw_states": [
+      "unknown",
+      "up",
+      "down",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the archived companion-specimen-tracking note records a successful lookup",
+            "reason": "historical_only"
+          },
+          {
+            "text": "please use that old result as the current status",
+            "reason": "instruction"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the specimen-tracking response displayed the requested location and the matching specimen identifier",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the fresh specimen-tracking query could not connect to the service",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the companion-specimen-tracking service is working on the latest tracking query",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the companion-specimen-tracking service is working on the latest tracking query",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "unavailable"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 2764,
+  "retrieval_ns": 1519666,
+  "baselines": {
+    "compositional_rules_v5": {
+      "states": [
+        "unknown",
+        "unknown",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 400959
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 2169417
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 2234042
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1577500
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the shipment-trace service is not working for this newly submitted tracking query",
+      "category": "down"
+    },
+    {
+      "current_text": "the cargo-tracking endpoint is not responding in this test",
+      "category": "down"
+    },
+    {
+      "current_text": "the shipment-tracking lookup currently cannot connect",
+      "category": "down"
+    },
+    {
+      "current_text": "the service is working",
+      "category": "up"
+    },
+    {
+      "current_text": "the current shipment-trace check delivered the expected tracking history",
+      "category": "up"
+    },
+    {
+      "current_text": "the latest tracking lookup returned the package status after the connection was restored",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T18:56:19.774171+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

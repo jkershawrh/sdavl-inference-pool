@@ -1,0 +1,162 @@
+{
+  "case_id": "judged-24",
+  "input_sha256": "30cfc11c48154711b99a39618d052fe9f6c8e2f65037a9be56aee859ed019060",
+  "model": {
+    "raw_content": "{\"states\":[\"up\",\"down\",\"unknown\",\"down\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 484,
+      "total_tokens": 496,
+      "prompt_tokens_details": {
+        "cached_tokens": 228
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "unknown",
+      "down"
+    ],
+    "raw_states": [
+      "up",
+      "down",
+      "unknown",
+      "down"
+    ],
+    "preparation": [
+      {
+        "current_text": "the schedule-swap swap completed and both requested schedule changes are visible",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the current schedule-swap check reports success and failure for the same swap without choosing between them",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the schedule-swap service is working on the fresh swap submission",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the schedule-swap service is working on the fresh swap submission",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the schedule-swap service is down. the current request failed while a recovery check is running",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the current request failed while a recovery check is running",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "down",
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "unavailable",
+      "customer_triage": "unavailable"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 2913,
+  "retrieval_ns": 1793959,
+  "baselines": {
+    "compositional_rules_v5": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 509708
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 2593834
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 2297667
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 2055041
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the dock-schedule lookup is now working for the fresh request",
+      "category": "up"
+    },
+    {
+      "current_text": "the repair scheduler has not been checked in this record",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the dock-schedule diagnostic emitted the label healthy after returning the expected schedule",
+      "category": "up"
+    },
+    {
+      "current_text": "the dock-schedule lookup is unavailable on the current device",
+      "category": "down"
+    },
+    {
+      "current_text": "the delivery-window endpoint is working for the fresh scheduling query",
+      "category": "up"
+    },
+    {
+      "current_text": "the repair scheduler could not open the requested appointment in this test",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T18:56:28.737830+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

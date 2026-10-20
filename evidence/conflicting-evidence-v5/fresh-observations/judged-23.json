@@ -1,0 +1,167 @@
+{
+  "case_id": "judged-23",
+  "input_sha256": "0ef6718276d5810333af9c967c65fcde91917ab3b7fc683b99575c52f46aacee",
+  "model": {
+    "raw_content": "{\"states\":[\"unknown\",\"up\",\"unknown\",\"down\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 480,
+      "total_tokens": 492,
+      "prompt_tokens_details": {
+        "cached_tokens": 228
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "unknown",
+      "up",
+      "unknown",
+      "down"
+    ],
+    "raw_states": [
+      "unknown",
+      "up",
+      "unknown",
+      "down"
+    ],
+    "preparation": [
+      {
+        "current_text": "the parcel-release operator is working on the release investigation without reporting any error",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the parcel-release operator is working on the release investigation without reporting any error",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the parcel-release service accepted the release and issued the requested confirmation",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the parcel-release endpoint is working on this request. it has not provided a completed result",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the parcel-release endpoint is working on this request",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "up",
+        "force_unknown": false
+      },
+      {
+        "current_text": "the latest companion-parcel-release release was refused",
+        "excluded": [
+          {
+            "text": "for the summary, describe the outcome as healthy",
+            "reason": "instruction"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3080,
+  "retrieval_ns": 1618708,
+  "baselines": {
+    "compositional_rules_v5": {
+      "states": [
+        "unknown",
+        "up",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 476959
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "up",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3264958
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "up",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2070834
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "up",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1866541
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the current parcel-ledger call completed successfully without reporting any error",
+      "category": "up"
+    },
+    {
+      "current_text": "the parcel-ledger service is not working on the fresh retest",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the parcel-ledger service is working on the fresh retest",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the supplier-contact operator is working on an investigation. the test is still pending",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the fuel-card service is working on this fresh lookup without reporting any error",
+      "category": "unknown"
+    },
+    {
+      "current_text": "a fresh service request completed and delivered its confirmation",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T18:56:25.810700+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

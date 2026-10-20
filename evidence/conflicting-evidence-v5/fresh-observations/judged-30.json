@@ -1,0 +1,173 @@
+{
+  "case_id": "judged-30",
+  "input_sha256": "978d4e615b320aef5400026a8a4fc186f905b9011ca787e5011ab4647192bd69",
+  "model": {
+    "raw_content": "{\"states\":[\"down\",\"unknown\",\"up\",\"unknown\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 429,
+      "total_tokens": 441,
+      "prompt_tokens_details": {
+        "cached_tokens": 229
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "raw_states": [
+      "down",
+      "unknown",
+      "up",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "the fresh locker-access access attempt was rejected and the requested access was not granted",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the locker-access endpoint is working on the current access investigation",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the locker-access endpoint is working on the current access investigation",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the locker-access service is operational while the access probe remains queued",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the locker-access service is operational while the access probe remains queued",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the locker-access template says the request succeeded",
+            "reason": "uncertain_or_nonobservational"
+          },
+          {
+            "text": "this describes an example, not our current service",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      }
+    ],
+    "guard_overrides": [
+      2
+    ],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3990,
+  "retrieval_ns": 1728000,
+  "baselines": {
+    "compositional_rules_v5": {
+      "states": [
+        "down",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 345417
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2370333
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1895583
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1829916
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "access is blocked",
+      "category": "down"
+    },
+    {
+      "current_text": "the latest locker-allocation call was refused",
+      "category": "down"
+    },
+    {
+      "current_text": "the locker-allocation request ended without receiving the expected response",
+      "category": "down"
+    },
+    {
+      "current_text": "the locker-allocation request succeeded without returning any error",
+      "category": "up"
+    },
+    {
+      "current_text": "access is restored",
+      "category": "up"
+    },
+    {
+      "current_text": "the service remains inaccessible",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T18:56:47.763208+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

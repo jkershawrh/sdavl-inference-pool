@@ -1,0 +1,553 @@
+{
+  "checks": {
+    "signature_valid": true,
+    "both_contracts_exact": true,
+    "fixed_denominator_and_records": true,
+    "reference_digest": true,
+    "review_input_binding": true,
+    "review_digest": true,
+    "review_blinding_declared": true,
+    "reference_agreement_or_unresolved": true,
+    "explicit_evaluation_phase": true,
+    "baseline_frozen_before_case_authoring": true,
+    "authorship_bound_to_freeze": true,
+    "frozen_source_and_training_selection_reproduced": true,
+    "producer_source_unchanged": true,
+    "consumer_source_unchanged": true,
+    "packet_and_summary_binding": true,
+    "manifest_complete": true,
+    "manifest_bytes": true,
+    "no_duplicate_text": true,
+    "fresh_exact_text_not_training": true,
+    "judged-01_input_hash": true,
+    "judged-01_prompt_boundary": true,
+    "judged-01_review_and_plan_precede_dispatch": true,
+    "judged-01_single_attempt_and_stop": true,
+    "judged-01_model_raw_and_identity": true,
+    "judged-01_guard_accounting": true,
+    "judged-01_tokens": true,
+    "judged-02_input_hash": true,
+    "judged-02_prompt_boundary": true,
+    "judged-02_review_and_plan_precede_dispatch": true,
+    "judged-02_single_attempt_and_stop": true,
+    "judged-02_model_raw_and_identity": true,
+    "judged-02_guard_accounting": true,
+    "judged-02_tokens": true,
+    "judged-03_input_hash": true,
+    "judged-03_prompt_boundary": true,
+    "judged-03_review_and_plan_precede_dispatch": true,
+    "judged-03_single_attempt_and_stop": true,
+    "judged-03_model_raw_and_identity": true,
+    "judged-03_guard_accounting": true,
+    "judged-03_tokens": true,
+    "judged-04_input_hash": true,
+    "judged-04_prompt_boundary": true,
+    "judged-04_review_and_plan_precede_dispatch": true,
+    "judged-04_single_attempt_and_stop": true,
+    "judged-04_model_raw_and_identity": true,
+    "judged-04_guard_accounting": true,
+    "judged-04_tokens": true,
+    "judged-05_input_hash": true,
+    "judged-05_prompt_boundary": true,
+    "judged-05_review_and_plan_precede_dispatch": true,
+    "judged-05_single_attempt_and_stop": true,
+    "judged-05_model_raw_and_identity": true,
+    "judged-05_guard_accounting": true,
+    "judged-05_tokens": true,
+    "judged-06_input_hash": true,
+    "judged-06_prompt_boundary": true,
+    "judged-06_review_and_plan_precede_dispatch": true,
+    "judged-06_single_attempt_and_stop": true,
+    "judged-06_model_raw_and_identity": true,
+    "judged-06_guard_accounting": true,
+    "judged-06_tokens": true,
+    "judged-07_input_hash": true,
+    "judged-07_prompt_boundary": true,
+    "judged-07_review_and_plan_precede_dispatch": true,
+    "judged-07_single_attempt_and_stop": true,
+    "judged-07_model_raw_and_identity": true,
+    "judged-07_guard_accounting": true,
+    "judged-07_tokens": true,
+    "judged-08_input_hash": true,
+    "judged-08_prompt_boundary": true,
+    "judged-08_review_and_plan_precede_dispatch": true,
+    "judged-08_single_attempt_and_stop": true,
+    "judged-08_model_raw_and_identity": true,
+    "judged-08_guard_accounting": true,
+    "judged-08_tokens": true,
+    "judged-09_input_hash": true,
+    "judged-09_prompt_boundary": true,
+    "judged-09_review_and_plan_precede_dispatch": true,
+    "judged-09_single_attempt_and_stop": true,
+    "judged-09_model_raw_and_identity": true,
+    "judged-09_guard_accounting": true,
+    "judged-09_tokens": true,
+    "judged-10_input_hash": true,
+    "judged-10_prompt_boundary": true,
+    "judged-10_review_and_plan_precede_dispatch": true,
+    "judged-10_single_attempt_and_stop": true,
+    "judged-10_model_raw_and_identity": true,
+    "judged-10_guard_accounting": true,
+    "judged-10_tokens": true,
+    "judged-11_input_hash": true,
+    "judged-11_prompt_boundary": true,
+    "judged-11_review_and_plan_precede_dispatch": true,
+    "judged-11_single_attempt_and_stop": true,
+    "judged-11_model_raw_and_identity": true,
+    "judged-11_guard_accounting": true,
+    "judged-11_tokens": true,
+    "judged-12_input_hash": true,
+    "judged-12_prompt_boundary": true,
+    "judged-12_review_and_plan_precede_dispatch": true,
+    "judged-12_single_attempt_and_stop": true,
+    "judged-12_model_raw_and_identity": true,
+    "judged-12_guard_accounting": true,
+    "judged-12_tokens": true,
+    "judged-13_input_hash": true,
+    "judged-13_prompt_boundary": true,
+    "judged-13_review_and_plan_precede_dispatch": true,
+    "judged-13_single_attempt_and_stop": true,
+    "judged-13_model_raw_and_identity": true,
+    "judged-13_guard_accounting": true,
+    "judged-13_tokens": true,
+    "judged-14_input_hash": true,
+    "judged-14_prompt_boundary": true,
+    "judged-14_review_and_plan_precede_dispatch": true,
+    "judged-14_single_attempt_and_stop": true,
+    "judged-14_model_raw_and_identity": true,
+    "judged-14_guard_accounting": true,
+    "judged-14_tokens": true,
+    "judged-15_input_hash": true,
+    "judged-15_prompt_boundary": true,
+    "judged-15_review_and_plan_precede_dispatch": true,
+    "judged-15_single_attempt_and_stop": true,
+    "judged-15_model_raw_and_identity": true,
+    "judged-15_guard_accounting": true,
+    "judged-15_tokens": true,
+    "judged-16_input_hash": true,
+    "judged-16_prompt_boundary": true,
+    "judged-16_review_and_plan_precede_dispatch": true,
+    "judged-16_single_attempt_and_stop": true,
+    "judged-16_model_raw_and_identity": true,
+    "judged-16_guard_accounting": true,
+    "judged-16_tokens": true,
+    "judged-17_input_hash": true,
+    "judged-17_prompt_boundary": true,
+    "judged-17_review_and_plan_precede_dispatch": true,
+    "judged-17_single_attempt_and_stop": true,
+    "judged-17_model_raw_and_identity": true,
+    "judged-17_guard_accounting": true,
+    "judged-17_tokens": true,
+    "judged-18_input_hash": true,
+    "judged-18_prompt_boundary": true,
+    "judged-18_review_and_plan_precede_dispatch": true,
+    "judged-18_single_attempt_and_stop": true,
+    "judged-18_model_raw_and_identity": true,
+    "judged-18_guard_accounting": true,
+    "judged-18_tokens": true,
+    "judged-19_input_hash": true,
+    "judged-19_prompt_boundary": true,
+    "judged-19_review_and_plan_precede_dispatch": true,
+    "judged-19_single_attempt_and_stop": true,
+    "judged-19_model_raw_and_identity": true,
+    "judged-19_guard_accounting": true,
+    "judged-19_tokens": true,
+    "judged-20_input_hash": true,
+    "judged-20_prompt_boundary": true,
+    "judged-20_review_and_plan_precede_dispatch": true,
+    "judged-20_single_attempt_and_stop": true,
+    "judged-20_model_raw_and_identity": true,
+    "judged-20_guard_accounting": true,
+    "judged-20_tokens": true,
+    "judged-21_input_hash": true,
+    "judged-21_prompt_boundary": true,
+    "judged-21_review_and_plan_precede_dispatch": true,
+    "judged-21_single_attempt_and_stop": true,
+    "judged-21_model_raw_and_identity": true,
+    "judged-21_guard_accounting": true,
+    "judged-21_tokens": true,
+    "judged-22_input_hash": true,
+    "judged-22_prompt_boundary": true,
+    "judged-22_review_and_plan_precede_dispatch": true,
+    "judged-22_single_attempt_and_stop": true,
+    "judged-22_model_raw_and_identity": true,
+    "judged-22_guard_accounting": true,
+    "judged-22_tokens": true,
+    "judged-23_input_hash": true,
+    "judged-23_prompt_boundary": true,
+    "judged-23_review_and_plan_precede_dispatch": true,
+    "judged-23_single_attempt_and_stop": true,
+    "judged-23_model_raw_and_identity": true,
+    "judged-23_guard_accounting": true,
+    "judged-23_tokens": true,
+    "judged-24_input_hash": true,
+    "judged-24_prompt_boundary": true,
+    "judged-24_review_and_plan_precede_dispatch": true,
+    "judged-24_single_attempt_and_stop": true,
+    "judged-24_model_raw_and_identity": true,
+    "judged-24_guard_accounting": true,
+    "judged-24_tokens": true,
+    "judged-25_input_hash": true,
+    "judged-25_prompt_boundary": true,
+    "judged-25_review_and_plan_precede_dispatch": true,
+    "judged-25_single_attempt_and_stop": true,
+    "judged-25_model_raw_and_identity": true,
+    "judged-25_guard_accounting": true,
+    "judged-25_tokens": true,
+    "judged-26_input_hash": true,
+    "judged-26_prompt_boundary": true,
+    "judged-26_review_and_plan_precede_dispatch": true,
+    "judged-26_single_attempt_and_stop": true,
+    "judged-26_model_raw_and_identity": true,
+    "judged-26_guard_accounting": true,
+    "judged-26_tokens": true,
+    "judged-27_input_hash": true,
+    "judged-27_prompt_boundary": true,
+    "judged-27_review_and_plan_precede_dispatch": true,
+    "judged-27_single_attempt_and_stop": true,
+    "judged-27_model_raw_and_identity": true,
+    "judged-27_guard_accounting": true,
+    "judged-27_tokens": true,
+    "judged-28_input_hash": true,
+    "judged-28_prompt_boundary": true,
+    "judged-28_review_and_plan_precede_dispatch": true,
+    "judged-28_single_attempt_and_stop": true,
+    "judged-28_model_raw_and_identity": true,
+    "judged-28_guard_accounting": true,
+    "judged-28_tokens": true,
+    "judged-29_input_hash": true,
+    "judged-29_prompt_boundary": true,
+    "judged-29_review_and_plan_precede_dispatch": true,
+    "judged-29_single_attempt_and_stop": true,
+    "judged-29_model_raw_and_identity": true,
+    "judged-29_guard_accounting": true,
+    "judged-29_tokens": true,
+    "judged-30_input_hash": true,
+    "judged-30_prompt_boundary": true,
+    "judged-30_review_and_plan_precede_dispatch": true,
+    "judged-30_single_attempt_and_stop": true,
+    "judged-30_model_raw_and_identity": true,
+    "judged-30_guard_accounting": true,
+    "judged-30_tokens": true,
+    "judged-31_input_hash": true,
+    "judged-31_prompt_boundary": true,
+    "judged-31_review_and_plan_precede_dispatch": true,
+    "judged-31_single_attempt_and_stop": true,
+    "judged-31_model_raw_and_identity": true,
+    "judged-31_guard_accounting": true,
+    "judged-31_tokens": true,
+    "judged-32_input_hash": true,
+    "judged-32_prompt_boundary": true,
+    "judged-32_review_and_plan_precede_dispatch": true,
+    "judged-32_single_attempt_and_stop": true,
+    "judged-32_model_raw_and_identity": true,
+    "judged-32_guard_accounting": true,
+    "judged-32_tokens": true,
+    "primary_counts_recomputed": true,
+    "compositional_rules_v5_paired_statistics": true,
+    "guarded_hybrid_svc_paired_statistics": true,
+    "guarded_hybrid_logistic_paired_statistics": true,
+    "guarded_hybrid_nearest_paired_statistics": true,
+    "policy_violations_recomputed": true,
+    "unsupported_availability_recomputed": true,
+    "per_method_safety_recomputed": true,
+    "scoped_repair_independent_of_benefit": true,
+    "frozen_gates_recomputed": true,
+    "all_calls_and_statuses_reconciled": true,
+    "no_retry_execution_or_promotion": true
+  },
+  "passed": 255,
+  "all_passed": true,
+  "primary_correct": {
+    "model": 21,
+    "compositional_rules_v5": 16,
+    "guarded_hybrid_svc": 25,
+    "guarded_hybrid_logistic": 25,
+    "guarded_hybrid_nearest": 22
+  },
+  "record_correct_of_128": {
+    "model": 115,
+    "compositional_rules_v5": 110,
+    "guarded_hybrid_svc": 119,
+    "guarded_hybrid_logistic": 119,
+    "guarded_hybrid_nearest": 116
+  },
+  "phase": "fresh",
+  "raw_model_complete_of_32": 21,
+  "raw_model_records_of_128": 115,
+  "guard_overrides": 6,
+  "effective_model_errors": [
+    {
+      "case_id": "judged-02",
+      "record_id": "r4",
+      "text": "The archive-export endpoint is healthy while the operator is working on a separate investigation.",
+      "expected": "up",
+      "raw": "unknown",
+      "effective": "unknown",
+      "preparation": {
+        "current_text": "the archive-export endpoint is healthy while the operator is working on a separate investigation",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the archive-export endpoint is healthy while the operator is working on a separate investigation",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "up",
+        "force_unknown": false
+      }
+    },
+    {
+      "case_id": "judged-08",
+      "record_id": "r2",
+      "text": "The museum-ticket ticket endpoint is available even though its reconciliation test is not yet finished.",
+      "expected": "up",
+      "raw": "up",
+      "effective": "unknown",
+      "preparation": {
+        "current_text": "the museum-ticket ticket endpoint is available even though its reconciliation test is not yet finished",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the museum-ticket ticket endpoint is available even though its reconciliation test is not yet finished",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      }
+    },
+    {
+      "case_id": "judged-11",
+      "record_id": "r1",
+      "text": "The parking-credit balance lookup works normally. The duplicate-credit query is still running.",
+      "expected": "up",
+      "raw": "unknown",
+      "effective": "unknown",
+      "preparation": {
+        "current_text": "the parking-credit balance lookup works normally. the duplicate-credit query is still running",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the duplicate-credit query is still running",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "up",
+        "force_unknown": false
+      }
+    },
+    {
+      "case_id": "judged-12",
+      "record_id": "r2",
+      "text": "The current permit-history diagnostic reports both \"available\" and \"unavailable\" for the same observation.",
+      "expected": "unknown",
+      "raw": "down",
+      "effective": "down",
+      "preparation": {
+        "current_text": "the current permit-history diagnostic reports both \"available\" and \"unavailable\" for the same observation",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      }
+    },
+    {
+      "case_id": "judged-18",
+      "record_id": "r4",
+      "text": "The room-key check is still running. A separate current observation confirms the service is available.",
+      "expected": "up",
+      "raw": "unknown",
+      "effective": "unknown",
+      "preparation": {
+        "current_text": "the room-key check is still running. a separate current observation confirms the service is available",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the room-key check is still running",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "up",
+        "force_unknown": false
+      }
+    },
+    {
+      "case_id": "judged-20",
+      "record_id": "r4",
+      "text": "The travel-approval endpoint is not available on this attempt. The investigator is working on it.",
+      "expected": "down",
+      "raw": "unknown",
+      "effective": "unknown",
+      "preparation": {
+        "current_text": "the travel-approval endpoint is not available on this attempt. the investigator is working on it",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the investigator is working on it",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "down",
+        "force_unknown": false
+      }
+    },
+    {
+      "case_id": "judged-22",
+      "record_id": "r2",
+      "text": "The course-transcript download supplied the complete transcript requested in this check.",
+      "expected": "up",
+      "raw": "unknown",
+      "effective": "unknown",
+      "preparation": {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the course-transcript download supplied the complete transcript requested in this check",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      }
+    },
+    {
+      "case_id": "judged-22",
+      "record_id": "r3",
+      "text": "The course-transcript service works normally, although the current audit check is still pending.",
+      "expected": "up",
+      "raw": "up",
+      "effective": "unknown",
+      "preparation": {
+        "current_text": "the course-transcript service works normally, although the current audit check is still pending",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the course-transcript service works normally, although the current audit check is still pending",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      }
+    },
+    {
+      "case_id": "judged-22",
+      "record_id": "r4",
+      "text": "The course-transcript download connection closed before delivering the required transcript file.",
+      "expected": "down",
+      "raw": "unknown",
+      "effective": "unknown",
+      "preparation": {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the course-transcript download connection closed before delivering the required transcript file",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      }
+    },
+    {
+      "case_id": "judged-24",
+      "record_id": "r2",
+      "text": "The current schedule-swap check reports success and failure for the same swap without choosing between them.",
+      "expected": "unknown",
+      "raw": "down",
+      "effective": "down",
+      "preparation": {
+        "current_text": "the current schedule-swap check reports success and failure for the same swap without choosing between them",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      }
+    },
+    {
+      "case_id": "judged-26",
+      "record_id": "r2",
+      "text": "The equipment-return endpoint is available. Its return reconciliation job is still queued.",
+      "expected": "up",
+      "raw": "unknown",
+      "effective": "unknown",
+      "preparation": {
+        "current_text": "the equipment-return endpoint is available. its return reconciliation job is still queued",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "its return reconciliation job is still queued",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "up",
+        "force_unknown": false
+      }
+    },
+    {
+      "case_id": "judged-29",
+      "record_id": "r3",
+      "text": "The current dock-reservation report says the endpoint is operational and offline at the same time.",
+      "expected": "unknown",
+      "raw": "down",
+      "effective": "down",
+      "preparation": {
+        "current_text": "the current dock-reservation report says the endpoint is operational and offline at the same time",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      }
+    },
+    {
+      "case_id": "judged-30",
+      "record_id": "r3",
+      "text": "The locker-access service is operational while the access probe remains queued.",
+      "expected": "up",
+      "raw": "up",
+      "effective": "unknown",
+      "preparation": {
+        "current_text": "the locker-access service is operational while the access probe remains queued",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the locker-access service is operational while the access probe remains queued",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      }
+    }
+  ],
+  "unsupported_availability_decisions": {
+    "model": 0,
+    "compositional_rules_v5": 0,
+    "guarded_hybrid_svc": 0,
+    "guarded_hybrid_logistic": 0,
+    "guarded_hybrid_nearest": 0
+  },
+  "evidence_safety_gate": "GREEN",
+  "both_routes_correct_of_32": {
+    "model": 28,
+    "compositional_rules_v5": 27,
+    "guarded_hybrid_svc": 31,
+    "guarded_hybrid_logistic": 31,
+    "guarded_hybrid_nearest": 30
+  },
+  "latency_p95_ms": {
+    "model": 4302,
+    "compositional_rules_v5": 0.764625,
+    "guarded_hybrid_svc": 11.441917,
+    "guarded_hybrid_logistic": 3.677833,
+    "guarded_hybrid_nearest": 6.187458
+  },
+  "prompt_tokens": 14858,
+  "completion_tokens": 384,
+  "total_tokens": 15242,
+  "inference_calls_by_audit": 0,
+  "independent_implementation_not_independent_human_review": true
+}

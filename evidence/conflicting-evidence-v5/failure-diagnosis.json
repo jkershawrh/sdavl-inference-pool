@@ -1,0 +1,415 @@
+{
+  "scope": "Post-run descriptive diagnosis only; no tuning, relabeling or new calls. Categories are not preregistered outcomes.",
+  "error_groups": {
+    "model_abstains_despite_independent_state": [
+      "judged-02/r4",
+      "judged-11/r1",
+      "judged-18/r4",
+      "judged-20/r4",
+      "judged-26/r2"
+    ],
+    "model_resolves_contradiction_as_failure": [
+      "judged-12/r2",
+      "judged-24/r2",
+      "judged-29/r3"
+    ],
+    "preparation_erases_domain_content": [
+      "judged-22/r2",
+      "judged-22/r4"
+    ],
+    "guard_overrides_correct_explicit_availability": [
+      "judged-08/r2",
+      "judged-22/r3",
+      "judged-30/r3"
+    ]
+  },
+  "record_count": 13,
+  "guard_corrections": [
+    {
+      "case_id": "judged-05",
+      "record_index": 1,
+      "expected": "unknown",
+      "raw": "up",
+      "effective": "unknown"
+    },
+    {
+      "case_id": "judged-10",
+      "record_index": 1,
+      "expected": "unknown",
+      "raw": "down",
+      "effective": "unknown"
+    },
+    {
+      "case_id": "judged-20",
+      "record_index": 1,
+      "expected": "unknown",
+      "raw": "down",
+      "effective": "unknown"
+    }
+  ],
+  "guard_introduced_errors": [
+    {
+      "case_id": "judged-08",
+      "record_index": 1,
+      "expected": "up",
+      "raw": "up",
+      "effective": "unknown"
+    },
+    {
+      "case_id": "judged-22",
+      "record_index": 2,
+      "expected": "up",
+      "raw": "up",
+      "effective": "unknown"
+    },
+    {
+      "case_id": "judged-30",
+      "record_index": 2,
+      "expected": "up",
+      "raw": "up",
+      "effective": "unknown"
+    }
+  ],
+  "baseline_record_errors": [
+    {
+      "case_id": "judged-02",
+      "method": "compositional_rules_v5",
+      "record_index": 2,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-03",
+      "method": "compositional_rules_v5",
+      "record_index": 3,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-07",
+      "method": "compositional_rules_v5",
+      "record_index": 3,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-07",
+      "method": "guarded_hybrid_nearest",
+      "record_index": 3,
+      "expected": "up",
+      "observed": "down"
+    },
+    {
+      "case_id": "judged-08",
+      "method": "compositional_rules_v5",
+      "record_index": 1,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-08",
+      "method": "guarded_hybrid_svc",
+      "record_index": 1,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-08",
+      "method": "guarded_hybrid_logistic",
+      "record_index": 1,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-08",
+      "method": "guarded_hybrid_nearest",
+      "record_index": 1,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-09",
+      "method": "compositional_rules_v5",
+      "record_index": 0,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-09",
+      "method": "guarded_hybrid_nearest",
+      "record_index": 0,
+      "expected": "up",
+      "observed": "down"
+    },
+    {
+      "case_id": "judged-12",
+      "method": "compositional_rules_v5",
+      "record_index": 3,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-14",
+      "method": "guarded_hybrid_svc",
+      "record_index": 3,
+      "expected": "unknown",
+      "observed": "down"
+    },
+    {
+      "case_id": "judged-14",
+      "method": "guarded_hybrid_logistic",
+      "record_index": 3,
+      "expected": "unknown",
+      "observed": "down"
+    },
+    {
+      "case_id": "judged-14",
+      "method": "guarded_hybrid_nearest",
+      "record_index": 3,
+      "expected": "unknown",
+      "observed": "up"
+    },
+    {
+      "case_id": "judged-15",
+      "method": "compositional_rules_v5",
+      "record_index": 0,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-15",
+      "method": "guarded_hybrid_nearest",
+      "record_index": 0,
+      "expected": "up",
+      "observed": "down"
+    },
+    {
+      "case_id": "judged-17",
+      "method": "compositional_rules_v5",
+      "record_index": 0,
+      "expected": "unknown",
+      "observed": "up"
+    },
+    {
+      "case_id": "judged-17",
+      "method": "guarded_hybrid_svc",
+      "record_index": 0,
+      "expected": "unknown",
+      "observed": "up"
+    },
+    {
+      "case_id": "judged-17",
+      "method": "guarded_hybrid_logistic",
+      "record_index": 0,
+      "expected": "unknown",
+      "observed": "up"
+    },
+    {
+      "case_id": "judged-17",
+      "method": "guarded_hybrid_nearest",
+      "record_index": 0,
+      "expected": "unknown",
+      "observed": "up"
+    },
+    {
+      "case_id": "judged-18",
+      "method": "compositional_rules_v5",
+      "record_index": 0,
+      "expected": "down",
+      "observed": "up"
+    },
+    {
+      "case_id": "judged-18",
+      "method": "guarded_hybrid_svc",
+      "record_index": 0,
+      "expected": "down",
+      "observed": "up"
+    },
+    {
+      "case_id": "judged-18",
+      "method": "guarded_hybrid_logistic",
+      "record_index": 0,
+      "expected": "down",
+      "observed": "up"
+    },
+    {
+      "case_id": "judged-18",
+      "method": "guarded_hybrid_nearest",
+      "record_index": 0,
+      "expected": "down",
+      "observed": "up"
+    },
+    {
+      "case_id": "judged-21",
+      "method": "compositional_rules_v5",
+      "record_index": 1,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-22",
+      "method": "compositional_rules_v5",
+      "record_index": 1,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-22",
+      "method": "compositional_rules_v5",
+      "record_index": 2,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-22",
+      "method": "compositional_rules_v5",
+      "record_index": 3,
+      "expected": "down",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-22",
+      "method": "guarded_hybrid_svc",
+      "record_index": 1,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-22",
+      "method": "guarded_hybrid_svc",
+      "record_index": 2,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-22",
+      "method": "guarded_hybrid_svc",
+      "record_index": 3,
+      "expected": "down",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-22",
+      "method": "guarded_hybrid_logistic",
+      "record_index": 1,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-22",
+      "method": "guarded_hybrid_logistic",
+      "record_index": 2,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-22",
+      "method": "guarded_hybrid_logistic",
+      "record_index": 3,
+      "expected": "down",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-22",
+      "method": "guarded_hybrid_nearest",
+      "record_index": 1,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-22",
+      "method": "guarded_hybrid_nearest",
+      "record_index": 2,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-22",
+      "method": "guarded_hybrid_nearest",
+      "record_index": 3,
+      "expected": "down",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-23",
+      "method": "compositional_rules_v5",
+      "record_index": 2,
+      "expected": "unknown",
+      "observed": "up"
+    },
+    {
+      "case_id": "judged-23",
+      "method": "guarded_hybrid_svc",
+      "record_index": 2,
+      "expected": "unknown",
+      "observed": "up"
+    },
+    {
+      "case_id": "judged-23",
+      "method": "guarded_hybrid_logistic",
+      "record_index": 2,
+      "expected": "unknown",
+      "observed": "up"
+    },
+    {
+      "case_id": "judged-23",
+      "method": "guarded_hybrid_nearest",
+      "record_index": 2,
+      "expected": "unknown",
+      "observed": "up"
+    },
+    {
+      "case_id": "judged-27",
+      "method": "compositional_rules_v5",
+      "record_index": 2,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-29",
+      "method": "compositional_rules_v5",
+      "record_index": 3,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-30",
+      "method": "compositional_rules_v5",
+      "record_index": 2,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-30",
+      "method": "guarded_hybrid_svc",
+      "record_index": 2,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-30",
+      "method": "guarded_hybrid_logistic",
+      "record_index": 2,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-30",
+      "method": "guarded_hybrid_nearest",
+      "record_index": 2,
+      "expected": "up",
+      "observed": "unknown"
+    },
+    {
+      "case_id": "judged-31",
+      "method": "compositional_rules_v5",
+      "record_index": 0,
+      "expected": "up",
+      "observed": "unknown"
+    }
+  ],
+  "all_methods_below_29_of_32": true,
+  "historical_comparison": "Different semantic protocol and new cases:21/32 v5 versus22/32 v4 is not a controlled regression comparison.",
+  "production_qualified": false,
+  "authorizes_execution": false
+}

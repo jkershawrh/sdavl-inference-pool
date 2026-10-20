@@ -1,0 +1,166 @@
+{
+  "case_id": "judged-02",
+  "input_sha256": "6909e74a10df2f908041422743e4a3111810598cd24f519bdc24aa158f0a5e78",
+  "model": {
+    "raw_content": "{\"states\":[\"unknown\",\"down\",\"up\",\"unknown\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 477,
+      "total_tokens": 489,
+      "prompt_tokens_details": {
+        "cached_tokens": 227
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "unknown",
+      "down",
+      "up",
+      "unknown"
+    ],
+    "raw_states": [
+      "unknown",
+      "down",
+      "up",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "the archive-export endpoint is working on the export batch. completion remains pending",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the archive-export endpoint is working on the export batch",
+            "reason": "unfinished_observation"
+          },
+          {
+            "text": "completion remains pending",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the archive-export connection ended without delivering the requested archive file",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the current archive-export download contains the entire requested collection and opens correctly",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the archive-export endpoint is healthy while the operator is working on a separate investigation",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the archive-export endpoint is healthy while the operator is working on a separate investigation",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "up",
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 2924,
+  "retrieval_ns": 1611833,
+  "baselines": {
+    "compositional_rules_v5": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 430041
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2688292
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2504542
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2024542
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the export endpoint is not working",
+      "category": "down"
+    },
+    {
+      "current_text": "the archive-storage endpoint completed my current upload and the file is downloadable",
+      "category": "up"
+    },
+    {
+      "current_text": "the supplier-contact operator is working on an investigation. the test is still pending",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the expense-upload service is working on a queued batch. completion is still pending",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the current archive-search diagnostic printed success and delivered the requested file",
+      "category": "up"
+    },
+    {
+      "current_text": "the export endpoint completed a test export in this observation",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T18:55:24.635593+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

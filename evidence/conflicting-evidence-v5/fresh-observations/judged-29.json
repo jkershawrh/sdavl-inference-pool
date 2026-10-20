@@ -1,0 +1,161 @@
+{
+  "case_id": "judged-29",
+  "input_sha256": "4e003eaa954743a2dbd83e8c104a60373d78180453eea11f8a7e7c142572e056",
+  "model": {
+    "raw_content": "{\"states\":[\"down\",\"unknown\",\"down\",\"up\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 484,
+      "total_tokens": 496,
+      "prompt_tokens_details": {
+        "cached_tokens": 228
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "unknown",
+      "down",
+      "up"
+    ],
+    "raw_states": [
+      "down",
+      "unknown",
+      "down",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "the companion-dock-reservation connection closed before producing the expected reservation record",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the dock-reservation service is working on a reservation check. no completed test result has been recorded",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the dock-reservation service is working on a reservation check",
+            "reason": "unfinished_observation"
+          },
+          {
+            "text": "no completed test result has been recorded",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the current dock-reservation report says the endpoint is operational and offline at the same time",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the companion-dock-reservation booking was saved and the requested reservation confirmation appeared",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "unavailable"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3196,
+  "retrieval_ns": 1899125,
+  "baselines": {
+    "compositional_rules_v5": {
+      "states": [
+        "down",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 661666
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "unknown",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 6215041
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "unknown",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3677833
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "unknown",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 6187458
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the reservation endpoint accepted the test booking",
+      "category": "up"
+    },
+    {
+      "current_text": "the reservation endpoint refused the test booking with a service error",
+      "category": "down"
+    },
+    {
+      "current_text": "the exhibit-booking endpoint returned the expected reservation in this observation",
+      "category": "up"
+    },
+    {
+      "current_text": "the ferry-booking service failed the test reservation in this observation",
+      "category": "down"
+    },
+    {
+      "current_text": "the ferry-booking service accepted the test reservation in this observation",
+      "category": "up"
+    },
+    {
+      "current_text": "the reservation-audit service is working on the current audit request",
+      "category": "unknown"
+    }
+  ],
+  "finished_at": "2026-10-20T18:56:43.759525+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

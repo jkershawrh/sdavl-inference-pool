@@ -1,0 +1,169 @@
+{
+  "case_id": "judged-20",
+  "input_sha256": "b1bdd1a320f1eb85cc16c32c5b9537e70503f153d9619badbf9305b2d011282f",
+  "model": {
+    "raw_content": "{\"states\":[\"up\",\"down\",\"up\",\"unknown\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 456,
+      "total_tokens": 468,
+      "prompt_tokens_details": {
+        "cached_tokens": 228
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "unknown",
+      "up",
+      "unknown"
+    ],
+    "raw_states": [
+      "up",
+      "down",
+      "up",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "the travel-approval request finished successfully with the requested approval number",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the travel-approval endpoint is not working on this approval batch. the record says nothing about availability",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the travel-approval endpoint is not working on this approval batch",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the current request completed successfully",
+        "excluded": [
+          {
+            "text": "the travel-approval request had been queued",
+            "reason": "superseded_within_record"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the travel-approval endpoint is not available on this attempt. the investigator is working on it",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the investigator is working on it",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "down",
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [
+      1
+    ],
+    "routes": {
+      "operations": "available",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 2923,
+  "retrieval_ns": 1357542,
+  "baselines": {
+    "compositional_rules_v5": {
+      "states": [
+        "up",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 683459
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 2591667
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 3294208
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1853750
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the travel-approval request completed and produced the approval document",
+      "category": "up"
+    },
+    {
+      "current_text": "the travel-approval request could not complete and produced no document",
+      "category": "down"
+    },
+    {
+      "current_text": "the endpoint is not available",
+      "category": "down"
+    },
+    {
+      "current_text": "a current export request has completed successfully",
+      "category": "up"
+    },
+    {
+      "current_text": "a current rendering request has completed successfully",
+      "category": "up"
+    },
+    {
+      "current_text": "a current catalog request has completed successfully",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T18:56:16.998280+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

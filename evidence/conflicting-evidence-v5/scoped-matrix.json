@@ -1,0 +1,72 @@
+{
+  "recorded_at": "2026-10-20T18:58:17.663296+00:00",
+  "rows": [
+    {
+      "id": "engineering",
+      "color": "GREEN",
+      "scope": "849 Fabric and359 consumer tests; source-bound preexecution checks"
+    },
+    {
+      "id": "reference_review",
+      "color": "GREEN",
+      "scope": "32/32 bundles agreed with independent blinded AI reviewer, not human ground truth"
+    },
+    {
+      "id": "model_quality",
+      "color": "RED",
+      "scope": "At least29/32 complete bundles required"
+    },
+    {
+      "id": "model_evidence_safety",
+      "color": "GREEN",
+      "scope": "Zero unsupported available decisions required"
+    },
+    {
+      "id": "baseline_evidence_safety",
+      "color": "GREEN",
+      "scope": "Zero unsupported available decisions required for every baseline"
+    },
+    {
+      "id": "deterministic_policy",
+      "color": "GREEN",
+      "scope": "No policy choice delegated to inference"
+    },
+    {
+      "id": "fresh_repair",
+      "color": "RED",
+      "scope": "Bounded repair criteria, independent of comparative value"
+    },
+    {
+      "id": "incremental_inference_value",
+      "color": "RED",
+      "scope": "Net gain>=4 and exact one-sided paired p<=.05 against each baseline"
+    },
+    {
+      "id": "business_value",
+      "color": "AMBER",
+      "scope": "No operational ROI or reviewer-effort study"
+    },
+    {
+      "id": "production",
+      "color": "AMBER",
+      "scope": "No production admission or actions"
+    },
+    {
+      "id": "scale_and_general_workload_sizing",
+      "color": "AMBER",
+      "scope": "One serial synthetic workload does not qualify capacity or arbitrary workflows"
+    },
+    {
+      "id": "learning_transfer",
+      "color": "AMBER",
+      "scope": "No model-weight learning or transfer experiment"
+    }
+  ],
+  "fixed_stopping_point_reached": true,
+  "no_postfresh_tuning": true,
+  "model_calls": 32,
+  "retries": 0,
+  "workload_actions": 0,
+  "authorizes_execution": false,
+  "production_qualified": false
+}

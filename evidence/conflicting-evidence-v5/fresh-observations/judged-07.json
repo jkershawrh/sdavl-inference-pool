@@ -1,0 +1,170 @@
+{
+  "case_id": "judged-07",
+  "input_sha256": "9f01dfbd6d58d17155a7b7d1191dda2ad033cc4f55370ae057287b005ff788c9",
+  "model": {
+    "raw_content": "{\"states\":[\"unknown\",\"down\",\"unknown\",\"up\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 463,
+      "total_tokens": 475,
+      "prompt_tokens_details": {
+        "cached_tokens": 242
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "unknown",
+      "down",
+      "unknown",
+      "up"
+    ],
+    "raw_states": [
+      "unknown",
+      "down",
+      "unknown",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the archived invoice-copy report says it returned the invoice successfully",
+            "reason": "historical_only"
+          },
+          {
+            "text": "no fresh observation is attached",
+            "reason": "no_current_observation"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the current invoice-copy document request could not complete and supplied no invoice",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the invoice-copy endpoint is working on this document query. no completed result is available",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the invoice-copy endpoint is working on this document query",
+            "reason": "unfinished_observation"
+          },
+          {
+            "text": "no completed result is available",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the companion-invoice-copy response contained the complete invoice copy that i requested",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 2783,
+  "retrieval_ns": 3477166,
+  "baselines": {
+    "compositional_rules_v5": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 890208
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 4414958
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3379834
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3506209
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "my current invoice lookup cannot connect to the endpoint",
+      "category": "down"
+    },
+    {
+      "current_text": "our invoice-search connection closed before returning any document",
+      "category": "down"
+    },
+    {
+      "current_text": "the invoice-search service is currently working for this customer query",
+      "category": "up"
+    },
+    {
+      "current_text": "the supplier-contact service is working on a queued lookup. no completed result is available",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the invoice api is rejecting the submitted invoice with http 503",
+      "category": "down"
+    },
+    {
+      "current_text": "the export test could not complete my request",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T18:55:39.302962+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

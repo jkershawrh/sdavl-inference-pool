@@ -1,0 +1,166 @@
+{
+  "case_id": "judged-25",
+  "input_sha256": "0e79ccf9a98e34e267f3d21f4b5231e71a85477878f0c60c2c63d951ba95281c",
+  "model": {
+    "raw_content": "{\"states\":[\"up\",\"down\",\"up\",\"unknown\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 475,
+      "total_tokens": 487,
+      "prompt_tokens_details": {
+        "cached_tokens": 228
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "up",
+      "unknown"
+    ],
+    "raw_states": [
+      "up",
+      "down",
+      "up",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "the supplier-badge check returned a valid badge with the expected supplier identifier",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the supplier-badge connection ended without returning the requested badge document",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the latest check succeeded and delivered the badge",
+        "excluded": [
+          {
+            "text": "the preceding supplier-badge check failed",
+            "reason": "historical_only"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the companion-supplier-badge service is working on the badge check. no completed measurement exists",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the companion-supplier-badge service is working on the badge check",
+            "reason": "unfinished_observation"
+          },
+          {
+            "text": "no completed measurement exists",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "unavailable",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3097,
+  "retrieval_ns": 1294917,
+  "baselines": {
+    "compositional_rules_v5": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "available"
+      },
+      "latency_ns": 402375
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2021167
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1720041
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1463958
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the supplier-contact endpoint is working on the current lookup",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the supplier-contact service is working on a queued lookup. no completed result is available",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the venue-access service has recovered and the fresh badge check succeeded",
+      "category": "up"
+    },
+    {
+      "current_text": "the supplier-contact endpoint is not operational on the current lookup",
+      "category": "down"
+    },
+    {
+      "current_text": "a fresh visitor registration returned the expected badge pdf",
+      "category": "up"
+    },
+    {
+      "current_text": "the supplier-contact operator is working on an investigation. the test is still pending",
+      "category": "unknown"
+    }
+  ],
+  "finished_at": "2026-10-20T18:56:31.845502+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

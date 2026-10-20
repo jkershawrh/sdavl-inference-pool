@@ -1,0 +1,171 @@
+{
+  "case_id": "judged-01",
+  "input_sha256": "dda8d5474c7055031676c8b51dd139db6d8ced76d8d9da2e164c0b21fac2fc8e",
+  "model": {
+    "raw_content": "{\"states\":[\"down\",\"unknown\",\"unknown\",\"up\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 467,
+      "total_tokens": 479,
+      "prompt_tokens_details": {
+        "cached_tokens": 8
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "unknown",
+      "unknown",
+      "up"
+    ],
+    "raw_states": [
+      "down",
+      "unknown",
+      "unknown",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "my current visitor-pass registration was refused before a visitor pass could be issued",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "yesterday the visitor-pass registration succeeded",
+            "reason": "historical_only"
+          },
+          {
+            "text": "nobody has checked it today",
+            "reason": "no_current_observation"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the visitor-pass service is working on the visitor registration now",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the visitor-pass service is working on the visitor registration now",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the companion-visitor-pass service is available. its duplicate-registration check is still pending",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "its duplicate-registration check is still pending",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "up",
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 4745,
+  "retrieval_ns": 2032833,
+  "baselines": {
+    "compositional_rules_v5": {
+      "states": [
+        "down",
+        "unknown",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 398334
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "unknown",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 4715959
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "unknown",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2885709
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "unknown",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2660375
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the separate visitor-pass service returned an error in its latest inquiry",
+      "category": "down"
+    },
+    {
+      "current_text": "a fresh visitor registration returned the expected badge pdf",
+      "category": "up"
+    },
+    {
+      "current_text": "the animal-registration endpoint's current diagnostic printed 'success' and delivered the requested registration",
+      "category": "up"
+    },
+    {
+      "current_text": "the visitor portal served the requested badge page in my current test",
+      "category": "up"
+    },
+    {
+      "current_text": "the animal-registration endpoint returned an error in this test",
+      "category": "down"
+    },
+    {
+      "current_text": "from reception, the visitor portal keeps dropping the connection before any page arrives",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T18:55:21.693731+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

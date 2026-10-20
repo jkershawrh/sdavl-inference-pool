@@ -1,0 +1,171 @@
+{
+  "case_id": "judged-26",
+  "input_sha256": "221b97c46ef5b618462e9b918d47c8d9229277b808f0ab4ea3c13b9561e521da",
+  "model": {
+    "raw_content": "{\"states\":[\"down\",\"unknown\",\"unknown\",\"unknown\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 470,
+      "total_tokens": 482,
+      "prompt_tokens_details": {
+        "cached_tokens": 228
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "raw_states": [
+      "down",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "the equipment-return return request failed with a timeout in this current attempt",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the equipment-return endpoint is available. its return reconciliation job is still queued",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "its return reconciliation job is still queued",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "up",
+        "force_unknown": false
+      },
+      {
+        "current_text": "the equipment-return endpoint is working on the return request, but the service is both available and unavailable in this report",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the equipment-return endpoint is working on the return request, but the service is both available and unavailable in this report",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the equipment-return service is working on the latest return submission. completion remains in progress",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the equipment-return service is working on the latest return submission",
+            "reason": "unfinished_observation"
+          },
+          {
+            "text": "completion remains in progress",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 2878,
+  "retrieval_ns": 1686583,
+  "baselines": {
+    "compositional_rules_v5": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 477333
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2851791
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2072459
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1866583
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the equipment-return endpoint is working in this fresh return test",
+      "category": "up"
+    },
+    {
+      "current_text": "the equipment-return endpoint is offline in this fresh return test",
+      "category": "down"
+    },
+    {
+      "current_text": "the equipment-return team is working on repairs",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the equipment-calibration service is working on the fresh retest",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the endpoint is not available",
+      "category": "down"
+    },
+    {
+      "current_text": "the endpoint is not unavailable",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T18:56:34.740780+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

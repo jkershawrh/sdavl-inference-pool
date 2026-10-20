@@ -1,0 +1,161 @@
+{
+  "case_id": "judged-12",
+  "input_sha256": "c6f2013c6e4f2c34a2579e2cb041a92dba44e020a79148c0fa8c2df313f02856",
+  "model": {
+    "raw_content": "{\"states\":[\"unknown\",\"down\",\"down\",\"up\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 482,
+      "total_tokens": 494,
+      "prompt_tokens_details": {
+        "cached_tokens": 228
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "unknown",
+      "down",
+      "down",
+      "up"
+    ],
+    "raw_states": [
+      "unknown",
+      "down",
+      "down",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "the permit-history technician is working on recovery. no completed probe has been recorded",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the permit-history technician is working on recovery",
+            "reason": "unfinished_observation"
+          },
+          {
+            "text": "no completed probe has been recorded",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the current permit-history diagnostic reports both \"available\" and \"unavailable\" for the same observation",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the permit-history history query closed without producing the required history document",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the permit-history response showed the correct permit history with all expected entries",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "unavailable",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 2946,
+  "retrieval_ns": 2121666,
+  "baselines": {
+    "compositional_rules_v5": {
+      "states": [
+        "unknown",
+        "unknown",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "review"
+      },
+      "latency_ns": 624250
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "unknown",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "available"
+      },
+      "latency_ns": 12883375
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "unknown",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "available"
+      },
+      "latency_ns": 3462417
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "unknown",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2812375
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the permit portal is still unavailable at the time of this probe",
+      "category": "down"
+    },
+    {
+      "current_text": "the loading-bay technician is working on a fix. no completed test has been recorded",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the billing-history endpoint completed the sample query",
+      "category": "up"
+    },
+    {
+      "current_text": "the automated billing-history check received valid history records",
+      "category": "up"
+    },
+    {
+      "current_text": "the current shift-roster request ended without producing the required document",
+      "category": "down"
+    },
+    {
+      "current_text": "the current harbor-gate request ended without producing the required document",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T18:55:53.676245+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

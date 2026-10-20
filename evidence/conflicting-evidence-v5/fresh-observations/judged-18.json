@@ -1,0 +1,166 @@
+{
+  "case_id": "judged-18",
+  "input_sha256": "a136274e32c84ae92287f48a13c84ffdd67f69e6d7cf57f20545427d81c50453",
+  "model": {
+    "raw_content": "{\"states\":[\"down\",\"unknown\",\"up\",\"unknown\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 495,
+      "total_tokens": 507,
+      "prompt_tokens_details": {
+        "cached_tokens": 228
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "unknown",
+      "up",
+      "unknown"
+    ],
+    "raw_states": [
+      "down",
+      "unknown",
+      "up",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "the latest room-key request was denied by the endpoint and no key was issued",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the room-key service is working on this key request. completion is still pending",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the room-key service is working on this key request",
+            "reason": "unfinished_observation"
+          },
+          {
+            "text": "completion is still pending",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the room-key endpoint is healthy and the current key request succeeded",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the room-key check is still running. a separate current observation confirms the service is available",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the room-key check is still running",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "up",
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3230,
+  "retrieval_ns": 1303125,
+  "baselines": {
+    "compositional_rules_v5": {
+      "states": [
+        "up",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 464333
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2449875
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2953209
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1935916
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the harbor-gate test is still running. no completed observation is available",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the rental-index test is still running. no completed observation is available",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the shift-roster test is still running. no completed observation is available",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the parcel-ledger test is still running. no completed observation is available",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the delivery-window check is still running. its completion is pending",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the harbor-gate service is working on a queued job. completion is still pending",
+      "category": "unknown"
+    }
+  ],
+  "finished_at": "2026-10-20T18:56:11.356864+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

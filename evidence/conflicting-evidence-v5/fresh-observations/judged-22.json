@@ -1,0 +1,178 @@
+{
+  "case_id": "judged-22",
+  "input_sha256": "e43e005cabd7e3aa980a1db58d3017964bb1fbca73ec2915b8abc5f6855b584d",
+  "model": {
+    "raw_content": "{\"states\":[\"unknown\",\"unknown\",\"up\",\"unknown\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 442,
+      "total_tokens": 454,
+      "prompt_tokens_details": {
+        "cached_tokens": 228
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "raw_states": [
+      "unknown",
+      "unknown",
+      "up",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "the course-transcript endpoint is working on the transcript request. the result is not yet available",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the course-transcript endpoint is working on the transcript request",
+            "reason": "unfinished_observation"
+          },
+          {
+            "text": "the result is not yet available",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the course-transcript download supplied the complete transcript requested in this check",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the course-transcript service works normally, although the current audit check is still pending",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the course-transcript service works normally, although the current audit check is still pending",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the course-transcript download connection closed before delivering the required transcript file",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "force_unknown": true
+      }
+    ],
+    "guard_overrides": [
+      2
+    ],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 2930,
+  "retrieval_ns": 1496958,
+  "baselines": {
+    "compositional_rules_v5": {
+      "states": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 161625
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2256791
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1605708
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1292000
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the course-search endpoint served the requested course entry in this attempt",
+      "category": "up"
+    },
+    {
+      "current_text": "the manuscript-export service is unavailable in the current check",
+      "category": "down"
+    },
+    {
+      "current_text": "the course-search endpoint responded with the expected course dates",
+      "category": "up"
+    },
+    {
+      "current_text": "the endpoint is not available",
+      "category": "down"
+    },
+    {
+      "current_text": "the reservation-audit service is working on the current audit request",
+      "category": "unknown"
+    },
+    {
+      "current_text": "current check: the service is available",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T18:56:22.715959+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}
