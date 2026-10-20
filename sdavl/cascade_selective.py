@@ -144,6 +144,7 @@ def run(packet, profile, output):
         order=['cascade','always_llm'] if index%2==0 else ['always_llm','cascade']
         row['arm_order']=order
         for arm in order:
+            start=time.monotonic_ns()
             if any(file_sha(ROOT/n)!=h for n,h in pin['sha256'].items()):
                 raise ValueError('Source drift; claim consumed')
             authenticate(packet,trust,datetime.now(timezone.utc).isoformat())
@@ -156,7 +157,6 @@ def run(packet, profile, output):
                 'attempt':calls,'started_at':datetime.now(timezone.utc).isoformat(),
                 'reason':'model' if calls else 'stopped' if chosen['escalate'] else 'fast_path'})
             total_calls+=calls
-            start=time.monotonic_ns()
             try:
                 def invoke():
                     if not calls:
