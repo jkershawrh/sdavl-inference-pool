@@ -63,6 +63,8 @@ check("model_cannot_propose_policy", lambda: task.decode('{"states":["up","up","
 q = copy.deepcopy(p)
 q["phase"] = "invented"
 check("invalid_phase", lambda: task.validate_plan(q, p["profile"]), True)
+q = copy.deepcopy(p); q["phase"] = "development"
+check("no_second_live_development_phase", lambda: task.validate_plan(q, p["profile"]), True)
 if p["phase"] == "development":
     q = copy.deepcopy(p); q["phase"] = "fresh"
     check("exposed_development_cannot_be_fresh", lambda: task.validate_plan(q, p["profile"]), True)
