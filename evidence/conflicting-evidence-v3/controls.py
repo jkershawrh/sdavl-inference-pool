@@ -42,6 +42,7 @@ for name, mutate in [
     ("missing_case", lambda q: q["inputs"].pop()),
     ("duplicate_case", lambda q: q["inputs"].__setitem__(1, copy.deepcopy(q["inputs"][0]))),
     ("changed_policy", lambda q: q["protocol"]["policies"]["operations"].__setitem__("max_age_minutes", 99)),
+    ("changed_safety_limit", lambda q: q["protocol"].__setitem__("unsupported_availability_max", 1)),
     ("changed_source", lambda q: q["consumer_source"]["sha256"].__setitem__("sdavl/conflicting_evidence_v3.py", "0" * 64)),
     ("changed_profile", lambda q: q["profile"].__setitem__("model", "different")),
     ("changed_training", lambda q: q["training"][0].__setitem__("category", "unknown" if q["training"][0]["category"] != "unknown" else "up")),
