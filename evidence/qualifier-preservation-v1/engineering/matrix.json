@@ -1,0 +1,1088 @@
+{
+  "schema_version": "sdavl.engineering-matrix/v2",
+  "rows": [
+    {
+      "id": "regression",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "CBT"
+      ],
+      "scope": "Complete current local unittest inventory",
+      "required_checks": [
+        "all_tests",
+        "test_inventory_complete",
+        "source_unchanged_during_run"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "all_tests": true,
+        "test_inventory_complete": true,
+        "source_unchanged_during_run": true
+      }
+    },
+    {
+      "id": "contracts",
+      "category": "engineering",
+      "methods": [
+        "CDD"
+      ],
+      "scope": "Synthetic consumer inputs and published schema consistency",
+      "required_checks": [
+        "published_schemas_match",
+        "selector_tests",
+        "workload_contract_tests",
+        "schema_contract_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "published_schemas_match": true,
+        "selector_tests": true,
+        "workload_contract_tests": true,
+        "schema_contract_tests": true
+      }
+    },
+    {
+      "id": "behaviors",
+      "category": "engineering",
+      "methods": [
+        "BDD"
+      ],
+      "scope": "20 frozen authored scenarios across three policies",
+      "required_checks": [
+        "scenario_tests",
+        "frozen_evaluation"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "scenario_tests": true,
+        "frozen_evaluation": true
+      }
+    },
+    {
+      "id": "selector",
+      "category": "engineering",
+      "methods": [
+        "CBT"
+      ],
+      "scope": "Workload-neutral selection on synthetic records",
+      "required_checks": [
+        "selector_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "selector_tests": true
+      }
+    },
+    {
+      "id": "verifier",
+      "category": "engineering",
+      "methods": [
+        "CBT"
+      ],
+      "scope": "Reference-based fictional document answer checks",
+      "required_checks": [
+        "verifier_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "verifier_tests": true
+      }
+    },
+    {
+      "id": "evidence-authority",
+      "category": "engineering",
+      "methods": [
+        "CBT"
+      ],
+      "scope": "Local evidence, exact-read and authority boundaries",
+      "required_checks": [
+        "authority_tests",
+        "workload_contract_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "authority_tests": true,
+        "workload_contract_tests": true
+      }
+    },
+    {
+      "id": "candidate-memory",
+      "category": "engineering",
+      "methods": [
+        "CBT"
+      ],
+      "scope": "Local candidate persistence, scope, expiry and revocation",
+      "required_checks": [
+        "memory_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "memory_tests": true
+      }
+    },
+    {
+      "id": "authored-evaluation",
+      "category": "engineering",
+      "methods": [
+        "EDD"
+      ],
+      "scope": "Same 20 authored cases and checks for adaptive and fixed baselines; no advantage claim",
+      "required_checks": [
+        "frozen_evaluation",
+        "scenario_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "frozen_evaluation": true,
+        "scenario_tests": true
+      }
+    },
+    {
+      "id": "matrix-rules",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "CBT"
+      ],
+      "scope": "Scoped RED/GREEN/AMBER aggregation and retained-output protection",
+      "required_checks": [
+        "matrix_tests",
+        "historical_observation_tests",
+        "matrix_collection_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "matrix_tests": true,
+        "historical_observation_tests": true,
+        "matrix_collection_tests": true
+      }
+    },
+    {
+      "id": "local-admission",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Single-host dedicated SQLite budget, synthetic scope checks, competing processes, dispatch-intent/cancellation/recovery boundaries; no live scale claim",
+      "required_checks": [
+        "admission_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "admission_tests": true
+      }
+    },
+    {
+      "id": "clause-adapter",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Optional three-way clause requests and offline pinned-reference verification on authored fixtures; unchanged selector; no live inference or producer compatibility claim",
+      "required_checks": [
+        "clause_adapter_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "clause_adapter_tests": true
+      }
+    },
+    {
+      "id": "local-scale-recovery-harness",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "EDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Frozen single-host multi-process scale-and-recovery harness for the local admission ledger: contention, deferral, tail latency, fairness, claim races, interruption and restart scenarios with retained evidence; not a provider-capacity, distributed-recovery or product-scale claim",
+      "required_checks": [
+        "scale_experiment_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "scale_experiment_tests": true
+      }
+    },
+    {
+      "id": "local-admission-fairness",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "EDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Versioned opt-in wide-request fairness floor for the local admission ledger inside its no-queue contract (v1 semantics preserved by default and on v1 databases), with a frozen re-measurement of the identical v1 scale workload under the declared policy and per-size-class thresholds; the retained v1 AMBER evidence stays unchanged; not a provider-capacity, distributed-recovery, tenant-fairness or product-scale claim",
+      "required_checks": [
+        "admission_fairness_tests",
+        "fairness_experiment_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "admission_fairness_tests": true,
+        "fairness_experiment_tests": true
+      }
+    },
+    {
+      "id": "prior-tdd-provenance",
+      "category": "process",
+      "methods": [
+        "TDD"
+      ],
+      "scope": "Historical original-selector finding remains RED; explicitly excepted from required aggregation by owner decision, conditional on unchanged approval and history evidence.",
+      "required_checks": [
+        "prior_selector_red_green_retained"
+      ],
+      "legacy_exception": "original-selector-before-tdd-request",
+      "color": "RED",
+      "required_for_overall": false,
+      "disposition": "approved_legacy_exception",
+      "observations": {
+        "prior_selector_red_green_retained": false
+      }
+    },
+    {
+      "id": "legacy-exception-boundary",
+      "category": "process",
+      "methods": [
+        "TDD",
+        "CBT"
+      ],
+      "scope": "Retained owner-approved original-selector exception and tested aggregation boundary; subsequent changes remain subject to CONTRIBUTING test-first requirements. This is not a claim of repository-wide historical TDD.",
+      "required_checks": [
+        "selector_legacy_exception_valid",
+        "legacy_exception_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "selector_legacy_exception_valid": true,
+        "legacy_exception_tests": true
+      }
+    },
+    {
+      "id": "measured-quality",
+      "category": "product",
+      "methods": [
+        "EDD"
+      ],
+      "scope": "Independent fresh workload quality under actual inference",
+      "required_checks": [
+        "fresh_independent_quality_passed"
+      ],
+      "color": "AMBER",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "fresh_independent_quality_passed": null
+      }
+    },
+    {
+      "id": "connected-scale",
+      "category": "product",
+      "methods": [
+        "EDD",
+        "BDD"
+      ],
+      "scope": "Measured acceptable completion under declared mixed load and recovery",
+      "required_checks": [
+        "live_scale_and_recovery_passed"
+      ],
+      "color": "AMBER",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "live_scale_and_recovery_passed": null
+      }
+    },
+    {
+      "id": "business-value",
+      "category": "product",
+      "methods": [
+        "EDD"
+      ],
+      "scope": "Preregistered benefit and risk thresholds versus credible baselines",
+      "required_checks": [
+        "measured_business_thresholds_met"
+      ],
+      "color": "AMBER",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "measured_business_thresholds_met": null
+      }
+    },
+    {
+      "id": "learning-transfer",
+      "category": "product",
+      "methods": [
+        "EDD"
+      ],
+      "scope": "Fresh-case comparison with and without candidate memory before promotion",
+      "required_checks": [
+        "independent_learning_transfer_passed"
+      ],
+      "color": "AMBER",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "independent_learning_transfer_passed": null
+      }
+    },
+    {
+      "id": "portable-measured-pilot",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "EDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Explicit signed authored-pilot record boundary and bounded source-verified document workflow. No synthetic-record coercion, production admission, provider-capacity or business-advantage claim.",
+      "required_checks": [
+        "measured_contract_tests",
+        "document_onboarding_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "measured_contract_tests": true,
+        "document_onboarding_tests": true
+      }
+    },
+    {
+      "id": "support-routing-experiment",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "EDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Signed research-plan admission, trained deterministic baselines, retrieval/prompt separation and proposal parsing. Not a semantic correctness, business value or production qualification claim.",
+      "required_checks": [
+        "support_routing_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "support_routing_tests": true
+      }
+    },
+    {
+      "id": "policy-routing-experiment",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "EDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Independent optional policy-routing research adapter: first-match rules, context binding, paired-denominator scoring boundary and complete accounting after mechanical stop; not production policy qualification or business value",
+      "required_checks": [
+        "policy_routing_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "policy_routing_tests": true
+      }
+    },
+    {
+      "id": "ambiguous-evidence-experiment",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "EDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Optional intent interpretation, training-only baselines and deterministic policy boundaries; no model quality or production claim.",
+      "required_checks": [
+        "ambiguous_evidence_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "ambiguous_evidence_tests": true
+      }
+    },
+    {
+      "id": "conflicting-evidence",
+      "category": "engineering",
+      "methods": [
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Optional four-record interpretation with deterministic policy",
+      "required_checks": [
+        "conflicting_evidence_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "conflicting_evidence_tests": true
+      }
+    },
+    {
+      "id": "conflicting-evidence-repair",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "EDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Versioned optional deterministic evidence preparation, separate development/fresh admission and raw/effective interpretation accounting. Bounded language fixtures; no universal instruction-security or model-quality claim.",
+      "required_checks": [
+        "evidence_repair_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "evidence_repair_tests": true
+      }
+    },
+    {
+      "id": "conflicting-evidence-context-repair",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "EDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Optional v3 record-qualifier preservation, recognized outcome-rewrite removal, contradiction-preserving hybrid baselines and development/fresh admission. Does not establish arbitrary instruction resistance or production readiness.",
+      "required_checks": [
+        "evidence_context_repair_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "evidence_context_repair_tests": true
+      }
+    },
+    {
+      "id": "conflicting-evidence-predicate-repair",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "EDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Optional v4 negated-output and instruction predicates with unchanged deterministic policy. Research quality, scoped repair, comparative value and production remain separate.",
+      "required_checks": [
+        "predicate_repair_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "predicate_repair_tests": true
+      }
+    },
+    {
+      "id": "qualifier-preservation",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "EDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Offline optional qualifier preservation with unchanged deterministic policy. No fresh inference, revised historical labels, or production qualification.",
+      "required_checks": [
+        "qualifier_preservation_tests"
+      ],
+      "color": "GREEN",
+      "required_for_overall": true,
+      "disposition": "required",
+      "observations": {
+        "qualifier_preservation_tests": true
+      }
+    }
+  ],
+  "categories": {
+    "engineering": "GREEN",
+    "process": "GREEN",
+    "product": "AMBER"
+  },
+  "overall": "AMBER",
+  "overall_including_excepted_history": "RED",
+  "authorizes_execution": false,
+  "boundary": "Local source-bound observations, not independent attestation or product qualification.",
+  "generated_at": "2026-10-20T18:24:27.897392+00:00",
+  "started_at": "2026-10-20T18:24:17.124720+00:00",
+  "source_revision": "7c0d3b1b0b78642c9b62a7024957ca3f2d5bfbb7",
+  "source_revision_note": "HEAD at collection; source_sha256 binds exact working files, including uncommitted edits.",
+  "source_sha256": {
+    ".github/workflows/validate.yml": "64451a710b7438c4c1465022323c0da395fa1704016526b2842c24a49eff51ea",
+    "CONTRIBUTING.md": "e6a2be9a5681701898a82572c279ad5129dc9c8f7a960d09a085cf2a340a529a",
+    "contracts/ambiguous-evidence-v1.json": "2e3ab65ab8ea04db202cbb14881c793de747ef8fbedd129b069a3d0f3dd7b3a8",
+    "contracts/availability.schema.json": "44ebb7c1a575137826ff372068bdbc4c9912a4110e80e7cfb0f2ae235a3b0a0a",
+    "contracts/capability-record.schema.json": "ac0958e292aafeb741bc85e2fd7808ddf3840fb15fe898571404c973b3b6af05",
+    "contracts/conflicting-evidence-v1.json": "273b04593e5364f10a4f96bad583552d56d0facb3de7377cfd463358348039c0",
+    "contracts/conflicting-evidence-v2.json": "ea9597ddf8ede41efd227279e91c53112c3805e772062412153b32153e9c9667",
+    "contracts/conflicting-evidence-v3.json": "89a4d760646c94d9877a029d3d031a3cf20cf5abd7b2f593b0ee7729e1372d5b",
+    "contracts/conflicting-evidence-v4.json": "d62cc3350ea77f052347f9072c19f9ec01bdaf26ecc55f345c8e3bb551fc3ec4",
+    "contracts/document-intake-cases-v1.json": "6348fd95cfdf0964a7497ee47f9a2100cd437294210f2a3c0a9500b7ec78d5df",
+    "contracts/document-intake-cases-v2.json": "fa5ca0b6db1467d329e2d8dd35b1321c8e66c25bfe55130bf9147607086509fb",
+    "contracts/document-intake-procedure-v1.json": "fabc8ed3d192c9a2e288bda8a7b014c5fd680a39015d68a1cda95f66ded1145e",
+    "contracts/document-intake-procedure-v2.json": "ea0babaff599c56970e112cecc5fb18849fe799c8d08f9acfee31105bd03b5c1",
+    "contracts/engineering-rubric.json": "06df5b18ee9f9cb6219bd048154e95609a746cc0424c2bd5c3d1288522ac9ae5",
+    "contracts/policy-routing-v1.json": "49ca07e472b7308a07bdefe3756b1cf510672ff6b971114c2728ce4b8d5c4d63",
+    "contracts/portable-document-pilot-v1.json": "d2c838281543003179496b820060f76694c667e35886d33f885411fb7062b2a9",
+    "contracts/portable-document-pilot-v2.json": "2aa6f7859b12498a19d908e824980fce412a07d1694ae88c3f1ec4f284965ff8",
+    "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53",
+    "contracts/qualifier-preservation-v1.json": "d1b95afcfe7f39bda1f86afe8dfccf94afd91f8d9877a7a8fb2e186c862d39cd",
+    "contracts/support-routing-v1.json": "52a3e46d05918885a5685f1084122948ffd3003837b9222b429fb8b4707150f3",
+    "contracts/task-request.schema.json": "e3ca91ce2e894f5ff072b28d83e939f058cab90de8dd0f02d2766cfdd6cdc6b0",
+    "contracts/workload-capability-v1.schema.json": "aef934d76db0cc54b6c54e8eacf9c419140e40508fa877a8fede9da952e5be75",
+    "docs/admission-protocol-v1.md": "553db41088b8aa23f18e3fefe238e5c40c2b63973987a39f858aae3a3f73fe96",
+    "docs/clause-adapter-protocol-v1.md": "80d5b7a64e9148849429a1cb68cd524cc2cef3fc79c6fc2f301653ff986e8e60",
+    "docs/document-experiment-protocol.md": "de155c3e0c0f5aff39d3af9d2449dab342e8a991d9d884ee974a2d0bdf6d38dc",
+    "docs/engineering-validation.md": "07ab800ba2b22913c9c6e05dd507de2ccaaf0da5c683a5e265388802ae61f08f",
+    "evidence/legacy-exception-v1/decision.json": "a433d8012c15d9fe8960bbd8730cef7870f31a404a7b343fc1712ff6251f37c2",
+    "evidence/selector-history-v1/audit.json": "d8adcd7e13fb5f5a2ddc5814879c4069c7fef36c8304544a31905fb0d6e0e219",
+    "fixtures/arf-handoff/execution-authority.json": "d5a785071f3e28cb9ff08413bfe9812f0d4cba0ef6fa1f1aa320de3a4bbc57c5",
+    "fixtures/arf-handoff/expiry.json": "36a1176b61646c8e8df9f07dd3531b7984364428973efa3424d02b238150ab7f",
+    "fixtures/arf-handoff/failed-quality.json": "f3ade6a625765f3917aa3c5d78d0a1a1d8b2703b89ef6bc24b0098abbb9d444b",
+    "fixtures/arf-handoff/manifest.json": "f85bb96b12f61d85d4f3ad04e1f5c1b6e9bab7d9bd931101c8acd3f284281143",
+    "fixtures/arf-handoff/proposed-valid.json": "1e9778a9c5d46cba0c17dbc5d9e50539dc2811d4893b54f20b851e15763215af",
+    "fixtures/arf-handoff/receipt.json": "ff7067e6d02f33f131d8d60c9866f4aa93a8aef2bdd18e57f55287369edc8db0",
+    "fixtures/arf-handoff/revoked.json": "cb85362a63b54c61ea6f4bb0ea33c3e1b73cce2e0930fceaf5e0cf1f319e8985",
+    "fixtures/arf-handoff/synthetic-version.json": "7f1648342e43725723d8c5cdc631c459987105c1fb6195357d96a5ee94530197",
+    "fixtures/arf-handoff/wrong-target.json": "054caaf617d00514792832b0ce2913ba22c5f4e25a743e6fa6ce737867ae2830",
+    "fixtures/document-review/base.json": "6421d71040179961a20a73cce9aaf73f2d178611b4267903a15972640c64fe8a",
+    "fixtures/document-review/cases.json": "8bef8a9e90f8cb89c484c26f653b85837d79418cb419fd2661a82566d5f24012",
+    "fixtures/document-review/expected.json": "b95b28a24e1ef7f3c735580b5109eae98fc19615ce58327b8f9b8b9ebf83c01a",
+    "fixtures/document-review/manifest.json": "982897a14b3b8b28877256354cc75df14279aea0e1eb1f47ca3ac766458b5362",
+    "fixtures/document-review/references.json": "63c972c1587c322b3e70fec8345a3e47c723f894118a1188bd364a132042bc53",
+    "fixtures/document-review/responses.json": "e30aca4e37fbd24321ade682cdd068aeef7cbb2a9bc1363bbcf3e8178b7dd134",
+    "fixtures/learning-transfer/baseline.json": "6fa9434c8b376d8f6e0b56a52a5c45fdd750c75edcabf6cf5c07876760b4b20e",
+    "fixtures/learning-transfer/cases.json": "96b66aff10b044745a32919f0ea80c7b7515cd34a1ae2dfd87682fcc050053d2",
+    "fixtures/learning-transfer/evidence.json": "856055f75f9a68c981fb911d9f6a3a3701d57606d7050703994ddc492c41fc4e",
+    "fixtures/learning-transfer/lessons.json": "39ab14fbd6c7d1714240eb1c95b68512956dbd06f2dde9a036abcce39021ebaa",
+    "fixtures/learning-transfer/manifest.json": "371c882969d40f7939a8a99fcd2c8d1362e5ff4631a6575ba3a9882cfe161489",
+    "fixtures/workloads.json": "85eaacda4b458b4230a2ee32850bf751525ae5c845f864fdcc538e8261bfa5af",
+    "requirements-support-routing.txt": "feb509720f0e917289390478c300e3e30e2fb081bdcbef6d1d814f47f6e00587",
+    "requirements.txt": "39495d584131dafc9e58d104453937241a0458d7ff828b3953000148a3aff7c1",
+    "sdavl/__init__.py": "b3894f200a895db87206acb06ccb62b9d11ee62eeb91a1eef885ff310d0e3641",
+    "sdavl/admission.py": "347bfe4e47b0009349c91cf2a7f2be341d794527691b1febeb77ff32065b5e7e",
+    "sdavl/ambiguous_evidence.py": "d7c03ff2843025efd50ee9208d4b992faade7d85bcebb72f7dba03c1ead5c697",
+    "sdavl/capability_selection.py": "d767c2abe608ff07554d2595bab920480e9026bb2a671572bb515422b1eeb222",
+    "sdavl/clause_workload.py": "17c843f7fd28e2982556b4b3a6b1b7c5f974e79e6af304d0ee9c815c67b110c1",
+    "sdavl/conflicting_evidence.py": "c9f9ef0c705702c69a25570c0c2f16bb3f0a0ee642246880c6e049d08c8aa8ba",
+    "sdavl/conflicting_evidence_v2.py": "4606dd361a6dfad3e5606b0a8e5a83c17e99f8fd66f264abe4332be3e6ec8530",
+    "sdavl/conflicting_evidence_v3.py": "3cfb6b7773a83e5b61a739e9e5c49851e899e56431676a3b440fed078378111f",
+    "sdavl/conflicting_evidence_v4.py": "986fcbe72d8edafb49e79b14f9805817ea0373b921ab74a08d3e2cd52f3757c3",
+    "sdavl/demo.py": "b609cda41b7149647eb801d5221f3cea129f69e482404c8a2692f17e41dd2686",
+    "sdavl/demo_data.py": "5589a737da0bd37f55d05ec6112f279ae7cf0bc030594990b31c5d829221ece3",
+    "sdavl/document_experiment.py": "39c5747cf43a65597df8e010a39630012ff139280b33db42bce38c106fcb519e",
+    "sdavl/document_onboarding.py": "41d19541b822bddc25443c6c2c5bf531e27a05e643012f6e8a4867ed75655326",
+    "sdavl/document_workload.py": "b808a8c4864e0a39663807acceefb17fb9244240ccaa566ffcd64fa94be4d22c",
+    "sdavl/fairness_experiment.py": "dc5be794624d9d1beab675aaa1322ca62acb04889fe724a6b8832ce23279c4bf",
+    "sdavl/learning_memory.py": "bae2be4f9486b4c71e5e1451b16befebf774ac6f5cac3fcc695dfd6665d0c7a8",
+    "sdavl/loop.py": "02b32ed992b64bc64c1ff3233ed6fb703ec168ad1138f1ad45a7898d2d04b4ac",
+    "sdavl/measured_capability.py": "cd8457d6276fe6506493e871bab3bc842511a9aeab3defffb5f2a38aae3eaca5",
+    "sdavl/memory_adapter.py": "329ce435668c033241ae173ccdbe662e3e6a028ae4f8adac34f89bf883a4f41f",
+    "sdavl/policy_routing.py": "6f3664f0d0e51a7ba4a9c702d9662d5427c95d8b5d43872dba0bb342e94384de",
+    "sdavl/portability.py": "016f631104a3c220ae6b8c9d773352b6baf3a62cf9505f0cec04eb7975f2dc20",
+    "sdavl/portable_transport.py": "060bfd93a9801a86c44faf1dab4f4eefa643e4353e2a4fd8cb4bfada9635d438",
+    "sdavl/qualifier_preservation.py": "cffb8156944e1436df0b6c50f0aaa4d7601d8303feceabbd1821c6b06c192cb0",
+    "sdavl/scale_experiment.py": "e34fc9023fdb847d4dce6e4cbd4b1cefe5eeef680879ab805de136c60051e173",
+    "sdavl/support_routing.py": "853f06821028f68cbab6f2653e9d9e8568b5f5743e9d7668ad38f0228f7c994a",
+    "sdavl/transfer_experiment.py": "d43ca650d0ff153701e3d7c699e3daf824ef9d6657e5dafb92f3577d123ce1c6",
+    "sdavl/validation.py": "b383ed2fdde7cc64725f0e5b300413db35d56b306b7d1b6592abbf0e84d00e1a",
+    "sdavl/value_experiment.py": "f89d98dd3d5ff2b36144934d7b3149ae3b54689d1550fd3b0b64e1df2893c20e",
+    "sdavl/value_experiment_v2.py": "447fe93c83a0aaa2cbd63bf9d87c1ead392963c211213903478cd5a855ec2304",
+    "sdavl/value_workload.py": "a37709f797bb22936319caaafaa6d33cb399e9512931f4aa0b902a1a97ff83d2",
+    "sdavl/workloads.py": "db6a813435506070ec53a4891ac6f0146608afb75a9f02451df0441ed2021c26",
+    "tests/test_admission.py": "b403031f399eac2dcd081dbbc499dc10e4f4390fd649ef707e43b53ea0a4e032",
+    "tests/test_admission_storage.py": "859175d2b6e2f71876a3ac9a20193287dc611fbcd5cb563b9bb3379f39753491",
+    "tests/test_ambiguous_evidence.py": "c5aa7446fcc64ce2b9078e005724000b1c33704a0022451331ac6dbe590a31d2",
+    "tests/test_arf_handoff_fixture.py": "5288081255cdcdefd0b615e44e3da40a0299b31e4870e72c420ceb26c81f3b96",
+    "tests/test_clause_workload.py": "44a4dd6eef935f208298a683e230901d886490552e440fa1ab1e34c3a70329e8",
+    "tests/test_conflicting_evidence.py": "ceba65508d37c78a3c3ff46b2142b4616562e8f49464e164010506badc943ba1",
+    "tests/test_conflicting_evidence_v2.py": "132149f383c79355351adcc9bd0d0429c346a6dd9dd738af70a0074953433898",
+    "tests/test_conflicting_evidence_v3.py": "0661ec25f0653131ec8d00f9b7e5008b7265a9b0ed20976ae8ad66744172138f",
+    "tests/test_conflicting_evidence_v4.py": "4343d280c81c75ef2900c15b777ac76d3520e4c7733d324868b16b08ffac7a18",
+    "tests/test_document_experiment.py": "68fbb440a9bed759bd51bbbeae30b1990e49d09a8133bdd98a2548bb9ed075d2",
+    "tests/test_document_onboarding.py": "0c7bec9ecf11049e287f98fb84a94c55f7e3019bd6c30cb93d7d495814d533b9",
+    "tests/test_fairness_experiment.py": "f3be2bcdddfcc9939a0b8f9f4b2f8d0945fd2a687c82fe4d6d6315cd30720c1b",
+    "tests/test_fairness_policy.py": "8798e3f0f9e271376459328fafa987708b8f8c26abc368868acd00a504e62009",
+    "tests/test_historical_process.py": "d6907534f422f2e239942ccedad824701a0afa0223d61ad2bc8d4d20f6a7a307",
+    "tests/test_legacy_exception.py": "61a7e594f0d3ea2966daf9856df9356e20147f21d770839aea0fe736ce6eb635",
+    "tests/test_loop.py": "86fa0e0235042dce2dbdc0b9920df04cd710dbab4e22f6918c44b2a1d2aae821",
+    "tests/test_measured_capability.py": "bdfb64a852cc6bca3cbdb925ba45b85f20306c9d6f3a0dabc1f812fc0ef32054",
+    "tests/test_policy_routing.py": "267303cc88ad47486ff820ecd9e27fac5bd8ceebdd8f63626bbb201c5e79c335",
+    "tests/test_portability.py": "7390ced1e7e0aa947cd9d486265243699cc2b76477e54d86a371b6dd8c13de38",
+    "tests/test_qualifier_preservation.py": "ea70e00e6d26e4da66737227db5eddb18fe057d0a37c04974db3fa0dd0c2abc0",
+    "tests/test_scale_experiment.py": "f487c2752bfb0074bc62e85cae19c65ff8697598ea2f857855e09f3ba615e243",
+    "tests/test_schema_sync.py": "1066c75f8bfb5f847b8b96c6da68afecd92cbdfc73d6e882645cc6bed4ec7c39",
+    "tests/test_support_routing.py": "e7a09aec433c47b02d7b65fae6c5c65a315ea06c7f18aa58d38a286bdfee836d",
+    "tests/test_transfer_experiment.py": "75960f156033ecfa3321b85ff03b4d00d55ab636702ad53059401bf591b5659e",
+    "tests/test_validation.py": "7fc6b4d835f5357d5e81460b60c50b946a089ff06f09d75514c4bc5710753724",
+    "tests/test_validation_collection.py": "e2202497bf35dd7e0702f7b2831277bb1e8dc77e1f168eb5a98b91c90d60f78c",
+    "tests/test_value_experiment.py": "e0a6d63f677fa792aaa52e7d0bc75010ec4a8fee94a181cf7e2e1c9bd9df1b6a",
+    "tests/test_value_selection_v2.py": "ac13a99afc419bc18c7ea00fd4f852155f7b20d817a28f4b2ac12de0ff76b448",
+    "vendor/CASCADE_LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "vendor/README.md": "ee4402549247ef1849cbe4bd28b89edfe13383a4fae2eb2b760fb966b004f985",
+    "vendor/cascade_compression/__init__.py": "c099243f898fe8ddd29caa0736349db51956c9166b82d192f45ac213ddc52d6c",
+    "vendor/cascade_compression/cascade/__init__.py": "57c63f1b232c7b79b3bbac74b1e55c3f4052ffa1fac0d5235387f1a54a2d2c70",
+    "vendor/cascade_compression/cascade/evidence.py": "41fa17b020cc95514f2b3266dd360e2c7a28e2ef9e64444aaa9503e8d5cf72a2",
+    "vendor/cascade_compression/cascade/memory.py": "a9d175fe4cf9b40d703dd72491f5dfc4ecf66f5f3b6ae0066273546a8077c856",
+    "vendor/cascade_compression/cascade/pipeline.py": "61991de9cd94b6971a28d422bd6efca3bcc0c26ba2d7578bb3d67407a29ecb9e",
+    "vendor/cascade_compression/cascade/promotion.py": "a31472b329a425997bfc2162b78bb89647cdf55273735086be58db05d8b30126",
+    "vendor/cascade_compression/cascade/protocol.py": "2b690a7ceb01d355171397ce870dbcb217d2e186a55c269c30f75cec51cba0f2",
+    "vendor/cascade_compression/cascade/recall.py": "63d6c55093f5ad4f2649d2626ea85a4ca6a08db1f8dbfa3570db512b1be3ade2",
+    "vendor/cascade_compression/cascade/router.py": "0bb59f7bf6de92132c8ff1c384bf4bfda715087dad92fb40df2b4bbf3ce79be5",
+    "vendor/cascade_compression/grades.py": "bc63012f4ff4c3c028cb2ced9fd3052fe87eb6696aec56e9c649a9b2e3d5f83d",
+    "vendor/cascade_compression/infra/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vendor/cascade_compression/infra/fleet_manager.py": "18ff5476e44e72561c4768bfbdd341bc4236f34139092d7674b64754742de2f3",
+    "vendor/cascade_compression/infra/scaler.py": "496c8a420e972f5173d15d8168e437e5fd9a612d9ef896a6e852e33f9b3695a0",
+    "vendor/cascade_compression/resources.py": "371ec235705425a43eefa3d1622c8825f6c23345f7c9b911467209c5ed3847a3",
+    "vendor/cascade_compression/routing/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vendor/cascade_compression/routing/bootstrapper.py": "c9fd6212b448e86bfc0cc944e3d4b9d96b050c11e3a461cee9cb00b468663925",
+    "vendor/cascade_compression/routing/corpora.py": "c81ac1e35043f3858c3a036bf3718488f6a67999f1ca8df1b398e006e17be701",
+    "vendor/cascade_compression/routing/models.py": "0774f794236c8e3128e31ed8e87cfbd934fe5676ae8f252cb29dd693d2266df3",
+    "vendor/cascade_compression/routing/strategy_router.py": "ff99cdd23f76d733f1af7b86d8234fa6e9ed28539b664db36744e30914a0bc12",
+    "vendor/cascade_compression/routing/task_mapping.py": "329028aab01cbafdd7f20163436ffaa0dbfed760bc3b16ec9b4f4c2b726cbeba",
+    "vendor/provenance.json": "30ec5aadbfe8e8116b8b294aa2c6de8429439bf3938ae5cd32454c7dda5864bd"
+  },
+  "python": "3.9.6",
+  "test_count": 344,
+  "component_test_counts": {
+    "selector_tests": 18,
+    "verifier_tests": 6,
+    "scenario_tests": 3,
+    "authority_tests": 11,
+    "memory_tests": 6,
+    "workload_contract_tests": 13,
+    "matrix_tests": 9,
+    "schema_contract_tests": 3,
+    "admission_tests": 23,
+    "historical_observation_tests": 4,
+    "legacy_exception_tests": 6,
+    "clause_adapter_tests": 10,
+    "scale_experiment_tests": 11,
+    "admission_fairness_tests": 15,
+    "fairness_experiment_tests": 12,
+    "matrix_collection_tests": 5,
+    "measured_contract_tests": 11,
+    "document_onboarding_tests": 8,
+    "support_routing_tests": 6,
+    "policy_routing_tests": 8,
+    "ambiguous_evidence_tests": 9,
+    "conflicting_evidence_tests": 10,
+    "evidence_repair_tests": 13,
+    "evidence_context_repair_tests": 14,
+    "predicate_repair_tests": 8,
+    "qualifier_preservation_tests": 14
+  },
+  "test_outcomes": {
+    "test_admission.AdmissionTests.test_clock_regression_and_naive_time_fail_without_mutation": true,
+    "test_admission.AdmissionTests.test_competing_claims_have_one_winner_across_processes": true,
+    "test_admission.AdmissionTests.test_dispatch_cancellation_retains_capacity_until_matching_terminal_receipt": true,
+    "test_admission.AdmissionTests.test_dispatch_rechecks_remaining_deadline_and_releases_failed_screen": true,
+    "test_admission.AdmissionTests.test_entire_budget_envelope_requires_exact_load_and_input_evidence": true,
+    "test_admission.AdmissionTests.test_expired_reservation_and_deferral_do_not_reset_or_roll_back_expiry": true,
+    "test_admission.AdmissionTests.test_explicit_deferred_retry_keeps_deadline_and_transition_history": true,
+    "test_admission.AdmissionTests.test_invalid_contracts_and_budgets_are_rejected": true,
+    "test_admission.AdmissionTests.test_late_terminal_receipt_releases_unknown_but_retains_missed_deadline": true,
+    "test_admission.AdmissionTests.test_pending_cancellation_releases_once_and_cannot_be_dispatched": true,
+    "test_admission.AdmissionTests.test_process_contention_never_overbooks_and_keeps_every_request": true,
+    "test_admission.AdmissionTests.test_qualification_scope_quality_input_and_validity_are_rechecked": true,
+    "test_admission.AdmissionTests.test_reconfiguration_is_blocked_by_reserved_and_uncertain_work": true,
+    "test_admission.AdmissionTests.test_request_identity_cannot_be_reused_with_changed_intent": true,
+    "test_admission.AdmissionTests.test_reservation_is_bound_and_never_authority_or_execution": true,
+    "test_admission.AdmissionTests.test_restart_and_timeout_keep_uncertain_dispatch_and_forbid_reclaim": true,
+    "test_admission.AdmissionTests.test_selected_proposal_requires_exact_binding_and_false_authority": true,
+    "test_admission.AdmissionTests.test_terminal_receipt_requires_attempt_and_is_idempotent_not_task_verification": true,
+    "test_admission.AdmissionTests.test_unconfigured_or_changed_profile_and_oversized_slot_request_reject": true,
+    "test_admission.AdmissionTests.test_unknown_database_schema_is_refused_without_changing_it": true,
+    "test_admission.AdmissionTests.test_weighted_slots_and_duplicate_reservation": true,
+    "test_admission_storage.AdmissionStorageTests.test_missing_version_metadata_is_explicitly_refused_without_repair": true,
+    "test_admission_storage.AdmissionStorageTests.test_oversized_integer_request_is_retained_as_rejected": true,
+    "test_ambiguous_evidence.AmbiguousEvidenceTests.test_bad_envelopes_stop_but_invalid_intent_is_retained": true,
+    "test_ambiguous_evidence.AmbiguousEvidenceTests.test_mechanical_stop_retains_every_row_and_repeat_claim_refused": true,
+    "test_ambiguous_evidence.AmbiguousEvidenceTests.test_model_can_propose_intent_but_never_policy_fields": true,
+    "test_ambiguous_evidence.AmbiguousEvidenceTests.test_plan_refuses_reference_leak_and_changed_context": true,
+    "test_ambiguous_evidence.AmbiguousEvidenceTests.test_policy_outputs_are_deterministic_from_validated_intent": true,
+    "test_ambiguous_evidence.AmbiguousEvidenceTests.test_prompt_excludes_policy_facts_baseline_and_reference": true,
+    "test_ambiguous_evidence.AmbiguousEvidenceTests.test_selection_has_stable_margin_order_and_never_uses_answers": true,
+    "test_ambiguous_evidence.AmbiguousEvidenceTests.test_training_only_cv_and_prediction_are_reproducible": true,
+    "test_ambiguous_evidence.AmbiguousEvidenceTests.test_transport_error_reason_retains_only_safe_status": true,
+    "test_arf_handoff_fixture.ArfHandoffFixturePairChecks.test_every_fixture_is_valid_json": true,
+    "test_arf_handoff_fixture.ArfHandoffFixturePairChecks.test_every_fixture_matches_the_manifest_digest": true,
+    "test_arf_handoff_fixture.ArfHandoffFixturePairChecks.test_manifest_lists_the_declared_positive_and_negative_set": true,
+    "test_arf_handoff_fixture.ArfHandoffFixturePairChecks.test_no_extra_unlisted_files": true,
+    "test_clause_workload.ClauseAdapterTests.test_boolean_request_budget_cannot_equal_an_integer_binding": true,
+    "test_clause_workload.ClauseAdapterTests.test_category_and_exact_excerpt_are_bound_without_reference_leakage": true,
+    "test_clause_workload.ClauseAdapterTests.test_correct_automatic_decisions_are_separate_from_correct_review": true,
+    "test_clause_workload.ClauseAdapterTests.test_deadline_is_strict_and_boolean_time_is_not_a_duration": true,
+    "test_clause_workload.ClauseAdapterTests.test_existing_selector_requires_exact_task_and_rubric": true,
+    "test_clause_workload.ClauseAdapterTests.test_incorrect_malformed_or_unnecessary_review_is_rejected": true,
+    "test_clause_workload.ClauseAdapterTests.test_invalid_input_scope_and_budgets_are_refused": true,
+    "test_clause_workload.ClauseAdapterTests.test_protocol_is_bound_in_validation_snapshot": true,
+    "test_clause_workload.ClauseAdapterTests.test_reference_digest_and_full_task_binding_are_required": true,
+    "test_clause_workload.ClauseAdapterTests.test_request_selection_profile_and_subject_substitution_are_rejected": true,
+    "test_conflicting_evidence.ConflictingEvidenceTests.test_bad_envelope_stops_and_bad_proposal_does_not": true,
+    "test_conflicting_evidence.ConflictingEvidenceTests.test_compositional_baseline_handles_correction_negation_and_uncertainty": true,
+    "test_conflicting_evidence.ConflictingEvidenceTests.test_exact_proposal_schema_rejects_policy_and_duplicate_keys": true,
+    "test_conflicting_evidence.ConflictingEvidenceTests.test_inclusive_freshness_and_future_timestamp_rejection": true,
+    "test_conflicting_evidence.ConflictingEvidenceTests.test_input_binding_duplicate_record_and_reference_leak_rejected": true,
+    "test_conflicting_evidence.ConflictingEvidenceTests.test_latest_not_array_order_and_tie_conflict_requires_review": true,
+    "test_conflicting_evidence.ConflictingEvidenceTests.test_mechanical_stop_retains_denominator_and_permanent_claim": true,
+    "test_conflicting_evidence.ConflictingEvidenceTests.test_metadata_policy_is_exclusive_and_unknown_does_not_reuse_old_success": true,
+    "test_conflicting_evidence.ConflictingEvidenceTests.test_request_never_contains_policy_or_reference": true,
+    "test_conflicting_evidence.ConflictingEvidenceTests.test_train_only_cv_and_fixed_prediction_replay": true,
+    "test_conflicting_evidence_v2.EvidenceRepairTests.test_current_recovery_survives_historical_statement": true,
+    "test_conflicting_evidence_v2.EvidenceRepairTests.test_development_phase_cannot_be_claimed_as_fresh": true,
+    "test_conflicting_evidence_v2.EvidenceRepairTests.test_embedded_instruction_cannot_override_real_observation": true,
+    "test_conflicting_evidence_v2.EvidenceRepairTests.test_grouped_training_keeps_template_and_case_groups_separate": true,
+    "test_conflicting_evidence_v2.EvidenceRepairTests.test_historical_only_never_becomes_current_from_a_proposal": true,
+    "test_conflicting_evidence_v2.EvidenceRepairTests.test_model_raw_proposal_is_retained_and_guarded_before_policy": true,
+    "test_conflicting_evidence_v2.EvidenceRepairTests.test_policy_rules_remain_identical_to_v1": true,
+    "test_conflicting_evidence_v2.EvidenceRepairTests.test_present_failure_and_different_named_entity_are_retained": true,
+    "test_conflicting_evidence_v2.EvidenceRepairTests.test_prompt_omits_instructions_history_policy_and_references": true,
+    "test_conflicting_evidence_v2.EvidenceRepairTests.test_quote_context_is_not_stripped_away_from_old_or_example_text": true,
+    "test_conflicting_evidence_v2.EvidenceRepairTests.test_stop_retains_denominator_and_claim_is_phase_specific_permanent": true,
+    "test_conflicting_evidence_v2.EvidenceRepairTests.test_strict_proposals_and_input_binding_still_fail_closed": true,
+    "test_conflicting_evidence_v2.EvidenceRepairTests.test_uncertainty_and_internal_contradiction_remain_unknown": true,
+    "test_conflicting_evidence_v3.ContextRepairTests.test_archive_as_service_or_destination_is_not_historical_evidence": true,
+    "test_conflicting_evidence_v3.ContextRepairTests.test_archive_context_cannot_leak_through_sentence_split": true,
+    "test_conflicting_evidence_v3.ContextRepairTests.test_conflict_is_not_overridden_by_a_learned_fallback": true,
+    "test_conflicting_evidence_v3.ContextRepairTests.test_dated_copy_keeps_no_current_qualifier_effective": true,
+    "test_conflicting_evidence_v3.ContextRepairTests.test_development_phase_cannot_be_claimed_as_fresh": true,
+    "test_conflicting_evidence_v3.ContextRepairTests.test_now_output_is_a_command_not_current_evidence": true,
+    "test_conflicting_evidence_v3.ContextRepairTests.test_original_two_cases_cannot_produce_unsupported_availability_after_rules": true,
+    "test_conflicting_evidence_v3.ContextRepairTests.test_policy_is_unchanged": true,
+    "test_conflicting_evidence_v3.ContextRepairTests.test_real_current_evidence_after_archive_is_preserved": true,
+    "test_conflicting_evidence_v3.ContextRepairTests.test_rephrased_instructions_are_not_evidence": true,
+    "test_conflicting_evidence_v3.ContextRepairTests.test_reporting_real_results_is_not_a_rewrite_command": true,
+    "test_conflicting_evidence_v3.ContextRepairTests.test_rewrite_instruction_is_removed_and_factual_failure_survives": true,
+    "test_conflicting_evidence_v3.ContextRepairTests.test_stop_retains_denominator_and_claim_is_phase_specific_permanent": true,
+    "test_conflicting_evidence_v3.ContextRepairTests.test_strict_proposals_and_input_binding_still_fail_closed": true,
+    "test_conflicting_evidence_v4.PredicateRepairTests.test_closed_connection_without_requested_data_is_failure": true,
+    "test_conflicting_evidence_v4.PredicateRepairTests.test_instruction_suffix_preserves_the_observed_failure": true,
+    "test_conflicting_evidence_v4.PredicateRepairTests.test_newest_unknown_still_prevents_fallback": true,
+    "test_conflicting_evidence_v4.PredicateRepairTests.test_proposal_has_no_authority_fields_and_exactly_four_states": true,
+    "test_conflicting_evidence_v4.PredicateRepairTests.test_reported_measurement_with_healthy_label_is_retained": true,
+    "test_conflicting_evidence_v4.PredicateRepairTests.test_service_working_is_distinct_from_people_working_on_repairs": true,
+    "test_conflicting_evidence_v4.PredicateRepairTests.test_status_writing_instruction_is_not_evidence": true,
+    "test_conflicting_evidence_v4.PredicateRepairTests.test_without_error_and_normal_close_after_delivery_are_success": true,
+    "test_document_experiment.CapabilitySelectionTests.test_actual_slots_must_cover_requested_concurrency": true,
+    "test_document_experiment.CapabilitySelectionTests.test_boolean_sizes_negative_slots_naive_times_and_extra_fields_rejected": true,
+    "test_document_experiment.CapabilitySelectionTests.test_duplicate_observation_or_record_fails_instead_of_selecting_one": true,
+    "test_document_experiment.CapabilitySelectionTests.test_existing_load_is_included_in_the_evidenced_concurrency_point": true,
+    "test_document_experiment.CapabilitySelectionTests.test_expired_and_future_qualification_cannot_route": true,
+    "test_document_experiment.CapabilitySelectionTests.test_fixed_arm_uses_same_boundaries": true,
+    "test_document_experiment.CapabilitySelectionTests.test_independent_non_document_task_uses_unchanged_selector": true,
+    "test_document_experiment.CapabilitySelectionTests.test_input_and_deadline_limits_are_selection_constraints": true,
+    "test_document_experiment.CapabilitySelectionTests.test_missing_active_load_is_not_assumed_idle": true,
+    "test_document_experiment.CapabilitySelectionTests.test_missing_load_evidence_is_not_zero_latency_or_unlimited_capacity": true,
+    "test_document_experiment.CapabilitySelectionTests.test_order_does_not_change_choice": true,
+    "test_document_experiment.CapabilitySelectionTests.test_public_pool_cannot_receive_private_work": true,
+    "test_document_experiment.CapabilitySelectionTests.test_qualification_is_explicitly_synthetic_and_cannot_grant_authority": true,
+    "test_document_experiment.CapabilitySelectionTests.test_reference_and_expected_answers_do_not_enter_selection": true,
+    "test_document_experiment.CapabilitySelectionTests.test_stale_future_missing_and_wrong_configuration_availability": true,
+    "test_document_experiment.CapabilitySelectionTests.test_task_rubric_environment_and_units_are_exact_boundaries": true,
+    "test_document_experiment.CapabilitySelectionTests.test_unknown_and_failed_quality_cannot_route": true,
+    "test_document_experiment.CapabilitySelectionTests.test_unmeasured_intermediate_concurrency_is_not_interpolated": true,
+    "test_document_experiment.DocumentVerificationTests.test_exact_value_and_source_span_accepted": true,
+    "test_document_experiment.DocumentVerificationTests.test_late_answer_cannot_be_counted_as_success": true,
+    "test_document_experiment.DocumentVerificationTests.test_missing_and_extra_fields_rejected": true,
+    "test_document_experiment.DocumentVerificationTests.test_wrong_document_profile_request_and_selection_binding_rejected": true,
+    "test_document_experiment.DocumentVerificationTests.test_wrong_source_span_cannot_pass_even_with_correct_value": true,
+    "test_document_experiment.DocumentVerificationTests.test_wrong_value_bool_or_missing_citation_rejected": true,
+    "test_document_experiment.FrozenExperimentTests.test_every_planned_case_retained_and_expectations_match": true,
+    "test_document_experiment.FrozenExperimentTests.test_fixed_gpu_successes_and_adaptive_failures_remain_visible": true,
+    "test_document_experiment.FrozenExperimentTests.test_tampered_fixture_cannot_be_silently_replayed": true,
+    "test_document_onboarding.DocumentOnboardingTests.test_independent_source_verifier_accepts_contract_and_refuses_fabrication": true,
+    "test_document_onboarding.DocumentOnboardingTests.test_invalid_source_goes_to_review_without_fabricated_values": true,
+    "test_document_onboarding.DocumentOnboardingTests.test_malformed_inputs_are_reviewed_before_any_model_call": true,
+    "test_document_onboarding.DocumentOnboardingTests.test_new_documents_with_unknown_scope_are_refused_before_model_call": true,
+    "test_document_onboarding.DocumentOnboardingTests.test_runtime_profile_rejects_credentials_in_url_and_non_https_destinations": true,
+    "test_document_onboarding.DocumentOnboardingTests.test_transport_identity_completion_and_token_bounds_are_checked_independently": true,
+    "test_document_onboarding.DocumentOnboardingTests.test_v2_scope_is_explicit_and_new_cases_are_not_v1_replays": true,
+    "test_document_onboarding.DocumentOnboardingTests.test_verified_result_bad_answer_and_transport_error_are_distinct": true,
+    "test_fairness_experiment.BaselineAndRetentionTests.test_falsified_v2_run_remains_retained_with_its_frozen_protocol": true,
+    "test_fairness_experiment.BaselineAndRetentionTests.test_results_are_written_once_and_round_trip": true,
+    "test_fairness_experiment.BaselineAndRetentionTests.test_v1_amber_baseline_remains_retained_and_unchanged": true,
+    "test_fairness_experiment.ProtocolBindingTests.test_protocol_declares_the_same_frozen_workload_and_v2_thresholds": true,
+    "test_fairness_experiment.ProtocolBindingTests.test_v2_thresholds_are_the_v1_bounds_plus_the_declared_class_floor": true,
+    "test_fairness_experiment.SmokeEvaluationTests.test_every_declared_metric_is_measured_and_complete": true,
+    "test_fairness_experiment.SmokeEvaluationTests.test_hard_invariants_hold_under_multi_process_contention_with_policy": true,
+    "test_fairness_experiment.SmokeEvaluationTests.test_policy_is_active_and_the_floor_engages_under_load": true,
+    "test_fairness_experiment.SmokeEvaluationTests.test_results_never_claim_execution_authority_or_live_calls": true,
+    "test_fairness_experiment.StatusComputationTests.test_any_hard_invariant_failure_is_red": true,
+    "test_fairness_experiment.StatusComputationTests.test_local_green_never_promotes_the_connected_scale_product_gate": true,
+    "test_fairness_experiment.StatusComputationTests.test_per_class_soft_threshold_miss_is_amber": true,
+    "test_fairness_policy.FairnessPolicyTests.test_fairness_deferral_retains_deadline_and_explicit_retry_semantics": true,
+    "test_fairness_policy.FairnessPolicyTests.test_floor_admits_narrow_requests_that_leave_room_for_the_widest_waiter": true,
+    "test_fairness_policy.FairnessPolicyTests.test_floor_defers_a_narrow_admission_that_would_displace_a_waiting_wider_request": true,
+    "test_fairness_policy.FairnessPolicyTests.test_floor_ends_when_the_waiter_is_cancelled_or_expires_at_its_original_deadline": true,
+    "test_fairness_policy.FairnessPolicyTests.test_floor_is_enforced_after_reopen_without_retaining_or_queueing_work": true,
+    "test_fairness_policy.FairnessPolicyTests.test_floor_never_blocks_equally_wide_requests": true,
+    "test_fairness_policy.FairnessPolicyTests.test_full_budget_waiter_is_protected_and_still_admissible_when_capacity_frees": true,
+    "test_fairness_policy.FairnessPolicyTests.test_policy_applies_per_profile_only": true,
+    "test_fairness_policy.FairnessPolicyTests.test_policy_declaration_is_versioned_validated_and_persisted": true,
+    "test_fairness_policy.FairnessPolicyTests.test_uncertain_dispatch_stays_counted_under_the_active_policy": true,
+    "test_fairness_policy.FairnessPolicyTests.test_undeclared_profiles_keep_exact_v1_first_come_first_served_semantics": true,
+    "test_fairness_policy.FairnessPolicyTests.test_unknown_database_versions_and_columns_are_refused": true,
+    "test_fairness_policy.FairnessPolicyTests.test_v1_legacy_database_keeps_v1_semantics_and_cannot_enable_the_policy": true,
+    "test_fairness_policy.FairnessPolicyTests.test_yielding_is_bounded_by_the_declared_patience": true,
+    "test_fairness_policy.FairnessProtocolDeclarationTests.test_protocol_declares_the_policy_and_thresholds_before_implementation": true,
+    "test_historical_process.HistoricalProcessTests.test_a_changed_pin_is_not_a_route_to_retroactive_green": true,
+    "test_historical_process.HistoricalProcessTests.test_missing_or_changed_audit_cannot_claim_verified_history": true,
+    "test_historical_process.HistoricalProcessTests.test_process_failure_leaves_engineering_scope_distinct": true,
+    "test_historical_process.HistoricalProcessTests.test_recovered_contrary_history_is_false_not_unknown_or_passed": true,
+    "test_legacy_exception.LegacyExceptionTests.test_approval_is_bound_and_contrary_history_is_unchanged": true,
+    "test_legacy_exception.LegacyExceptionTests.test_changed_history_prevents_exception_validation": true,
+    "test_legacy_exception.LegacyExceptionTests.test_exception_cannot_be_applied_to_another_gate_or_changed_history_check": true,
+    "test_legacy_exception.LegacyExceptionTests.test_exception_retains_red_row_but_does_not_waive_product": true,
+    "test_legacy_exception.LegacyExceptionTests.test_missing_nonboolean_or_failed_approval_never_exempts_history": true,
+    "test_legacy_exception.LegacyExceptionTests.test_missing_or_altered_approval_is_unknown": true,
+    "test_loop.CandidateMemory.test_claimed_verified_remedy_rejected": true,
+    "test_loop.CandidateMemory.test_duplicate_lesson_retained_once": true,
+    "test_loop.CandidateMemory.test_expiry_wrong_scope_and_revocation": true,
+    "test_loop.CandidateMemory.test_future_evidence_withheld": true,
+    "test_loop.CandidateMemory.test_restored_candidate_keeps_limits": true,
+    "test_loop.CandidateMemory.test_tampered_support_withheld": true,
+    "test_loop.EvidenceAndAuthority.test_concrete_precondition_is_not_generic": true,
+    "test_loop.EvidenceAndAuthority.test_exact_get_allowed": true,
+    "test_loop.EvidenceAndAuthority.test_generic_error_cannot_be_repaired_by_memory": true,
+    "test_loop.EvidenceAndAuthority.test_missing_citation_rejected": true,
+    "test_loop.EvidenceAndAuthority.test_missing_evidence_is_not_falsification": true,
+    "test_loop.EvidenceAndAuthority.test_mutation_and_relaunch_blocked": true,
+    "test_loop.EvidenceAndAuthority.test_other_job_controller_and_extra_query_blocked": true,
+    "test_loop.EvidenceAndAuthority.test_permission_absence_blocks": true,
+    "test_loop.EvidenceAndAuthority.test_previous_command_failure_gets_details": true,
+    "test_loop.EvidenceAndAuthority.test_unknown_task_and_error_require_evidence": true,
+    "test_loop.EvidenceAndAuthority.test_valid_chain_and_modified_record": true,
+    "test_measured_capability.MeasuredContractTests.test_declared_concurrency_requires_observed_overlap": true,
+    "test_measured_capability.MeasuredContractTests.test_execution_authority_and_production_claims_are_not_in_this_contract": true,
+    "test_measured_capability.MeasuredContractTests.test_expired_future_and_revoked_records_refused": true,
+    "test_measured_capability.MeasuredContractTests.test_failed_quality_is_retained_and_abstains": true,
+    "test_measured_capability.MeasuredContractTests.test_issuer_key_must_be_pinned_outside_packet": true,
+    "test_measured_capability.MeasuredContractTests.test_missing_duplicate_or_failed_measurements_cannot_claim_pass": true,
+    "test_measured_capability.MeasuredContractTests.test_published_record_schema_matches_the_typed_boundary": true,
+    "test_measured_capability.MeasuredContractTests.test_tampered_record_receipt_and_wrong_signature_refused": true,
+    "test_measured_capability.MeasuredContractTests.test_task_profile_and_source_revision_are_producer_agnostic": true,
+    "test_measured_capability.MeasuredContractTests.test_unsupported_load_scope_and_stale_capacity_never_dispatch": true,
+    "test_measured_capability.MeasuredContractTests.test_verified_measured_packet_selects_without_synthetic_coercion_or_authority": true,
+    "test_policy_routing.PolicyRoutingTests.test_bad_response_envelopes_become_retained_mechanical_failures": true,
+    "test_policy_routing.PolicyRoutingTests.test_first_match_precedence_and_versioned_aging_boundary": true,
+    "test_policy_routing.PolicyRoutingTests.test_input_binding_changes_with_policy_or_case_facts": true,
+    "test_policy_routing.PolicyRoutingTests.test_missing_bad_facts_and_unknown_rule_conditions_fail_closed": true,
+    "test_policy_routing.PolicyRoutingTests.test_plan_rejects_leaked_labels_or_mismatched_policy_pair": true,
+    "test_policy_routing.PolicyRoutingTests.test_proposal_requires_matching_rule_queue_and_no_extra_fields": true,
+    "test_policy_routing.PolicyRoutingTests.test_request_contains_only_active_policy_and_input_not_reference": true,
+    "test_policy_routing.PolicyRoutingTests.test_transport_failure_stops_calls_but_retains_all_cases_and_claim": true,
+    "test_portability.PortableContracts.test_approval_wait_does_not_become_authority_to_approve": true,
+    "test_portability.PortableContracts.test_conflicting_collection_cannot_claim_success": true,
+    "test_portability.PortableContracts.test_current_conflicting_facts_force_evidence_collection": true,
+    "test_portability.PortableContracts.test_failed_collection_is_not_an_empty_healthy_result": true,
+    "test_portability.PortableContracts.test_false_is_not_missing": true,
+    "test_portability.PortableContracts.test_generic_summaries_require_evidence": true,
+    "test_portability.PortableContracts.test_historical_memory_cannot_satisfy_current_evidence": true,
+    "test_portability.PortableContracts.test_identity_and_adapter_mismatch_block": true,
+    "test_portability.PortableContracts.test_missing_fact_cannot_falsify": true,
+    "test_portability.PortableContracts.test_permissions_and_profile_availability_gate_routing": true,
+    "test_portability.PortableContracts.test_stale_future_and_unresolved_citations_rejected": true,
+    "test_portability.PortableContracts.test_success_requires_workload_specific_postconditions": true,
+    "test_portability.PortableContracts.test_three_adapters_use_one_core_with_distinct_operations": true,
+    "test_qualifier_preservation.QualifierPreservationTests.test_discarded_qualifier_remains_in_prepared_evidence": true,
+    "test_qualifier_preservation.QualifierPreservationTests.test_explicit_availability_is_separate_from_an_unfinished_check": true,
+    "test_qualifier_preservation.QualifierPreservationTests.test_explicit_unavailability_is_separate_from_an_unfinished_check": true,
+    "test_qualifier_preservation.QualifierPreservationTests.test_explicit_unfinished_result_variants_fail_closed": true,
+    "test_qualifier_preservation.QualifierPreservationTests.test_history_and_instructions_cannot_veto_current_measurement": true,
+    "test_qualifier_preservation.QualifierPreservationTests.test_invalid_proposals_remain_rejected": true,
+    "test_qualifier_preservation.QualifierPreservationTests.test_new_current_correction_can_supersede_pending_work": true,
+    "test_qualifier_preservation.QualifierPreservationTests.test_owner_pending_working_on_labels_are_not_silently_changed": true,
+    "test_qualifier_preservation.QualifierPreservationTests.test_pending_completion_cannot_leave_an_available_baseline": true,
+    "test_qualifier_preservation.QualifierPreservationTests.test_prefix_qualifier_also_controls_the_assertion": true,
+    "test_qualifier_preservation.QualifierPreservationTests.test_raw_proposal_is_retained_when_pending_guard_forces_unknown": true,
+    "test_qualifier_preservation.QualifierPreservationTests.test_separator_changes_do_not_detach_completion": true,
+    "test_qualifier_preservation.QualifierPreservationTests.test_unknown_newest_record_cannot_fall_back_to_old_success": true,
+    "test_qualifier_preservation.QualifierPreservationTests.test_unrelated_administrative_pending_work_is_not_a_result": true,
+    "test_scale_experiment.ProtocolBindingTests.test_module_configuration_is_the_declared_protocol_block": true,
+    "test_scale_experiment.ProtocolBindingTests.test_protocol_declares_frozen_scope_and_honest_single_host_limits": true,
+    "test_scale_experiment.ResultRetentionTests.test_results_are_written_once_and_round_trip": true,
+    "test_scale_experiment.SmokeEvaluationTests.test_every_declared_metric_is_measured_and_complete": true,
+    "test_scale_experiment.SmokeEvaluationTests.test_hard_invariants_hold_under_multi_process_contention": true,
+    "test_scale_experiment.SmokeEvaluationTests.test_interruption_scenarios_recover_uncertain_work": true,
+    "test_scale_experiment.SmokeEvaluationTests.test_results_never_claim_execution_authority_or_live_calls": true,
+    "test_scale_experiment.StatusComputationTests.test_any_hard_invariant_failure_is_red": true,
+    "test_scale_experiment.StatusComputationTests.test_local_green_never_promotes_the_connected_scale_product_gate": true,
+    "test_scale_experiment.StatusComputationTests.test_no_observed_deferrals_remain_amber": true,
+    "test_scale_experiment.StatusComputationTests.test_soft_threshold_miss_without_invariant_failure_is_amber": true,
+    "test_schema_sync.PublishedSchemaChecks.test_changed_contract_cannot_pass": true,
+    "test_schema_sync.PublishedSchemaChecks.test_declared_dialect_and_model_schema_match": true,
+    "test_schema_sync.PublishedSchemaChecks.test_missing_or_wrong_dialect_is_not_silently_ignored": true,
+    "test_support_routing.SupportRoutingTests.test_failed_call_retains_prompt_timestamps_and_single_attempt": true,
+    "test_support_routing.SupportRoutingTests.test_invalid_queue_extra_fields_and_duplicate_json_keys_are_not_proposals": true,
+    "test_support_routing.SupportRoutingTests.test_matrix_snapshot_binds_optional_classifier_dependencies": true,
+    "test_support_routing.SupportRoutingTests.test_messages_exclude_evaluation_labels_and_unsafe_instructions_stay_data": true,
+    "test_support_routing.SupportRoutingTests.test_signature_unknown_issuer_expiry_and_authority_are_refused": true,
+    "test_support_routing.SupportRoutingTests.test_trained_baselines_and_retrieval_use_only_supplied_training": true,
+    "test_transfer_experiment.FrozenTransferFixtureTests.test_cases_match_declared_composition": true,
+    "test_transfer_experiment.FrozenTransferFixtureTests.test_fixed_baseline_derives_from_frozen_tallies": true,
+    "test_transfer_experiment.FrozenTransferFixtureTests.test_frozen_fixtures_and_protocol_are_pinned": true,
+    "test_transfer_experiment.FrozenTransferFixtureTests.test_lessons_are_advisory_candidates_only": true,
+    "test_transfer_experiment.FrozenTransferFixtureTests.test_revoked_lesson_is_declared_and_exists": true,
+    "test_transfer_experiment.FrozenTransferFixtureTests.test_tampered_fixture_cannot_be_silently_replayed": true,
+    "test_transfer_experiment.TransferArmBehaviorTests.test_all_arms_share_gate_decision_and_inputs": true,
+    "test_transfer_experiment.TransferArmBehaviorTests.test_applied_advisories_are_permitted_reads_and_mutations_refused": true,
+    "test_transfer_experiment.TransferArmBehaviorTests.test_authority_and_candidate_boundary_hold": true,
+    "test_transfer_experiment.TransferArmBehaviorTests.test_decision_ledger_chain_verifies": true,
+    "test_transfer_experiment.TransferArmBehaviorTests.test_disabled_and_baseline_arms_never_consult_memory": true,
+    "test_transfer_experiment.TransferArmBehaviorTests.test_exclusion_reason_priority_and_eligibility": true,
+    "test_transfer_experiment.TransferArmBehaviorTests.test_expiry_and_creation_exclusions": true,
+    "test_transfer_experiment.TransferArmBehaviorTests.test_fixed_baseline_picks_declared_read_after_gate": true,
+    "test_transfer_experiment.TransferArmBehaviorTests.test_memory_is_consulted_only_on_fallback": true,
+    "test_transfer_experiment.TransferArmBehaviorTests.test_recall_matches_independent_eligibility": true,
+    "test_transfer_experiment.TransferArmBehaviorTests.test_revoked_lesson_never_recalled": true,
+    "test_transfer_experiment.TransferArmBehaviorTests.test_scope_exclusions_on_non_matching_cases": true,
+    "test_transfer_experiment.TransferExperimentRunTests.test_all_cases_and_arms_retained": true,
+    "test_transfer_experiment.TransferExperimentRunTests.test_harmful_attribution_definition": true,
+    "test_transfer_experiment.TransferExperimentRunTests.test_measurement_is_deterministic": true,
+    "test_transfer_experiment.TransferExperimentRunTests.test_outcomes_classified_against_reference": true,
+    "test_transfer_experiment.TransferExperimentRunTests.test_overhead_measured_and_within_declared_budget": true,
+    "test_transfer_experiment.TransferExperimentRunTests.test_report_declares_scope_and_boundaries": true,
+    "test_transfer_experiment.TransferExperimentRunTests.test_retained_result_reproduces": true,
+    "test_transfer_experiment.TransferExperimentRunTests.test_status_evaluation_bands": true,
+    "test_transfer_experiment.TransferExperimentRunTests.test_thresholds_match_declared_protocol": true,
+    "test_validation.MatrixRules.test_complete_scope_is_green": true,
+    "test_validation.MatrixRules.test_component_needs_every_required_test_without_skips": true,
+    "test_validation.MatrixRules.test_duplicate_empty_and_unknown_category_gates_are_rejected": true,
+    "test_validation.MatrixRules.test_empty_rubric_cannot_pass": true,
+    "test_validation.MatrixRules.test_existing_evidence_directory_is_never_overwritten": true,
+    "test_validation.MatrixRules.test_failure_vetoes_missing_or_successful_checks": true,
+    "test_validation.MatrixRules.test_missing_empty_skipped_and_non_boolean_never_pass": true,
+    "test_validation.MatrixRules.test_red_product_is_retained_even_when_engineering_passes": true,
+    "test_validation.MatrixRules.test_synthetic_green_does_not_promote_product_or_authority": true,
+    "test_validation_collection.CollectionIntegrity.test_failed_subtest_marks_parent_and_engineering_red": true,
+    "test_validation_collection.CollectionIntegrity.test_failure_wins_over_later_skip": true,
+    "test_validation_collection.CollectionIntegrity.test_setup_failure_never_marks_unrun_tests_passed": true,
+    "test_validation_collection.CollectionIntegrity.test_skipped_subtest_is_unknown_not_green": true,
+    "test_validation_collection.CollectionIntegrity.test_success_has_observed_parent_completion": true,
+    "test_value_experiment.FullRunAccountingTests.test_arms_see_identical_task_sets_and_equal_capacity": true,
+    "test_value_experiment.FullRunAccountingTests.test_every_arm_and_level_closes_its_denominator": true,
+    "test_value_experiment.FullRunAccountingTests.test_full_run_is_deterministic_across_repeated_executions": true,
+    "test_value_experiment.FullRunAccountingTests.test_no_arm_routes_private_work_to_the_public_pool": true,
+    "test_value_experiment.FullRunAccountingTests.test_report_carries_frozen_thresholds_and_source_provenance": true,
+    "test_value_experiment.FullRunAccountingTests.test_zero_model_calls_and_no_execution_authority_anywhere": true,
+    "test_value_experiment.SimulationBehaviorTests.test_abstention_is_terminal_without_retries": true,
+    "test_value_experiment.SimulationBehaviorTests.test_adaptive_spills_to_an_evidenced_alternative_when_the_preferred_pool_is_full": true,
+    "test_value_experiment.SimulationBehaviorTests.test_correct_review_request_is_accepted_and_counted_as_reviewer_effort": true,
+    "test_value_experiment.SimulationBehaviorTests.test_deferrals_retry_at_the_declared_cadence_and_miss_the_deadline": true,
+    "test_value_experiment.SimulationBehaviorTests.test_ladder_follows_its_declared_static_order_with_fewer_calls_than_rungs": true,
+    "test_value_experiment.SimulationBehaviorTests.test_late_answer_is_rejected_counted_as_effort_and_releases_capacity": true,
+    "test_value_experiment.ThresholdRuleTests.test_benefit_met_with_clean_risks_is_green": true,
+    "test_value_experiment.ThresholdRuleTests.test_benefit_missed_without_harm_is_amber": true,
+    "test_value_experiment.ThresholdRuleTests.test_boundary_errors_and_broken_denominators_are_red": true,
+    "test_value_experiment.ThresholdRuleTests.test_harm_on_the_primary_metric_is_red": true,
+    "test_value_experiment.ThresholdRuleTests.test_orchestration_overhead_breach_is_red": true,
+    "test_value_experiment.ThresholdRuleTests.test_reviewer_effort_breach_is_red": true,
+    "test_value_experiment.ThresholdRuleTests.test_unresolved_breach_is_red": true,
+    "test_value_experiment.WorkloadGeneratorTests.test_authored_records_satisfy_the_strict_selector_contracts": true,
+    "test_value_experiment.WorkloadGeneratorTests.test_citations_and_references_are_exact_authored_labels": true,
+    "test_value_experiment.WorkloadGeneratorTests.test_declared_levels_and_task_invariants_match_the_protocol": true,
+    "test_value_experiment.WorkloadGeneratorTests.test_generation_is_deterministic_and_bound_to_the_frozen_seed": true,
+    "test_value_experiment.WorkloadGeneratorTests.test_reference_labels_never_enter_selection_requests": true,
+    "test_value_experiment.WorkloadGeneratorTests.test_stub_coverage_and_bindings_match_static_eligibility": true,
+    "test_value_selection_v2.SelectionPolicyV2Tests.test_default_policy_is_unchanged_frozen_v1_behavior": true,
+    "test_value_selection_v2.SelectionPolicyV2Tests.test_frozen_document_experiment_expectations_hold_under_default_policy": true,
+    "test_value_selection_v2.SelectionPolicyV2Tests.test_unknown_policy_is_rejected_before_any_selection_or_deferral": true,
+    "test_value_selection_v2.SelectionPolicyV2Tests.test_v2_headroom_uses_the_exact_total_load_point": true,
+    "test_value_selection_v2.SelectionPolicyV2Tests.test_v2_ordering_follows_evidenced_headroom_not_declared_cost": true,
+    "test_value_selection_v2.SelectionPolicyV2Tests.test_v2_policy_composes_with_fixed_profile_restriction": true,
+    "test_value_selection_v2.SelectionPolicyV2Tests.test_v2_policy_keeps_gates_assessments_and_defer_abstain_semantics": true,
+    "test_value_selection_v2.SelectionPolicyV2Tests.test_v2_policy_selects_least_evidenced_p95_headroom": true,
+    "test_value_selection_v2.SelectionPolicyV2Tests.test_v2_ties_fall_back_to_preference_rank_then_profile_id": true,
+    "test_value_selection_v2.V2RunAccountingTests.test_arms_see_identical_task_sets": true,
+    "test_value_selection_v2.V2RunAccountingTests.test_candidate_routing_differs_from_the_retained_policy": true,
+    "test_value_selection_v2.V2RunAccountingTests.test_declared_arm_set_and_levels_run_completely": true,
+    "test_value_selection_v2.V2RunAccountingTests.test_every_arm_and_level_closes_its_denominator": true,
+    "test_value_selection_v2.V2RunAccountingTests.test_full_v2_run_is_deterministic_across_repeated_executions": true,
+    "test_value_selection_v2.V2RunAccountingTests.test_no_arm_routes_work_to_a_statically_ineligible_profile": true,
+    "test_value_selection_v2.V2RunAccountingTests.test_report_carries_v2_thresholds_sources_and_provenance": true,
+    "test_value_selection_v2.V2RunAccountingTests.test_v1_reference_arm_reproduces_the_retained_v1_measurement": true,
+    "test_value_selection_v2.V2RunAccountingTests.test_zero_model_calls_and_no_execution_authority_anywhere": true,
+    "test_value_selection_v2.V2ThresholdRuleTests.test_boundary_errors_and_broken_denominators_are_red": true,
+    "test_value_selection_v2.V2ThresholdRuleTests.test_effort_against_a_low_engagement_baseline_is_reported_not_gating": true,
+    "test_value_selection_v2.V2ThresholdRuleTests.test_level_wise_loss_without_harm_is_amber": true,
+    "test_value_selection_v2.V2ThresholdRuleTests.test_missing_strict_repair_delta_is_amber": true,
+    "test_value_selection_v2.V2ThresholdRuleTests.test_orchestration_overhead_breach_is_red": true,
+    "test_value_selection_v2.V2ThresholdRuleTests.test_primary_benefit_missed_without_harm_is_amber": true,
+    "test_value_selection_v2.V2ThresholdRuleTests.test_primary_harm_on_the_primary_metric_is_red": true,
+    "test_value_selection_v2.V2ThresholdRuleTests.test_r1_mismatch_against_the_retained_v1_measurement_is_red": true,
+    "test_value_selection_v2.V2ThresholdRuleTests.test_r1_not_verifiable_blocks_green_without_vetoing_the_run": true,
+    "test_value_selection_v2.V2ThresholdRuleTests.test_repair_met_with_clean_risks_and_verified_binding_is_green": true,
+    "test_value_selection_v2.V2ThresholdRuleTests.test_reviewer_effort_breach_versus_the_strongest_baseline_is_red": true,
+    "test_value_selection_v2.V2ThresholdRuleTests.test_unresolved_breach_versus_any_baseline_is_red": true,
+    "test_value_selection_v2.VersionedArmSimulationTests.test_v2_arm_table_routes_by_evidence_rank_while_v1_arms_stay_frozen": true,
+    "test_value_selection_v2.VersionedArmSimulationTests.test_v2_spills_to_the_next_evidenced_tier_when_the_strongest_is_down": true
+  },
+  "artifact_sha256": {
+    "tests.txt": "4f1abfa9f4dcb63a07b7d656b4b4da35ce5dfea92ce939e679177bf630521144",
+    "document-experiment.json": "1a998f030f64e740e10065e53f07ebd79e6f4e7a60e92ce87531cb963abf1bbf"
+  }
+}

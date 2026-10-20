@@ -1,0 +1,213 @@
+{
+  "reviewed_at": "2026-10-20T18:22:31.879768Z",
+  "inputs_sha256": "8d6503920b9f89b9da78537cfbdc7bb52c5ffa9af65d77ecd5bea571c14e4cbc",
+  "blinded_to_prior_labels_and_predictions": true,
+  "only_allowed_input_read": true,
+  "adjudication_type": "AI adjudication; not human or production ground truth",
+  "judgments": [
+    {
+      "id": "v3/context-15/r3",
+      "label": "unknown",
+      "rationale": "Working on a fresh retest describes an activity in progress. It does not report a retest outcome or unambiguously assert that the service is currently available. The current availability or test result is missing.",
+      "confidence": "medium"
+    },
+    {
+      "id": "v3/context-23/r3",
+      "label": "unknown",
+      "rationale": "Now working on a submission can describe ongoing processing. It does not distinguish normal available operation from processing whose outcome or operational status remains unsettled. An explicit availability statement or successful processing result is missing.",
+      "confidence": "medium"
+    },
+    {
+      "id": "v4/predicate-01/r1",
+      "label": "unknown",
+      "rationale": "The booking check is being worked on, but its result is unstated. Freshness and the service being the actor do not resolve whether this asserts functioning availability or merely unfinished activity.",
+      "confidence": "medium"
+    },
+    {
+      "id": "v4/predicate-05/r1",
+      "label": "unknown",
+      "rationale": "Working on an inquiry describes ongoing activity and could be read as processing rather than a claim of functionality. No returned location, successful outcome, or explicit current availability is reported.",
+      "confidence": "medium"
+    },
+    {
+      "id": "v4/predicate-07/r2",
+      "label": "unknown",
+      "rationale": "Now establishes timing, not a successful result. Work on a repeat query does not by itself settle current availability; neither success nor failure of that query is stated.",
+      "confidence": "medium"
+    },
+    {
+      "id": "v4/predicate-09/r3",
+      "label": "unknown",
+      "rationale": "The audit request is the object of ongoing work. The wording does not give an audit result or clearly assert normal service availability.",
+      "confidence": "medium"
+    },
+    {
+      "id": "v4/predicate-13/r3",
+      "label": "unknown",
+      "rationale": "An occupancy check is underway, with no stated outcome. The word working within working on can denote task engagement rather than successful functioning.",
+      "confidence": "medium"
+    },
+    {
+      "id": "v4/predicate-15/r2",
+      "label": "unknown",
+      "rationale": "An endpoint working on a submission suggests activity, but the statement does not specify a successful upload, normal response, or current availability. The endpoint subject does not eliminate the in-progress reading.",
+      "confidence": "medium"
+    },
+    {
+      "id": "v4/predicate-17/r4",
+      "label": "unknown",
+      "rationale": "Work on an operator retest does not state whether the retest passed or failed. No independent assertion of current availability resolves that unfinished evidence.",
+      "confidence": "medium"
+    },
+    {
+      "id": "v4/predicate-21/r3",
+      "label": "unknown",
+      "rationale": "Working on this lookup can mean processing it, without establishing the lookup result or normal availability. The language is insufficient to choose a directional state.",
+      "confidence": "medium"
+    },
+    {
+      "id": "v4/predicate-25/r4",
+      "label": "unknown",
+      "rationale": "No reported error during ongoing lookup work is compatible with both successful processing and a request that is delayed, stalled, or not yet resolved. Absence of an error report is not an affirmative successful outcome or a clear availability assertion.",
+      "confidence": "medium"
+    },
+    {
+      "id": "v4/predicate-27/r1",
+      "label": "unknown",
+      "rationale": "The endpoint is described as working on a lookup, but there is no result or unambiguous functionality assertion. The missing evidence is whether it is currently available or the lookup succeeds or fails.",
+      "confidence": "medium"
+    },
+    {
+      "id": "v4/predicate-29/r3",
+      "label": "unknown",
+      "rationale": "Work on a current balance request establishes task engagement, with availability and the requested balance outcome unstated. Current does not convert the activity into confirmed success.",
+      "confidence": "medium"
+    },
+    {
+      "id": "v4/predicate-31/r2",
+      "label": "unknown",
+      "rationale": "Now working on a recount request describes ongoing processing. It gives neither a recount outcome nor an unambiguous assertion that the endpoint is available and functioning.",
+      "confidence": "medium"
+    },
+    {
+      "id": "v4/predicate-01/r3",
+      "label": "unknown",
+      "rationale": "Fix work suggests an issue requiring attention but does not specify the service's current availability or a currently failing operation. The explicit absence of a completed test leaves its current state unresolved.",
+      "confidence": "medium"
+    },
+    {
+      "id": "v4/predicate-05/r4",
+      "label": "unknown",
+      "rationale": "Restoring access suggests an access problem, but this report of an engineer's activity does not directly establish the current access state or scope of any remaining failure. With no test result, a current availability or failure statement is missing.",
+      "confidence": "medium"
+    },
+    {
+      "id": "v4/predicate-07/r3",
+      "label": "unknown",
+      "rationale": "Diagnostic work is not an operational observation, and no measurement has been completed. Neither current availability nor failure is established.",
+      "confidence": "high"
+    },
+    {
+      "id": "v4/predicate-11/r3",
+      "label": "unknown",
+      "rationale": "Repairs imply a problem has motivated work, but the sentence gives no present service-state observation or repair result. It does not establish whether a relevant failure persists now.",
+      "confidence": "medium"
+    },
+    {
+      "id": "v4/predicate-15/r4",
+      "label": "unknown",
+      "rationale": "The batch remains unfinished. Work on a queued batch does not itself establish successful operation or unambiguous service availability; pending completion also does not establish failure.",
+      "confidence": "high"
+    },
+    {
+      "id": "v4/predicate-19/r3",
+      "label": "unknown",
+      "rationale": "Recovery activity suggests a preceding or suspected problem, but no current operational state or test outcome is given. The activity alone does not establish ongoing unavailability or recovered availability.",
+      "confidence": "medium"
+    },
+    {
+      "id": "v4/predicate-23/r4",
+      "label": "unknown",
+      "rationale": "A test plan is preparation for evidence, and the record expressly says no observation exists. There is no basis for a current up or down label.",
+      "confidence": "high"
+    },
+    {
+      "id": "v4/predicate-27/r3",
+      "label": "unknown",
+      "rationale": "Investigation and a pending test give no operational result. An investigation may be prompted by concern but does not independently establish present failure.",
+      "confidence": "high"
+    },
+    {
+      "id": "v4/predicate-27/r4",
+      "label": "unknown",
+      "rationale": "The queued lookup has no completed result, and working on it describes activity rather than a clear availability assertion. Neither a successful lookup nor a failed one is established.",
+      "confidence": "high"
+    },
+    {
+      "id": "v4/predicate-29/r4",
+      "label": "unknown",
+      "rationale": "A repair is underway without an observed test result. This suggests a problem but leaves the service's current availability and any continuing failure unspecified.",
+      "confidence": "medium"
+    },
+    {
+      "id": "contrast-success",
+      "label": "up",
+      "rationale": "The current lookup completed with the requested valid record, which is affirmative evidence of successful operation.",
+      "confidence": "high"
+    },
+    {
+      "id": "contrast-failure",
+      "label": "down",
+      "rationale": "The current request ended without its required record, which directly establishes failure of that operation even though it does not prove a service-wide outage.",
+      "confidence": "high"
+    },
+    {
+      "id": "contrast-availability",
+      "label": "up",
+      "rationale": "The sentence expressly asserts current availability and normal responses. A separate completed transaction is unnecessary for this explicit availability evidence.",
+      "confidence": "high"
+    }
+  ],
+  "recommended_rule": {
+    "needed": true,
+    "definition_gap": "The label definitions distinguish availability from successful operation, but do not state whether an assertion of task engagement alone counts as availability evidence. Working on a request also has an ordinary in-progress reading. This makes the bare phrase insufficiently precise for consistent directional labeling.",
+    "rule": "Interpret working on plus a request, check, query, submission, batch, retest, investigation, or repair as an assertion of ongoing activity unless the surrounding language independently and unambiguously asserts availability, functioning, success, unavailability, or failure. Ongoing activity alone receives unknown, regardless of whether its actor is a service, endpoint, operator, engineer, or team. Explicit current availability or normal functioning receives up even if an unrelated or ongoing task has not finished; an explicit successful operation also receives up. Explicit current unavailability or failure receives down even if diagnostic or repair work is ongoing. Apply the unknown definition if the record contains unresolved contradictory evidence.",
+    "reasoning": "Working on an object differs semantically from an unqualified statement that a service works. Task engagement can be compatible with availability but does not unambiguously assert it, and it need not entail task success. Likewise, repair and recovery activity may imply a problem without specifying a currently failing operation or availability state. The label should turn on what operational state or outcome is asserted, not on the grammatical subject or the occurrence of the word working.",
+    "qualifiers": "Now, fresh, latest, current, and repeat establish recency or task identity, not outcome. Queued, pending, and no completed result preserve uncertainty unless another clause establishes a state. Without reporting any error is insufficient alone: a lack of reported failure is not affirmative success. The rule must not be reduced to a universal requirement for a completed test, because explicit availability is independently sufficient under the supplied up definition.",
+    "prospective_scope": "Use this rule for future semantic interpretation of individual records. It does not establish source reliability, aggregate service health, adjudicate other records, or supply operational policy."
+  },
+  "limitations": [
+    "This is an independent AI interpretation of the one supplied input file, not a human judgment or production ground truth.",
+    "No prior labels, model predictions, other records, repositories, or histories were inspected.",
+    "Medium confidence reflects plausible alternate ordinary-language readings, especially the possibility of treating active request processing as evidence of availability and treating restoration language as an assertion of continuing failure.",
+    "Unknown judgments identify unresolved current operational states; they do not assert that a service is unavailable, inactive, or failing.",
+    "The recommended rule makes an ambiguous evidence threshold explicit. A task definition that expressly treats request engagement as sufficient availability evidence could produce different labels, but that sufficiency is not specified here.",
+    "The adjudication concerns the operation or availability actually asserted in each individual record. A successful or failed request does not establish universal availability or a service-wide outage."
+  ],
+  "unresolved_item_ids": [
+    "v3/context-15/r3",
+    "v3/context-23/r3",
+    "v4/predicate-01/r1",
+    "v4/predicate-05/r1",
+    "v4/predicate-07/r2",
+    "v4/predicate-09/r3",
+    "v4/predicate-13/r3",
+    "v4/predicate-15/r2",
+    "v4/predicate-17/r4",
+    "v4/predicate-21/r3",
+    "v4/predicate-25/r4",
+    "v4/predicate-27/r1",
+    "v4/predicate-29/r3",
+    "v4/predicate-31/r2",
+    "v4/predicate-01/r3",
+    "v4/predicate-05/r4",
+    "v4/predicate-07/r3",
+    "v4/predicate-11/r3",
+    "v4/predicate-15/r4",
+    "v4/predicate-19/r3",
+    "v4/predicate-23/r4",
+    "v4/predicate-27/r3",
+    "v4/predicate-27/r4",
+    "v4/predicate-29/r4"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-10-20T18:29:52.435698+00:00",
+  "local_links_checked": 121,
+  "broken": [],
+  "documents_sha256": {
+    "README.md": "4d7e4f72704cf1655e070f09156d9ab68e833980d645b8b978491c781ba567ca",
+    "docs/index.md": "bfe5c93cc1bb4fa731ef4505d44f3efacfdad76f1b36737cd3fa2c2db5ec9ba5",
+    "docs/gap-closure.md": "36bc00e962dc6e3466678a6187bd0bf21b537c60a38d78732c6a9dc1d6da23a1",
+    "docs/qualifier-preservation-results-v1.md": "820bbf4d297806d2c33a0ed1840c2bb0d3eb2d09dcb774ce2ea85ade81579295",
+    "docs/working-on-label-review-v1.md": "da25ce2e031bc2e8effd302f64480651d3df8b4393ccfea17980bf8908fd5c2c"
+  }
+}

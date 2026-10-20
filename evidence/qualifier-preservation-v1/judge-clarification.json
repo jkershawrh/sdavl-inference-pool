@@ -1,0 +1,14 @@
+{
+  "clarified_at": "2026-10-20T18:23:09.219840Z",
+  "judgment_file_preserved": true,
+  "labels_changed": false,
+  "meaning_of_unresolved_item_ids": "The 24 IDs identify records whose current operational state or outcome is not established by the supplied text. They do not identify a refusal or inability to select a reference label. Under the recommended prospective semantics, their adjudicated reference label is unknown.",
+  "reference_label_status": "All 27 proposed reference labels are resolved as adjudication choices conditional on applying the recommended rule. Unknown is itself a valid, selected label. Resolution of that choice does not establish the service's actual state or imply certainty that every reader of the original, underspecified definitions would agree.",
+  "reference_labels_unresolvable_under_recommended_semantics": [],
+  "uncertainty_preserved": "The original confidence levels and rationales remain unchanged. Medium confidence still reflects plausible alternative ordinary-language interpretations, particularly whether task engagement establishes availability and whether restoration language establishes continuing failure. The recommended rule supplies a consistent prospective evidence threshold; it does not erase the original ambiguity or add factual evidence.",
+  "clearer_field_names_for_future_outputs": {
+    "state_unresolved_item_ids": "Records labeled unknown because their current operational state or outcome is not established.",
+    "label_unadjudicable_item_ids": "Records for which no reference label can be selected even after applying the adopted semantic rule. This set is empty for this adjudication."
+  },
+  "scope": "Clarification of the existing AI adjudication only; not human or production ground truth. The original judgment.json was not modified."
+}

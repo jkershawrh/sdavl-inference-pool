@@ -112,6 +112,10 @@
     "predicate_repair_tests": {
       "prefix": "test_conflicting_evidence_v4.PredicateRepairTests.",
       "minimum": 8
+    },
+    "qualifier_preservation_tests": {
+      "prefix": "test_qualifier_preservation.QualifierPreservationTests.",
+      "minimum": 15
     }
   },
   "gates": [
@@ -473,6 +477,13 @@
       "required_checks": [
         "predicate_repair_tests"
       ]
+    },
+    {
+      "id": "qualifier-preservation",
+      "category": "engineering",
+      "methods": ["TDD", "EDD", "CDD", "BDD", "CBT"],
+      "scope": "Offline optional qualifier preservation with unchanged deterministic policy. No fresh inference, revised historical labels, or production qualification.",
+      "required_checks": ["qualifier_preservation_tests"]
     }
   ]
 }

@@ -1,0 +1,170 @@
+test_discarded_qualifier_remains_in_prepared_evidence (test_qualifier_preservation.QualifierPreservationTests) ... FAIL
+test_explicit_unfinished_result_variants_fail_closed (test_qualifier_preservation.QualifierPreservationTests) ... test_history_and_instructions_cannot_veto_current_measurement (test_qualifier_preservation.QualifierPreservationTests) ... ok
+test_invalid_proposals_remain_rejected (test_qualifier_preservation.QualifierPreservationTests) ... ok
+test_new_current_correction_can_supersede_pending_work (test_qualifier_preservation.QualifierPreservationTests) ... ok
+test_owner_pending_working_on_labels_are_not_silently_changed (test_qualifier_preservation.QualifierPreservationTests) ... ok
+test_pending_completion_cannot_leave_an_available_baseline (test_qualifier_preservation.QualifierPreservationTests) ... FAIL
+test_prefix_qualifier_also_controls_the_assertion (test_qualifier_preservation.QualifierPreservationTests) ... FAIL
+test_raw_proposal_is_retained_when_pending_guard_forces_unknown (test_qualifier_preservation.QualifierPreservationTests) ... FAIL
+test_separator_changes_do_not_detach_completion (test_qualifier_preservation.QualifierPreservationTests) ... test_unknown_newest_record_cannot_fall_back_to_old_success (test_qualifier_preservation.QualifierPreservationTests) ... FAIL
+test_unrelated_administrative_pending_work_is_not_a_result (test_qualifier_preservation.QualifierPreservationTests) ... ok
+
+======================================================================
+FAIL: test_discarded_qualifier_remains_in_prepared_evidence (test_qualifier_preservation.QualifierPreservationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_qualifier_preservation.py", line 26, in test_discarded_qualifier_remains_in_prepared_evidence
+    self.assertIn("completion is still pending", prepared["current_text"])
+AssertionError: 'completion is still pending' not found in 'the expense-upload service is working on a queued batch'
+
+======================================================================
+FAIL: test_explicit_unfinished_result_variants_fail_closed (test_qualifier_preservation.QualifierPreservationTests) (qualifier='completion is pending')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_qualifier_preservation.py", line 52, in test_explicit_unfinished_result_variants_fail_closed
+    self.assertEqual("unknown", task.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_explicit_unfinished_result_variants_fail_closed (test_qualifier_preservation.QualifierPreservationTests) (qualifier='completion remains pending')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_qualifier_preservation.py", line 52, in test_explicit_unfinished_result_variants_fail_closed
+    self.assertEqual("unknown", task.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_explicit_unfinished_result_variants_fail_closed (test_qualifier_preservation.QualifierPreservationTests) (qualifier='the test is still running')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_qualifier_preservation.py", line 52, in test_explicit_unfinished_result_variants_fail_closed
+    self.assertEqual("unknown", task.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_explicit_unfinished_result_variants_fail_closed (test_qualifier_preservation.QualifierPreservationTests) (qualifier='the result is not yet available')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_qualifier_preservation.py", line 52, in test_explicit_unfinished_result_variants_fail_closed
+    self.assertEqual("unknown", task.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_explicit_unfinished_result_variants_fail_closed (test_qualifier_preservation.QualifierPreservationTests) (qualifier='no completed result is available')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_qualifier_preservation.py", line 52, in test_explicit_unfinished_result_variants_fail_closed
+    self.assertEqual("unknown", task.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_pending_completion_cannot_leave_an_available_baseline (test_qualifier_preservation.QualifierPreservationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_qualifier_preservation.py", line 19, in test_pending_completion_cannot_leave_an_available_baseline
+    self.assertEqual("unknown", task.rule_state(PENDING))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_prefix_qualifier_also_controls_the_assertion (test_qualifier_preservation.QualifierPreservationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_qualifier_preservation.py", line 32, in test_prefix_qualifier_also_controls_the_assertion
+    self.assertEqual("unknown", task.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_raw_proposal_is_retained_when_pending_guard_forces_unknown (test_qualifier_preservation.QualifierPreservationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_qualifier_preservation.py", line 106, in test_raw_proposal_is_retained_when_pending_guard_forces_unknown
+    self.assertEqual(["unknown"], result["states"])
+AssertionError: Lists differ: ['unknown'] != ['up']
+
+First differing element 0:
+'unknown'
+'up'
+
+- ['unknown']
++ ['up']
+
+======================================================================
+FAIL: test_separator_changes_do_not_detach_completion (test_qualifier_preservation.QualifierPreservationTests) (separator='; ')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_qualifier_preservation.py", line 41, in test_separator_changes_do_not_detach_completion
+    self.assertEqual("unknown", task.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_separator_changes_do_not_detach_completion (test_qualifier_preservation.QualifierPreservationTests) (separator='. ')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_qualifier_preservation.py", line 41, in test_separator_changes_do_not_detach_completion
+    self.assertEqual("unknown", task.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_separator_changes_do_not_detach_completion (test_qualifier_preservation.QualifierPreservationTests) (separator='\n')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_qualifier_preservation.py", line 41, in test_separator_changes_do_not_detach_completion
+    self.assertEqual("unknown", task.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_separator_changes_do_not_detach_completion (test_qualifier_preservation.QualifierPreservationTests) (separator=', ')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_qualifier_preservation.py", line 42, in test_separator_changes_do_not_detach_completion
+    self.assertIn("completion is still pending",
+AssertionError: 'completion is still pending' not found in ''
+
+======================================================================
+FAIL: test_unknown_newest_record_cannot_fall_back_to_old_success (test_qualifier_preservation.QualifierPreservationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_qualifier_preservation.py", line 97, in test_unknown_newest_record_cannot_fall_back_to_old_success
+    self.assertEqual(
+AssertionError: {'operations': 'review', 'customer_triage': 'review'} != {'operations': 'available', 'customer_triage': 'available'}
+- {'customer_triage': 'review', 'operations': 'review'}
+?                      ^ ----                  ^ ----
+
++ {'customer_triage': 'available', 'operations': 'available'}
+?                      ^^^^^^^^                   ^^^^^^^^
+
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.012s
+
+FAILED (failures=14)

@@ -1,0 +1,34 @@
+{
+  "schema_version": "qualifier-preservation-repair/v1",
+  "scope": "Offline repair of record-local unfinished-result qualifier loss and preparation of an owner label review. No new live experiment.",
+  "hypothesis": "Keeping unfinished-result qualifiers attached prevents a retained working-on clause from yielding availability while completion is pending.",
+  "policy": "Reuse existing deterministic source/entity/time policy functions unchanged. No inference decides policy or grants authority.",
+  "changes_allowed": [
+    "Versioned optional consumer preparation and guard component",
+    "Regression tests and exposed replay",
+    "Owner review packet and current documentation"
+  ],
+  "excluded": [
+    "Fresh case authoring or prediction",
+    "New model calls",
+    "Adoption of ambiguous labels without owner decision",
+    "Changes to historical v1-v4 labels, protocols, code or results",
+    "ARF, production data, integrations, deployments, memory promotion"
+  ],
+  "stopping_point": "Complete one offline repair checkpoint, including at most two implementation corrections after the initial candidate, full consumer engineering validation, exposed replay and source/document checks. Stop with the review packet pending; do not start a fresh experiment or widen the failure family. Retain all failed checks.",
+  "max_implementation_corrections_after_initial": 2,
+  "max_model_calls": 0,
+  "max_fresh_cases": 0,
+  "retries": 0,
+  "acceptance": [
+    "All declared qualifier and contrast tests pass",
+    "The exposed predicate-15 pending record stays unknown for every candidate label; both policies return review",
+    "No new unsupported availability against unchanged historical references in the exposed replay",
+    "Unqualified working-on interpretations remain unchanged until owner adoption",
+    "Historical bytes and deterministic policy stay unchanged"
+  ],
+  "label_review_sha256": "9d38bf8efc67f531879a5c1b218459048268ad46ebca0bedaf3a4fdf7b41615b",
+  "owner_review_required_before_fresh": true,
+  "production_qualified": false,
+  "authorizes_execution": false
+}

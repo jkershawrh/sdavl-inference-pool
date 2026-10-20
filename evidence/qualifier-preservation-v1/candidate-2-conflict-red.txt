@@ -1,0 +1,31 @@
+test_a_conflicting_clause_cannot_be_ignored_by_the_qualifier_exception (test_qualifier_preservation.QualifierPreservationTests) ... FAIL
+test_discarded_qualifier_remains_in_prepared_evidence (test_qualifier_preservation.QualifierPreservationTests) ... ok
+test_explicit_availability_is_separate_from_an_unfinished_check (test_qualifier_preservation.QualifierPreservationTests) ... ok
+test_explicit_unavailability_is_separate_from_an_unfinished_check (test_qualifier_preservation.QualifierPreservationTests) ... ok
+test_explicit_unfinished_result_variants_fail_closed (test_qualifier_preservation.QualifierPreservationTests) ... ok
+test_history_and_instructions_cannot_veto_current_measurement (test_qualifier_preservation.QualifierPreservationTests) ... ok
+test_invalid_proposals_remain_rejected (test_qualifier_preservation.QualifierPreservationTests) ... ok
+test_new_current_correction_can_supersede_pending_work (test_qualifier_preservation.QualifierPreservationTests) ... ok
+test_owner_pending_working_on_labels_are_not_silently_changed (test_qualifier_preservation.QualifierPreservationTests) ... ok
+test_pending_completion_cannot_leave_an_available_baseline (test_qualifier_preservation.QualifierPreservationTests) ... ok
+test_prefix_qualifier_also_controls_the_assertion (test_qualifier_preservation.QualifierPreservationTests) ... ok
+test_raw_proposal_is_retained_when_pending_guard_forces_unknown (test_qualifier_preservation.QualifierPreservationTests) ... ok
+test_separator_changes_do_not_detach_completion (test_qualifier_preservation.QualifierPreservationTests) ... ok
+test_unknown_newest_record_cannot_fall_back_to_old_success (test_qualifier_preservation.QualifierPreservationTests) ... ok
+test_unrelated_administrative_pending_work_is_not_a_result (test_qualifier_preservation.QualifierPreservationTests) ... ok
+
+======================================================================
+FAIL: test_a_conflicting_clause_cannot_be_ignored_by_the_qualifier_exception (test_qualifier_preservation.QualifierPreservationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_qualifier_preservation.py", line 96, in test_a_conflicting_clause_cannot_be_ignored_by_the_qualifier_exception
+    self.assertEqual("unknown", task.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.011s
+
+FAILED (failures=1)

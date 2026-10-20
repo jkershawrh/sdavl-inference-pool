@@ -1,0 +1,14 @@
+{
+  "baseline": "7c0d3b1b0b78642c9b62a7024957ca3f2d5bfbb7",
+  "historical_files_checked": 1601,
+  "changed_outside_maintenance": [],
+  "all_preserved": true,
+  "maintained_exceptions": [
+    "README.md",
+    "contracts/engineering-rubric.json",
+    "docs/gap-closure.md",
+    "docs/index.md",
+    "docs/status.md"
+  ],
+  "old_rubric_entries_unchanged": true
+}

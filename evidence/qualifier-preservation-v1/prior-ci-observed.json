@@ -1,0 +1,14 @@
+{
+  "producer": {
+    "headSha": "6963c7463d12d62d5a799d20a588563ecf10f84e",
+    "conclusion": "success",
+    "url": "https://github.com/jkershawrh/governed-agent-fabric/actions/runs/39472290908"
+  },
+  "consumer": {
+    "headSha": "7c0d3b1b0b78642c9b62a7024957ca3f2d5bfbb7",
+    "conclusion": "failure",
+    "url": "https://github.com/jkershawrh/sdavl-inference-pool/actions/runs/39472308274",
+    "failure": "Three existing fairness experiment checks: no deferral observed and local-stage AMBER. Source unchanged in this checkpoint; current local full suite passes. Prior failure is not erased or claimed fixed."
+  },
+  "scope": "Prior published revisions, not the new checkpoint CI."
+}

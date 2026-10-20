@@ -14,6 +14,8 @@ Frozen source-bound documents and raw evidence remain unchanged. Later decisions
 
 ## Versioned protocols and component specifications
 
+- [Offline qualifier repair and delegated label decision](qualifier-preservation-results-v1.md)
+- [All 14 working-on label decisions](working-on-label-review-v1.md)
 - [Predicate and interpretation repair plan v4](conflicting-evidence-plan-v4.md)
 - [Conflicting evidence context repair plan v3](conflicting-evidence-plan-v3.md)
 - [Conflicting evidence repair plan v2](conflicting-evidence-plan-v2.md)

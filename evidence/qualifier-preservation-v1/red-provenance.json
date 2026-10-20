@@ -1,0 +1,12 @@
+{
+  "recorded_at": "2026-10-20T18:20:17.785301+00:00",
+  "baseline_commit": "7c0d3b1b0b78642c9b62a7024957ca3f2d5bfbb7",
+  "command": "EVIDENCE_QUALIFIER_MODULE=sdavl.conflicting_evidence_v4 .venv/bin/python -m unittest discover -s tests -p test_qualifier_preservation.py -v",
+  "exit_code": 1,
+  "source_sha256": {
+    "tests/test_qualifier_preservation.py": "ee7cd7d4c7ee38702a99626254ead5d3a09eb625d5031c719e8143744c550907",
+    "sdavl/conflicting_evidence_v4.py": "986fcbe72d8edafb49e79b14f9805817ea0373b921ab74a08d3e2cd52f3757c3",
+    "contracts/qualifier-preservation-v1.json": "d1b95afcfe7f39bda1f86afe8dfccf94afd91f8d9877a7a8fb2e186c862d39cd"
+  },
+  "scope": "Behavioral regression checks against the unchanged v4 implementation before new preparation implementation. Multiple subtest failures may belong to one test method."
+}
