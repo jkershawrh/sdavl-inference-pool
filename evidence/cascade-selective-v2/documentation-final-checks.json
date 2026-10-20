@@ -1,0 +1,19 @@
+{
+  "recorded_at": "2026-10-20T21:23:40.911685+00:00",
+  "repositories": {
+    "governed-agent-fabric": {
+      "historical_files_unchanged": 1709,
+      "local_links_checked": 225,
+      "broken_links": [],
+      "matrix_score_pin_consistent": true,
+      "prior_baseline_commit": "0213991906dca0892de1c8b15728a792d2d26095"
+    },
+    "sdavl-inference-pool": {
+      "historical_files_unchanged": 1890,
+      "local_links_checked": 138,
+      "broken_links": [],
+      "matrix_score_pin_consistent": true,
+      "prior_baseline_commit": "2631cdce3f115e17b76f1b00fe261a9a6eade25b"
+    }
+  }
+}
