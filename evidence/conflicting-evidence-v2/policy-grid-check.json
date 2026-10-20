@@ -1,0 +1,20 @@
+{
+  "policy_decisions": 1782,
+  "all_agree": true,
+  "retained_v1_grid_sha256": "bf8d9b965741ffa3e5fb76656dbd3c3b90fb5cb43fab5ff14d52a7bb6297400f",
+  "current_source_sha256": {
+    "sdavl/conflicting_evidence_v2.py": "4606dd361a6dfad3e5606b0a8e5a83c17e99f8fd66f264abe4332be3e6ec8530",
+    "sdavl/conflicting_evidence.py": "c9f9ef0c705702c69a25570c0c2f16bb3f0a0ee642246880c6e049d08c8aa8ba",
+    "sdavl/ambiguous_evidence.py": "d7c03ff2843025efd50ee9208d4b992faade7d85bcebb72f7dba03c1ead5c697",
+    "sdavl/support_routing.py": "853f06821028f68cbab6f2653e9d9e8568b5f5743e9d7668ad38f0228f7c994a",
+    "sdavl/policy_routing.py": "6f3664f0d0e51a7ba4a9c702d9662d5427c95d8b5d43872dba0bb342e94384de",
+    "sdavl/portable_transport.py": "060bfd93a9801a86c44faf1dab4f4eefa643e4353e2a4fd8cb4bfada9635d438",
+    "contracts/conflicting-evidence-v2.json": "ea9597ddf8ede41efd227279e91c53112c3805e772062412153b32153e9c9667",
+    "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53",
+    "evidence/conflicting-evidence-v1/observations/packet.json": "15717f91930f72e6511f9562b01b2f85a83efc3661b816ad1e7b47c4b7c357cd",
+    "data/conflicting-evidence-v2/development.json": "d06f4448be671e4b16f60f380e96c943c64207e49101542457588712c36605ba",
+    "requirements.txt": "39495d584131dafc9e58d104453937241a0458d7ff828b3953000148a3aff7c1",
+    "requirements-support-routing.txt": "feb509720f0e917289390478c300e3e30e2fb081bdcbef6d1d814f47f6e00587"
+  },
+  "inference_calls": 0
+}
