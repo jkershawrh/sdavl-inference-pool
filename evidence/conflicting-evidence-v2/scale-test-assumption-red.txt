@@ -1,0 +1,26 @@
+test_every_declared_metric_is_measured_and_complete (test_scale_experiment.SmokeEvaluationTests) ... FAIL
+test_local_green_never_promotes_the_connected_scale_product_gate (test_scale_experiment.StatusComputationTests) ... FAIL
+
+======================================================================
+FAIL: test_every_declared_metric_is_measured_and_complete (test_scale_experiment.SmokeEvaluationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_scale_experiment.py", line 63, in test_every_declared_metric_is_measured_and_complete
+    self.assertGreaterEqual(contention['deferral_outcomes'], 1)
+AssertionError: 0 not greater than or equal to 1
+
+======================================================================
+FAIL: test_local_green_never_promotes_the_connected_scale_product_gate (test_scale_experiment.StatusComputationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_scale_experiment.py", line 140, in test_local_green_never_promotes_the_connected_scale_product_gate
+    self.assertEqual('GREEN', status['local_stage'])
+AssertionError: 'GREEN' != 'AMBER'
+- GREEN
++ AMBER
+
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.002s
+
+FAILED (failures=2)

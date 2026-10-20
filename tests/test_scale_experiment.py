@@ -60,7 +60,12 @@ class SmokeEvaluationTests(unittest.TestCase):
         self.assertEqual(len(contention['fairness']['per_requester']), 4)
         self.assertGreaterEqual(contention['queueing']['max_held_slots'], 1)
         self.assertGreaterEqual(contention['queueing']['sample_count'], 1)
-        self.assertGreaterEqual(contention['deferral_outcomes'], 1)
+        # Scheduling can serialize this short smoke run. Zero is a complete
+        # observation; the unchanged evaluation threshold keeps it AMBER.
+        self.assertIsInstance(contention['deferral_outcomes'], int)
+        self.assertGreaterEqual(contention['deferral_outcomes'], 0)
+        self.assertEqual(contention['deferral_outcomes'], sum(
+            entry['deferred_outcomes'] for entry in contention['entries']))
         self.assertEqual(sum(contention['final_states'].values()),
                          contention['requests_submitted'])
         self.assertEqual(contention['mismatched_proposal_rejections'],
@@ -126,12 +131,23 @@ class StatusComputationTests(unittest.TestCase):
         self.assertIn('fairness_spread', status['missed_soft'])
         self.assertTrue(all(status['hard_checks'].values()))
 
+    def test_no_observed_deferrals_remain_amber(self):
+        results = copy.deepcopy(smoke_results())
+        results['contention']['deferral_outcomes'] = 0
+        status = scale_experiment.evaluate_status(results)
+        self.assertEqual('AMBER', status['local_stage'])
+        self.assertIn('deferral_outcomes', status['missed_soft'])
+        self.assertTrue(all(status['hard_checks'].values()))
+
     def test_local_green_never_promotes_the_connected_scale_product_gate(self):
         results = copy.deepcopy(smoke_results())
         results['contention']['acceptance_rate'] = 1.0
         results['contention']['fairness']['spread'] = 0.0
         results['contention']['completed_within_deadline_rate'] = 1.0
         results['contention']['late_completions'] = 0
+        # This tests status computation using an explicitly qualifying fixture,
+        # not whether the host happened to produce contention in the smoke run.
+        results['contention']['deferral_outcomes'] = scale_experiment.THRESHOLDS['soft']['min_deferral_outcomes']
         results['contention']['queueing']['max_held_slots'] = results['contention']['capacity']
         for stats in results['contention']['latency_ms'].values():
             stats['p95'] = 0.0

@@ -1,0 +1,14 @@
+{
+  "recorded_at": "2026-10-20T16:59:21.415810+00:00",
+  "failed_ci_run": "https://github.com/jkershawrh/sdavl-inference-pool/actions/runs/39461485581",
+  "failed_commit": "a9923ab9ff56357f14c419841837f3840c90eea3",
+  "cause": "Two existing scale tests assumed the scheduler would produce at least one deferral. The runtime correctly returned AMBER when none was observed.",
+  "repair": "Test metric completeness accepts a measured zero and verifies accounting; the explicitly GREEN status fixture supplies the frozen minimum deferral count; a dedicated zero-deferral test requires AMBER.",
+  "runtime_or_threshold_changes": false,
+  "frozen_inference_source_changes": false,
+  "retained_red": "scale-test-assumption-red.txt",
+  "initial_reproducer": "scale-test-initial-reproducer.txt",
+  "fixture_refinement": "The GREEN reproducer zeros per-entry deferral counters as well as their aggregate to create a consistent synthetic zero-deferral fixture; these are test fixtures, not retained measured outcomes.",
+  "retained_green": "scale-test-assumption-green.txt",
+  "full_validation": "engineering-after-ci-test-repair/matrix.json"
+}
