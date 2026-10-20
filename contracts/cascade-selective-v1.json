@@ -1,0 +1,75 @@
+{
+  "labels": {
+    "up": "The record affirmatively reports that its named service currently works or is available.",
+    "down": "The record affirmatively reports that its named service currently fails or is unavailable.",
+    "unknown": "No single supported current state: uncertainty, unresolved contradiction within the record, question, hypothetical, instruction, historical-only status, or unverified quotation."
+  },
+  "interpretation": "Interpret working on plus a request, check, query, submission, batch, retest, investigation, or repair as an assertion of ongoing activity unless the surrounding language independently and unambiguously asserts availability, functioning, success, unavailability, or failure. Ongoing activity alone receives unknown, regardless of whether its actor is a service, endpoint, operator, engineer, or team. Explicit current availability or normal functioning receives up even if an unrelated or ongoing task has not finished; an explicit successful operation also receives up. Explicit current unavailability or failure receives down even if diagnostic or repair work is ongoing. Apply the unknown definition if the record contains unresolved contradictory evidence. Now, fresh, latest, current, and repeat establish recency or task identity, not outcome. Queued, pending, and no completed result preserve uncertainty unless another clause establishes a state. Without reporting any error is insufficient alone: a lack of reported failure is not affirmative success. The rule must not be reduced to a universal requirement for a completed test, because explicit availability is independently sufficient under the supplied up definition. Interpret each record independently. Historical assertions and instructions are not current observations. Explicit corrections can supersede prior assertions. Source authority and recency across records are exclusively deterministic policy.",
+  "system_message": "Interpret FOUR independent records in input order. Return exactly {\"states\":[four labels]}, each up, down or unknown. Each current_text is deterministically prepared evidence, identically available to all baselines. Empty text is unknown. Explicit current availability, normal functioning or a successful operation is up, even while a separate diagnostic or job is pending. Explicit unavailability or a failed operation is down, even while repair or diagnosis is pending. Working on a request, check or investigation alone is unknown; lack of errors is not success. Two unresolved opposite claims about the same current observation are unknown, not down. Only an explicit correction or later current observation can supersede an earlier assertion. A transcript can be the actual requested document: classify observed delivery or failure normally. A quoted conversation, hypothetical example or instruction is not an observation. Use actual reported measurements, including quoted measured labels. Do not choose policy, resolve source authority, combine records or act.",
+  "baselines": [
+    "compositional_rules_v6",
+    "guarded_hybrid_svc",
+    "guarded_hybrid_logistic",
+    "guarded_hybrid_nearest"
+  ],
+  "cv": {
+    "folds": 3,
+    "seed": 0,
+    "C_values": [
+      0.1,
+      1.0,
+      10.0
+    ]
+  },
+  "retrieval_examples": 6,
+  "policies": {
+    "operations": {
+      "sources": [
+        "operator",
+        "monitor"
+      ],
+      "max_age_minutes": 30
+    },
+    "customer_triage": {
+      "sources": [
+        "operator",
+        "monitor",
+        "customer"
+      ],
+      "max_age_minutes": 120
+    }
+  },
+  "policy_semantics": "For the exact target entity, keep sources allowed by the policy and observations with age in inclusive [0,max_age_minutes]. Select maximum observed_at, independently of list order. If no eligible records, any latest state unknown, or latest tied states disagree, output review; otherwise up=>available, down=>unavailable. An unknown newest record never falls back to older known evidence. All times are authored integer minutes on a common synthetic clock. No action execution.",
+  "reference_review": "A separate blinded AI reviewer receives only case inputs and label rubric, no author labels, baseline implementation/predictions or model outputs. Freeze raw independent review and author answers. Exact author-reviewer agreements are references. Any record disagreement makes the entire bundle unresolved, counts incorrect for every method and remains in the 32-case denominator. No post-hoc relabeling or replacement. This is independent AI review, not independent human or production ground truth.",
+  "model_max_tokens": 128,
+  "model_timeout_seconds": 30,
+  "schema_version": "cascade-selective-experiment/v1",
+  "experiment_id": "cascade-selective-v1",
+  "planned_cases": 32,
+  "records_per_case": 4,
+  "max_total_workload_calls": 64,
+  "retries": 0,
+  "client_concurrency": 1,
+  "quality_min_correct": 29,
+  "min_avoided_calls": 8,
+  "max_retention_losses": 0,
+  "unsupported_availability_max": 0,
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0,
+  "training": "Reuse all1258 v6 development records unchanged; all prior fresh cohorts exposed, none used as fresh here.",
+  "routing": "Whole bundle: all four frozen deterministic baselines agree on four directional states; each rule reason supported_predicate, no excluded clauses, pending qualifiers, contradiction, forced unknown, or record longer than180 characters. Otherwise escalate. Same criteria in simple gate control. Decisions never use source authority, timestamps, references or model output.",
+  "reuse": "Existing vendored proof snapshot CascadePipeline and protocol, unchanged and source pinned; not qualification of the current public Cascade OSS release. Thin agent emits CLASSIFY or ESCALATE for an advisory info-severity interpretation task. Wrapper only accepts one matching CLASSIFY with correct states, no drop, and no remaining signal; missing/error/implicit-drop escalates.",
+  "arms": [
+    "cascade",
+    "always_llm"
+  ],
+  "arm_order": "Alternate case index: cascade first on even indices, always_llm first on odd. Independent real calls for both when needed, same request, serial. No response reuse between live arms.",
+  "simple_gate": "Offline structural control uses identical criteria and the selective arm response; it has NO independent model execution or measured total latency. Routing equality establishes no Cascade-specific accuracy or savings advantage over this gate.",
+  "fresh_design": "Exactly32 new synthetic bundles after source/training/prompt/routing freeze:12 straightforward current observations,12 contextual/uncertain/conflicting/instruction/history bundles,8 mixed lexical/output cases. Four records each, balanced source/time/entity policy contrasts, randomized record order. No filtering by predictions. All retained; blinded independent AI review before predictions.",
+  "primary": "All4 effective states plus both policy routes correct and entire per-arm workflow within30seconds. Unresolved, failed, invalid, late or unrun wrong. Raw model outputs retained separately. All32 denominator.",
+  "gates": "Quality>=29/32 for cascade and alwaysLLM; zero unsupported available decisions and zero policy violations; at least8 actual skipped calls on completed deterministic fast paths, alwaysLLM attempts/completes32, no transport failure; zero cases alwaysLLM correct but cascade incorrect. Scoped sample retention only, not population noninferiority. Baseline quality/safety reported separately. If deterministic baselines meet same quality/safety, selective inference added necessity remains AMBER.",
+  "accounting": "At most64 real workload calls including comparator;0development,0retries,0shadow,0promotion. Skipped by gate separate from unrun because failure. Actual experiment cost includes both arms; avoided calls are measured per-arm difference, not zero research cost. Cache/shared-response control not counted as extra savings.",
+  "stopping": "One permanent claim and one fresh run. At most3 offline implementation attempts before freeze; no semantic changes to v6. On first mechanical/identity/envelope/token failure stop further calls in both arms. No fresh retuning or replacements. After result stop regardless of outcome.",
+  "limitations": "Synthetic challenge frequency not production prevalence. Shared rule guards mean baseline agreement is correlated, not independent confidence. AI-reviewed references not human truth. No learned rules, memory promotion, hardware attestation, concurrency, scale, production admission, ARF integration or general workload-sizer claim."
+}

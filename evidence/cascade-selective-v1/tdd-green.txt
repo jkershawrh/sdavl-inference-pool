@@ -1,0 +1,16 @@
+test_clear_bundle_uses_real_pipeline_and_no_call (test_cascade_selective.SelectiveTests) ... ok
+test_default_info_drop_never_counts_as_resolved (test_cascade_selective.SelectiveTests) ... ok
+test_disagreement_escalates (test_cascade_selective.SelectiveTests) ... ok
+test_history_instruction_qualifier_and_contradiction_escalate (test_cascade_selective.SelectiveTests) ... ok
+test_input_order_not_authority (test_cascade_selective.SelectiveTests) ... ok
+test_invalid_model_output_does_not_get_policy_outcome (test_cascade_selective.SelectiveTests) ... ok
+test_invalid_or_missing_prediction_fails_open (test_cascade_selective.SelectiveTests) ... ok
+test_matching_simple_gate_is_recorded (test_cascade_selective.SelectiveTests) ... ok
+test_newest_unknown_does_not_fall_back (test_cascade_selective.SelectiveTests) ... ok
+test_pipeline_error_fails_open (test_cascade_selective.SelectiveTests) ... ok
+test_uncertain_bundle_reaches_model_once (test_cascade_selective.SelectiveTests) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.013s
+
+OK
