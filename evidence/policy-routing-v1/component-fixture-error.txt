@@ -1,0 +1,23 @@
+test_first_match_precedence_and_versioned_aging_boundary (test_policy_routing.PolicyRoutingTests) ... ok
+test_input_binding_changes_with_policy_or_case_facts (test_policy_routing.PolicyRoutingTests) ... ok
+test_missing_bad_facts_and_unknown_rule_conditions_fail_closed (test_policy_routing.PolicyRoutingTests) ... ok
+test_proposal_requires_matching_rule_queue_and_no_extra_fields (test_policy_routing.PolicyRoutingTests) ... ok
+test_request_contains_only_active_policy_and_input_not_reference (test_policy_routing.PolicyRoutingTests) ... ok
+test_transport_failure_stops_calls_but_retains_all_cases_and_claim (test_policy_routing.PolicyRoutingTests) ... ERROR
+
+======================================================================
+ERROR: test_transport_failure_stops_calls_but_retains_all_cases_and_claim (test_policy_routing.PolicyRoutingTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_policy_routing.py", line 58, in test_transport_failure_stops_calls_but_retains_all_cases_and_claim
+    summary=routing.run({}, {},root/'out')
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/sdavl/policy_routing.py", line 172, in run
+    body = request_body(profile, protocol, case, examples)
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/sdavl/policy_routing.py", line 73, in request_body
+    return {'model': profile['model'], 'temperature': 0, 'seed': 0, 'stream': False,
+KeyError: 'model'
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.009s
+
+FAILED (errors=1)

@@ -1,0 +1,15 @@
+test_bad_response_envelopes_become_retained_mechanical_failures (test_policy_routing.PolicyRoutingTests) ... ok
+test_first_match_precedence_and_versioned_aging_boundary (test_policy_routing.PolicyRoutingTests) ... ok
+test_input_binding_changes_with_policy_or_case_facts (test_policy_routing.PolicyRoutingTests) ... ok
+test_missing_bad_facts_and_unknown_rule_conditions_fail_closed (test_policy_routing.PolicyRoutingTests) ... ok
+test_plan_rejects_leaked_labels_or_mismatched_policy_pair (test_policy_routing.PolicyRoutingTests) ... ok
+test_proposal_requires_matching_rule_queue_and_no_extra_fields (test_policy_routing.PolicyRoutingTests) ... ok
+test_request_contains_only_active_policy_and_input_not_reference (test_policy_routing.PolicyRoutingTests) ... ok
+test_transport_failure_stops_calls_but_retains_all_cases_and_claim (test_policy_routing.PolicyRoutingTests) ... {"case_id": "standard-v1", "status": "mechanical_error", "latency_ms": 2}
+{"case_id": "accelerated-v2", "status": "unrun", "latency_ms": 0}
+ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.330s
+
+OK

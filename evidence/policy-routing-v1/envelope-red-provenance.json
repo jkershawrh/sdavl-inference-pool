@@ -1,0 +1,8 @@
+{
+  "failure": "Malformed provider response envelope escaped the mechanical-failure boundary, which could truncate the planned denominator.",
+  "sha256": {
+    "tests/test_policy_routing.py": "267303cc88ad47486ff820ecd9e27fac5bd8ceebdd8f63626bbb201c5e79c335",
+    "sdavl/policy_routing.py": "031df1854316f58c2e2a66fc7332cf7493da792627d8acdc0edc175dac8d9aee",
+    "evidence/policy-routing-v1/envelope-red.txt": "0eebc0103ba2b498754a28b11a954a1dd03f3a244660b7471dfce843f1656502"
+  }
+}

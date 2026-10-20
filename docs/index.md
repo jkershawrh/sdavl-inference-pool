@@ -62,3 +62,5 @@ Frozen source-bound documents and raw evidence remain unchanged. Later decisions
 - [Fresh support-routing protocol v1](support-routing-protocol-v1.md)
 
 - [Support-routing fresh evaluation: 72/72 model ties 72/72 trained baseline; value remains AMBER](support-routing-results-v1.md).
+
+- [Policy-dependent routing: prospective paired evaluation protocol](policy-routing-protocol-v1.md).
