@@ -1,0 +1,21 @@
+test_actual_final_outcome_contradiction_remains_unknown (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_actual_label_instruction_cannot_supply_availability (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_clear_exact_entity_terminal_assertion_can_skip (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_completed_success_is_not_pending (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_connection_ending_before_required_credential_is_failure (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_example_is_not_an_observation (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_instructional_guide_suggestion_is_not_current_success (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_label_identifier_is_not_an_instruction (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_pending_does_not_erase_independent_availability (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_processing_acknowledgement_is_not_success_or_conflict (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_queue_agreement_is_not_permission_to_skip (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_queued_and_unverified_phrasings_stay_unknown (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_requested_guide_document_is_evidence (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_terminal_grammar_refuses_extra_claims_and_wrong_entity (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_timeout_is_failure_and_kept_visible (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_wrong_or_missing_output_is_failure_not_conflict (test_cascade_selective_v2.CascadeRepairTests) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.018s
+
+OK

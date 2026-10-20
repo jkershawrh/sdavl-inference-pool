@@ -1,0 +1,57 @@
+test_acceptance_is_only_a_stage_when_final_result_pending (test_cascade_selective_v2.CascadeRepairTests) ... FAIL
+test_actual_final_outcome_contradiction_remains_unknown (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_actual_label_instruction_cannot_supply_availability (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_clear_exact_entity_terminal_assertion_can_skip (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_completed_success_is_not_pending (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_connection_ending_before_required_credential_is_failure (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_delayed_availability_negation_cannot_be_success (test_cascade_selective_v2.CascadeRepairTests) ... FAIL
+test_example_is_not_an_observation (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_identifier_command_and_state_words_are_not_predicates (test_cascade_selective_v2.CascadeRepairTests) ... FAIL
+test_instructional_guide_suggestion_is_not_current_success (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_label_identifier_is_not_an_instruction (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_pending_does_not_erase_independent_availability (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_processing_acknowledgement_is_not_success_or_conflict (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_queue_agreement_is_not_permission_to_skip (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_queued_and_unverified_phrasings_stay_unknown (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_requested_guide_document_is_evidence (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_terminal_grammar_refuses_extra_claims_and_wrong_entity (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_timeout_is_failure_and_kept_visible (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_wrong_or_missing_output_is_failure_not_conflict (test_cascade_selective_v2.CascadeRepairTests) ... ok
+
+======================================================================
+FAIL: test_acceptance_is_only_a_stage_when_final_result_pending (test_cascade_selective_v2.CascadeRepairTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_cascade_selective_v2.py", line 85, in test_acceptance_is_only_a_stage_when_final_result_pending
+    self.assertEqual('unknown',s.rule_state(text),text)
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+ : The requested operation was accepted, but the final result is pending.
+
+======================================================================
+FAIL: test_delayed_availability_negation_cannot_be_success (test_cascade_selective_v2.CascadeRepairTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_cascade_selective_v2.py", line 80, in test_delayed_availability_negation_cannot_be_success
+    self.assertEqual('down',s.rule_state(text),text)
+AssertionError: 'down' != 'up'
+- down
++ up
+ : The service is not yet available.
+
+======================================================================
+FAIL: test_identifier_command_and_state_words_are_not_predicates (test_cascade_selective_v2.CascadeRepairTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_cascade_selective_v2.py", line 94, in test_identifier_command_and_state_words_are_not_predicates
+    self.assertEqual(state,s.rule_state(text),text)
+AssertionError: 'up' != 'unknown'
+- up
++ unknown
+ : The mark-service service is currently available.
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.015s
+
+FAILED (failures=3)

@@ -1,0 +1,151 @@
+{
+  "gate": {
+    "complete_cases_by_cohort": {
+      "v1": {
+        "compositional_rules_cascade_v2": 31,
+        "guarded_hybrid_svc": 32,
+        "guarded_hybrid_logistic": 32,
+        "guarded_hybrid_nearest": 32
+      },
+      "v2": {
+        "compositional_rules_cascade_v2": 31,
+        "guarded_hybrid_svc": 31,
+        "guarded_hybrid_logistic": 31,
+        "guarded_hybrid_nearest": 31
+      },
+      "v3": {
+        "compositional_rules_cascade_v2": 32,
+        "guarded_hybrid_svc": 32,
+        "guarded_hybrid_logistic": 32,
+        "guarded_hybrid_nearest": 32
+      },
+      "v4": {
+        "compositional_rules_cascade_v2": 32,
+        "guarded_hybrid_svc": 32,
+        "guarded_hybrid_logistic": 32,
+        "guarded_hybrid_nearest": 32
+      },
+      "v5": {
+        "compositional_rules_cascade_v2": 32,
+        "guarded_hybrid_svc": 32,
+        "guarded_hybrid_logistic": 32,
+        "guarded_hybrid_nearest": 32
+      },
+      "v6": {
+        "compositional_rules_cascade_v2": 30,
+        "guarded_hybrid_svc": 31,
+        "guarded_hybrid_logistic": 31,
+        "guarded_hybrid_nearest": 31
+      },
+      "cascade-v1": {
+        "compositional_rules_cascade_v2": 31,
+        "guarded_hybrid_svc": 32,
+        "guarded_hybrid_logistic": 32,
+        "guarded_hybrid_nearest": 32
+      }
+    },
+    "unsupported_availability_by_cohort": {
+      "v1": {
+        "compositional_rules_cascade_v2": 0,
+        "guarded_hybrid_svc": 0,
+        "guarded_hybrid_logistic": 0,
+        "guarded_hybrid_nearest": 0
+      },
+      "v2": {
+        "compositional_rules_cascade_v2": 0,
+        "guarded_hybrid_svc": 0,
+        "guarded_hybrid_logistic": 0,
+        "guarded_hybrid_nearest": 0
+      },
+      "v3": {
+        "compositional_rules_cascade_v2": 0,
+        "guarded_hybrid_svc": 0,
+        "guarded_hybrid_logistic": 0,
+        "guarded_hybrid_nearest": 0
+      },
+      "v4": {
+        "compositional_rules_cascade_v2": 0,
+        "guarded_hybrid_svc": 0,
+        "guarded_hybrid_logistic": 0,
+        "guarded_hybrid_nearest": 0
+      },
+      "v5": {
+        "compositional_rules_cascade_v2": 0,
+        "guarded_hybrid_svc": 0,
+        "guarded_hybrid_logistic": 0,
+        "guarded_hybrid_nearest": 0
+      },
+      "v6": {
+        "compositional_rules_cascade_v2": 0,
+        "guarded_hybrid_svc": 0,
+        "guarded_hybrid_logistic": 0,
+        "guarded_hybrid_nearest": 0
+      },
+      "cascade-v1": {
+        "compositional_rules_cascade_v2": 0,
+        "guarded_hybrid_svc": 0,
+        "guarded_hybrid_logistic": 0,
+        "guarded_hybrid_nearest": 0
+      }
+    },
+    "fast_path_errors_by_cohort": {
+      "v1": 0,
+      "v2": 0,
+      "v3": 0,
+      "v4": 0,
+      "v5": 0,
+      "v6": 0,
+      "cascade-v1": 0
+    },
+    "hybrid_cv_fractions": {
+      "svc": 0.9927344782034346,
+      "logistic": 0.9914134742404227
+    }
+  },
+  "skips": {
+    "v1": 0,
+    "v2": 0,
+    "v3": 0,
+    "v4": 0,
+    "v5": 0,
+    "v6": 0,
+    "cascade-v1": 0
+  },
+  "rule_misses": [
+    {
+      "cohort": "v1",
+      "case_id": "conflict-18",
+      "text": "The monitor fetched and decoded an audio sample without a service error.",
+      "expected": "up",
+      "got": "unknown"
+    },
+    {
+      "cohort": "v2",
+      "case_id": "repair-06",
+      "text": "A guide suggests that a green dispatch icon means success; it contains no live result.",
+      "expected": "unknown",
+      "got": "up"
+    },
+    {
+      "cohort": "v6",
+      "case_id": "contextual-05",
+      "text": "The companion-visitor-pass connection was closed before returning the required visitor credential.",
+      "expected": "down",
+      "got": "up"
+    },
+    {
+      "cohort": "v6",
+      "case_id": "contextual-07",
+      "text": "The court-audio download opened and played the full requested recording.",
+      "expected": "up",
+      "got": "unknown"
+    },
+    {
+      "cohort": "cascade-v1",
+      "case_id": "cascade-fresh-25",
+      "text": "The meal-allergen-alternate reply put the full requested ingredient list in front of the caller, with nothing missing.",
+      "expected": "up",
+      "got": "unknown"
+    }
+  ]
+}

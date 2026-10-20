@@ -1,0 +1,10 @@
+{
+  "recorded_at": "2026-10-20T21:09:13.009220+00:00",
+  "baseline_revision": "2631cdce3f115e17b76f1b00fe261a9a6eade25b",
+  "test_sha256": "6218c9b9bcfc5a7719e4b99e2990c06426bec6fbb422d3f74cde0b29c0e79fcb",
+  "red_sha256": "c0e4c5478b594e5768876c859d1da7c584ae4952a4adca7954ce823385ecca4f",
+  "red_scope": "Existing consumer v1 fails8behavior contrasts; existing producer v1 lacks development-admission behavior and fails relative-path regression. Not a new-module import-only failure.",
+  "fresh_cases_authored": false,
+  "inference_calls": 0,
+  "implementation_attempt": 1
+}

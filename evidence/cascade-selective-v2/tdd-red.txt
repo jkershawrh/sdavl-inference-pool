@@ -1,0 +1,101 @@
+test_actual_final_outcome_contradiction_remains_unknown (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_actual_label_instruction_cannot_supply_availability (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_clear_exact_entity_terminal_assertion_can_skip (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_completed_success_is_not_pending (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_example_is_not_an_observation (test_cascade_selective_v2.CascadeRepairTests) ... FAIL
+test_label_identifier_is_not_an_instruction (test_cascade_selective_v2.CascadeRepairTests) ... FAIL
+test_pending_does_not_erase_independent_availability (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_processing_acknowledgement_is_not_success_or_conflict (test_cascade_selective_v2.CascadeRepairTests) ... FAIL
+test_queue_agreement_is_not_permission_to_skip (test_cascade_selective_v2.CascadeRepairTests) ... FAIL
+test_queued_and_unverified_phrasings_stay_unknown (test_cascade_selective_v2.CascadeRepairTests) ... FAIL
+test_requested_guide_document_is_evidence (test_cascade_selective_v2.CascadeRepairTests) ... FAIL
+test_terminal_grammar_refuses_extra_claims_and_wrong_entity (test_cascade_selective_v2.CascadeRepairTests) ... FAIL
+test_timeout_is_failure_and_kept_visible (test_cascade_selective_v2.CascadeRepairTests) ... ok
+test_wrong_or_missing_output_is_failure_not_conflict (test_cascade_selective_v2.CascadeRepairTests) ... FAIL
+
+======================================================================
+FAIL: test_example_is_not_an_observation (test_cascade_selective_v2.CascadeRepairTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_cascade_selective_v2.py", line 61, in test_example_is_not_an_observation
+    self.assertEqual('unknown',s.rule_state(text))
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+
+
+======================================================================
+FAIL: test_label_identifier_is_not_an_instruction (test_cascade_selective_v2.CascadeRepairTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_cascade_selective_v2.py", line 30, in test_label_identifier_is_not_an_instruction
+    self.assertEqual(state,s.rule_state(text));self.assertTrue(s.prepare_text(text)['current_text'])
+AssertionError: 'up' != 'unknown'
+- up
++ unknown
+
+
+======================================================================
+FAIL: test_processing_acknowledgement_is_not_success_or_conflict (test_cascade_selective_v2.CascadeRepairTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_cascade_selective_v2.py", line 46, in test_processing_acknowledgement_is_not_success_or_conflict
+    self.assertEqual('down',s.rule_state(text));self.assertEqual('down',s.guard_state(text,'down'))
+AssertionError: 'down' != 'unknown'
+- down
++ unknown
+
+
+======================================================================
+FAIL: test_queue_agreement_is_not_permission_to_skip (test_cascade_selective_v2.CascadeRepairTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_cascade_selective_v2.py", line 16, in test_queue_agreement_is_not_permission_to_skip
+    self.assertTrue(t.simple_gate(case(text),predictions())['escalate'],text)
+AssertionError: False is not true : The atlas request is working its way through the queue; no output has been verified.
+
+======================================================================
+FAIL: test_queued_and_unverified_phrasings_stay_unknown (test_cascade_selective_v2.CascadeRepairTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_cascade_selective_v2.py", line 38, in test_queued_and_unverified_phrasings_stay_unknown
+    self.assertEqual('unknown',s.rule_state(text),text)
+AssertionError: 'unknown' != 'up'
+- unknown
++ up
+ : The request is working its way through the queue; no output has been verified.
+
+======================================================================
+FAIL: test_requested_guide_document_is_evidence (test_cascade_selective_v2.CascadeRepairTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_cascade_selective_v2.py", line 66, in test_requested_guide_document_is_evidence
+    self.assertEqual(state,s.rule_state(text),text)
+AssertionError: 'up' != 'unknown'
+- up
++ unknown
+ : The download delivered the complete installation guide requested by the customer.
+
+======================================================================
+FAIL: test_terminal_grammar_refuses_extra_claims_and_wrong_entity (test_cascade_selective_v2.CascadeRepairTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_cascade_selective_v2.py", line 23, in test_terminal_grammar_refuses_extra_claims_and_wrong_entity
+    self.assertTrue(t.simple_gate(case(text),predictions())['escalate'],text)
+AssertionError: False is not true : The atlas service is available while checking the request.
+
+======================================================================
+FAIL: test_wrong_or_missing_output_is_failure_not_conflict (test_cascade_selective_v2.CascadeRepairTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_cascade_selective_v2.py", line 52, in test_wrong_or_missing_output_is_failure_not_conflict
+    self.assertEqual('down',s.rule_state(text),text);self.assertEqual('down',s.guard_state(text,'down'),text)
+AssertionError: 'down' != 'unknown'
+- down
++ unknown
+ : The request returned a blank response rather than the requested confirmation; this attempt failed.
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.022s
+
+FAILED (failures=8)
