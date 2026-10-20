@@ -1,0 +1,8 @@
+{
+  "checked_at": "2026-10-20T17:47:56.343457+00:00",
+  "model_ids": [
+    "qwen3-4b-instruct-2507-cpu"
+  ],
+  "chosen_model": "qwen3-4b-instruct-2507-cpu",
+  "inference_calls": 0
+}

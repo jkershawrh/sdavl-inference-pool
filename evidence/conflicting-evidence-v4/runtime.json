@@ -1,0 +1,11 @@
+{
+  "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "dependencies": {
+    "scikit-learn": "1.6.1",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "cryptography": "46.0.5"
+  },
+  "model_identity_scope": "Proxy-reported name and fingerprint, not physical hardware or immutable weights attestation",
+  "review_scope": "Blinded independent AI context in same model family; not independent human truth"
+}

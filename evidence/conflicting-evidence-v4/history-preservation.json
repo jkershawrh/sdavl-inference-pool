@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-10-20T17:51:50.244769+00:00",
+  "base_commit": "cabbbafaf7d70f62e3b159b51f77bdd18694233a",
+  "method": "One git ls-tree batch and exact raw Git blob bytes, without clean filters",
+  "all_preexisting_files_except_declared_maintenance_unchanged": true,
+  "checked_file_count": 1417,
+  "excluded_maintained_paths": [
+    "README.md",
+    "contracts/engineering-rubric.json",
+    "docs/gap-closure.md",
+    "docs/index.md",
+    "docs/status.md"
+  ],
+  "existing_engineering_rubric_entries_preserved": true,
+  "arf_modified": false
+}
