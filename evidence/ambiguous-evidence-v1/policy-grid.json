@@ -1,0 +1,7397 @@
+{
+  "source_pin": {
+    "revision": "0139f40ecbcfd51fc6b101e5391c6a5120f2aea1",
+    "sha256": {
+      "sdavl/ambiguous_evidence.py": "d7c03ff2843025efd50ee9208d4b992faade7d85bcebb72f7dba03c1ead5c697",
+      "contracts/ambiguous-evidence-v1.json": "2e3ab65ab8ea04db202cbb14881c793de747ef8fbedd129b069a3d0f3dd7b3a8",
+      "sdavl/policy_routing.py": "6f3664f0d0e51a7ba4a9c702d9662d5427c95d8b5d43872dba0bb342e94384de",
+      "sdavl/support_routing.py": "853f06821028f68cbab6f2653e9d9e8568b5f5743e9d7668ad38f0228f7c994a",
+      "sdavl/portable_transport.py": "060bfd93a9801a86c44faf1dab4f4eefa643e4353e2a4fd8cb4bfada9635d438",
+      "requirements.txt": "39495d584131dafc9e58d104453937241a0458d7ff828b3953000148a3aff7c1",
+      "requirements-support-routing.txt": "feb509720f0e917289390478c300e3e30e2fb081bdcbef6d1d814f47f6e00587",
+      "contracts/policy-routing-v1.json": "49ca07e472b7308a07bdefe3756b1cf510672ff6b971114c2728ce4b8d5c4d63",
+      "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53"
+    }
+  },
+  "rows": [
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 0,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 0,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 1,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 1,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 2,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 2,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 3,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 3,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 4,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 4,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 5,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 5,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 6,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 6,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 7,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 7,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 8,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 8,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 9,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 9,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 10,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 10,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 11,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 11,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 12,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 12,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 13,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 13,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 14,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 14,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 15,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 15,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 16,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 16,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 17,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 17,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 18,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 18,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 19,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 19,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 20,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 20,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 21,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 21,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 22,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 22,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 23,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 23,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 24,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 24,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 25,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 25,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 26,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 26,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 27,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 27,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 28,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 28,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 29,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 29,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 30,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "card_payment_not_recognised",
+      "facts": {
+        "case_age_days": 30,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        },
+        "accelerated-v2": {
+          "queue": "risk-review",
+          "rule_id": "unrecognized"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 0,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-investigation",
+          "rule_id": "default-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "payment-investigation",
+          "rule_id": "default-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 0,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 1,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-investigation",
+          "rule_id": "default-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "payment-investigation",
+          "rule_id": "default-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 1,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 2,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-investigation",
+          "rule_id": "default-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 2,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 3,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-investigation",
+          "rule_id": "default-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 3,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 4,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-investigation",
+          "rule_id": "default-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 4,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 5,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 5,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 6,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 6,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 7,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 7,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 8,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 8,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 9,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 9,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 10,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 10,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 11,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 11,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 12,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 12,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 13,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 13,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 14,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 14,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 15,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 15,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 16,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 16,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 17,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 17,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 18,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 18,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 19,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 19,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 20,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 20,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 21,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 21,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 22,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 22,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 23,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 23,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 24,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 24,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 25,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 25,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 26,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 26,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 27,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 27,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 28,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 28,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 29,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 29,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 30,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-duplicate"
+        }
+      }
+    },
+    {
+      "intent": "transaction_charged_twice",
+      "facts": {
+        "case_age_days": 30,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 0,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-status",
+          "rule_id": "default-pending"
+        },
+        "accelerated-v2": {
+          "queue": "payment-status",
+          "rule_id": "default-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 0,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 1,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-status",
+          "rule_id": "default-pending"
+        },
+        "accelerated-v2": {
+          "queue": "payment-status",
+          "rule_id": "default-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 1,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 2,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-status",
+          "rule_id": "default-pending"
+        },
+        "accelerated-v2": {
+          "queue": "payment-status",
+          "rule_id": "default-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 2,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 3,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-status",
+          "rule_id": "default-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 3,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 4,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-status",
+          "rule_id": "default-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 4,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 5,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-status",
+          "rule_id": "default-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 5,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 6,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-status",
+          "rule_id": "default-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 6,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 7,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 7,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 8,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 8,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 9,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 9,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 10,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 10,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 11,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 11,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 12,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 12,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 13,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 13,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 14,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 14,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 15,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 15,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 16,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 16,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 17,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 17,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 18,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 18,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 19,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 19,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 20,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 20,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 21,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 21,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 22,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 22,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 23,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 23,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 24,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 24,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 25,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 25,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 26,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 26,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 27,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 27,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 28,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 28,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 29,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 29,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 30,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-pending"
+        }
+      }
+    },
+    {
+      "intent": "pending_card_payment",
+      "facts": {
+        "case_age_days": 30,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 0,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-assistance",
+          "rule_id": "default-declined"
+        },
+        "accelerated-v2": {
+          "queue": "payment-assistance",
+          "rule_id": "default-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 0,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 1,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-assistance",
+          "rule_id": "default-declined"
+        },
+        "accelerated-v2": {
+          "queue": "payment-assistance",
+          "rule_id": "default-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 1,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 2,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-assistance",
+          "rule_id": "default-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 2,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 3,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-assistance",
+          "rule_id": "default-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 3,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 4,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "payment-assistance",
+          "rule_id": "default-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 4,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 5,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 5,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 6,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 6,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 7,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 7,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 8,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 8,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 9,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 9,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 10,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 10,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 11,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 11,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 12,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 12,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 13,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 13,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 14,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 14,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 15,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 15,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 16,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 16,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 17,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 17,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 18,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 18,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 19,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 19,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 20,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 20,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 21,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 21,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 22,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 22,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 23,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 23,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 24,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 24,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 25,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 25,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 26,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 26,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 27,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 27,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 28,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 28,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 29,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 29,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 30,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-declined"
+        }
+      }
+    },
+    {
+      "intent": "declined_card_payment",
+      "facts": {
+        "case_age_days": 30,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 0,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 0,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 1,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 1,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 2,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 2,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 3,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 3,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 4,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 4,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 5,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 5,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 6,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 6,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 7,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 7,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 8,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 8,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 9,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-intake",
+          "rule_id": "default-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 9,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 10,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 10,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 11,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 11,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 12,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 12,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 13,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 13,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 14,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 14,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 15,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 15,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 16,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 16,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 17,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 17,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 18,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 18,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 19,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 19,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 20,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 20,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 21,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 21,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 22,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 22,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 23,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 23,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 24,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 24,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 25,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 25,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 26,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 26,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 27,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 27,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 28,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 28,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 29,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 29,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 30,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-request"
+        }
+      }
+    },
+    {
+      "intent": "request_refund",
+      "facts": {
+        "case_age_days": 30,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 0,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 0,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 1,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 1,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 2,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 2,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 3,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 3,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 4,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 4,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 5,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 5,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 6,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 6,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 7,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 7,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 8,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 8,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 9,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "refund-tracing",
+          "rule_id": "default-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 9,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 10,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 10,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 11,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 11,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 12,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 12,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 13,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 13,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 14,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 14,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 15,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 15,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 16,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 16,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 17,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 17,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 18,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 18,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 19,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 19,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 20,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 20,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 21,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 21,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 22,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 22,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 23,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 23,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 24,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 24,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 25,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 25,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 26,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 26,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 27,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 27,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 28,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 28,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 29,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 29,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 30,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        },
+        "accelerated-v2": {
+          "queue": "specialist-review",
+          "rule_id": "aging-refund-missing"
+        }
+      }
+    },
+    {
+      "intent": "Refund_not_showing_up",
+      "facts": {
+        "case_age_days": 30,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        },
+        "accelerated-v2": {
+          "queue": "priority-review",
+          "rule_id": "priority-customer"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 0,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 0,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 1,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 1,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 2,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 2,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 3,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 3,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 4,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 4,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 5,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 5,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 6,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 6,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 7,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 7,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 8,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 8,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 9,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 9,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 10,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 10,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 11,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 11,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 12,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 12,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 13,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 13,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 14,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 14,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 15,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 15,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 16,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 16,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 17,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 17,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 18,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 18,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 19,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 19,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 20,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 20,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 21,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 21,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 22,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 22,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 23,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 23,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 24,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 24,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 25,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 25,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 26,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 26,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 27,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 27,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 28,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 28,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 29,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 29,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 30,
+        "priority_customer": false
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    },
+    {
+      "intent": "review",
+      "facts": {
+        "case_age_days": 30,
+        "priority_customer": true
+      },
+      "routes": {
+        "standard-v1": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        },
+        "accelerated-v2": {
+          "queue": "review",
+          "rule_id": "unresolved"
+        }
+      }
+    }
+  ],
+  "inference_calls": 0
+}

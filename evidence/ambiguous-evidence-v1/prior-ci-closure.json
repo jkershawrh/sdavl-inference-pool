@@ -1,0 +1,21 @@
+{
+  "recorded_at": "2026-10-20T15:50:33.478915+00:00",
+  "scope": "Prior policy-routing iteration final CI observed completed successfully before this fresh inference experiment.",
+  "runs": [
+    {
+      "repository": "governed-agent-fabric",
+      "revision": "7ea1184271b47a97b9a4c32554d35e0de8f2326d",
+      "conclusion": "success",
+      "url": "https://github.com/jkershawrh/governed-agent-fabric/actions/runs/39449363620"
+    },
+    {
+      "repository": "sdavl-inference-pool",
+      "revision": "b8cbdb49e8c4fcc8b8caf7c9fa3bca8aa955ea3b",
+      "conclusion": "success",
+      "urls": [
+        "https://github.com/jkershawrh/sdavl-inference-pool/actions/runs/39449401666",
+        "https://github.com/jkershawrh/sdavl-inference-pool/actions/runs/39449398849"
+      ]
+    }
+  ]
+}

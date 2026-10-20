@@ -1,0 +1,19 @@
+{
+  "recorded_at": "2026-10-20T15:57:15.453083+00:00",
+  "source_commit": "0139f40ecbcfd51fc6b101e5391c6a5120f2aea1",
+  "full_suite_tests": 284,
+  "full_suite_seconds": 10.797,
+  "full_suite_exit_code": 0,
+  "command": ".venv/bin/python -m sdavl.validation --output-dir evidence/ambiguous-evidence-v1/engineering --require engineering",
+  "sha256": {
+    "sdavl/ambiguous_evidence.py": "d7c03ff2843025efd50ee9208d4b992faade7d85bcebb72f7dba03c1ead5c697",
+    "tests/test_ambiguous_evidence.py": "c5aa7446fcc64ce2b9078e005724000b1c33704a0022451331ac6dbe590a31d2",
+    "contracts/ambiguous-evidence-v1.json": "2e3ab65ab8ea04db202cbb14881c793de747ef8fbedd129b069a3d0f3dd7b3a8",
+    "docs/ambiguous-evidence-protocol-v1.md": "f0a7556ed3f87d4f68c39e0d3b7412fe5e49511cdd921a6a8d0e1b55fda9713f",
+    "evidence/ambiguous-evidence-v1/engineering/tests.txt": "56941c80559922059d4e3f6662f3cf8fdd624a1bed515323471e6b0e3d63ef1a",
+    "evidence/ambiguous-evidence-v1/component-development.json": "f86208678d248fc3cd16c15ea3d18fc7d6bd0bc6db538227531fa998fcc4ad78"
+  },
+  "process_note": "Source and protocol were committed before fresh ranking. Unlabeled pool, training-only CV, deterministic policy grid and signed-plan preparation proceeded while full regression checks ran. All inference remained blocked until both full suites and real-plan controls passed; references and case plan committed before calls.",
+  "methods": "TDD interface-absence RED and retained fixture correction; EDD frozen cohort selection, baselines, thresholds and no retries; CDD intent-only output and signed context; BDD observable refusal/stop; independent component checks.",
+  "scope": "Engineering only. No interpretation quality, business value, physical hardware, scale, production or learning claim."
+}
