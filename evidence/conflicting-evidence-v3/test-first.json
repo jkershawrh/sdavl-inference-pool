@@ -1,0 +1,9 @@
+{
+  "recorded_at": "2026-10-20T17:06:59.095505+00:00",
+  "baseline_revision": "f0337072afe54ab5b5ae6e3e4d304c001f5fe2e6",
+  "test_file": "tests/test_conflicting_evidence_v3.py",
+  "test_sha256": "ed9d1235890a62aaef897b68fecf9594ca74da717c0de70d30494daacd568db4",
+  "command": "EVIDENCE_REPAIR_MODULE=sdavl.conflicting_evidence_v2 .venv/bin/python -m unittest discover -s tests -p test_conflicting_evidence_v3.py -v",
+  "tested_against": "unchanged v2 implementation",
+  "captured_before_implementation": true
+}

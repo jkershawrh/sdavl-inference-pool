@@ -1,0 +1,7 @@
+{
+  "recorded_at": "2026-10-20T17:10:58.967982+00:00",
+  "test_sha256": "0661ec25f0653131ec8d00f9b7e5008b7265a9b0ed20976ae8ad66744172138f",
+  "implementation_sha256": "76a95620fffa70665f99393c3d70246674a6b28f24538b2c966a7931c3bf5abd",
+  "command": ".venv/bin/python -m unittest discover -s tests -p test_conflicting_evidence_v3.py -v",
+  "captured_before_repair": true
+}

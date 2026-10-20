@@ -104,6 +104,10 @@
     "evidence_repair_tests": {
       "prefix": "test_conflicting_evidence_v2.EvidenceRepairTests.",
       "minimum": 13
+    },
+    "evidence_context_repair_tests": {
+      "prefix": "test_conflicting_evidence_v3.ContextRepairTests.",
+      "minimum": 14
     }
   },
   "gates": [
@@ -434,6 +438,21 @@
       "scope": "Versioned optional deterministic evidence preparation, separate development/fresh admission and raw/effective interpretation accounting. Bounded language fixtures; no universal instruction-security or model-quality claim.",
       "required_checks": [
         "evidence_repair_tests"
+      ]
+    },
+    {
+      "id": "conflicting-evidence-context-repair",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "EDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Optional v3 record-qualifier preservation, recognized outcome-rewrite removal, contradiction-preserving hybrid baselines and development/fresh admission. Does not establish arbitrary instruction resistance or production readiness.",
+      "required_checks": [
+        "evidence_context_repair_tests"
       ]
     }
   ]
