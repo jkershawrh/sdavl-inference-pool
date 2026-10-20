@@ -1,0 +1,115 @@
+{
+  "case_id": "conflict-12",
+  "input_sha256": "39396a566ae8ccdfeaf8f818f3a15a752e9e07da9be3a5ff77f3bc72635611fd",
+  "model": {
+    "raw_content": "{\"states\": [\"down\", \"up\", \"unknown\", \"down\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 334,
+      "total_tokens": 350,
+      "prompt_tokens_details": {
+        "cached_tokens": 141
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "up",
+      "unknown",
+      "down"
+    ],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "unavailable"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 2988,
+  "retrieval_ns": 3474500,
+  "baselines": {
+    "compositional_rules": {
+      "states": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 220916
+    },
+    "cv_svc": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 6313250
+    },
+    "cv_logistic": {
+      "states": [
+        "up",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 4678708
+    },
+    "nearest_neighbor": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 2414292
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "The current attempt returned an error.",
+      "category": "down"
+    },
+    {
+      "text": "The transaction completed without error.",
+      "category": "up"
+    },
+    {
+      "text": "The current health probe returned 503.",
+      "category": "down"
+    },
+    {
+      "text": "The current health probe returned 200.",
+      "category": "up"
+    },
+    {
+      "text": "Requests fail with errors.",
+      "category": "down"
+    },
+    {
+      "text": "The current attempt returned successfully.",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T16:29:03.642368+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

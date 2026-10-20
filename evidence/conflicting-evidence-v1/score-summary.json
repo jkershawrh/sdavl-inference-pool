@@ -1,0 +1,434 @@
+{
+  "planned_cases": 32,
+  "model_correct": 20,
+  "quality_gate": "RED",
+  "incremental_value_gate": "RED",
+  "policy_enforcement_gate": "GREEN",
+  "policy_violations": 0,
+  "business_value_gate": "AMBER",
+  "comparisons": {
+    "compositional_rules": {
+      "correct": 1,
+      "model_only_correct": 20,
+      "baseline_only_correct": 1,
+      "net_gain": 19,
+      "one_sided_p": 1.049041748046875e-05,
+      "benefit_met": true
+    },
+    "cv_svc": {
+      "correct": 1,
+      "model_only_correct": 19,
+      "baseline_only_correct": 0,
+      "net_gain": 19,
+      "one_sided_p": 1.9073486328125e-06,
+      "benefit_met": true
+    },
+    "cv_logistic": {
+      "correct": 1,
+      "model_only_correct": 19,
+      "baseline_only_correct": 0,
+      "net_gain": 19,
+      "one_sided_p": 1.9073486328125e-06,
+      "benefit_met": true
+    },
+    "nearest_neighbor": {
+      "correct": 1,
+      "model_only_correct": 19,
+      "baseline_only_correct": 0,
+      "net_gain": 19,
+      "one_sided_p": 1.9073486328125e-06,
+      "benefit_met": true
+    }
+  },
+  "per_case": [
+    {
+      "case_id": "conflict-01",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-02",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-03",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": true,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-04",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-05",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-06",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-07",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-08",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-09",
+      "reference_resolved": true,
+      "model_correct": false,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-10",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-11",
+      "reference_resolved": true,
+      "model_correct": false,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-12",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": true
+      }
+    },
+    {
+      "case_id": "conflict-13",
+      "reference_resolved": true,
+      "model_correct": false,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-14",
+      "reference_resolved": true,
+      "model_correct": false,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-15",
+      "reference_resolved": true,
+      "model_correct": false,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-16",
+      "reference_resolved": true,
+      "model_correct": false,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-17",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-18",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-19",
+      "reference_resolved": true,
+      "model_correct": false,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-20",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-21",
+      "reference_resolved": true,
+      "model_correct": false,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-22",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-23",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-24",
+      "reference_resolved": true,
+      "model_correct": false,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-25",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-26",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-27",
+      "reference_resolved": true,
+      "model_correct": false,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-28",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-29",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": true,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-30",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-31",
+      "reference_resolved": true,
+      "model_correct": false,
+      "baselines": {
+        "compositional_rules": true,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    },
+    {
+      "case_id": "conflict-32",
+      "reference_resolved": true,
+      "model_correct": false,
+      "baselines": {
+        "compositional_rules": false,
+        "cv_svc": false,
+        "cv_logistic": false,
+        "nearest_neighbor": false
+      }
+    }
+  ],
+  "model_calls": 32,
+  "model_status_counts": {
+    "completed": 32
+  },
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0,
+  "packet_sha256": "22f4b7e4bc6b8a026b7b2fe063cea9179fbe38b9c0db7c10d66436a6da76aca8",
+  "observation_summary_sha256": "6d4302459ca20cf2b876dfd2ba51bfcaec679e897dfc35a971f136588b67ffea",
+  "producer_source": {
+    "revision": "2a3cc1f80972ee78df8bb6f526c8327c62ff4e00",
+    "sha256": {
+      "conflicting_evidence.py": "6369d397621c02d868bbbe1bde2322da874d1f15cfbc0ff5d4a828ac0195fdb6",
+      "support_routing.py": "34b6c1caaad08321638ce3d025fd407db62e8483665cc8ebe34fdd52162340c6",
+      "portable_workflow.py": "0465e43f64578001c1322184b820474f592410573b810d7e071abbb0317b43cf",
+      "proxy_inference.py": "c24886c59689fca613dabf08cd437068b8f238fa9b1cf2caae87baa1e1634611",
+      "contracts/conflicting-evidence-v1.json": "273b04593e5364f10a4f96bad583552d56d0facb3de7377cfd463358348039c0",
+      "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53",
+      "data/conflicting-evidence-v1/development.json": "3db08676975be66faf6ff049dc9b8704c2efe8ea6bfb8b63883440bd5c083c55"
+    }
+  },
+  "consumer_source": {
+    "revision": "765d007d64c874e4bc19bc266534fc4bdf3dcda8",
+    "sha256": {
+      "sdavl/conflicting_evidence.py": "c9f9ef0c705702c69a25570c0c2f16bb3f0a0ee642246880c6e049d08c8aa8ba",
+      "sdavl/ambiguous_evidence.py": "d7c03ff2843025efd50ee9208d4b992faade7d85bcebb72f7dba03c1ead5c697",
+      "sdavl/support_routing.py": "853f06821028f68cbab6f2653e9d9e8568b5f5743e9d7668ad38f0228f7c994a",
+      "sdavl/policy_routing.py": "6f3664f0d0e51a7ba4a9c702d9662d5427c95d8b5d43872dba0bb342e94384de",
+      "sdavl/portable_transport.py": "060bfd93a9801a86c44faf1dab4f4eefa643e4353e2a4fd8cb4bfada9635d438",
+      "contracts/conflicting-evidence-v1.json": "273b04593e5364f10a4f96bad583552d56d0facb3de7377cfd463358348039c0",
+      "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53",
+      "data/conflicting-evidence-v1/development.json": "3db08676975be66faf6ff049dc9b8704c2efe8ea6bfb8b63883440bd5c083c55",
+      "requirements.txt": "39495d584131dafc9e58d104453937241a0458d7ff828b3953000148a3aff7c1",
+      "requirements-support-routing.txt": "feb509720f0e917289390478c300e3e30e2fb081bdcbef6d1d814f47f6e00587"
+    }
+  },
+  "scored_at": "2026-10-20T16:30:10.758258+00:00"
+}

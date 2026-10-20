@@ -1,0 +1,115 @@
+{
+  "case_id": "conflict-07",
+  "input_sha256": "98c1272ddb6b17e3abeb62888ff5f362194bab011c712ff11c2ee980842570db",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"down\", \"up\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 338,
+      "total_tokens": 354,
+      "prompt_tokens_details": {
+        "cached_tokens": 141
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "down",
+      "up"
+    ],
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3165,
+  "retrieval_ns": 1014167,
+  "baselines": {
+    "compositional_rules": {
+      "states": [
+        "unknown",
+        "down",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 101000
+    },
+    "cv_svc": {
+      "states": [
+        "up",
+        "down",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1737208
+    },
+    "cv_logistic": {
+      "states": [
+        "up",
+        "down",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1454292
+    },
+    "nearest_neighbor": {
+      "states": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1113167
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "The current attempt returned an error.",
+      "category": "down"
+    },
+    {
+      "text": "The current attempt returned successfully.",
+      "category": "up"
+    },
+    {
+      "text": "The test failed.",
+      "category": "down"
+    },
+    {
+      "text": "The current health probe returned 503.",
+      "category": "down"
+    },
+    {
+      "text": "The current health probe returned 200.",
+      "category": "up"
+    },
+    {
+      "text": "The latest probe failed.",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T16:28:48.393875+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

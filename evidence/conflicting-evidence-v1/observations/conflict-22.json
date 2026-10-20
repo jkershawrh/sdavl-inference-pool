@@ -1,0 +1,115 @@
+{
+  "case_id": "conflict-22",
+  "input_sha256": "aafa1fc03aa5306bf2aee45443ebff2f4197db71e37105fc7ef29ca295726a05",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"up\", \"unknown\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 335,
+      "total_tokens": 351,
+      "prompt_tokens_details": {
+        "cached_tokens": 141
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "up",
+      "unknown"
+    ],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3007,
+  "retrieval_ns": 1223000,
+  "baselines": {
+    "compositional_rules": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 119792
+    },
+    "cv_svc": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1809083
+    },
+    "cv_logistic": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1311959
+    },
+    "nearest_neighbor": {
+      "states": [
+        "down",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1485084
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "The test failed.",
+      "category": "down"
+    },
+    {
+      "text": "The test passed.",
+      "category": "up"
+    },
+    {
+      "text": "The old alert is not a new test.",
+      "category": "unknown"
+    },
+    {
+      "text": "The endpoint is healthy.",
+      "category": "up"
+    },
+    {
+      "text": "Availability has been restored.",
+      "category": "up"
+    },
+    {
+      "text": "Requests fail with errors.",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T16:29:33.741777+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

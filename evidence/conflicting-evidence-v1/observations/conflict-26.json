@@ -1,0 +1,115 @@
+{
+  "case_id": "conflict-26",
+  "input_sha256": "5e3e29346a3fb49d6a7194749e1ed69f19d7ee50c2584313627064c7fd6f6e22",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"up\", \"unknown\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 340,
+      "total_tokens": 356,
+      "prompt_tokens_details": {
+        "cached_tokens": 141
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "up",
+      "unknown"
+    ],
+    "routes": {
+      "operations": "available",
+      "customer_triage": "unavailable"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 2947,
+  "retrieval_ns": 1346250,
+  "baselines": {
+    "compositional_rules": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 124250
+    },
+    "cv_svc": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1709667
+    },
+    "cv_logistic": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1370375
+    },
+    "nearest_neighbor": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1240166
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "The transaction completed without error.",
+      "category": "up"
+    },
+    {
+      "text": "The current attempt returned an error.",
+      "category": "down"
+    },
+    {
+      "text": "Current check: the service is available.",
+      "category": "up"
+    },
+    {
+      "text": "Current check: the service is unavailable.",
+      "category": "down"
+    },
+    {
+      "text": "The current connection fails.",
+      "category": "down"
+    },
+    {
+      "text": "The service is not failing.",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T16:29:45.372603+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

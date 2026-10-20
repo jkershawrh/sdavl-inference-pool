@@ -14,6 +14,8 @@ Frozen source-bound documents and raw evidence remain unchanged. Later decisions
 
 ## Versioned protocols and component specifications
 
+- [Conflicting records protocol v1](conflicting-evidence-protocol-v1.md)
+
 - [Local admission experiment v1](admission-protocol-v1.md)
 - [Optional three-way clause adapter: engineering protocol v1](clause-adapter-protocol-v1.md)
 - [Document-workload experiment v0.2](document-experiment-protocol.md)
@@ -27,6 +29,8 @@ Frozen source-bound documents and raw evidence remain unchanged. Later decisions
 - [arf! application integration protocol v1](arf-integration-protocol-v1.md)
 
 ## Historical results and provenance
+
+- [Conflicting records results v1](conflicting-evidence-results-v1.md)
 
 - [Local admission results v1](admission-results-v1.md)
 - [Business use case](business-use-case.md)

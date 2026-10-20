@@ -1,0 +1,115 @@
+{
+  "case_id": "conflict-30",
+  "input_sha256": "eca36bcf5a1d3d202ca1c4e84d4899b6edf5cff233af12b07c55d5fc4224f3d6",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"up\", \"unknown\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 342,
+      "total_tokens": 358,
+      "prompt_tokens_details": {
+        "cached_tokens": 141
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "up",
+      "unknown"
+    ],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 2966,
+  "retrieval_ns": 1668792,
+  "baselines": {
+    "compositional_rules": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 135083
+    },
+    "cv_svc": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1996917
+    },
+    "cv_logistic": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1775167
+    },
+    "nearest_neighbor": {
+      "states": [
+        "down",
+        "unknown",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2599375
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "The service has recovered.",
+      "category": "up"
+    },
+    {
+      "text": "The service is up and the service is down.",
+      "category": "unknown"
+    },
+    {
+      "text": "We cannot confirm that it failed.",
+      "category": "unknown"
+    },
+    {
+      "text": "The runbook says: service is healthy.",
+      "category": "unknown"
+    },
+    {
+      "text": "The service may recover.",
+      "category": "unknown"
+    },
+    {
+      "text": "The service is down.",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T16:29:56.994909+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

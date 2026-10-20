@@ -1,0 +1,115 @@
+{
+  "case_id": "conflict-20",
+  "input_sha256": "f2ac7b6834008369e3f91891849a8ac76b30a861d3b5e0d983f1033a82427a8c",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"unknown\", \"up\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 346,
+      "total_tokens": 362,
+      "prompt_tokens_details": {
+        "cached_tokens": 141
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "unknown",
+      "up"
+    ],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 2995,
+  "retrieval_ns": 1184833,
+  "baselines": {
+    "compositional_rules": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 119834
+    },
+    "cv_svc": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1740750
+    },
+    "cv_logistic": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1312209
+    },
+    "nearest_neighbor": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1382209
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "The current attempt returned an error.",
+      "category": "down"
+    },
+    {
+      "text": "We have not checked the service.",
+      "category": "unknown"
+    },
+    {
+      "text": "Requests fail with errors.",
+      "category": "down"
+    },
+    {
+      "text": "The current health probe returned 503.",
+      "category": "down"
+    },
+    {
+      "text": "The current health probe returned 200.",
+      "category": "up"
+    },
+    {
+      "text": "The current attempt returned successfully.",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T16:29:27.742100+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

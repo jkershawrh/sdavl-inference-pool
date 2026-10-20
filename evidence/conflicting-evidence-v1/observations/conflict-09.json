@@ -1,0 +1,115 @@
+{
+  "case_id": "conflict-09",
+  "input_sha256": "32a2588866b3c1aabb1272a31c837ffa3ad8269b8ad74e75fb6dbdd31dbc08f0",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"unknown\", \"down\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 343,
+      "total_tokens": 359,
+      "prompt_tokens_details": {
+        "cached_tokens": 141
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "unknown",
+      "down"
+    ],
+    "routes": {
+      "operations": "unavailable",
+      "customer_triage": "unavailable"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3047,
+  "retrieval_ns": 4988666,
+  "baselines": {
+    "compositional_rules": {
+      "states": [
+        "unknown",
+        "down",
+        "down",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 212542
+    },
+    "cv_svc": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 4864041
+    },
+    "cv_logistic": {
+      "states": [
+        "unknown",
+        "up",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1832084
+    },
+    "nearest_neighbor": {
+      "states": [
+        "up",
+        "down",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1860583
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "The service is no longer failing.",
+      "category": "up"
+    },
+    {
+      "text": "The service is no longer working.",
+      "category": "down"
+    },
+    {
+      "text": "The earlier timeout is gone; now it works.",
+      "category": "up"
+    },
+    {
+      "text": "The planned check has not run.",
+      "category": "unknown"
+    },
+    {
+      "text": "The service has recovered.",
+      "category": "up"
+    },
+    {
+      "text": "Current check: the service is available.",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T16:28:54.518389+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

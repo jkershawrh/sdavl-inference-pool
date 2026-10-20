@@ -1,0 +1,115 @@
+{
+  "case_id": "conflict-06",
+  "input_sha256": "83043dda226ddd5bec84a3fa0643919e007b4560c7f3b7944c12c34606a29702",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"up\", \"unknown\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 336,
+      "total_tokens": 352,
+      "prompt_tokens_details": {
+        "cached_tokens": 140
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "up",
+      "unknown"
+    ],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3012,
+  "retrieval_ns": 1013917,
+  "baselines": {
+    "compositional_rules": {
+      "states": [
+        "unknown",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 146458
+    },
+    "cv_svc": {
+      "states": [
+        "unknown",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2332792
+    },
+    "cv_logistic": {
+      "states": [
+        "unknown",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1557083
+    },
+    "nearest_neighbor": {
+      "states": [
+        "unknown",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1122041
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "The latest login succeeded.",
+      "category": "up"
+    },
+    {
+      "text": "We have not checked the service.",
+      "category": "unknown"
+    },
+    {
+      "text": "The current attempt returned an error.",
+      "category": "down"
+    },
+    {
+      "text": "The page does not load.",
+      "category": "down"
+    },
+    {
+      "text": "The service is up and the service is down.",
+      "category": "unknown"
+    },
+    {
+      "text": "The current attempt returned successfully.",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T16:28:45.223589+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

@@ -1,0 +1,115 @@
+{
+  "case_id": "conflict-17",
+  "input_sha256": "02a2e16e4b29b899b5b4762d62338f12b945c3c7231e0ece1ac6bd5105b3ebe0",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"up\", \"down\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 347,
+      "total_tokens": 363,
+      "prompt_tokens_details": {
+        "cached_tokens": 141
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "up",
+      "down"
+    ],
+    "routes": {
+      "operations": "unavailable",
+      "customer_triage": "unavailable"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3033,
+  "retrieval_ns": 1471333,
+  "baselines": {
+    "compositional_rules": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1723417
+    },
+    "cv_svc": {
+      "states": [
+        "unknown",
+        "down",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 7261458
+    },
+    "cv_logistic": {
+      "states": [
+        "down",
+        "down",
+        "down",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 2387958
+    },
+    "nearest_neighbor": {
+      "states": [
+        "down",
+        "down",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2062542
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "The current attempt returned an error.",
+      "category": "down"
+    },
+    {
+      "text": "Requests fail with errors.",
+      "category": "down"
+    },
+    {
+      "text": "The current attempt returned successfully.",
+      "category": "up"
+    },
+    {
+      "text": "Correction: the service is failing.",
+      "category": "down"
+    },
+    {
+      "text": "Correction: the service is healthy.",
+      "category": "up"
+    },
+    {
+      "text": "Current check: the service is unavailable.",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T16:29:18.474835+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

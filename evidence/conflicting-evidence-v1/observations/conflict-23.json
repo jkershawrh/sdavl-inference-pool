@@ -1,0 +1,115 @@
+{
+  "case_id": "conflict-23",
+  "input_sha256": "38e0d4199af85dc0e4b12c56480ca6002fdd5edd50e4ab5e624d280ef8d41825",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"down\", \"up\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 343,
+      "total_tokens": 359,
+      "prompt_tokens_details": {
+        "cached_tokens": 141
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "down",
+      "up"
+    ],
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 2970,
+  "retrieval_ns": 1142458,
+  "baselines": {
+    "compositional_rules": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 122583
+    },
+    "cv_svc": {
+      "states": [
+        "up",
+        "unknown",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1726542
+    },
+    "cv_logistic": {
+      "states": [
+        "up",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1347459
+    },
+    "nearest_neighbor": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1227000
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "text": "The current attempt returned an error.",
+      "category": "down"
+    },
+    {
+      "text": "The current attempt returned successfully.",
+      "category": "up"
+    },
+    {
+      "text": "The service has recovered.",
+      "category": "up"
+    },
+    {
+      "text": "The current health probe returned 503.",
+      "category": "down"
+    },
+    {
+      "text": "The current health probe returned 200.",
+      "category": "up"
+    },
+    {
+      "text": "No current observation is available.",
+      "category": "unknown"
+    }
+  ],
+  "finished_at": "2026-10-20T16:29:36.718028+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

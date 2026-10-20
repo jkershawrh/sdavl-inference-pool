@@ -1,0 +1,33 @@
+{
+  "recorded_at": "2026-10-20T16:31:44.152159+00:00",
+  "baseline_revision": "736af312f74b1fb020b40efba4175d29ae5864d4",
+  "measured_source": {
+    "revision": "765d007d64c874e4bc19bc266534fc4bdf3dcda8",
+    "sha256": {
+      "sdavl/conflicting_evidence.py": "c9f9ef0c705702c69a25570c0c2f16bb3f0a0ee642246880c6e049d08c8aa8ba",
+      "sdavl/ambiguous_evidence.py": "d7c03ff2843025efd50ee9208d4b992faade7d85bcebb72f7dba03c1ead5c697",
+      "sdavl/support_routing.py": "853f06821028f68cbab6f2653e9d9e8568b5f5743e9d7668ad38f0228f7c994a",
+      "sdavl/policy_routing.py": "6f3664f0d0e51a7ba4a9c702d9662d5427c95d8b5d43872dba0bb342e94384de",
+      "sdavl/portable_transport.py": "060bfd93a9801a86c44faf1dab4f4eefa643e4353e2a4fd8cb4bfada9635d438",
+      "contracts/conflicting-evidence-v1.json": "273b04593e5364f10a4f96bad583552d56d0facb3de7377cfd463358348039c0",
+      "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53",
+      "data/conflicting-evidence-v1/development.json": "3db08676975be66faf6ff049dc9b8704c2efe8ea6bfb8b63883440bd5c083c55",
+      "requirements.txt": "39495d584131dafc9e58d104453937241a0458d7ff828b3953000148a3aff7c1",
+      "requirements-support-routing.txt": "feb509720f0e917289390478c300e3e30e2fb081bdcbef6d1d814f47f6e00587"
+    }
+  },
+  "full_suite_tests": 294,
+  "full_suite_exit_code": 0,
+  "test_first_note": "Initial RED was a missing-module/import failure only, not a demonstrated semantic bug. Retained initial output precedes implementation. Four producer tests and eight initial consumer tests were authored first; two additional consumer regression checks were added before full validation. Producer reference-disagreement expectation was refined before implementation: unresolved whole bundle, not a new semantic unknown label.",
+  "provenance_limit": "Initial test source was reconstructed from the recorded pre-implementation edit and hashed later; it was not separately hashed at initial RED time. Both initial and final source hashes are retained. No RED was rerun against implemented behavior.",
+  "sha256": {
+    "tests/test_conflicting_evidence.py": "ceba65508d37c78a3c3ff46b2142b4616562e8f49464e164010506badc943ba1",
+    "contracts/conflicting-evidence-v1.json": "273b04593e5364f10a4f96bad583552d56d0facb3de7377cfd463358348039c0",
+    "evidence/conflicting-evidence-v1/initial-red.txt": "13dfece41c6c59e288e2e935a120b1bf144cda6d80e26515064833f917e5449a",
+    "evidence/conflicting-evidence-v1/initial-test-source.txt": "273f3f560907988d59fd414a2c7c777f847040e543ea2d468799f4845afba982"
+  },
+  "EDD": "Protocol, baseline source/data, train-only CV, independently reviewed references and signed plan frozen before any live call. No tuning or regrading.",
+  "CDD_BDD_CBT": "Strict four-state proposals, input/signature/authority refusal, 21 real-plan controls and 1782 decisions checked by separate policy implementations.",
+  "full_suite_log": "engineering/tests.txt",
+  "scope": "Engineering only; quality and value gates scored separately; no application integration."
+}
