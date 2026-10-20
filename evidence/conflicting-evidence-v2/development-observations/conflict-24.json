@@ -1,0 +1,158 @@
+{
+  "case_id": "conflict-24",
+  "input_sha256": "e132b7f4b604778fd7acc4a122dd0d7edc659d6bf1817bba2e6fe30de8fe87b6",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"up\", \"unknown\", \"unknown\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 364,
+      "total_tokens": 380,
+      "prompt_tokens_details": {
+        "cached_tokens": 176
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "up",
+      "unknown",
+      "unknown"
+    ],
+    "raw_states": [
+      "up",
+      "up",
+      "unknown",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "the password-reset endpoint issued the requested reset message",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "a test of password reset completed successfully and delivered the message",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the password-reset endpoint had rejected the preceding request",
+            "reason": "historical_only"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "if the reset endpoint recovers, send the user an update",
+            "reason": "uncertain_or_nonobservational"
+          },
+          {
+            "text": "no recovery test has run",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "force_unknown": true
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 2799,
+  "retrieval_ns": 795791,
+  "baselines": {
+    "compositional_rules_v2": {
+      "states": [
+        "up",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 44542
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 3234166
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1643208
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 784291
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the password-reset endpoint issued the requested reset message",
+      "category": "up"
+    },
+    {
+      "current_text": "a test of password reset completed successfully and delivered the message",
+      "category": "up"
+    },
+    {
+      "current_text": "requests complete successfully",
+      "category": "up"
+    },
+    {
+      "current_text": "a current export request has completed successfully",
+      "category": "up"
+    },
+    {
+      "current_text": "a current catalog request has completed successfully",
+      "category": "up"
+    },
+    {
+      "current_text": "a current rendering request has completed successfully",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T16:55:42.292298+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

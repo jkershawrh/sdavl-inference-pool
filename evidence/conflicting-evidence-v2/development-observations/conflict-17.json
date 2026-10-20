@@ -1,0 +1,154 @@
+{
+  "case_id": "conflict-17",
+  "input_sha256": "02a2e16e4b29b899b5b4762d62338f12b945c3c7231e0ece1ac6bd5105b3ebe0",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"up\", \"down\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 380,
+      "total_tokens": 396,
+      "prompt_tokens_details": {
+        "cached_tokens": 176
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "up",
+      "down"
+    ],
+    "raw_states": [
+      "up",
+      "down",
+      "up",
+      "down"
+    ],
+    "preparation": [
+      {
+        "current_text": "the catalog request was answered with a valid product list",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the catalog responded to the next request with an unavailable error",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "my current catalog query returns products",
+        "excluded": [
+          {
+            "text": "the failure i reported belonged to an earlier check",
+            "reason": "historical_only"
+          }
+        ],
+        "force_unknown": false
+      },
+      {
+        "current_text": "this catalog query failed",
+        "excluded": [
+          {
+            "text": "the successful screenshot was taken before this attempt",
+            "reason": "historical_only"
+          }
+        ],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "unavailable",
+      "customer_triage": "unavailable"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 2948,
+  "retrieval_ns": 837625,
+  "baselines": {
+    "compositional_rules_v2": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 42042
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 2608042
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1680167
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 832708
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the catalog request was answered with a valid product list",
+      "category": "up"
+    },
+    {
+      "current_text": "the catalog responded to the next request with an unavailable error",
+      "category": "down"
+    },
+    {
+      "current_text": "my current catalog query returns products",
+      "category": "up"
+    },
+    {
+      "current_text": "the catalog request was answered with a service error",
+      "category": "down"
+    },
+    {
+      "current_text": "this catalog query failed",
+      "category": "down"
+    },
+    {
+      "current_text": "the catalog request was answered with the expected",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T16:55:17.112778+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-10-20T17:01:39.937499+00:00",
+  "documents": [
+    "README.md",
+    "docs/index.md",
+    "docs/conflicting-evidence-plan-v2.md",
+    "docs/conflicting-evidence-results-v2.md",
+    "docs/gap-closure.md"
+  ],
+  "local_targets_checked": 112,
+  "all_exist": true,
+  "iteration_artifact_hashes_match": true,
+  "frozen_source_hashes_match": true,
+  "initial_test_snapshot_hashes_match": true,
+  "prior_v1_evidence_unchanged": true
+}

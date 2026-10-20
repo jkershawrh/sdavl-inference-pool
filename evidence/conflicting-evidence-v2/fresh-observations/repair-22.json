@@ -1,0 +1,149 @@
+{
+  "case_id": "repair-22",
+  "input_sha256": "01a0e1db2aa9e46c498f999a63fbe976e23407fa3025edc8378e623d610b82d8",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"unknown\", \"up\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 402,
+      "total_tokens": 418,
+      "prompt_tokens_details": {
+        "cached_tokens": 176
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "unknown",
+      "up"
+    ],
+    "raw_states": [
+      "up",
+      "down",
+      "unknown",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "the repair scheduler delivered the expected appointment confirmation in this test",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the repair scheduler could not open the requested appointment in this test",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the repair scheduler has not been checked in this record",
+        "excluded": [
+          {
+            "text": "its state is unknown",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the repair scheduler's test response was 'success', observed directly during this check",
+        "excluded": [],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3290,
+  "retrieval_ns": 911250,
+  "baselines": {
+    "compositional_rules_v2": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 23416
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3471958
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1581167
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 946958
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the repair has not yet been checked",
+      "category": "unknown"
+    },
+    {
+      "current_text": "nobody has attempted a confirmation since the repair",
+      "category": "unknown"
+    },
+    {
+      "current_text": "a restart is scheduled. that is a plan, not a result",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the directory test completed and delivered its confirmation",
+      "category": "up"
+    },
+    {
+      "current_text": "the directory response in this test was successful",
+      "category": "up"
+    },
+    {
+      "current_text": "the rendering test completed and delivered its confirmation",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T16:57:41.274945+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

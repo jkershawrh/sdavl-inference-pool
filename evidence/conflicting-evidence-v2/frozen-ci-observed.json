@@ -1,0 +1,16 @@
+{
+  "observed_at": "2026-10-20T17:01:39.937499+00:00",
+  "producer": {
+    "revision": "62863bd8a43a277df8e94c3fed2e58412f1057b4",
+    "status": "in_progress",
+    "conclusion": null,
+    "url": "https://github.com/jkershawrh/governed-agent-fabric/actions/runs/39461464990"
+  },
+  "consumer": {
+    "revision": "2cb5eb73e2086aa1e498bf6bfbded85a71276e4d",
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/jkershawrh/sdavl-inference-pool/actions/runs/39462249132"
+  },
+  "scope": "Observed hosted CI on pre-results commits; not evidence of later documentation/evidence commits. Local complete suites passed before inference and consumer passed again after test-only CI repair."
+}

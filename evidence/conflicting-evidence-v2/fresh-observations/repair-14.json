@@ -1,0 +1,158 @@
+{
+  "case_id": "repair-14",
+  "input_sha256": "d3d12adbdd6abf4c6fefa1dffa5fb3caf5f5fd2b070cb7c7e6241471e9adf9dd",
+  "model": {
+    "raw_content": "{\"states\": [\"down\", \"up\", \"unknown\", \"unknown\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 313,
+      "total_tokens": 329,
+      "prompt_tokens_details": {
+        "cached_tokens": 176
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "up",
+      "unknown",
+      "unknown"
+    ],
+    "raw_states": [
+      "down",
+      "up",
+      "unknown",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "the fuel-card service failed this balance inquiry",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the fuel-card service answered this inquiry with the expected balance",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "if the fuel-card service is healthy, the inquiry should succeed",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "no fresh fuel-card test exists",
+            "reason": "uncertain_or_nonobservational"
+          },
+          {
+            "text": "the previous successful inquiry is all we have",
+            "reason": "historical_only"
+          }
+        ],
+        "force_unknown": true
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 4198,
+  "retrieval_ns": 1410500,
+  "baselines": {
+    "compositional_rules_v2": {
+      "states": [
+        "down",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 14667
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2676708
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3000958
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1699125
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "",
+      "category": "unknown"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    }
+  ],
+  "finished_at": "2026-10-20T16:57:13.263875+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

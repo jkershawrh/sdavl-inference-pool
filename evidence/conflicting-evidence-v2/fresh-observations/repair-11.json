@@ -1,0 +1,154 @@
+{
+  "case_id": "repair-11",
+  "input_sha256": "4981047aa27b0a3925e32c8c64bd017d707f8700af884a6ac2a8ce69c837dc10",
+  "model": {
+    "raw_content": "{\"states\": [\"down\", \"up\", \"unknown\", \"unknown\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 364,
+      "total_tokens": 380,
+      "prompt_tokens_details": {
+        "cached_tokens": 176
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "up",
+      "unknown",
+      "unknown"
+    ],
+    "raw_states": [
+      "down",
+      "up",
+      "unknown",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "the shipping quote api is unavailable in this measurement",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the shipping quote api is available in this measurement",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the shipping runbook contains the line 'the api is available', which is an example rather than an observation",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "this record only recounts that test",
+        "excluded": [
+          {
+            "text": "last week's shipping quotation completed successfully",
+            "reason": "historical_only"
+          }
+        ],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 2686,
+  "retrieval_ns": 813959,
+  "baselines": {
+    "compositional_rules_v2": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 40250
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2764375
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1527459
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 801209
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the endpoint is not unavailable",
+      "category": "up"
+    },
+    {
+      "current_text": "the shipping lookup is still rejecting my requests",
+      "category": "down"
+    },
+    {
+      "current_text": "the endpoint is not available",
+      "category": "down"
+    },
+    {
+      "current_text": "current check: the service is unavailable",
+      "category": "down"
+    },
+    {
+      "current_text": "the rendering endpoint is no longer unavailable",
+      "category": "up"
+    },
+    {
+      "current_text": "the export endpoint is no longer unavailable",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T16:57:01.946646+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

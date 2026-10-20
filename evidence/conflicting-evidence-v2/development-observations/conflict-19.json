@@ -1,0 +1,158 @@
+{
+  "case_id": "conflict-19",
+  "input_sha256": "78fb32044b11bfb3aa6320fe6abc8a04251ceb3bd651b066fe8576ba54de6f92",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"unknown\", \"unknown\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 373,
+      "total_tokens": 389,
+      "prompt_tokens_details": {
+        "cached_tokens": 176
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "unknown",
+      "unknown"
+    ],
+    "raw_states": [
+      "up",
+      "down",
+      "unknown",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "my current dns lookup for the application completed with the expected address",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "my current dns lookup for the application failed with a resolver error",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the troubleshooting guide contains the phrase 'lookup succeeded'",
+            "reason": "uncertain_or_nonobservational"
+          },
+          {
+            "text": "this is not a test log",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the earlier resolver probe returned the expected address",
+            "reason": "historical_only"
+          }
+        ],
+        "force_unknown": true
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 2983,
+  "retrieval_ns": 719750,
+  "baselines": {
+    "compositional_rules_v2": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 14583
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2044250
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1302750
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 757583
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "my current dns lookup for the application completed with the expected address",
+      "category": "up"
+    },
+    {
+      "current_text": "my current dns lookup for the application failed with a resolver error",
+      "category": "down"
+    },
+    {
+      "current_text": "the application is responding",
+      "category": "up"
+    },
+    {
+      "current_text": "the application is not responding",
+      "category": "down"
+    },
+    {
+      "current_text": "my current export request completed with an error",
+      "category": "down"
+    },
+    {
+      "current_text": "my current catalog request completed with an error",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T16:55:23.362078+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

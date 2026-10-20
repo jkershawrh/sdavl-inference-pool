@@ -1,0 +1,153 @@
+{
+  "case_id": "conflict-26",
+  "input_sha256": "5e3e29346a3fb49d6a7194749e1ed69f19d7ee50c2584313627064c7fd6f6e22",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"up\", \"unknown\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 385,
+      "total_tokens": 401,
+      "prompt_tokens_details": {
+        "cached_tokens": 176
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "up",
+      "unknown"
+    ],
+    "raw_states": [
+      "up",
+      "down",
+      "up",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "the billing-history endpoint completed the sample query",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "my new billing-history query fails with a service error",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the automated billing-history check received valid history records",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the sample troubleshooting transcript says 'billing history failed'",
+            "reason": "uncertain_or_nonobservational"
+          },
+          {
+            "text": "it describes an example, not our current system",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "force_unknown": true
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "available",
+      "customer_triage": "unavailable"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3105,
+  "retrieval_ns": 833833,
+  "baselines": {
+    "compositional_rules_v2": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 34375
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 3343083
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1943250
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 815625
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the automated billing-history check received valid history records",
+      "category": "up"
+    },
+    {
+      "current_text": "the billing-history endpoint completed the sample query",
+      "category": "up"
+    },
+    {
+      "current_text": "my new billing-history query fails with a service error",
+      "category": "down"
+    },
+    {
+      "current_text": "my current directory request completed with an error",
+      "category": "down"
+    },
+    {
+      "current_text": "the mail-search endpoint failed to respond to the sample query",
+      "category": "down"
+    },
+    {
+      "current_text": "the audit-log query did not complete and returned a service error",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T16:55:49.054004+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

@@ -1,0 +1,149 @@
+{
+  "case_id": "conflict-30",
+  "input_sha256": "eca36bcf5a1d3d202ca1c4e84d4899b6edf5cff233af12b07c55d5fc4224f3d6",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"up\", \"unknown\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 399,
+      "total_tokens": 415,
+      "prompt_tokens_details": {
+        "cached_tokens": 176
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "up",
+      "unknown"
+    ],
+    "raw_states": [
+      "up",
+      "down",
+      "up",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "the booking-confirmation service delivered the sample confirmation",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the booking-confirmation service failed to deliver because the service request was rejected",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "a fresh service request completed and delivered its confirmation",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "nobody has attempted a confirmation since the repair",
+        "excluded": [
+          {
+            "text": "the note says 'probably recovered'",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3426,
+  "retrieval_ns": 678250,
+  "baselines": {
+    "compositional_rules_v2": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 14416
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2061583
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1346375
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 754917
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the booking-confirmation service delivered the sample confirmation",
+      "category": "up"
+    },
+    {
+      "current_text": "the booking-confirmation service failed to deliver because the service request was rejected",
+      "category": "down"
+    },
+    {
+      "current_text": "a fresh service request completed and delivered its confirmation",
+      "category": "up"
+    },
+    {
+      "current_text": "the export test completed and delivered its confirmation",
+      "category": "up"
+    },
+    {
+      "current_text": "the catalog test completed and delivered its confirmation",
+      "category": "up"
+    },
+    {
+      "current_text": "nobody has attempted a confirmation since the repair",
+      "category": "unknown"
+    }
+  ],
+  "finished_at": "2026-10-20T16:56:01.945253+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

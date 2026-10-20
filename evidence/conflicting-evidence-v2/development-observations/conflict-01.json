@@ -1,0 +1,144 @@
+{
+  "case_id": "conflict-01",
+  "input_sha256": "770f3ae660f488dc8fcf098f3f16e529444f73c28da79733d8ecd474de0b712c",
+  "model": {
+    "raw_content": "{\"states\": [\"down\", \"up\", \"down\", \"up\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 389,
+      "total_tokens": 405,
+      "prompt_tokens_details": {
+        "cached_tokens": 3
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "up",
+      "down",
+      "up"
+    ],
+    "raw_states": [
+      "down",
+      "up",
+      "down",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "the order gateway rejected every connection during my check",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "after the restart i submitted an order and received its confirmation",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "my fresh request still ends in a gateway timeout",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "a new order just completed normally",
+        "excluded": [],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 4385,
+  "retrieval_ns": 627209,
+  "baselines": {
+    "compositional_rules_v2": {
+      "states": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 13583
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1160333
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2193792
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 680167
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the order gateway rejected every connection during my check",
+      "category": "down"
+    },
+    {
+      "current_text": "after the restart i submitted an order and received its confirmation",
+      "category": "up"
+    },
+    {
+      "current_text": "my fresh request still ends in a gateway timeout",
+      "category": "down"
+    },
+    {
+      "current_text": "a new order just completed normally",
+      "category": "up"
+    },
+    {
+      "current_text": "a fresh service request completed and delivered its confirmation",
+      "category": "up"
+    },
+    {
+      "current_text": "i submitted a fresh rendering job and received its",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T16:54:26.857315+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

@@ -1,0 +1,149 @@
+{
+  "case_id": "conflict-04",
+  "input_sha256": "a51dc5e181d22e0ce3ac443feda185f936d39515874f5c7702ecfe9a5ed6ef33",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"unknown\", \"up\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 393,
+      "total_tokens": 409,
+      "prompt_tokens_details": {
+        "cached_tokens": 176
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "unknown",
+      "up"
+    ],
+    "raw_states": [
+      "up",
+      "down",
+      "unknown",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "the reports screen opened and rendered a report on this attempt",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the next attempt to retrieve a report failed with a timeout",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the recovery procedure says the reports screen should open after restart",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "i have just loaded a report successfully on the reporting service",
+        "excluded": [],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3225,
+  "retrieval_ns": 840250,
+  "baselines": {
+    "compositional_rules_v2": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 31833
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 3337584
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1542708
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 810709
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the reports screen opened and rendered a report on this attempt",
+      "category": "up"
+    },
+    {
+      "current_text": "i have just loaded a report successfully on the reporting service",
+      "category": "up"
+    },
+    {
+      "current_text": "the next attempt to retrieve a report failed with a timeout",
+      "category": "down"
+    },
+    {
+      "current_text": "the current attempt returned successfully",
+      "category": "up"
+    },
+    {
+      "current_text": "the export service failed to produce a file on this attempt",
+      "category": "down"
+    },
+    {
+      "current_text": "the timeout has cleared and this attempt rendered the dashboard",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T16:54:36.166751+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

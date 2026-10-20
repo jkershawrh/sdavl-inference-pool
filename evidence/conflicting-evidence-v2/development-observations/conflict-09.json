@@ -1,0 +1,144 @@
+{
+  "case_id": "conflict-09",
+  "input_sha256": "32a2588866b3c1aabb1272a31c837ffa3ad8269b8ad74e75fb6dbdd31dbc08f0",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"up\", \"down\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 411,
+      "total_tokens": 427,
+      "prompt_tokens_details": {
+        "cached_tokens": 175
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "up",
+      "down"
+    ],
+    "raw_states": [
+      "up",
+      "down",
+      "up",
+      "down"
+    ],
+    "preparation": [
+      {
+        "current_text": "the dashboard loads with the expected data in this check",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the dashboard is no longer loading. all i get is a timeout",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the timeout has cleared and this attempt rendered the dashboard",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the dashboard recovery did not hold: the new check fails again",
+        "excluded": [],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "unavailable",
+      "customer_triage": "unavailable"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3360,
+  "retrieval_ns": 764958,
+  "baselines": {
+    "compositional_rules_v2": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 18666
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1700584
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1506083
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 778666
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the dashboard is no longer loading. all i get is a timeout",
+      "category": "down"
+    },
+    {
+      "current_text": "the timeout has cleared and this attempt rendered the dashboard",
+      "category": "up"
+    },
+    {
+      "current_text": "the dashboard recovery did not hold: the new check fails again",
+      "category": "down"
+    },
+    {
+      "current_text": "the dashboard loads with the expected data in this check",
+      "category": "up"
+    },
+    {
+      "current_text": "the rendering recovery has failed and this request times out",
+      "category": "down"
+    },
+    {
+      "current_text": "the export recovery has failed and this request times out",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T16:54:52.457673+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

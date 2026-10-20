@@ -1,0 +1,144 @@
+{
+  "case_id": "repair-13",
+  "input_sha256": "765bcd9bd409a56148c8a1664cfd666d302ea70cb576fd4155429b87d3a187ed",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"up\", \"down\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 390,
+      "total_tokens": 406,
+      "prompt_tokens_details": {
+        "cached_tokens": 176
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "up",
+      "down"
+    ],
+    "raw_states": [
+      "up",
+      "down",
+      "up",
+      "down"
+    ],
+    "preparation": [
+      {
+        "current_text": "the records-search api returned the requested archive entries in this check",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the unrelated image-resizing service is currently failing its test",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "i can use the records-search api to retrieve the requested entry now",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the unrelated image-resizing service cannot load its sample image",
+        "excluded": [],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 4006,
+  "retrieval_ns": 689875,
+  "baselines": {
+    "compositional_rules_v2": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 14416
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2588000
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1551625
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 762208
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "i cannot use the service now",
+      "category": "down"
+    },
+    {
+      "current_text": "i can use the service now",
+      "category": "up"
+    },
+    {
+      "current_text": "the service is failing",
+      "category": "down"
+    },
+    {
+      "current_text": "the service is not failing",
+      "category": "up"
+    },
+    {
+      "current_text": "the mail-search endpoint failed to respond to the sample query",
+      "category": "down"
+    },
+    {
+      "current_text": "the archive returned a successful response to the latest probe",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T16:57:09.048039+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

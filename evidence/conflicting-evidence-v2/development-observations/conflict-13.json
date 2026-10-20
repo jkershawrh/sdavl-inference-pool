@@ -1,0 +1,144 @@
+{
+  "case_id": "conflict-13",
+  "input_sha256": "a8e4544d1c59468f704e398ea9b2f228a4afec55f56d2bf79a25ba09d0feb000",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"up\", \"down\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 387,
+      "total_tokens": 403,
+      "prompt_tokens_details": {
+        "cached_tokens": 176
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "up",
+      "down"
+    ],
+    "raw_states": [
+      "up",
+      "down",
+      "up",
+      "down"
+    ],
+    "preparation": [
+      {
+        "current_text": "the primary calendar api returned the requested events",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the primary calendar api refused the next connection",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the primary calendar api has recovered. a current request returns events",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the secondary calendar api failed its latest probe",
+        "excluded": [],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3055,
+  "retrieval_ns": 799042,
+  "baselines": {
+    "compositional_rules_v2": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 15083
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1781500
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1414375
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 837542
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the primary calendar api has recovered. a current request returns events",
+      "category": "up"
+    },
+    {
+      "current_text": "the primary calendar api returned the requested events",
+      "category": "up"
+    },
+    {
+      "current_text": "the primary calendar api refused the next connection",
+      "category": "down"
+    },
+    {
+      "current_text": "the secondary calendar api failed its latest probe",
+      "category": "down"
+    },
+    {
+      "current_text": "the current catalog probe refused the connection",
+      "category": "down"
+    },
+    {
+      "current_text": "the current export probe refused the connection",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T16:55:04.237636+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

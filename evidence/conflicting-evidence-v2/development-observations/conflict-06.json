@@ -1,0 +1,149 @@
+{
+  "case_id": "conflict-06",
+  "input_sha256": "83043dda226ddd5bec84a3fa0643919e007b4560c7f3b7944c12c34606a29702",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"up\", \"unknown\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 385,
+      "total_tokens": 401,
+      "prompt_tokens_details": {
+        "cached_tokens": 176
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "up",
+      "unknown"
+    ],
+    "raw_states": [
+      "up",
+      "down",
+      "up",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "i signed in and reached the account page",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the next sign-in attempt did not get past the error page",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "a fresh sign-in has succeeded following the restart",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "we have two verbal accounts about login health and cannot verify either",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "force_unknown": true
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3063,
+  "retrieval_ns": 741959,
+  "baselines": {
+    "compositional_rules_v2": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 32750
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3487083
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1466542
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 721000
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "a fresh sign-in has succeeded following the restart",
+      "category": "up"
+    },
+    {
+      "current_text": "the next sign-in attempt did not get past the error page",
+      "category": "down"
+    },
+    {
+      "current_text": "i signed in and reached the account page",
+      "category": "up"
+    },
+    {
+      "current_text": "a new export attempt could not load the page",
+      "category": "down"
+    },
+    {
+      "current_text": "a new rendering attempt could not load the page",
+      "category": "down"
+    },
+    {
+      "current_text": "a new catalog attempt could not load the page",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T16:54:42.422584+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

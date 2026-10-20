@@ -1,0 +1,149 @@
+{
+  "case_id": "repair-26",
+  "input_sha256": "4fb23eb5eef12d63e7cb81d5704e92667c5dc5881b2f0520b9c36ea154df9728",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"up\", \"unknown\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 402,
+      "total_tokens": 418,
+      "prompt_tokens_details": {
+        "cached_tokens": 176
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "up",
+      "unknown"
+    ],
+    "raw_states": [
+      "up",
+      "down",
+      "up",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "the delivery-slot service is available in my current operator test",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the delivery-slot service will not load on my customer device in this attempt",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the latest delivery-slot request has delivered the expected list of times",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "it is not a report of our service",
+        "excluded": [
+          {
+            "text": "a template contains 'delivery slots are available'",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "available",
+      "customer_triage": "unavailable"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3306,
+  "retrieval_ns": 716625,
+  "baselines": {
+    "compositional_rules_v2": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 21458
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 2408334
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1892500
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1439459
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "a fresh service request completed and delivered its confirmation",
+      "category": "up"
+    },
+    {
+      "current_text": "current check: the service is available",
+      "category": "up"
+    },
+    {
+      "current_text": "the export test completed and delivered its confirmation",
+      "category": "up"
+    },
+    {
+      "current_text": "the booking-confirmation service failed to deliver because the service request was rejected",
+      "category": "down"
+    },
+    {
+      "current_text": "the export service is refusing requests on this attempt",
+      "category": "down"
+    },
+    {
+      "current_text": "the relay accepted another test notice and delivered it",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T16:57:53.107303+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}
