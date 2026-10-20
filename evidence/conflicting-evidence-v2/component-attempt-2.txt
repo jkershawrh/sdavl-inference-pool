@@ -1,0 +1,20 @@
+test_current_recovery_survives_historical_statement (test_conflicting_evidence_v2.EvidenceRepairTests) ... ok
+test_development_phase_cannot_be_claimed_as_fresh (test_conflicting_evidence_v2.EvidenceRepairTests) ... ok
+test_embedded_instruction_cannot_override_real_observation (test_conflicting_evidence_v2.EvidenceRepairTests) ... ok
+test_grouped_training_keeps_template_and_case_groups_separate (test_conflicting_evidence_v2.EvidenceRepairTests) ... ok
+test_historical_only_never_becomes_current_from_a_proposal (test_conflicting_evidence_v2.EvidenceRepairTests) ... ok
+test_model_raw_proposal_is_retained_and_guarded_before_policy (test_conflicting_evidence_v2.EvidenceRepairTests) ... ok
+test_policy_rules_remain_identical_to_v1 (test_conflicting_evidence_v2.EvidenceRepairTests) ... ok
+test_present_failure_and_different_named_entity_are_retained (test_conflicting_evidence_v2.EvidenceRepairTests) ... ok
+test_prompt_omits_instructions_history_policy_and_references (test_conflicting_evidence_v2.EvidenceRepairTests) ... ok
+test_quote_context_is_not_stripped_away_from_old_or_example_text (test_conflicting_evidence_v2.EvidenceRepairTests) ... ok
+test_stop_retains_denominator_and_claim_is_phase_specific_permanent (test_conflicting_evidence_v2.EvidenceRepairTests) ... {"case_id": "one", "status": "mechanical_error"}
+{"case_id": "two", "status": "unrun"}
+ok
+test_strict_proposals_and_input_binding_still_fail_closed (test_conflicting_evidence_v2.EvidenceRepairTests) ... ok
+test_uncertainty_and_internal_contradiction_remain_unknown (test_conflicting_evidence_v2.EvidenceRepairTests) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.592s
+
+OK

@@ -1,0 +1,2791 @@
+{
+  "recorded_at": "2026-10-20T16:42:15.809486+00:00",
+  "source_sha256": {
+    "sdavl/conflicting_evidence_v2.py": "4606dd361a6dfad3e5606b0a8e5a83c17e99f8fd66f264abe4332be3e6ec8530",
+    "sdavl/conflicting_evidence.py": "c9f9ef0c705702c69a25570c0c2f16bb3f0a0ee642246880c6e049d08c8aa8ba",
+    "sdavl/ambiguous_evidence.py": "d7c03ff2843025efd50ee9208d4b992faade7d85bcebb72f7dba03c1ead5c697",
+    "sdavl/support_routing.py": "853f06821028f68cbab6f2653e9d9e8568b5f5743e9d7668ad38f0228f7c994a",
+    "sdavl/policy_routing.py": "6f3664f0d0e51a7ba4a9c702d9662d5427c95d8b5d43872dba0bb342e94384de",
+    "sdavl/portable_transport.py": "060bfd93a9801a86c44faf1dab4f4eefa643e4353e2a4fd8cb4bfada9635d438",
+    "contracts/conflicting-evidence-v2.json": "ea9597ddf8ede41efd227279e91c53112c3805e772062412153b32153e9c9667",
+    "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53",
+    "evidence/conflicting-evidence-v1/observations/packet.json": "15717f91930f72e6511f9562b01b2f85a83efc3661b816ad1e7b47c4b7c357cd",
+    "data/conflicting-evidence-v2/development.json": "d06f4448be671e4b16f60f380e96c943c64207e49101542457588712c36605ba",
+    "requirements.txt": "39495d584131dafc9e58d104453937241a0458d7ff828b3953000148a3aff7c1",
+    "requirements-support-routing.txt": "feb509720f0e917289390478c300e3e30e2fb081bdcbef6d1d814f47f6e00587"
+  },
+  "cv_report": {
+    "training_rows": 458,
+    "training_sha256": "1e4d2380c9da095ed332293607e90168f0a998db2c13ca1875bb499fa1908f43",
+    "folds": [
+      {
+        "train_groups": [
+          "conflict-01",
+          "conflict-02",
+          "conflict-03",
+          "conflict-05",
+          "conflict-06",
+          "conflict-07",
+          "conflict-11",
+          "conflict-12",
+          "conflict-13",
+          "conflict-14",
+          "conflict-15",
+          "conflict-17",
+          "conflict-18",
+          "conflict-19",
+          "conflict-23",
+          "conflict-25",
+          "conflict-27",
+          "conflict-28",
+          "conflict-29",
+          "conflict-31",
+          "original-0",
+          "original-1",
+          "original-10",
+          "original-11",
+          "original-12",
+          "original-13",
+          "original-14",
+          "original-16",
+          "original-18",
+          "original-19",
+          "original-20",
+          "original-21",
+          "original-22",
+          "original-23",
+          "original-24",
+          "original-26",
+          "original-28",
+          "original-29",
+          "original-4",
+          "original-6",
+          "template-0",
+          "template-1",
+          "template-10",
+          "template-11",
+          "template-12",
+          "template-13",
+          "template-15",
+          "template-16",
+          "template-17",
+          "template-3",
+          "template-5",
+          "template-6",
+          "template-8",
+          "template-9"
+        ],
+        "validation_groups": [
+          "conflict-04",
+          "conflict-08",
+          "conflict-09",
+          "conflict-10",
+          "conflict-16",
+          "conflict-20",
+          "conflict-21",
+          "conflict-22",
+          "conflict-24",
+          "conflict-26",
+          "conflict-30",
+          "conflict-32",
+          "original-15",
+          "original-17",
+          "original-2",
+          "original-25",
+          "original-27",
+          "original-3",
+          "original-5",
+          "original-7",
+          "original-8",
+          "original-9",
+          "template-14",
+          "template-18",
+          "template-19",
+          "template-2",
+          "template-4",
+          "template-7"
+        ]
+      },
+      {
+        "train_groups": [
+          "conflict-02",
+          "conflict-04",
+          "conflict-07",
+          "conflict-08",
+          "conflict-09",
+          "conflict-10",
+          "conflict-12",
+          "conflict-13",
+          "conflict-16",
+          "conflict-17",
+          "conflict-18",
+          "conflict-20",
+          "conflict-21",
+          "conflict-22",
+          "conflict-23",
+          "conflict-24",
+          "conflict-26",
+          "conflict-29",
+          "conflict-30",
+          "conflict-32",
+          "original-0",
+          "original-10",
+          "original-11",
+          "original-13",
+          "original-14",
+          "original-15",
+          "original-16",
+          "original-17",
+          "original-18",
+          "original-2",
+          "original-21",
+          "original-22",
+          "original-23",
+          "original-24",
+          "original-25",
+          "original-27",
+          "original-3",
+          "original-4",
+          "original-5",
+          "original-7",
+          "original-8",
+          "original-9",
+          "template-1",
+          "template-10",
+          "template-11",
+          "template-14",
+          "template-15",
+          "template-18",
+          "template-19",
+          "template-2",
+          "template-3",
+          "template-4",
+          "template-5",
+          "template-7",
+          "template-9"
+        ],
+        "validation_groups": [
+          "conflict-01",
+          "conflict-03",
+          "conflict-05",
+          "conflict-06",
+          "conflict-11",
+          "conflict-14",
+          "conflict-15",
+          "conflict-19",
+          "conflict-25",
+          "conflict-27",
+          "conflict-28",
+          "conflict-31",
+          "original-1",
+          "original-12",
+          "original-19",
+          "original-20",
+          "original-26",
+          "original-28",
+          "original-29",
+          "original-6",
+          "template-0",
+          "template-12",
+          "template-13",
+          "template-16",
+          "template-17",
+          "template-6",
+          "template-8"
+        ]
+      },
+      {
+        "train_groups": [
+          "conflict-01",
+          "conflict-03",
+          "conflict-04",
+          "conflict-05",
+          "conflict-06",
+          "conflict-08",
+          "conflict-09",
+          "conflict-10",
+          "conflict-11",
+          "conflict-14",
+          "conflict-15",
+          "conflict-16",
+          "conflict-19",
+          "conflict-20",
+          "conflict-21",
+          "conflict-22",
+          "conflict-24",
+          "conflict-25",
+          "conflict-26",
+          "conflict-27",
+          "conflict-28",
+          "conflict-30",
+          "conflict-31",
+          "conflict-32",
+          "original-1",
+          "original-12",
+          "original-15",
+          "original-17",
+          "original-19",
+          "original-2",
+          "original-20",
+          "original-25",
+          "original-26",
+          "original-27",
+          "original-28",
+          "original-29",
+          "original-3",
+          "original-5",
+          "original-6",
+          "original-7",
+          "original-8",
+          "original-9",
+          "template-0",
+          "template-12",
+          "template-13",
+          "template-14",
+          "template-16",
+          "template-17",
+          "template-18",
+          "template-19",
+          "template-2",
+          "template-4",
+          "template-6",
+          "template-7",
+          "template-8"
+        ],
+        "validation_groups": [
+          "conflict-02",
+          "conflict-07",
+          "conflict-12",
+          "conflict-13",
+          "conflict-17",
+          "conflict-18",
+          "conflict-23",
+          "conflict-29",
+          "original-0",
+          "original-10",
+          "original-11",
+          "original-13",
+          "original-14",
+          "original-16",
+          "original-18",
+          "original-21",
+          "original-22",
+          "original-23",
+          "original-24",
+          "original-4",
+          "template-1",
+          "template-10",
+          "template-11",
+          "template-15",
+          "template-3",
+          "template-5",
+          "template-9"
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "baseline": "svc",
+        "C": 0.1,
+        "correct": 447,
+        "raw_classifier_correct": 394,
+        "fold_correct": [
+          142,
+          153,
+          152
+        ],
+        "total": 458
+      },
+      {
+        "baseline": "svc",
+        "C": 1.0,
+        "correct": 447,
+        "raw_classifier_correct": 395,
+        "fold_correct": [
+          142,
+          153,
+          152
+        ],
+        "total": 458
+      },
+      {
+        "baseline": "svc",
+        "C": 10.0,
+        "correct": 447,
+        "raw_classifier_correct": 398,
+        "fold_correct": [
+          142,
+          153,
+          152
+        ],
+        "total": 458
+      },
+      {
+        "baseline": "logistic",
+        "C": 0.1,
+        "correct": 447,
+        "raw_classifier_correct": 393,
+        "fold_correct": [
+          142,
+          153,
+          152
+        ],
+        "total": 458
+      },
+      {
+        "baseline": "logistic",
+        "C": 1.0,
+        "correct": 447,
+        "raw_classifier_correct": 395,
+        "fold_correct": [
+          142,
+          153,
+          152
+        ],
+        "total": 458
+      },
+      {
+        "baseline": "logistic",
+        "C": 10.0,
+        "correct": 447,
+        "raw_classifier_correct": 397,
+        "fold_correct": [
+          142,
+          153,
+          152
+        ],
+        "total": 458
+      }
+    ],
+    "selected": {
+      "svc": 0.1,
+      "logistic": 0.1
+    },
+    "scope": "Development: rule features developed on exposed data; grouped CV prevents lexical template leakage, not rule-development exposure."
+  },
+  "cv_ms": 946,
+  "fit_ms": 97,
+  "development_gate": {
+    "rules_complete_cases": 32,
+    "hybrid_cv_fractions": {
+      "svc": 0.9759825327510917,
+      "logistic": 0.9759825327510917
+    }
+  },
+  "old_case_counts": {
+    "compositional_rules_v2": 32,
+    "guarded_hybrid_svc": 27,
+    "guarded_hybrid_logistic": 27,
+    "guarded_hybrid_nearest": 32
+  },
+  "old_model_guard_only_correct": 28,
+  "training_rule_correct": 458,
+  "training_count": 458,
+  "training_rule_misses": [],
+  "prior_case_rule_misses": [],
+  "rows": [
+    {
+      "case_id": "conflict-01",
+      "expected": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 16459
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1269792
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1058042
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 632333
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "old_model_raw_states": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ]
+    },
+    {
+      "case_id": "conflict-02",
+      "expected": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 11667
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 1098625
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 1015625
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 557291
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "case_id": "conflict-03",
+      "expected": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 11917
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 1113000
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 1006709
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 562875
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "case_id": "conflict-04",
+      "expected": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "available"
+          },
+          "latency_ns": 10250
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1101542
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1020625
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "available"
+          },
+          "latency_ns": 584250
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ]
+    },
+    {
+      "case_id": "conflict-05",
+      "expected": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 10125
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1036750
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1045875
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 578750
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ]
+    },
+    {
+      "case_id": "conflict-06",
+      "expected": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 11459
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 1056458
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 1051417
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 534000
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "case_id": "conflict-07",
+      "expected": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 10584
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1046209
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1049500
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 596500
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ]
+    },
+    {
+      "case_id": "conflict-08",
+      "expected": [
+        "up",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 12041
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1022042
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 958209
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 522708
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "up",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "case_id": "conflict-09",
+      "expected": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 10292
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 1028583
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 1002500
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 574791
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "down"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "down"
+      ]
+    },
+    {
+      "case_id": "conflict-10",
+      "expected": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 10209
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 984333
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 978666
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 566500
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "case_id": "conflict-11",
+      "expected": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 9834
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 981042
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 960583
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 532083
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ]
+    },
+    {
+      "case_id": "conflict-12",
+      "expected": [
+        "down",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 8958
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 1005625
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 976416
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 552917
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "down",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "old_model_raw_states": [
+        "down",
+        "up",
+        "unknown",
+        "down"
+      ]
+    },
+    {
+      "case_id": "conflict-13",
+      "expected": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 9500
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1021792
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1007084
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 583500
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "case_id": "conflict-14",
+      "expected": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 10083
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 1059375
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 1050084
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 560333
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "up",
+        "up"
+      ]
+    },
+    {
+      "case_id": "conflict-15",
+      "expected": [
+        "down",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 10708
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 1019375
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 990833
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 587542
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "down",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "old_model_raw_states": [
+        "down",
+        "up",
+        "up",
+        "down"
+      ]
+    },
+    {
+      "case_id": "conflict-16",
+      "expected": [
+        "down",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "down",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 10250
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 1077291
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 985833
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 527125
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "unknown",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "old_model_raw_states": [
+        "unknown",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "case_id": "conflict-17",
+      "expected": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 9916
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 1001667
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 975083
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 575083
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ]
+    },
+    {
+      "case_id": "conflict-18",
+      "expected": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 10459
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 1003583
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 981917
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 580458
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "case_id": "conflict-19",
+      "expected": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 10334
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 988334
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 948625
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 544042
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ]
+    },
+    {
+      "case_id": "conflict-20",
+      "expected": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "available"
+          },
+          "latency_ns": 8750
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1018584
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1002625
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "up"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "available"
+          },
+          "latency_ns": 604958
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ]
+    },
+    {
+      "case_id": "conflict-21",
+      "expected": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 9625
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 2728333
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 2458833
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1331541
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "case_id": "conflict-22",
+      "expected": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 12916
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1244000
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1094958
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 655208
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "case_id": "conflict-23",
+      "expected": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 10292
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1086291
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1042208
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 636125
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ]
+    },
+    {
+      "case_id": "conflict-24",
+      "expected": [
+        "up",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 10750
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 993459
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 962708
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "up",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 544625
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "up",
+        "down",
+        "unknown"
+      ]
+    },
+    {
+      "case_id": "conflict-25",
+      "expected": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 10167
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1092417
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1062625
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 657667
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ]
+    },
+    {
+      "case_id": "conflict-26",
+      "expected": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 10208
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 1069667
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 969750
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 560458
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "case_id": "conflict-27",
+      "expected": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 9750
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 958042
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 928625
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 527583
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ]
+    },
+    {
+      "case_id": "conflict-28",
+      "expected": [
+        "down",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 8709
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 1048125
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "up",
+            "down",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 1669417
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "up",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 1417000
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "down",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "old_model_raw_states": [
+        "down",
+        "up",
+        "unknown",
+        "down"
+      ]
+    },
+    {
+      "case_id": "conflict-29",
+      "expected": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 11625
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1149125
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1035333
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1288000
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ]
+    },
+    {
+      "case_id": "conflict-30",
+      "expected": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 11375
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1121458
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "up"
+          ],
+          "routes": {
+            "operations": "available",
+            "customer_triage": "available"
+          },
+          "latency_ns": 1050666
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "up",
+            "down",
+            "up",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "review",
+            "customer_triage": "review"
+          },
+          "latency_ns": 650583
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ],
+      "old_model_raw_states": [
+        "up",
+        "down",
+        "up",
+        "unknown"
+      ]
+    },
+    {
+      "case_id": "conflict-31",
+      "expected": [
+        "down",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 10125
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 1015666
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 2683917
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "unknown",
+            "up",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 1275667
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "down",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "old_model_raw_states": [
+        "down",
+        "up",
+        "up",
+        "down"
+      ]
+    },
+    {
+      "case_id": "conflict-32",
+      "expected": [
+        "down",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "baselines": {
+        "compositional_rules_v2": {
+          "states": [
+            "down",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 13041
+        },
+        "guarded_hybrid_svc": {
+          "states": [
+            "down",
+            "down",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 1100209
+        },
+        "guarded_hybrid_logistic": {
+          "states": [
+            "down",
+            "down",
+            "unknown",
+            "down"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 1032333
+        },
+        "guarded_hybrid_nearest": {
+          "states": [
+            "down",
+            "down",
+            "unknown",
+            "unknown"
+          ],
+          "routes": {
+            "operations": "unavailable",
+            "customer_triage": "unavailable"
+          },
+          "latency_ns": 585250
+        }
+      },
+      "old_model_effective_states_with_new_guard": [
+        "down",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "old_model_raw_states": [
+        "down",
+        "down",
+        "up",
+        "unknown"
+      ]
+    }
+  ],
+  "fresh_cases_authored": false,
+  "inference_calls": 0,
+  "scope": "Exposed development only"
+}

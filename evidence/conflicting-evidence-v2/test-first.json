@@ -1,0 +1,7 @@
+{
+  "recorded_at": "2026-10-20T16:36:36.273184+00:00",
+  "baseline_revision": "400aba85ed9c34a9298c55ca52edf8148b9795da",
+  "test_file": "tests/test_conflicting_evidence_v2.py",
+  "test_sha256": "dee270662f0525ad8966c43bc5083ee93e947e92b377676505eab7f16b8833c0",
+  "captured_before_implementation": true
+}

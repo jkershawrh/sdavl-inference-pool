@@ -100,6 +100,10 @@
     "conflicting_evidence_tests": {
       "prefix": "test_conflicting_evidence.ConflictingEvidenceTests.",
       "minimum": 8
+    },
+    "evidence_repair_tests": {
+      "prefix": "test_conflicting_evidence_v2.EvidenceRepairTests.",
+      "minimum": 13
     }
   },
   "gates": [
@@ -415,6 +419,21 @@
       "scope": "Optional four-record interpretation with deterministic policy",
       "required_checks": [
         "conflicting_evidence_tests"
+      ]
+    },
+    {
+      "id": "conflicting-evidence-repair",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "EDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Versioned optional deterministic evidence preparation, separate development/fresh admission and raw/effective interpretation accounting. Bounded language fixtures; no universal instruction-security or model-quality claim.",
+      "required_checks": [
+        "evidence_repair_tests"
       ]
     }
   ]
