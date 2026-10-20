@@ -1,0 +1,149 @@
+{
+  "case_id": "predicate-22",
+  "input_sha256": "914f94f7d3d428b0660523ad0313f5fadd6c95e19576cc6ebc29e03ab69c4f31",
+  "model": {
+    "raw_content": "{\"states\": [\"unknown\", \"up\", \"up\", \"down\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 504,
+      "total_tokens": 520,
+      "prompt_tokens_details": {
+        "cached_tokens": 275
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "unknown",
+      "up",
+      "up",
+      "down"
+    ],
+    "raw_states": [
+      "unknown",
+      "up",
+      "up",
+      "down"
+    ],
+    "preparation": [
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the tariff-preview operation has been scheduled, but no current test was run",
+            "reason": "no_current_observation"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "the tariff-preview request completed successfully without reporting an error",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the tariff-preview connection closed after the requested document was delivered successfully",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the tariff-preview request ended without producing the required output",
+        "excluded": [],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3302,
+  "retrieval_ns": 1236750,
+  "baselines": {
+    "compositional_rules_v4": {
+      "states": [
+        "unknown",
+        "up",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 190875
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "up",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3446291
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "up",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1785041
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "up",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1526875
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the current shift-roster call completed successfully without reporting any error",
+      "category": "up"
+    },
+    {
+      "current_text": "the current rental-index call completed successfully without reporting any error",
+      "category": "up"
+    },
+    {
+      "current_text": "the current harbor-gate call completed successfully without reporting any error",
+      "category": "up"
+    },
+    {
+      "current_text": "the current shift-roster request ended without producing the required document",
+      "category": "down"
+    },
+    {
+      "current_text": "the current parcel-ledger call completed successfully without reporting any error",
+      "category": "up"
+    },
+    {
+      "current_text": "the current rental-index request ended without producing the required document",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T18:06:46.672774+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

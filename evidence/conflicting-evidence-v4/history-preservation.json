@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-10-20T17:51:50.244769+00:00",
+  "checked_at": "2026-10-20T18:08:19.786809+00:00",
   "base_commit": "cabbbafaf7d70f62e3b159b51f77bdd18694233a",
   "method": "One git ls-tree batch and exact raw Git blob bytes, without clean filters",
   "all_preexisting_files_except_declared_maintenance_unchanged": true,

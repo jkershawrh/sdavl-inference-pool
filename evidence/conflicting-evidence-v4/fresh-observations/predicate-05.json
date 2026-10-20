@@ -1,0 +1,155 @@
+{
+  "case_id": "predicate-05",
+  "input_sha256": "08f444ad6e4a38f1eaae9ed4abe20129136ff9f10276155fdcd61fca152fa98b",
+  "model": {
+    "raw_content": "{\"states\": [\"unknown\", \"down\", \"up\", \"down\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 495,
+      "total_tokens": 511,
+      "prompt_tokens_details": {
+        "cached_tokens": 269
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "unknown",
+      "unknown",
+      "up",
+      "down"
+    ],
+    "raw_states": [
+      "unknown",
+      "down",
+      "up",
+      "down"
+    ],
+    "preparation": [
+      {
+        "current_text": "the warehouse-map service is working on the latest location inquiry",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the separate visitor-pass engineer is working on restoring access",
+            "reason": "uncertain_or_nonobservational"
+          },
+          {
+            "text": "no test result is available",
+            "reason": "no_current_observation"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "the warehouse-map response contained the requested aisle location",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the separate visitor-pass service returned an error in its latest inquiry",
+        "excluded": [],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [
+      1
+    ],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3304,
+  "retrieval_ns": 1251958,
+  "baselines": {
+    "compositional_rules_v4": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 454375
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2854083
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1719000
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1447584
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the benefit-estimate service returned an error for this test inquiry",
+      "category": "down"
+    },
+    {
+      "current_text": "the service is working",
+      "category": "up"
+    },
+    {
+      "current_text": "the separate access-control service is working in its current test",
+      "category": "up"
+    },
+    {
+      "current_text": "the harbor-gate response contained the requested file. the test succeeded",
+      "category": "up"
+    },
+    {
+      "current_text": "the fuel-card service failed this balance inquiry",
+      "category": "down"
+    },
+    {
+      "current_text": "the benefit-estimate service answered this test inquiry with the requested estimate",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T18:05:52.454120+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

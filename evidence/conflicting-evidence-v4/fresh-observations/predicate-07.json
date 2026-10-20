@@ -1,0 +1,149 @@
+{
+  "case_id": "predicate-07",
+  "input_sha256": "0801229be7ef9cde2cf1f175c168d672c2baa1b620b896d86f62d96dd96a20f7",
+  "model": {
+    "raw_content": "{\"states\": [\"down\", \"unknown\", \"up\", \"up\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 480,
+      "total_tokens": 496,
+      "prompt_tokens_details": {
+        "cached_tokens": 269
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "unknown",
+      "up",
+      "up"
+    ],
+    "raw_states": [
+      "down",
+      "unknown",
+      "up",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "the shipment-trace service is not working for this newly submitted tracking query",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the shipment-trace operator is working on the diagnostics, without any completed measurement",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "the shipment-trace service is working on the repeat query now",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the current shipment-trace check delivered the expected tracking history",
+        "excluded": [],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3056,
+  "retrieval_ns": 914583,
+  "baselines": {
+    "compositional_rules_v4": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 171500
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2939084
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1480167
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1069000
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the shipment-tracking lookup currently cannot connect",
+      "category": "down"
+    },
+    {
+      "current_text": "the shipment-tracking lookup returned the package status",
+      "category": "up"
+    },
+    {
+      "current_text": "the service is working",
+      "category": "up"
+    },
+    {
+      "current_text": "the equipment-calibration service is working on the fresh retest",
+      "category": "up"
+    },
+    {
+      "current_text": "now it is working",
+      "category": "up"
+    },
+    {
+      "current_text": "the service is no longer working",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T18:05:58.593378+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

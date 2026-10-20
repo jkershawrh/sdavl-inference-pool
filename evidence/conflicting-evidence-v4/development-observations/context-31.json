@@ -1,0 +1,157 @@
+{
+  "case_id": "context-31",
+  "input_sha256": "5ba9038eed1b9a91bd2e0c8122b3bb6bc086e314049ddd8047eee2ade507c781",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"unknown\", \"up\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 495,
+      "total_tokens": 511,
+      "prompt_tokens_details": {
+        "cached_tokens": 269
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "unknown",
+      "up"
+    ],
+    "raw_states": [
+      "up",
+      "down",
+      "unknown",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "the registry-search endpoint completed the latest lookup successfully",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the registry-search endpoint currently returns a service error",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "copying a registry-search report from 2018",
+            "reason": "historical_only"
+          },
+          {
+            "text": "'the lookup succeeded'",
+            "reason": "historical_context"
+          },
+          {
+            "text": "no current search was attempted",
+            "reason": "no_current_observation"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "the registry-search endpoint has just delivered the requested company entry",
+        "excluded": [],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3336,
+  "retrieval_ns": 1334250,
+  "baselines": {
+    "compositional_rules_v4": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 379042
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2378417
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1599000
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1298000
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the registry-search endpoint has just delivered the requested company entry",
+      "category": "up"
+    },
+    {
+      "current_text": "the registry-search endpoint completed the latest lookup successfully",
+      "category": "up"
+    },
+    {
+      "current_text": "the registry-search endpoint currently returns a service error",
+      "category": "down"
+    },
+    {
+      "current_text": "the donor-search endpoint currently rejects the lookup with a service error",
+      "category": "down"
+    },
+    {
+      "current_text": "the animal-registration endpoint's current diagnostic printed 'success' and delivered the requested registration",
+      "category": "up"
+    },
+    {
+      "current_text": "a current export request has completed successfully",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T18:04:21.293383+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

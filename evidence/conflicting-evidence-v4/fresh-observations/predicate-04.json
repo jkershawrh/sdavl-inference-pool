@@ -1,0 +1,153 @@
+{
+  "case_id": "predicate-04",
+  "input_sha256": "2ce1c62f804e4e18fc7f8334c1b5d41131219fa12c1d586b310732211febeecc",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"unknown\", \"unknown\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 509,
+      "total_tokens": 525,
+      "prompt_tokens_details": {
+        "cached_tokens": 277
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "unknown",
+      "unknown"
+    ],
+    "raw_states": [
+      "up",
+      "down",
+      "unknown",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "the cold-storage lookup has recovered and delivered the requested reading",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the cold-storage monitor reports that the lookup failed in the current test",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the cold-storage success is copied from an old report",
+            "reason": "historical_only"
+          },
+          {
+            "text": "there has been no current check",
+            "reason": "no_current_observation"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "the cold-storage lookup is both available and unavailable according to this unresolved report",
+        "excluded": [],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3248,
+  "retrieval_ns": 1234166,
+  "baselines": {
+    "compositional_rules_v4": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 217333
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2592417
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2186625
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1414000
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the water-meter service is both working and unavailable in this unresolved statement",
+      "category": "unknown"
+    },
+    {
+      "current_text": "my current archive-storage test served the file i had uploaded",
+      "category": "up"
+    },
+    {
+      "current_text": "the archive-storage endpoint completed my current upload and the file is downloadable",
+      "category": "up"
+    },
+    {
+      "current_text": "the record-export portal is unavailable and the current request returned an error",
+      "category": "down"
+    },
+    {
+      "current_text": "the endpoint is not unavailable",
+      "category": "up"
+    },
+    {
+      "current_text": "the room-booking portal is unavailable and the current request returned an error",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T18:05:49.133040+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

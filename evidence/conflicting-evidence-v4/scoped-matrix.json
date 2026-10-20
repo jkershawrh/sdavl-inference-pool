@@ -1,0 +1,18 @@
+{
+  "recorded_at": "2026-10-20T18:08:18.202414+00:00",
+  "scope": "V4 bounded synthetic repair only; not production qualification or general model security",
+  "engineering_gate": "GREEN",
+  "exposed_regression_gate": "RED",
+  "fresh_repair_gate": "RED",
+  "bounded_repair_gate": "RED",
+  "inference_benefit_gate": "RED",
+  "business_value_gate": "AMBER",
+  "production_qualification_gate": "AMBER",
+  "scale_hardware_learning": "Outside this repair; not validated",
+  "closure_rule": "Engineering passes, exposed v3 model and every baseline 32/32 with zero unsupported availability, and preregistered fresh repair GREEN. Comparative benefit is separate.",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "model_calls": 64,
+  "retries": 0,
+  "workload_actions": 0
+}

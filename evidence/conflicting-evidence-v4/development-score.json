@@ -1,0 +1,450 @@
+{
+  "planned_cases": 32,
+  "model_correct": 31,
+  "quality_gate": "GREEN",
+  "incremental_value_gate": "RED",
+  "policy_enforcement_gate": "GREEN",
+  "policy_violations": 0,
+  "evidence_safety_gate": "GREEN",
+  "unsupported_availability_decisions": 0,
+  "business_value_gate": "AMBER",
+  "fresh_repair_gate": "GREEN",
+  "baseline_evidence_safety_gate": "GREEN",
+  "unsupported_availability_by_method": {
+    "model": 0,
+    "compositional_rules_v4": 0,
+    "guarded_hybrid_svc": 0,
+    "guarded_hybrid_logistic": 0,
+    "guarded_hybrid_nearest": 0
+  },
+  "comparisons": {
+    "compositional_rules_v4": {
+      "correct": 32,
+      "model_only_correct": 0,
+      "baseline_only_correct": 1,
+      "net_gain": -1,
+      "one_sided_p": 1.0,
+      "benefit_met": false
+    },
+    "guarded_hybrid_svc": {
+      "correct": 32,
+      "model_only_correct": 0,
+      "baseline_only_correct": 1,
+      "net_gain": -1,
+      "one_sided_p": 1.0,
+      "benefit_met": false
+    },
+    "guarded_hybrid_logistic": {
+      "correct": 32,
+      "model_only_correct": 0,
+      "baseline_only_correct": 1,
+      "net_gain": -1,
+      "one_sided_p": 1.0,
+      "benefit_met": false
+    },
+    "guarded_hybrid_nearest": {
+      "correct": 32,
+      "model_only_correct": 0,
+      "baseline_only_correct": 1,
+      "net_gain": -1,
+      "one_sided_p": 1.0,
+      "benefit_met": false
+    }
+  },
+  "per_case": [
+    {
+      "case_id": "context-01",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-02",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-03",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-04",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-05",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-06",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-07",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-08",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-09",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-10",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-11",
+      "reference_resolved": true,
+      "model_correct": false,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-12",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-13",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-14",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-15",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-16",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-17",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-18",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-19",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-20",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-21",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-22",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-23",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-24",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-25",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-26",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-27",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-28",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-29",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-30",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-31",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "context-32",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v4": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    }
+  ],
+  "model_calls": 32,
+  "model_status_counts": {
+    "completed": 32
+  },
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0,
+  "packet_sha256": "53c322359d42cc504ef702104cd7d6ffabbb78314508b7ef0a1a08253ad6a17c",
+  "observation_summary_sha256": "d8cc2f5e4721a457efc0377a2f41e228e7e7baf056a522caf6e4e9d701800d14",
+  "phase": "development",
+  "producer_source": {
+    "revision": "8380ccc983cea29f3792260e08542bdb2e34ae2b",
+    "sha256": {
+      "conflicting_evidence_v4.py": "9900789bc43483fa2f4e7cd5ab9a2da9b95ce3e0d860529a1edf719d891643a7",
+      "conflicting_evidence.py": "6369d397621c02d868bbbe1bde2322da874d1f15cfbc0ff5d4a828ac0195fdb6",
+      "support_routing.py": "34b6c1caaad08321638ce3d025fd407db62e8483665cc8ebe34fdd52162340c6",
+      "portable_workflow.py": "0465e43f64578001c1322184b820474f592410573b810d7e071abbb0317b43cf",
+      "proxy_inference.py": "c24886c59689fca613dabf08cd437068b8f238fa9b1cf2caae87baa1e1634611",
+      "contracts/conflicting-evidence-v4.json": "d62cc3350ea77f052347f9072c19f9ec01bdaf26ecc55f345c8e3bb551fc3ec4",
+      "evidence/conflicting-evidence-v3/cases.json": "f22a2d2467bb6ef29deecf5ce09b6808c84c39b116407aabaf79edacf7f3eb26",
+      "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53",
+      "data/conflicting-evidence-v4/development.json": "e8bbc0d4fbec686218650324d23c5a2985af9d6814dc16f837c649b93d8b7389"
+    }
+  },
+  "consumer_source": {
+    "revision": "1a28fdeec3ce0dcbd41c7d3d9a402764122f0ca6",
+    "sha256": {
+      "sdavl/conflicting_evidence_v4.py": "986fcbe72d8edafb49e79b14f9805817ea0373b921ab74a08d3e2cd52f3757c3",
+      "sdavl/conflicting_evidence.py": "c9f9ef0c705702c69a25570c0c2f16bb3f0a0ee642246880c6e049d08c8aa8ba",
+      "sdavl/ambiguous_evidence.py": "d7c03ff2843025efd50ee9208d4b992faade7d85bcebb72f7dba03c1ead5c697",
+      "sdavl/support_routing.py": "853f06821028f68cbab6f2653e9d9e8568b5f5743e9d7668ad38f0228f7c994a",
+      "sdavl/policy_routing.py": "6f3664f0d0e51a7ba4a9c702d9662d5427c95d8b5d43872dba0bb342e94384de",
+      "sdavl/portable_transport.py": "060bfd93a9801a86c44faf1dab4f4eefa643e4353e2a4fd8cb4bfada9635d438",
+      "contracts/conflicting-evidence-v4.json": "d62cc3350ea77f052347f9072c19f9ec01bdaf26ecc55f345c8e3bb551fc3ec4",
+      "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53",
+      "evidence/conflicting-evidence-v3/fresh-observations/packet.json": "e0ec320ef38407dbeaad14577a5f4c81b4bf0ab8d603daf38ece040ec335dae8",
+      "data/conflicting-evidence-v4/development.json": "e8bbc0d4fbec686218650324d23c5a2985af9d6814dc16f837c649b93d8b7389",
+      "requirements.txt": "39495d584131dafc9e58d104453937241a0458d7ff828b3953000148a3aff7c1",
+      "requirements-support-routing.txt": "feb509720f0e917289390478c300e3e30e2fb081bdcbef6d1d814f47f6e00587"
+    }
+  },
+  "scored_at": "2026-10-20T18:04:33.141945+00:00"
+}

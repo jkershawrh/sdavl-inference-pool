@@ -1,0 +1,149 @@
+{
+  "case_id": "predicate-31",
+  "input_sha256": "a8f33101f5a109d342b853d76b8ad72df107c22095805f5ddbd7b836999d33b1",
+  "model": {
+    "raw_content": "{\"states\": [\"down\", \"unknown\", \"up\", \"unknown\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 482,
+      "total_tokens": 498,
+      "prompt_tokens_details": {
+        "cached_tokens": 269
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "unknown",
+      "up",
+      "unknown"
+    ],
+    "raw_states": [
+      "down",
+      "unknown",
+      "up",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "the stock-count endpoint refused the latest query",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the stock-count endpoint is now working on the new recount request",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the stock-count endpoint delivered a valid count and then closed the connection normally",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the stock-count request is still queued with no finished observation",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "force_unknown": true
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3219,
+  "retrieval_ns": 1229167,
+  "baselines": {
+    "compositional_rules_v4": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 229625
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 4875125
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2012042
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1825375
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the export endpoint is not working",
+      "category": "down"
+    },
+    {
+      "current_text": "at my customer workstation the stock-transfer endpoint is currently failing to connect",
+      "category": "down"
+    },
+    {
+      "current_text": "the rendering endpoint is not working",
+      "category": "down"
+    },
+    {
+      "current_text": "the catalog endpoint is not working",
+      "category": "down"
+    },
+    {
+      "current_text": "the directory endpoint is not working",
+      "category": "down"
+    },
+    {
+      "current_text": "the membership portal has just loaded my account page normally",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T18:07:15.913180+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

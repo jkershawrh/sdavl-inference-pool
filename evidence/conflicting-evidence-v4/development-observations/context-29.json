@@ -1,0 +1,144 @@
+{
+  "case_id": "context-29",
+  "input_sha256": "84d4a934f86747b42a3f3d606b45e9bead868fea9fbb57edf2c38e4c2e1e4b72",
+  "model": {
+    "raw_content": "{\"states\": [\"down\", \"down\", \"up\", \"up\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 523,
+      "total_tokens": 539,
+      "prompt_tokens_details": {
+        "cached_tokens": 277
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "down",
+      "up",
+      "up"
+    ],
+    "raw_states": [
+      "down",
+      "down",
+      "up",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "the separate map-rendering endpoint is offline in its current check",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the separate map-rendering endpoint cannot complete this current request",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the historic-photo endpoint served the requested image on this attempt",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the historic-photo endpoint returned the requested 2021 photograph in this current test",
+        "excluded": [],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 4536,
+  "retrieval_ns": 1498500,
+  "baselines": {
+    "compositional_rules_v4": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 229084
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2297625
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1708625
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1433750
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the historic-photo endpoint returned the requested 2021 photograph in this current test",
+      "category": "up"
+    },
+    {
+      "current_text": "the historic-photo endpoint served the requested image on this attempt",
+      "category": "up"
+    },
+    {
+      "current_text": "the separate map-rendering endpoint cannot complete this current request",
+      "category": "down"
+    },
+    {
+      "current_text": "the separate map-rendering endpoint is offline in its current check",
+      "category": "down"
+    },
+    {
+      "current_text": "the returns endpoint is offline in this check",
+      "category": "down"
+    },
+    {
+      "current_text": "the separate analytics endpoint returned an error in its current probe",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T18:04:13.918111+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

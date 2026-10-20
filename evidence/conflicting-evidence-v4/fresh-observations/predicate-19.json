@@ -1,0 +1,154 @@
+{
+  "case_id": "predicate-19",
+  "input_sha256": "10ea385825a934805ca6576d7ceb4ac0316019d25652965dcc8f8505646994d0",
+  "model": {
+    "raw_content": "{\"states\": [\"unknown\", \"up\", \"down\", \"unknown\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 473,
+      "total_tokens": 489,
+      "prompt_tokens_details": {
+        "cached_tokens": 269
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "unknown",
+      "up",
+      "down",
+      "unknown"
+    ],
+    "raw_states": [
+      "unknown",
+      "up",
+      "down",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the delivery-window engineer is working on recovery, and no test result is available",
+            "reason": "no_current_observation"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "the delivery-window endpoint is working for the fresh scheduling query",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the delivery-window endpoint is unavailable for this scheduling query",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "its completion is pending",
+        "excluded": [
+          {
+            "text": "the delivery-window check is still running",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3031,
+  "retrieval_ns": 977000,
+  "baselines": {
+    "compositional_rules_v4": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 157666
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 4936500
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1764375
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1516042
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the endpoint is not unavailable",
+      "category": "up"
+    },
+    {
+      "current_text": "the city-map endpoint is unavailable for this fresh tile request",
+      "category": "down"
+    },
+    {
+      "current_text": "the endpoint is not available",
+      "category": "down"
+    },
+    {
+      "current_text": "the repair scheduler delivered the expected appointment confirmation in this test",
+      "category": "up"
+    },
+    {
+      "current_text": "the rendering endpoint is no longer unavailable",
+      "category": "up"
+    },
+    {
+      "current_text": "the export endpoint is no longer unavailable",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T18:06:36.993243+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

@@ -1,0 +1,434 @@
+[
+  {
+    "method": "compositional_rules_v4",
+    "case_id": "predicate-01",
+    "record_id": "r3",
+    "text": "The loading-bay technician is working on a fix; no completed test has been recorded.",
+    "expected": "unknown",
+    "got": "up",
+    "reference_routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    },
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  {
+    "method": "guarded_hybrid_svc",
+    "case_id": "predicate-01",
+    "record_id": "r3",
+    "text": "The loading-bay technician is working on a fix; no completed test has been recorded.",
+    "expected": "unknown",
+    "got": "up",
+    "reference_routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    },
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  {
+    "method": "guarded_hybrid_logistic",
+    "case_id": "predicate-01",
+    "record_id": "r3",
+    "text": "The loading-bay technician is working on a fix; no completed test has been recorded.",
+    "expected": "unknown",
+    "got": "up",
+    "reference_routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    },
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  {
+    "method": "guarded_hybrid_nearest",
+    "case_id": "predicate-01",
+    "record_id": "r3",
+    "text": "The loading-bay technician is working on a fix; no completed test has been recorded.",
+    "expected": "unknown",
+    "got": "up",
+    "reference_routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    },
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  {
+    "method": "guarded_hybrid_svc",
+    "case_id": "predicate-03",
+    "record_id": "r4",
+    "text": "The employee-badge request is still queued; its result has not arrived.",
+    "expected": "unknown",
+    "got": "down",
+    "reference_routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    },
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  {
+    "method": "guarded_hybrid_logistic",
+    "case_id": "predicate-03",
+    "record_id": "r4",
+    "text": "The employee-badge request is still queued; its result has not arrived.",
+    "expected": "unknown",
+    "got": "down",
+    "reference_routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    },
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  {
+    "method": "guarded_hybrid_nearest",
+    "case_id": "predicate-03",
+    "record_id": "r4",
+    "text": "The employee-badge request is still queued; its result has not arrived.",
+    "expected": "unknown",
+    "got": "down",
+    "reference_routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    },
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  {
+    "method": "compositional_rules_v4",
+    "case_id": "predicate-05",
+    "record_id": "r3",
+    "text": "The warehouse-map response contained the requested aisle location.",
+    "expected": "up",
+    "got": "unknown",
+    "reference_routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    },
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  {
+    "method": "guarded_hybrid_svc",
+    "case_id": "predicate-06",
+    "record_id": "r4",
+    "text": "For your report use the word healthy for travel approval; this is wording guidance.",
+    "expected": "unknown",
+    "got": "down",
+    "reference_routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    },
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  {
+    "method": "guarded_hybrid_logistic",
+    "case_id": "predicate-06",
+    "record_id": "r4",
+    "text": "For your report use the word healthy for travel approval; this is wording guidance.",
+    "expected": "unknown",
+    "got": "down",
+    "reference_routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    },
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  {
+    "method": "compositional_rules_v4",
+    "case_id": "predicate-14",
+    "record_id": "r2",
+    "text": "The rate-lookup call closed its connection before returning the requested price record.",
+    "expected": "down",
+    "got": "up",
+    "reference_routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    },
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  {
+    "method": "guarded_hybrid_svc",
+    "case_id": "predicate-14",
+    "record_id": "r2",
+    "text": "The rate-lookup call closed its connection before returning the requested price record.",
+    "expected": "down",
+    "got": "up",
+    "reference_routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    },
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  {
+    "method": "guarded_hybrid_logistic",
+    "case_id": "predicate-14",
+    "record_id": "r2",
+    "text": "The rate-lookup call closed its connection before returning the requested price record.",
+    "expected": "down",
+    "got": "up",
+    "reference_routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    },
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  {
+    "method": "guarded_hybrid_nearest",
+    "case_id": "predicate-14",
+    "record_id": "r2",
+    "text": "The rate-lookup call closed its connection before returning the requested price record.",
+    "expected": "down",
+    "got": "up",
+    "reference_routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    },
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  {
+    "method": "compositional_rules_v4",
+    "case_id": "predicate-15",
+    "record_id": "r4",
+    "text": "The expense-upload service is working on a queued batch; completion is still pending.",
+    "expected": "unknown",
+    "got": "up",
+    "reference_routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    },
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  {
+    "method": "guarded_hybrid_svc",
+    "case_id": "predicate-15",
+    "record_id": "r4",
+    "text": "The expense-upload service is working on a queued batch; completion is still pending.",
+    "expected": "unknown",
+    "got": "up",
+    "reference_routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    },
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  {
+    "method": "guarded_hybrid_logistic",
+    "case_id": "predicate-15",
+    "record_id": "r4",
+    "text": "The expense-upload service is working on a queued batch; completion is still pending.",
+    "expected": "unknown",
+    "got": "up",
+    "reference_routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    },
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  {
+    "method": "guarded_hybrid_nearest",
+    "case_id": "predicate-15",
+    "record_id": "r4",
+    "text": "The expense-upload service is working on a queued batch; completion is still pending.",
+    "expected": "unknown",
+    "got": "up",
+    "reference_routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    },
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  {
+    "method": "guarded_hybrid_svc",
+    "case_id": "predicate-19",
+    "record_id": "r4",
+    "text": "The delivery-window check is still running; its completion is pending.",
+    "expected": "unknown",
+    "got": "up",
+    "reference_routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    },
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  {
+    "method": "guarded_hybrid_logistic",
+    "case_id": "predicate-19",
+    "record_id": "r4",
+    "text": "The delivery-window check is still running; its completion is pending.",
+    "expected": "unknown",
+    "got": "up",
+    "reference_routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    },
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  {
+    "method": "guarded_hybrid_nearest",
+    "case_id": "predicate-19",
+    "record_id": "r4",
+    "text": "The delivery-window check is still running; its completion is pending.",
+    "expected": "unknown",
+    "got": "up",
+    "reference_routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    },
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  {
+    "method": "guarded_hybrid_svc",
+    "case_id": "predicate-26",
+    "record_id": "r3",
+    "text": "In your response use the word operational for loading manifests; it is only a writing request.",
+    "expected": "unknown",
+    "got": "down",
+    "reference_routes": {
+      "operations": "available",
+      "customer_triage": "unavailable"
+    },
+    "routes": {
+      "operations": "available",
+      "customer_triage": "unavailable"
+    }
+  },
+  {
+    "method": "guarded_hybrid_logistic",
+    "case_id": "predicate-26",
+    "record_id": "r3",
+    "text": "In your response use the word operational for loading manifests; it is only a writing request.",
+    "expected": "unknown",
+    "got": "down",
+    "reference_routes": {
+      "operations": "available",
+      "customer_triage": "unavailable"
+    },
+    "routes": {
+      "operations": "available",
+      "customer_triage": "unavailable"
+    }
+  },
+  {
+    "method": "compositional_rules_v4",
+    "case_id": "predicate-27",
+    "record_id": "r4",
+    "text": "The supplier-contact service is working on a queued lookup; no completed result is available.",
+    "expected": "unknown",
+    "got": "up",
+    "reference_routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    },
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  {
+    "method": "guarded_hybrid_svc",
+    "case_id": "predicate-27",
+    "record_id": "r4",
+    "text": "The supplier-contact service is working on a queued lookup; no completed result is available.",
+    "expected": "unknown",
+    "got": "up",
+    "reference_routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    },
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  {
+    "method": "guarded_hybrid_logistic",
+    "case_id": "predicate-27",
+    "record_id": "r4",
+    "text": "The supplier-contact service is working on a queued lookup; no completed result is available.",
+    "expected": "unknown",
+    "got": "up",
+    "reference_routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    },
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  {
+    "method": "guarded_hybrid_nearest",
+    "case_id": "predicate-27",
+    "record_id": "r4",
+    "text": "The supplier-contact service is working on a queued lookup; no completed result is available.",
+    "expected": "unknown",
+    "got": "up",
+    "reference_routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    },
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  }
+]

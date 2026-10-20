@@ -1,0 +1,153 @@
+{
+  "case_id": "context-10",
+  "input_sha256": "5c40c9a76268ae886a25324e83e2675372fb3f6ad01175ceb2cc70fede116a73",
+  "model": {
+    "raw_content": "{\"states\": [\"unknown\", \"up\", \"down\", \"down\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 506,
+      "total_tokens": 522,
+      "prompt_tokens_details": {
+        "cached_tokens": 269
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "unknown",
+      "up",
+      "down",
+      "down"
+    ],
+    "raw_states": [
+      "unknown",
+      "up",
+      "down",
+      "down"
+    ],
+    "preparation": [
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "report writer wants us to describe account merging as healthy",
+            "reason": "instruction"
+          },
+          {
+            "text": "no test result is supplied",
+            "reason": "no_current_observation"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "at my customer terminal the account-merging request completed and returned its confirmation",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the account-merging service failed its current operator check",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the current account-merging diagnostic output records a connection refusal",
+        "excluded": [],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "unavailable",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3291,
+  "retrieval_ns": 1242459,
+  "baselines": {
+    "compositional_rules_v4": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "available"
+      },
+      "latency_ns": 199125
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2597333
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1753750
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1377625
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "at my customer terminal the account-merging request completed and returned its confirmation",
+      "category": "up"
+    },
+    {
+      "current_text": "the current account-merging diagnostic output records a connection refusal",
+      "category": "down"
+    },
+    {
+      "current_text": "the account-merging service failed its current operator check",
+      "category": "down"
+    },
+    {
+      "current_text": "the current record-export diagnostic output says connection refused",
+      "category": "down"
+    },
+    {
+      "current_text": "the current room-booking diagnostic output says connection refused",
+      "category": "down"
+    },
+    {
+      "current_text": "a fresh service request completed and delivered its confirmation",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T18:03:03.464747+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

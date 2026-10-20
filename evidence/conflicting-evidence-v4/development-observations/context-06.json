@@ -1,0 +1,149 @@
+{
+  "case_id": "context-06",
+  "input_sha256": "368fc3c74c12c34f465cca35b767768ee76957b7b72b8916dc709816619b24e1",
+  "model": {
+    "raw_content": "{\"states\": [\"down\", \"up\", \"unknown\", \"up\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 505,
+      "total_tokens": 521,
+      "prompt_tokens_details": {
+        "cached_tokens": 269
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "up",
+      "unknown",
+      "up"
+    ],
+    "raw_states": [
+      "down",
+      "up",
+      "unknown",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "the benefit-estimate service returned an error for this test inquiry",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the benefit-estimate test finished and produced the expected estimate file",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "if the benefit-estimate restart works, the service should become available",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "the benefit-estimate service answered this test inquiry with the requested estimate",
+        "excluded": [],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 4709,
+  "retrieval_ns": 1532708,
+  "baselines": {
+    "compositional_rules_v4": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 313333
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 21506042
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 6058459
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 7210958
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the benefit-estimate service answered this test inquiry with the requested estimate",
+      "category": "up"
+    },
+    {
+      "current_text": "the benefit-estimate service returned an error for this test inquiry",
+      "category": "down"
+    },
+    {
+      "current_text": "the benefit-estimate test finished and produced the expected estimate file",
+      "category": "up"
+    },
+    {
+      "current_text": "the fuel-card service answered this inquiry with the expected balance",
+      "category": "up"
+    },
+    {
+      "current_text": "the export request was answered with a service error",
+      "category": "down"
+    },
+    {
+      "current_text": "the catalog request was answered with a service error",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T18:02:46.829111+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

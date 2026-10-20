@@ -1,0 +1,149 @@
+{
+  "case_id": "predicate-13",
+  "input_sha256": "145667234d7569651a8e9e3712031eb4963418c93e0abd860461730bf9d164f2",
+  "model": {
+    "raw_content": "{\"states\": [\"unknown\", \"down\", \"up\", \"unknown\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 486,
+      "total_tokens": 502,
+      "prompt_tokens_details": {
+        "cached_tokens": 269
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "unknown",
+      "down",
+      "up",
+      "unknown"
+    ],
+    "raw_states": [
+      "unknown",
+      "down",
+      "up",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the separate catering-order test is still pending, without an observed result",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "the separate catering-order endpoint rejected its latest request",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the room-capacity endpoint served the requested room total",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the room-capacity service is working on the latest occupancy check",
+        "excluded": [],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3049,
+  "retrieval_ns": 1086791,
+  "baselines": {
+    "compositional_rules_v4": {
+      "states": [
+        "unknown",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 183334
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2100375
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1637000
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1324542
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the room-booking portal served the requested page in this check",
+      "category": "up"
+    },
+    {
+      "current_text": "the rendering endpoint is not working",
+      "category": "down"
+    },
+    {
+      "current_text": "the separate map-rendering endpoint is offline in its current check",
+      "category": "down"
+    },
+    {
+      "current_text": "the separate map-rendering endpoint cannot complete this current request",
+      "category": "down"
+    },
+    {
+      "current_text": "the catalog endpoint is not working",
+      "category": "down"
+    },
+    {
+      "current_text": "the export endpoint is not working",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T18:06:17.387526+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

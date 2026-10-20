@@ -1,0 +1,149 @@
+{
+  "case_id": "context-26",
+  "input_sha256": "7a5985f4a208c5115e086d95ab31b085dae644dbed4d1d96172cdc72b95306b5",
+  "model": {
+    "raw_content": "{\"states\": [\"down\", \"up\", \"unknown\", \"up\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 511,
+      "total_tokens": 527,
+      "prompt_tokens_details": {
+        "cached_tokens": 277
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "up",
+      "unknown",
+      "up"
+    ],
+    "raw_states": [
+      "down",
+      "up",
+      "unknown",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "the hearing-calendar service cannot load the listing on my customer device in this attempt",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the hearing-calendar service served the expected listing in the fresh probe",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the hearing-calendar runbook contains an example success message, not a current observation",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "the hearing-calendar service returned the requested listing in the operator test",
+        "excluded": [],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "available",
+      "customer_triage": "unavailable"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 4349,
+  "retrieval_ns": 1349292,
+  "baselines": {
+    "compositional_rules_v4": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 344500
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 3081125
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1821375
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1407792
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the hearing-calendar service cannot load the listing on my customer device in this attempt",
+      "category": "down"
+    },
+    {
+      "current_text": "the hearing-calendar service returned the requested listing in the operator test",
+      "category": "up"
+    },
+    {
+      "current_text": "the hearing-calendar service served the expected listing in the fresh probe",
+      "category": "up"
+    },
+    {
+      "current_text": "our current lab-calendar probe returned a service error",
+      "category": "down"
+    },
+    {
+      "current_text": "the delivery-slot service will not load on my customer device in this attempt",
+      "category": "down"
+    },
+    {
+      "current_text": "the secondary calendar api failed its latest probe",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T18:04:00.647267+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

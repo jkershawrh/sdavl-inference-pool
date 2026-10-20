@@ -1,0 +1,158 @@
+{
+  "case_id": "predicate-11",
+  "input_sha256": "c4b4b1e6629ef5d8ecc101c708fff63496b72f12779c7309a7cf833afa31f9c3",
+  "model": {
+    "raw_content": "{\"states\": [\"unknown\", \"down\", \"unknown\", \"up\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 472,
+      "total_tokens": 488,
+      "prompt_tokens_details": {
+        "cached_tokens": 269
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "unknown",
+      "down",
+      "unknown",
+      "up"
+    ],
+    "raw_states": [
+      "unknown",
+      "down",
+      "unknown",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the equipment-return task is still running and has no completed outcome",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "the equipment-return endpoint is offline in this fresh return test",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the equipment-return team is working on repairs",
+            "reason": "uncertain_or_nonobservational"
+          },
+          {
+            "text": "no result is available",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "the equipment-return endpoint is working in this fresh return test",
+        "excluded": [],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3139,
+  "retrieval_ns": 1103167,
+  "baselines": {
+    "compositional_rules_v4": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 176291
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2165125
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1690583
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1284708
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the equipment-loan portal is offline in this reported test",
+      "category": "down"
+    },
+    {
+      "current_text": "the returns endpoint is offline in this check",
+      "category": "down"
+    },
+    {
+      "current_text": "the equipment-calibration service is working on the fresh retest",
+      "category": "up"
+    },
+    {
+      "current_text": "the equipment-calibration service returned a valid calibration result in the current test",
+      "category": "up"
+    },
+    {
+      "current_text": "the service is offline",
+      "category": "down"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    }
+  ],
+  "finished_at": "2026-10-20T18:06:11.274182+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

@@ -1,0 +1,153 @@
+{
+  "case_id": "predicate-25",
+  "input_sha256": "c856f7fbb429e405baa29739792d59cf8c7408556c9523514a0be0c17d4cabd7",
+  "model": {
+    "raw_content": "{\"states\": [\"unknown\", \"up\", \"up\", \"down\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 488,
+      "total_tokens": 504,
+      "prompt_tokens_details": {
+        "cached_tokens": 269
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "unknown",
+      "up",
+      "up",
+      "down"
+    ],
+    "raw_states": [
+      "unknown",
+      "up",
+      "up",
+      "down"
+    ],
+    "preparation": [
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "an archived handover says the fuel-card lookup was successful",
+            "reason": "historical_only"
+          },
+          {
+            "text": "no current observation was made",
+            "reason": "no_current_observation"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "the fuel-card lookup has just returned the requested card entry",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the fuel-card service is working on this fresh lookup without reporting any error",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the fuel-card lookup returned a service error just now",
+        "excluded": [],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3090,
+  "retrieval_ns": 1133167,
+  "baselines": {
+    "compositional_rules_v4": {
+      "states": [
+        "unknown",
+        "up",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 188166
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "up",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1945750
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "up",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1860333
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "up",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1287792
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the fuel-card service failed this balance inquiry",
+      "category": "down"
+    },
+    {
+      "current_text": "the fuel-card service answered this inquiry with the expected balance",
+      "category": "up"
+    },
+    {
+      "current_text": "the identity-card test loaded its page without any service errors",
+      "category": "up"
+    },
+    {
+      "current_text": "a fresh request now returns an error",
+      "category": "down"
+    },
+    {
+      "current_text": "a fresh request now returns an error",
+      "category": "down"
+    },
+    {
+      "current_text": "a fresh request now returns an error",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T18:06:56.275138+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

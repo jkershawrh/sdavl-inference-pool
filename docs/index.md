@@ -14,6 +14,7 @@ Frozen source-bound documents and raw evidence remain unchanged. Later decisions
 
 ## Versioned protocols and component specifications
 
+- [Predicate and interpretation repair plan v4](conflicting-evidence-plan-v4.md)
 - [Conflicting evidence context repair plan v3](conflicting-evidence-plan-v3.md)
 - [Conflicting evidence repair plan v2](conflicting-evidence-plan-v2.md)
 - [Conflicting records protocol v1](conflicting-evidence-protocol-v1.md)
@@ -32,6 +33,7 @@ Frozen source-bound documents and raw evidence remain unchanged. Later decisions
 
 ## Historical results and provenance
 
+- [Predicate and interpretation repair results v4](conflicting-evidence-results-v4.md)
 - [Conflicting evidence context repair results v3](conflicting-evidence-results-v3.md)
 - [Conflicting evidence repair results v2](conflicting-evidence-results-v2.md)
 - [Conflicting records results v1](conflicting-evidence-results-v1.md)
