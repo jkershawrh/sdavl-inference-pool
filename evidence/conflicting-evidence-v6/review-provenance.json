@@ -1,0 +1,13 @@
+{
+  "agent": "/root/v6_fresh_blind_review",
+  "context": "Fresh independent context without inherited history",
+  "allowed_inputs": [
+    "/tmp/v6-fresh-review/inputs.json"
+  ],
+  "reviewer_reported_read_only_allowed_inputs": true,
+  "independence_limit": "Same model-family AI; not human or production ground truth",
+  "review_sha256": "0df786b4a53c4c74875e2f5f768dede546ffa6a267a0bd75a26aa39aa370a976",
+  "agreed_cases": 32,
+  "disagreements": [],
+  "raw_review_preserved": true
+}

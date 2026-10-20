@@ -1,0 +1,169 @@
+{
+  "case_id": "contextual-12",
+  "input_sha256": "ad9c6411c315102b3c846a98fde11713c99b65d49d95c870a8b3d2bae0dc7f7f",
+  "model": {
+    "raw_content": "{\"states\":[\"up\",\"unknown\",\"down\",\"unknown\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 469,
+      "total_tokens": 481,
+      "prompt_tokens_details": {
+        "cached_tokens": 214
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "unknown",
+      "down",
+      "unknown"
+    ],
+    "raw_states": [
+      "up",
+      "unknown",
+      "down",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "the bus-pass renewal succeeded. the new pass is usable",
+        "retained_text": "the bus-pass renewal succeeded. the new pass is usable",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the bus-pass endpoint is working on a renewal check. completion is not yet available",
+        "retained_text": "the bus-pass endpoint is working on a renewal check. completion is not yet available",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the bus-pass endpoint is working on a renewal check",
+            "reason": "unfinished_observation"
+          },
+          {
+            "text": "completion is not yet available",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the bus-pass renewal could not complete because the endpoint rejected the request",
+        "retained_text": "the bus-pass renewal could not complete because the endpoint rejected the request",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the current bus-pass observation reports the service online and offline simultaneously",
+        "retained_text": "the current bus-pass observation reports the service online and offline simultaneously",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": true,
+        "force_unknown": true
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "unavailable",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3145,
+  "retrieval_ns": 2434333,
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "up",
+        "unknown",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "review"
+      },
+      "latency_ns": 549125
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "unknown",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3519166
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "unknown",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2637500
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "unknown",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3096667
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the library-renewal endpoint is working on my current renewal without reporting an error",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the library-renewal renewal check is still pending",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the endpoint is not available",
+      "category": "down"
+    },
+    {
+      "current_text": "the fleet-allocation service is working on the latest assignment check. completion is not yet available",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the library-renewal renewal completed. the account now shows the requested later return date",
+      "category": "up"
+    },
+    {
+      "current_text": "the credential-print request could not complete because the endpoint refused it",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T20:05:06.596859+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

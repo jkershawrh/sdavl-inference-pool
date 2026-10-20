@@ -14,6 +14,9 @@ Frozen source-bound documents and raw evidence remain unchanged. Later decisions
 
 ## Versioned protocols and component specifications
 
+- [Contextual-evidence bounded plan v6](conflicting-evidence-plan-v6.md)
+- [Contextual-evidence fresh results v6](conflicting-evidence-results-v6.md)
+
 - [Judged-rule bounded plan v5](conflicting-evidence-plan-v5.md)
 - [Judged-rule fresh results v5](conflicting-evidence-results-v5.md)
 

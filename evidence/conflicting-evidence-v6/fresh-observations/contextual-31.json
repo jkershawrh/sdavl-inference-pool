@@ -1,0 +1,170 @@
+{
+  "case_id": "contextual-31",
+  "input_sha256": "5d11adf19c814ff2c7611835a9f0ba021f1b54bab6e38a189c089df2304d85ee",
+  "model": {
+    "raw_content": "{\"states\":[\"unknown\",\"unknown\",\"up\",\"down\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 474,
+      "total_tokens": 486,
+      "prompt_tokens_details": {
+        "cached_tokens": 214
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "unknown",
+      "unknown",
+      "up",
+      "down"
+    ],
+    "raw_states": [
+      "unknown",
+      "unknown",
+      "up",
+      "down"
+    ],
+    "preparation": [
+      {
+        "current_text": "the schedule-proof report states success and failure for this one current request. the disagreement is unresolved",
+        "retained_text": "the schedule-proof report states success and failure for this one current request. the disagreement is unresolved",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": true,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the schedule-proof service is working on the newest proof query without producing any error",
+        "retained_text": "the schedule-proof service is working on the newest proof query without producing any error",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the schedule-proof service is working on the newest proof query without producing any error",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the schedule-proof endpoint is online",
+        "retained_text": "the schedule-proof endpoint is online. the operator is working on a separate check",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the operator is working on a separate check",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "up",
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the companion-schedule-proof request was denied and no proof was issued",
+        "retained_text": "the companion-schedule-proof request was denied and no proof was issued",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3473,
+  "retrieval_ns": 3415625,
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "unknown",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 817333
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 8641625
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 4930708
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 4848833
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the reimbursement-proof endpoint is working on the newest proof query. its result is still pending",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the schedule-swap service is down. the current request failed",
+      "category": "down"
+    },
+    {
+      "current_text": "the current schedule-swap check reports success and failure for the same swap without choosing between them",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the dock-schedule lookup is now working for the fresh request",
+      "category": "up"
+    },
+    {
+      "current_text": "the schedule-swap service is working on the fresh swap submission",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the membership-proof endpoint is now working on the membership proof request",
+      "category": "unknown"
+    }
+  ],
+  "finished_at": "2026-10-20T20:06:14.897633+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

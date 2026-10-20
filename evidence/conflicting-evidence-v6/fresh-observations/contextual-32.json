@@ -1,0 +1,172 @@
+{
+  "case_id": "contextual-32",
+  "input_sha256": "20a7b0d10930da71a310e3e2de7f35eb8131306255700b2073042852ff14858c",
+  "model": {
+    "raw_content": "{\"states\": [\"down\", \"down\", \"up\", \"up\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 416,
+      "total_tokens": 432,
+      "prompt_tokens_details": {
+        "cached_tokens": 215
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "unknown",
+      "up",
+      "up"
+    ],
+    "raw_states": [
+      "down",
+      "down",
+      "up",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "the current admission-ticket request did not produce the expected ticket confirmation",
+        "retained_text": "the current admission-ticket request did not produce the expected ticket confirmation",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the admission-ticket report describes the same current endpoint as available and unavailable",
+        "retained_text": "the admission-ticket report describes the same current endpoint as available and unavailable",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": true,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the admission-ticket service is available",
+        "retained_text": "the admission-ticket service is available. its ticket audit check is still running",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "its ticket audit check is still running",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "up",
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "a fresh request succeeded and delivered the ticket",
+        "retained_text": "a fresh request succeeded and delivered the ticket",
+        "excluded": [
+          {
+            "text": "the earlier admission-ticket request had failed",
+            "reason": "historical_only"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [
+      1
+    ],
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3292,
+  "retrieval_ns": 2262750,
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 706000
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 3838209
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 4006708
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2577334
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the museum-ticket ticket endpoint is available",
+      "category": "up"
+    },
+    {
+      "current_text": "the endpoint is not available",
+      "category": "down"
+    },
+    {
+      "current_text": "the endpoint is not unavailable",
+      "category": "up"
+    },
+    {
+      "current_text": "is available",
+      "category": "up"
+    },
+    {
+      "current_text": "the mobile-ticket endpoint accepted the current test ticket",
+      "category": "up"
+    },
+    {
+      "current_text": "the rental-index service is unavailable for my fresh submission",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T20:06:18.211070+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

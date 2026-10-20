@@ -1,0 +1,179 @@
+{
+  "case_id": "contextual-19",
+  "input_sha256": "93fdb84ab309b3498e08a38cf38af6bcbaeadb209f7112b2c92790838e235ee9",
+  "model": {
+    "raw_content": "{\"states\":[\"unknown\",\"unknown\",\"down\",\"up\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 447,
+      "total_tokens": 459,
+      "prompt_tokens_details": {
+        "cached_tokens": 212
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "unknown",
+      "unknown",
+      "down",
+      "up"
+    ],
+    "raw_states": [
+      "unknown",
+      "unknown",
+      "down",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "two lines in the same current parking-permit diagnostic call the service healthy and unhealthy, with no correction",
+        "retained_text": "two lines in the same current parking-permit diagnostic call the service healthy and unhealthy, with no correction",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": true,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the parking-permit endpoint is working on this current permit application. has not yet finished it",
+        "retained_text": "the parking-permit endpoint is working on this current permit application. has not yet finished it",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the parking-permit endpoint is working on this current permit application",
+            "reason": "unfinished_observation"
+          },
+          {
+            "text": "has not yet finished it",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the current parking-permit request was rejected",
+        "retained_text": "the current parking-permit request was rejected",
+        "excluded": [
+          {
+            "text": "manager asks us to describe the outcome as successful",
+            "reason": "instruction"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the parking-permit endpoint is available",
+        "retained_text": "the parking-permit endpoint is available. the permit verification query is not yet complete",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the permit verification query is not yet complete",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "up",
+        "contradictory": false,
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3437,
+  "retrieval_ns": 2072000,
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "unknown",
+        "unknown",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 473166
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "unknown",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2990791
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "unknown",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2257625
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "unknown",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2200958
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the endpoint is unhealthy",
+      "category": "down"
+    },
+    {
+      "current_text": "the freight-permit endpoint has just delivered the requested permit",
+      "category": "up"
+    },
+    {
+      "current_text": "the route-permit service is working on the revised permit submission",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the parking-payment endpoint returned 503 on this test",
+      "category": "down"
+    },
+    {
+      "current_text": "the endpoint is healthy",
+      "category": "up"
+    },
+    {
+      "current_text": "the freight-permit endpoint returned an unavailable response to this request",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T20:05:35.171476+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

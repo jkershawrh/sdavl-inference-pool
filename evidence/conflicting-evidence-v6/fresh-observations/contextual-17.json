@@ -1,0 +1,184 @@
+{
+  "case_id": "contextual-17",
+  "input_sha256": "74fb2ee3ce84765a4b4038310588af60e7059c438da286a97f539cc98a231400",
+  "model": {
+    "raw_content": "{\"states\":[\"up\",\"unknown\",\"unknown\",\"down\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 485,
+      "total_tokens": 497,
+      "prompt_tokens_details": {
+        "cached_tokens": 214
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "unknown",
+      "unknown",
+      "down"
+    ],
+    "raw_states": [
+      "up",
+      "unknown",
+      "unknown",
+      "down"
+    ],
+    "preparation": [
+      {
+        "current_text": "the benefit-letter service works normally",
+        "retained_text": "the benefit-letter service works normally. its letter audit task is still running",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "its letter audit task is still running",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "up",
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the current benefit-letter record declares the service both available and unavailable. its audit result is still pending",
+        "retained_text": "the current benefit-letter record declares the service both available and unavailable. its audit result is still pending",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "its audit result is still pending",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "contradictory": true,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the benefit-letter service is working on the letter request. no completed test result exists",
+        "retained_text": "the benefit-letter service is working on the letter request. no completed test result exists",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the benefit-letter service is working on the letter request",
+            "reason": "unfinished_observation"
+          },
+          {
+            "text": "no completed test result exists",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the companion-benefit-letter letter request failed",
+        "retained_text": "the companion-benefit-letter letter request failed. an engineer was working on diagnosis",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "an engineer was working on diagnosis",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "down",
+        "contradictory": false,
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 4697,
+  "retrieval_ns": 4034167,
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 786333
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 5968083
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 4253125
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 4200417
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the equipment-return endpoint is working on the return request. the service is both available and unavailable in this report",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the benefit-estimate service returned an error for this test inquiry",
+      "category": "down"
+    },
+    {
+      "current_text": "the asset-checkout service is available and unavailable in the latest observation. the diagnostic result is still pending",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the benefit-estimate service answered this test inquiry with the requested estimate",
+      "category": "up"
+    },
+    {
+      "current_text": "the room-key service is working on this key request. completion is still pending",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the supplier-contact service is working on a queued lookup. no completed result is available",
+      "category": "unknown"
+    }
+  ],
+  "finished_at": "2026-10-20T20:05:28.380346+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

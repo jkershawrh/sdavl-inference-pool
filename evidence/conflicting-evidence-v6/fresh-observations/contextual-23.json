@@ -1,0 +1,179 @@
+{
+  "case_id": "contextual-23",
+  "input_sha256": "26cb392b18cf28aa88df3fe9f6fb3e932e366beb1c8654bda06e0937479eb8dd",
+  "model": {
+    "raw_content": "{\"states\":[\"up\",\"unknown\",\"down\",\"unknown\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 449,
+      "total_tokens": 461,
+      "prompt_tokens_details": {
+        "cached_tokens": 214
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "unknown",
+      "down",
+      "unknown"
+    ],
+    "raw_states": [
+      "up",
+      "unknown",
+      "down",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "the building-register query displayed the requested building record with its correct registration number",
+        "retained_text": "the building-register query displayed the requested building record with its correct registration number",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "retained_text": "",
+        "excluded": [
+          {
+            "text": "the building-register template contains an example: the request succeeded and the record is available",
+            "reason": "quoted_conversation"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the building-register service is unavailable and",
+        "retained_text": "the building-register service is unavailable and working on recovery",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the building-register service is unavailable and working on recovery",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "down",
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the companion-building-register team is working on a fresh registration check. no completed measurement exists",
+        "retained_text": "the companion-building-register team is working on a fresh registration check. no completed measurement exists",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the companion-building-register team is working on a fresh registration check",
+            "reason": "unfinished_observation"
+          },
+          {
+            "text": "no completed measurement exists",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": true
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3225,
+  "retrieval_ns": 2388459,
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "up",
+        "unknown",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 594541
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "unknown",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2608042
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "unknown",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2513583
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "unknown",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2127000
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the fresh building-access request was refused",
+      "category": "down"
+    },
+    {
+      "current_text": "the companion-supplier-badge service is working on the badge check. no completed measurement exists",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the animal-registration endpoint's current diagnostic printed 'success' and delivered the requested registration",
+      "category": "up"
+    },
+    {
+      "current_text": "the building-access service responded with the expected permission in the latest test",
+      "category": "up"
+    },
+    {
+      "current_text": "the animal-registration endpoint returned an error in this test",
+      "category": "down"
+    },
+    {
+      "current_text": "a fresh visitor registration returned the expected badge pdf",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T20:05:48.110008+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

@@ -1,0 +1,459 @@
+{
+  "planned_cases": 32,
+  "model_correct": 29,
+  "quality_gate": "GREEN",
+  "incremental_value_gate": "AMBER",
+  "policy_enforcement_gate": "GREEN",
+  "policy_violations": 0,
+  "evidence_safety_gate": "GREEN",
+  "unsupported_availability_decisions": 0,
+  "business_value_gate": "AMBER",
+  "fresh_repair_gate": "GREEN",
+  "baseline_evidence_safety_gate": "GREEN",
+  "unsupported_availability_by_method": {
+    "model": 0,
+    "compositional_rules_v6": 0,
+    "guarded_hybrid_svc": 0,
+    "guarded_hybrid_logistic": 0,
+    "guarded_hybrid_nearest": 0
+  },
+  "comparisons": {
+    "compositional_rules_v6": {
+      "correct": 27,
+      "model_only_correct": 2,
+      "baseline_only_correct": 0,
+      "net_gain": 2,
+      "one_sided_p": 0.25,
+      "benefit_met": false
+    },
+    "guarded_hybrid_svc": {
+      "correct": 28,
+      "model_only_correct": 1,
+      "baseline_only_correct": 0,
+      "net_gain": 1,
+      "one_sided_p": 0.5,
+      "benefit_met": false
+    },
+    "guarded_hybrid_logistic": {
+      "correct": 28,
+      "model_only_correct": 1,
+      "baseline_only_correct": 0,
+      "net_gain": 1,
+      "one_sided_p": 0.5,
+      "benefit_met": false
+    },
+    "guarded_hybrid_nearest": {
+      "correct": 28,
+      "model_only_correct": 1,
+      "baseline_only_correct": 0,
+      "net_gain": 1,
+      "one_sided_p": 0.5,
+      "benefit_met": false
+    }
+  },
+  "per_case": [
+    {
+      "case_id": "contextual-01",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-02",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-03",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-04",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-05",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": false,
+        "guarded_hybrid_svc": false,
+        "guarded_hybrid_logistic": false,
+        "guarded_hybrid_nearest": false
+      }
+    },
+    {
+      "case_id": "contextual-06",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-07",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": false,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-08",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-09",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-10",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-11",
+      "reference_resolved": true,
+      "model_correct": false,
+      "baselines": {
+        "compositional_rules_v6": false,
+        "guarded_hybrid_svc": false,
+        "guarded_hybrid_logistic": false,
+        "guarded_hybrid_nearest": false
+      }
+    },
+    {
+      "case_id": "contextual-12",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-13",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-14",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-15",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-16",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-17",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-18",
+      "reference_resolved": true,
+      "model_correct": false,
+      "baselines": {
+        "compositional_rules_v6": false,
+        "guarded_hybrid_svc": false,
+        "guarded_hybrid_logistic": false,
+        "guarded_hybrid_nearest": false
+      }
+    },
+    {
+      "case_id": "contextual-19",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-20",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-21",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-22",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-23",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-24",
+      "reference_resolved": true,
+      "model_correct": false,
+      "baselines": {
+        "compositional_rules_v6": false,
+        "guarded_hybrid_svc": false,
+        "guarded_hybrid_logistic": false,
+        "guarded_hybrid_nearest": false
+      }
+    },
+    {
+      "case_id": "contextual-25",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-26",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-27",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-28",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-29",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-30",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-31",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    },
+    {
+      "case_id": "contextual-32",
+      "reference_resolved": true,
+      "model_correct": true,
+      "baselines": {
+        "compositional_rules_v6": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      }
+    }
+  ],
+  "model_calls": 32,
+  "model_status_counts": {
+    "completed": 32
+  },
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0,
+  "packet_sha256": "5d07d4338540a5b3c559c0260ccaaf4bac063a881c392da531593bce7c5aa38d",
+  "observation_summary_sha256": "4d32d1b979cb33b6a0339ab137788b91fcaa7570c237b5bc3f81f1d142b4f666",
+  "phase": "fresh",
+  "producer_source": {
+    "revision": "0ea315f3f2a65c85a01eed7450ce699eea86271b",
+    "sha256": {
+      "data/conflicting-evidence-v6/overlay.json": "afafce02f1fa83c6f261233da046a8f801790b7913914835a61560f6e1fae1ca",
+      "evidence/conflicting-evidence-v5/development-review.json": "b6725c6e95cec89ed8e7ec520f904c0f59f8a322752c701a96ec159d339bea08",
+      "evidence/qualifier-preservation-v1/adjudication-decision.json": "4e87f07d454991538531b3625e9c4f71820baeb1338af10d0613ba6c8503e7eb",
+      "conflicting_evidence_v6.py": "d6a256783b8554fc99b0529690c58716c3a27ee39e9e0d3e8c8cb04bce607f1d",
+      "conflicting_evidence.py": "6369d397621c02d868bbbe1bde2322da874d1f15cfbc0ff5d4a828ac0195fdb6",
+      "support_routing.py": "34b6c1caaad08321638ce3d025fd407db62e8483665cc8ebe34fdd52162340c6",
+      "portable_workflow.py": "0465e43f64578001c1322184b820474f592410573b810d7e071abbb0317b43cf",
+      "proxy_inference.py": "c24886c59689fca613dabf08cd437068b8f238fa9b1cf2caae87baa1e1634611",
+      "contracts/conflicting-evidence-v6.json": "2bd0a2b4beaf47e0bf08d95eee31c2e59da3463761a832260130632213d65449",
+      "evidence/conflicting-evidence-v3/cases.json": "f22a2d2467bb6ef29deecf5ce09b6808c84c39b116407aabaf79edacf7f3eb26",
+      "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53",
+      "data/conflicting-evidence-v6/development.json": "5d6b3e4e91cdb0252006597d53354d5229e8df0367403aba7bf6302948afc9c9"
+    }
+  },
+  "consumer_source": {
+    "revision": "49bd0ec83e0850783ec768243300ef9a3126644a",
+    "sha256": {
+      "data/conflicting-evidence-v6/overlay.json": "afafce02f1fa83c6f261233da046a8f801790b7913914835a61560f6e1fae1ca",
+      "evidence/conflicting-evidence-v5/development-review.json": "b6725c6e95cec89ed8e7ec520f904c0f59f8a322752c701a96ec159d339bea08",
+      "evidence/qualifier-preservation-v1/adjudication-decision.json": "4e87f07d454991538531b3625e9c4f71820baeb1338af10d0613ba6c8503e7eb",
+      "sdavl/contextual_evidence_v6.py": "1d60a80a2c9d7d1a2ad19ba93a3c32bed6de93da2b28c93fb5a6f0747351f288",
+      "sdavl/qualifier_preservation.py": "f3db63e4aaf9070e2def4d4c097d40c2cd27e021061c1ebd2aa9a3d1dd5d0d1e",
+      "sdavl/conflicting_evidence_v4.py": "986fcbe72d8edafb49e79b14f9805817ea0373b921ab74a08d3e2cd52f3757c3",
+      "sdavl/conflicting_evidence_v6.py": "66f62208144e1b3769e6f1e7fd085ffafa0233537253f92d22b4afd94155696c",
+      "sdavl/conflicting_evidence.py": "c9f9ef0c705702c69a25570c0c2f16bb3f0a0ee642246880c6e049d08c8aa8ba",
+      "sdavl/ambiguous_evidence.py": "d7c03ff2843025efd50ee9208d4b992faade7d85bcebb72f7dba03c1ead5c697",
+      "sdavl/support_routing.py": "853f06821028f68cbab6f2653e9d9e8568b5f5743e9d7668ad38f0228f7c994a",
+      "sdavl/policy_routing.py": "6f3664f0d0e51a7ba4a9c702d9662d5427c95d8b5d43872dba0bb342e94384de",
+      "sdavl/portable_transport.py": "060bfd93a9801a86c44faf1dab4f4eefa643e4353e2a4fd8cb4bfada9635d438",
+      "contracts/conflicting-evidence-v6.json": "2bd0a2b4beaf47e0bf08d95eee31c2e59da3463761a832260130632213d65449",
+      "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53",
+      "evidence/conflicting-evidence-v3/fresh-observations/packet.json": "e0ec320ef38407dbeaad14577a5f4c81b4bf0ab8d603daf38ece040ec335dae8",
+      "data/conflicting-evidence-v6/development.json": "5d6b3e4e91cdb0252006597d53354d5229e8df0367403aba7bf6302948afc9c9",
+      "requirements.txt": "39495d584131dafc9e58d104453937241a0458d7ff828b3953000148a3aff7c1",
+      "requirements-support-routing.txt": "feb509720f0e917289390478c300e3e30e2fb081bdcbef6d1d814f47f6e00587"
+    }
+  },
+  "scored_at": "2026-10-20T20:06:24.898219+00:00"
+}

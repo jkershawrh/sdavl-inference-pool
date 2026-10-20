@@ -1,0 +1,174 @@
+{
+  "case_id": "contextual-30",
+  "input_sha256": "bb5057c311e105a988b60f2b26de3f8cad1854b1db1b61ac9e5772e5bb71d142",
+  "model": {
+    "raw_content": "{\"states\":[\"unknown\",\"up\",\"down\",\"up\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 455,
+      "total_tokens": 467,
+      "prompt_tokens_details": {
+        "cached_tokens": 214
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "unknown",
+      "up",
+      "down",
+      "up"
+    ],
+    "raw_states": [
+      "unknown",
+      "up",
+      "down",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "the transcript-seal service is working on the sealing request. has no completed outcome",
+        "retained_text": "the transcript-seal service is working on the sealing request. has no completed outcome",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the transcript-seal service is working on the sealing request",
+            "reason": "unfinished_observation"
+          },
+          {
+            "text": "has no completed outcome",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the transcript-seal service is healthy",
+        "retained_text": "the transcript-seal service is healthy. the transcript sealing job is still pending",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the transcript sealing job is still pending",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "up",
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the transcript-seal response did not supply the required sealed transcript document",
+        "retained_text": "the transcript-seal response did not supply the required sealed transcript document",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the transcript-seal sealing operation succeeded and delivered the requested document",
+        "retained_text": "the transcript-seal sealing operation succeeded and delivered the requested document",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3197,
+  "retrieval_ns": 7315958,
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 917959
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 37077375
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 12583167
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 8579708
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the course-transcript endpoint is working on the transcript request. the result is not yet available",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the course-transcript download supplied the complete transcript requested in this check",
+      "category": "up"
+    },
+    {
+      "current_text": "the course-transcript download connection closed before delivering the required transcript file",
+      "category": "down"
+    },
+    {
+      "current_text": "the course-transcript service works normally",
+      "category": "up"
+    },
+    {
+      "current_text": "the manuscript-export service produced the requested document in the latest check",
+      "category": "up"
+    },
+    {
+      "current_text": "the service is not healthy",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T20:06:11.389086+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

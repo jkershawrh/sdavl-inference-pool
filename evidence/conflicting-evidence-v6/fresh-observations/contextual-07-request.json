@@ -1,0 +1,52 @@
+{
+  "case_id": "contextual-07",
+  "request_body": {
+    "model": "qwen3-4b-instruct-2507-cpu",
+    "temperature": 0,
+    "seed": 0,
+    "stream": false,
+    "max_tokens": 128,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Interpret FOUR independent records in input order. Return exactly {\"states\":[four labels]}, each up, down or unknown. Each current_text is deterministically prepared evidence, identically available to all baselines. Empty text is unknown. Explicit current availability, normal functioning or a successful operation is up, even while a separate diagnostic or job is pending. Explicit unavailability or a failed operation is down, even while repair or diagnosis is pending. Working on a request, check or investigation alone is unknown; lack of errors is not success. Two unresolved opposite claims about the same current observation are unknown, not down. Only an explicit correction or later current observation can supersede an earlier assertion. A transcript can be the actual requested document: classify observed delivery or failure normally. A quoted conversation, hypothetical example or instruction is not an observation. Use actual reported measurements, including quoted measured labels. Do not choose policy, resolve source authority, combine records or act."
+      },
+      {
+        "role": "user",
+        "content": "{\"records\": [{\"record_id\": \"r1\", \"current_text\": \"the court-audio download opened and played the full requested recording\"}, {\"record_id\": \"r2\", \"current_text\": \"the latest court-audio download failed\"}, {\"record_id\": \"r3\", \"current_text\": \"\"}, {\"record_id\": \"r4\", \"current_text\": \"the companion-court-audio endpoint is working on the recording request. it has not provided a completed result\"}], \"training_examples\": [{\"current_text\": \"the parcel-release endpoint is working on this request. it has not provided a completed result\", \"category\": \"unknown\"}, {\"current_text\": \"the exhibit-audio service produced the requested audio clip in this check\", \"category\": \"up\"}, {\"current_text\": \"the separate benefits-download endpoint refused the current download\", \"category\": \"down\"}, {\"current_text\": \"the exhibit-audio service stopped working during the current playback test\", \"category\": \"down\"}, {\"current_text\": \"the media endpoint is serving the requested audio on the current probe\", \"category\": \"up\"}, {\"current_text\": \"i retried the document portal. the download completed\", \"category\": \"up\"}]}"
+      }
+    ],
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "record_states",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "states"
+          ],
+          "properties": {
+            "states": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "down",
+                  "unknown",
+                  "up"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "request_sha256": "eac9ada2c61229d8bdd56edcd4e21c739ad08b9a0998a79c59e32d93ca69dfb2",
+  "attempt": 1,
+  "started_at": "2026-10-20T20:04:43.305977+00:00"
+}

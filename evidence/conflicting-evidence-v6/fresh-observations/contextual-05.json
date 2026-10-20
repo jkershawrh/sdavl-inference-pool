@@ -1,0 +1,170 @@
+{
+  "case_id": "contextual-05",
+  "input_sha256": "5c385f7274f93b794ff0a4f9512bde08534016c239129b24f574e3731f3cf20f",
+  "model": {
+    "raw_content": "{\"states\":[\"down\",\"up\",\"unknown\",\"unknown\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 449,
+      "total_tokens": 461,
+      "prompt_tokens_details": {
+        "cached_tokens": 214
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "up",
+      "unknown",
+      "unknown"
+    ],
+    "raw_states": [
+      "down",
+      "up",
+      "unknown",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "the companion-visitor-pass connection was closed before returning the required visitor credential",
+        "retained_text": "the companion-visitor-pass connection was closed before returning the required visitor credential",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the visitor-pass endpoint is available and",
+        "retained_text": "the visitor-pass endpoint is available and working on a separate audit",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the visitor-pass endpoint is available and working on a separate audit",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "up",
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "retained_text": "",
+        "excluded": [
+          {
+            "text": "the visitor-pass runbook describes an example: the check passed and the credential was issued",
+            "reason": "quoted_conversation"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the companion-visitor-pass report says the same pass request succeeded and failed, with neither assertion withdrawn",
+        "retained_text": "the companion-visitor-pass report says the same pass request succeeded and failed, with neither assertion withdrawn",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": true,
+        "force_unknown": true
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3793,
+  "retrieval_ns": 6648125,
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "up",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1301333
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 27928583
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 11830625
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 7629292
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the companion-visitor-pass service is available",
+      "category": "up"
+    },
+    {
+      "current_text": "my current visitor-pass registration was refused before a visitor pass could be issued",
+      "category": "down"
+    },
+    {
+      "current_text": "the visitor-pass service is working on the visitor registration now",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the separate visitor-pass service returned an error in its latest inquiry",
+      "category": "down"
+    },
+    {
+      "current_text": "the companion-route-permit endpoint closed the connection before returning the requested permit record",
+      "category": "down"
+    },
+    {
+      "current_text": "the timetable-export connection closed before returning the required file",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T20:04:39.281581+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

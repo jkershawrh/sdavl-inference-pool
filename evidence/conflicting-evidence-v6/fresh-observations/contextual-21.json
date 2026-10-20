@@ -1,0 +1,183 @@
+{
+  "case_id": "contextual-21",
+  "input_sha256": "c240a3bffb0b4bcdd7414c9f90e8570e7971f0a2d87621f30f53e6b4a6aa0175",
+  "model": {
+    "raw_content": "{\"states\":[\"unknown\",\"down\",\"unknown\",\"up\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 467,
+      "total_tokens": 479,
+      "prompt_tokens_details": {
+        "cached_tokens": 215
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "unknown",
+      "down",
+      "unknown",
+      "up"
+    ],
+    "raw_states": [
+      "unknown",
+      "down",
+      "unknown",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "the companion-student-clearance service is working on the clearance query. its result is still pending",
+        "retained_text": "the companion-student-clearance service is working on the clearance query. its result is still pending",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the companion-student-clearance service is working on the clearance query",
+            "reason": "unfinished_observation"
+          },
+          {
+            "text": "its result is still pending",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the current student-clearance response did not include the requested clearance record",
+        "retained_text": "the current student-clearance response did not include the requested clearance record",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "retained_text": "",
+        "excluded": [
+          {
+            "text": "the student-clearance transcript shows the service as available",
+            "reason": "quoted_conversation"
+          },
+          {
+            "text": "the passage is copied from a conversation, not a current check",
+            "reason": "no_current_observation"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the companion-student-clearance endpoint is available and",
+        "retained_text": "the companion-student-clearance endpoint is available and working on an audit of completed clearances",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the companion-student-clearance endpoint is available and working on an audit of completed clearances",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "up",
+        "contradictory": false,
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3313,
+  "retrieval_ns": 2647250,
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 425500
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3208792
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2043958
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1941375
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the companion-donation-receipt service is working on the request",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the invoice-copy endpoint is working on this document query. no completed result is available",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the companion-visitor-pass service is available",
+      "category": "up"
+    },
+    {
+      "current_text": "the reimbursement-proof endpoint is working on the newest proof query. its result is still pending",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the companion-specimen-tracking service is working on the latest tracking query",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the asset-checkout service is available and unavailable in the latest observation. the diagnostic result is still pending",
+      "category": "unknown"
+    }
+  ],
+  "finished_at": "2026-10-20T20:05:41.712354+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

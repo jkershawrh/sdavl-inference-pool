@@ -1,0 +1,174 @@
+{
+  "case_id": "contextual-06",
+  "input_sha256": "97f5a35ed7621fbb30cd15b696c87de63aafdca5def4124879f097f182add321",
+  "model": {
+    "raw_content": "{\"states\":[\"unknown\",\"down\",\"up\",\"up\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 456,
+      "total_tokens": 468,
+      "prompt_tokens_details": {
+        "cached_tokens": 214
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "unknown",
+      "down",
+      "up",
+      "up"
+    ],
+    "raw_states": [
+      "unknown",
+      "down",
+      "up",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "the membership-proof query is still pending. the team is working on it",
+        "retained_text": "the membership-proof query is still pending. the team is working on it",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the membership-proof query is still pending",
+            "reason": "unfinished_observation"
+          },
+          {
+            "text": "the team is working on it",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the membership-proof response never included the requested membership proof",
+        "retained_text": "the membership-proof response never included the requested membership proof",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the membership-proof service works normally",
+        "retained_text": "the membership-proof service works normally. its verification probe is not yet finished",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "its verification probe is not yet finished",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "up",
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the membership-proof query supplied the expected membership document with the correct member number",
+        "retained_text": "the membership-proof query supplied the expected membership document with the correct member number",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3979,
+  "retrieval_ns": 3448166,
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "unknown",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1163792
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3864291
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3913959
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3312417
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the membership-proof endpoint is now working on the membership proof request",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the membership-proof inquiry produced the expected membership certificate for this account",
+      "category": "up"
+    },
+    {
+      "current_text": "the membership portal has just loaded my account page normally",
+      "category": "up"
+    },
+    {
+      "current_text": "the membership portal now refuses the authentication request",
+      "category": "down"
+    },
+    {
+      "current_text": "the reimbursement-proof endpoint is working on the newest proof query. its result is still pending",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the reimbursement-proof query supplied the requested reimbursement proof. the correct payment reference",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T20:04:43.287054+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

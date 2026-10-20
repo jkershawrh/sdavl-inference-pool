@@ -1,0 +1,170 @@
+{
+  "case_id": "contextual-03",
+  "input_sha256": "09d23c4a63461b7051ecd99ec0ea15a90602d7b06536631302720780a526b75c",
+  "model": {
+    "raw_content": "{\"states\":[\"unknown\",\"down\",\"unknown\",\"up\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 461,
+      "total_tokens": 473,
+      "prompt_tokens_details": {
+        "cached_tokens": 213
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "unknown",
+      "down",
+      "unknown",
+      "up"
+    ],
+    "raw_states": [
+      "unknown",
+      "down",
+      "unknown",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "one current utility-rebate observation says the service is available. the same observation also says it is unavailable",
+        "retained_text": "one current utility-rebate observation says the service is available. the same observation also says it is unavailable",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": true,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the utility-rebate endpoint is unavailable",
+        "retained_text": "the utility-rebate endpoint is unavailable. the technician is working on a repair",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the technician is working on a repair",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "down",
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the utility-rebate service is working on the current rebate request without raising any error",
+        "retained_text": "the utility-rebate service is working on the current rebate request without raising any error",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the utility-rebate service is working on the current rebate request without raising any error",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the utility-rebate request completed. the rebate confirmation is visible in the account",
+        "retained_text": "the utility-rebate request completed. the rebate confirmation is visible in the account",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 4190,
+  "retrieval_ns": 7007000,
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2822167
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 29053000
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 9203417
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 15132542
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "a separate current observation confirms the service is available",
+      "category": "up"
+    },
+    {
+      "current_text": "is unavailable",
+      "category": "down"
+    },
+    {
+      "current_text": "the endpoint is not unavailable",
+      "category": "up"
+    },
+    {
+      "current_text": "current check: the service is unavailable",
+      "category": "down"
+    },
+    {
+      "current_text": "the asset-checkout service is available and unavailable in the latest observation. the diagnostic result is still pending",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the equipment-return endpoint is working on the return request. the service is both available and unavailable in this report",
+      "category": "unknown"
+    }
+  ],
+  "finished_at": "2026-10-20T20:04:31.263098+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

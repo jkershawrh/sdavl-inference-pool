@@ -1,0 +1,174 @@
+{
+  "case_id": "contextual-29",
+  "input_sha256": "c3e04afdb20693564a49245b91c6565b0d7780780be539e16491c1fcc8ee39ac",
+  "model": {
+    "raw_content": "{\"states\":[\"down\",\"unknown\",\"up\",\"unknown\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 441,
+      "total_tokens": 453,
+      "prompt_tokens_details": {
+        "cached_tokens": 215
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "unknown",
+      "up",
+      "unknown"
+    ],
+    "raw_states": [
+      "down",
+      "unknown",
+      "up",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "the companion-access-receipt operation was refused",
+        "retained_text": "the companion-access-receipt operation was refused. the service team was working on an investigation",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the service team was working on an investigation",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "down",
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "retained_text": "",
+        "excluded": [
+          {
+            "text": "the access-receipt runbook states that the receipt was issued",
+            "reason": "quoted_conversation"
+          },
+          {
+            "text": "nobody has checked the current service",
+            "reason": "no_current_observation"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the access-receipt operation completed. the requested receipt appeared in the user account",
+        "retained_text": "the access-receipt operation completed. the requested receipt appeared in the user account",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the current companion-access-receipt report calls the endpoint available and unreachable, without choosing one",
+        "retained_text": "the current companion-access-receipt report calls the endpoint available and unreachable, without choosing one",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": true,
+        "force_unknown": true
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3179,
+  "retrieval_ns": 5142834,
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1058291
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 10611167
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 7001334
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 6207416
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the companion-donation-receipt service is working on the request",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the endpoint is unreachable",
+      "category": "down"
+    },
+    {
+      "current_text": "the companion-dock-reservation booking was saved. the requested reservation confirmation appeared",
+      "category": "up"
+    },
+    {
+      "current_text": "the donation-receipt request delivered a receipt with the expected amount and transaction identifier",
+      "category": "up"
+    },
+    {
+      "current_text": "the donation-receipt endpoint disconnected before returning the required donation receipt",
+      "category": "down"
+    },
+    {
+      "current_text": "the endpoint is reachable",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T20:06:08.109480+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

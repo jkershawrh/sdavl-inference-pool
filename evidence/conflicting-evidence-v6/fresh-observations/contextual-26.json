@@ -1,0 +1,175 @@
+{
+  "case_id": "contextual-26",
+  "input_sha256": "f97bf72dd000bed9326e31a3dc13667a18305611792e694dc0251960c1d878a5",
+  "model": {
+    "raw_content": "{\"states\":[\"down\",\"up\",\"unknown\",\"up\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 446,
+      "total_tokens": 458,
+      "prompt_tokens_details": {
+        "cached_tokens": 215
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "up",
+      "unknown",
+      "up"
+    ],
+    "raw_states": [
+      "down",
+      "up",
+      "unknown",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "the current license-copy download connection ended before returning the required license copy file",
+        "retained_text": "the current license-copy download connection ended before returning the required license copy file",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the license-copy service is available",
+        "retained_text": "the license-copy service is available. the separate copy reconciliation probe is still queued",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the separate copy reconciliation probe is still queued",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "up",
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the license-copy operator is working on the copy investigation without returning any error",
+        "retained_text": "the license-copy operator is working on the copy investigation without returning any error",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the license-copy operator is working on the copy investigation without returning any error",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the endpoint is available now",
+        "retained_text": "the endpoint is available now",
+        "excluded": [
+          {
+            "text": "the license-copy endpoint was unavailable",
+            "reason": "superseded_within_record"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3160,
+  "retrieval_ns": 3590042,
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1141083
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 8005666
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 5374208
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3201958
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the export-license endpoint is no longer down and returned a valid license",
+      "category": "up"
+    },
+    {
+      "current_text": "the export-license endpoint is unavailable during the current request",
+      "category": "down"
+    },
+    {
+      "current_text": "the invoice-copy endpoint is working on this document query. no completed result is available",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the endpoint is not available",
+      "category": "down"
+    },
+    {
+      "current_text": "the parcel-release operator is working on the release investigation without reporting any error",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the timetable-export connection closed before returning the required file",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T20:05:57.846112+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

@@ -1,0 +1,174 @@
+{
+  "case_id": "contextual-02",
+  "input_sha256": "2429f3259607bd3eb1bedb26cb879fc54344ce51e576d36a63a9bec2d20c6371",
+  "model": {
+    "raw_content": "{\"states\":[\"up\",\"unknown\",\"up\",\"down\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 441,
+      "total_tokens": 453,
+      "prompt_tokens_details": {
+        "cached_tokens": 214
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "unknown",
+      "up",
+      "down"
+    ],
+    "raw_states": [
+      "up",
+      "unknown",
+      "up",
+      "down"
+    ],
+    "preparation": [
+      {
+        "current_text": "the service is available to users",
+        "retained_text": "while the hearing-transcript audit check remains pending. the service is available to users",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "while the hearing-transcript audit check remains pending",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "up",
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "retained_text": "",
+        "excluded": [
+          {
+            "text": "a transcript of a conversation about hearing-transcript says the endpoint is operational",
+            "reason": "quoted_conversation"
+          },
+          {
+            "text": "no current check accompanies it",
+            "reason": "no_current_observation"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the hearing-transcript download delivered the entire requested transcript, including its final page",
+        "retained_text": "the hearing-transcript download delivered the entire requested transcript, including its final page",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the hearing-transcript download terminated before producing the required hearing transcript file",
+        "retained_text": "the hearing-transcript download terminated before producing the required hearing transcript file",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3809,
+  "retrieval_ns": 10361666,
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "up",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1043625
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 19381083
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 16060792
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 26286166
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the course-transcript download connection closed before delivering the required transcript file",
+      "category": "down"
+    },
+    {
+      "current_text": "the course-transcript download supplied the complete transcript requested in this check",
+      "category": "up"
+    },
+    {
+      "current_text": "the course-transcript endpoint is working on the transcript request. the result is not yet available",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the course-transcript service works normally",
+      "category": "up"
+    },
+    {
+      "current_text": "is available to users now",
+      "category": "up"
+    },
+    {
+      "current_text": "the hearing-calendar service returned the requested listing in the operator test",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T20:04:26.985535+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

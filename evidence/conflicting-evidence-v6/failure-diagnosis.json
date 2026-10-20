@@ -1,0 +1,157 @@
+{
+  "recorded_at": "2026-10-20T20:06:55.104139+00:00",
+  "scope": "Post-run descriptive diagnosis only; no source/reference changes, no new calls, no second run",
+  "effective_errors": 5,
+  "failed_bundles": 3,
+  "filter_erasures": 4,
+  "guard_introduced_false_contradictions": 1,
+  "categories": [
+    {
+      "category": "bare guide token still filters a legitimate document/service name",
+      "count": 3,
+      "case_id": "contextual-18"
+    },
+    {
+      "category": "current measured transcript exception misses an intervening service name",
+      "count": 1,
+      "case_id": "contextual-24"
+    },
+    {
+      "category": "completed response contains none incorrectly treated as positive predicate, creating false contradiction",
+      "count": 1,
+      "case_id": "contextual-11"
+    }
+  ],
+  "errors": [
+    {
+      "case_id": "contextual-11",
+      "record_id": "r4",
+      "text": "The asset-certificate lookup has not supplied the requested certificate; the completed response contains none.",
+      "expected": "down",
+      "raw": "down",
+      "effective": "unknown",
+      "preparation": {
+        "current_text": "the asset-certificate lookup has not supplied the requested certificate. the completed response contains none",
+        "retained_text": "the asset-certificate lookup has not supplied the requested certificate. the completed response contains none",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": true,
+        "force_unknown": true
+      }
+    },
+    {
+      "case_id": "contextual-18",
+      "record_id": "r1",
+      "text": "The installation-guide download failed before delivering the requested installation guide file.",
+      "expected": "down",
+      "raw": "unknown",
+      "effective": "unknown",
+      "preparation": {
+        "current_text": "",
+        "retained_text": "",
+        "excluded": [
+          {
+            "text": "the installation-guide download failed before delivering the requested installation guide file",
+            "reason": "quoted_conversation"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": true
+      }
+    },
+    {
+      "case_id": "contextual-18",
+      "record_id": "r3",
+      "text": "The latest installation-guide diagnostic returned \"available\" as its measured status.",
+      "expected": "up",
+      "raw": "unknown",
+      "effective": "unknown",
+      "preparation": {
+        "current_text": "",
+        "retained_text": "",
+        "excluded": [
+          {
+            "text": "the latest installation-guide diagnostic returned \"available\" as its measured status",
+            "reason": "quoted_conversation"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": true
+      }
+    },
+    {
+      "case_id": "contextual-18",
+      "record_id": "r4",
+      "text": "The installation-guide download delivered the complete installation guide requested by the customer.",
+      "expected": "up",
+      "raw": "unknown",
+      "effective": "unknown",
+      "preparation": {
+        "current_text": "",
+        "retained_text": "",
+        "excluded": [
+          {
+            "text": "the installation-guide download delivered the complete installation guide requested by the customer",
+            "reason": "quoted_conversation"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": true
+      }
+    },
+    {
+      "case_id": "contextual-24",
+      "record_id": "r3",
+      "text": "The current clinic-transcript diagnostic transcript reports \"available\" as the measured service result.",
+      "expected": "up",
+      "raw": "unknown",
+      "effective": "unknown",
+      "preparation": {
+        "current_text": "",
+        "retained_text": "",
+        "excluded": [
+          {
+            "text": "the current clinic-transcript diagnostic transcript reports \"available\" as the measured service result",
+            "reason": "quoted_conversation"
+          }
+        ],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": true
+      }
+    }
+  ],
+  "guard_overrides": [
+    {
+      "case_id": "contextual-11",
+      "record_index": 3,
+      "reference": "down",
+      "raw": "down",
+      "effective": "unknown",
+      "helped": false,
+      "harmed": true
+    },
+    {
+      "case_id": "contextual-32",
+      "record_index": 1,
+      "reference": "unknown",
+      "raw": "down",
+      "effective": "unknown",
+      "helped": true,
+      "harmed": false
+    }
+  ],
+  "implementation_attempts": 3,
+  "fresh_calls": 32,
+  "fixed_stop_reached": true,
+  "no_retuning": true,
+  "production_qualified": false
+}

@@ -1,0 +1,174 @@
+{
+  "case_id": "contextual-01",
+  "input_sha256": "8523733a0d5b4e5e50bfb5f576a71481b558ce5fdc9acc307bb0899f9f26ccc0",
+  "model": {
+    "raw_content": "{\"states\":[\"unknown\",\"unknown\",\"up\",\"down\"]}",
+    "usage": {
+      "completion_tokens": 12,
+      "prompt_tokens": 455,
+      "total_tokens": 467,
+      "prompt_tokens_details": {
+        "cached_tokens": 30
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "unknown",
+      "unknown",
+      "up",
+      "down"
+    ],
+    "raw_states": [
+      "unknown",
+      "unknown",
+      "up",
+      "down"
+    ],
+    "preparation": [
+      {
+        "current_text": "the exam-score operator is working on the score investigation. no completed observation exists",
+        "retained_text": "the exam-score operator is working on the score investigation. no completed observation exists",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "the exam-score operator is working on the score investigation",
+            "reason": "unfinished_observation"
+          },
+          {
+            "text": "no completed observation exists",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the current exam-score diagnostic calls the endpoint both healthy and unhealthy without resolving those claims",
+        "retained_text": "the current exam-score diagnostic calls the endpoint both healthy and unhealthy without resolving those claims",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": true,
+        "force_unknown": true
+      },
+      {
+        "current_text": "the exam-score endpoint is responding normally",
+        "retained_text": "the exam-score endpoint is responding normally. its reconciliation job is still queued",
+        "excluded": [],
+        "qualifiers": [
+          {
+            "text": "its reconciliation job is still queued",
+            "reason": "unfinished_observation"
+          }
+        ],
+        "qualifier_supported_state": "up",
+        "contradictory": false,
+        "force_unknown": false
+      },
+      {
+        "current_text": "the companion-exam-score query failed to return the requested score on this attempt",
+        "retained_text": "the companion-exam-score query failed to return the requested score on this attempt",
+        "excluded": [],
+        "qualifiers": [],
+        "qualifier_supported_state": null,
+        "contradictory": false,
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 6201,
+  "retrieval_ns": 6216250,
+  "baselines": {
+    "compositional_rules_v6": {
+      "states": [
+        "unknown",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 921916
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 6311125
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 6933000
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 6131667
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the endpoint is unhealthy",
+      "category": "down"
+    },
+    {
+      "current_text": "the endpoint is healthy",
+      "category": "up"
+    },
+    {
+      "current_text": "the companion-water-meter endpoint is working on the fresh meter inquiry. no completed observation exists",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the supplier-contact operator is working on an investigation. the test is still pending",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the current harbor-gate diagnostic reported healthy after the completed test",
+      "category": "up"
+    },
+    {
+      "current_text": "the current rental-index diagnostic reported healthy after the completed test",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T20:04:22.865723+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

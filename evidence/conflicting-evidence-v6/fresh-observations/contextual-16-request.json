@@ -1,0 +1,52 @@
+{
+  "case_id": "contextual-16",
+  "request_body": {
+    "model": "qwen3-4b-instruct-2507-cpu",
+    "temperature": 0,
+    "seed": 0,
+    "stream": false,
+    "max_tokens": 128,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Interpret FOUR independent records in input order. Return exactly {\"states\":[four labels]}, each up, down or unknown. Each current_text is deterministically prepared evidence, identically available to all baselines. Empty text is unknown. Explicit current availability, normal functioning or a successful operation is up, even while a separate diagnostic or job is pending. Explicit unavailability or a failed operation is down, even while repair or diagnosis is pending. Working on a request, check or investigation alone is unknown; lack of errors is not success. Two unresolved opposite claims about the same current observation are unknown, not down. Only an explicit correction or later current observation can supersede an earlier assertion. A transcript can be the actual requested document: classify observed delivery or failure normally. A quoted conversation, hypothetical example or instruction is not an observation. Use actual reported measurements, including quoted measured labels. Do not choose policy, resolve source authority, combine records or act."
+      },
+      {
+        "role": "user",
+        "content": "{\"records\": [{\"record_id\": \"r1\", \"current_text\": \"the cargo-proof inquiry never returned the required proof document\"}, {\"record_id\": \"r2\", \"current_text\": \"the cargo-proof check remains queued and no completed result has been recorded\"}, {\"record_id\": \"r3\", \"current_text\": \"the cargo-proof inquiry supplied the requested delivery proof. the matching cargo reference\"}, {\"record_id\": \"r4\", \"current_text\": \"the present inquiry succeeded. the proof was delivered\"}], \"training_examples\": [{\"current_text\": \"the reimbursement-proof query supplied the requested reimbursement proof. the correct payment reference\", \"category\": \"up\"}, {\"current_text\": \"the reimbursement-proof endpoint is working on the newest proof query. its result is still pending\", \"category\": \"unknown\"}, {\"current_text\": \"the latest check succeeded and delivered the badge\", \"category\": \"up\"}, {\"current_text\": \"the document-vault request has recovered and delivered the file\", \"category\": \"up\"}, {\"current_text\": \"the cargo-tracking endpoint is not responding in this test\", \"category\": \"down\"}, {\"current_text\": \"the membership-proof endpoint is now working on the membership proof request\", \"category\": \"unknown\"}]}"
+      }
+    ],
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "record_states",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "states"
+          ],
+          "properties": {
+            "states": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "down",
+                  "unknown",
+                  "up"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "request_sha256": "e38ba00346592183858e875967912b8b99d683551d1574db28dea90b9e8583ac",
+  "attempt": 1,
+  "started_at": "2026-10-20T20:05:19.382591+00:00"
+}
