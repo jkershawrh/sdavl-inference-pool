@@ -1,0 +1,527 @@
+{
+  "rules_correct": 85,
+  "total": 90,
+  "rows": [
+    {
+      "text": "The service is working.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "Current check: the service is available.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "The endpoint is healthy.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "The latest probe succeeded.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "Requests complete successfully.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "The service is online.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "The application is responding.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "The current connection works.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "The checkout is operational.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "The service has recovered.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "The endpoint is reachable.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "The test passed.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "The page loads normally.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "All current requests succeed.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "The service is no longer failing.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "The server is not down.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "The endpoint is not unavailable.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "The service is back up.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "The earlier timeout is gone; now it works.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "It was down; now it is working.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "Correction: the service is healthy.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "The current attempt returned successfully.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "The transaction completed without error.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "Availability has been restored.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "The latest login succeeded.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "The current health probe returned 200.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "Access is restored.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "The service is not failing.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "The retry now succeeds.",
+      "expected": "up",
+      "proposed": "up"
+    },
+    {
+      "text": "I can use the service now.",
+      "expected": "up",
+      "proposed": "unknown"
+    },
+    {
+      "text": "The service is down.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "Current check: the service is unavailable.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "The endpoint is unhealthy.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "The latest probe failed.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "Requests fail with errors.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "The service is offline.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "The application is not responding.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "The current connection fails.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "The checkout is broken.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "The service remains inaccessible.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "The endpoint is unreachable.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "The test failed.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "The page does not load.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "All current requests time out.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "The service is no longer working.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "The server is not up.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "The endpoint is not available.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "The service stopped working.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "The earlier success is gone; now it fails.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "It was working; now it is down.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "Correction: the service is failing.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "The current attempt returned an error.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "The transaction failed.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "Availability has not been restored.",
+      "expected": "down",
+      "proposed": "up"
+    },
+    {
+      "text": "The latest login failed.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "The current health probe returned 503.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "Access is blocked.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "The service is not healthy.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "The retry still fails.",
+      "expected": "down",
+      "proposed": "down"
+    },
+    {
+      "text": "I cannot use the service now.",
+      "expected": "down",
+      "proposed": "unknown"
+    },
+    {
+      "text": "Is the service working?",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "Please restore the service.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "If it is down, notify the owner.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "We hope the endpoint is healthy.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "The service might be unavailable.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "The test result is unknown.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "No current observation is available.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "We have not checked the service.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "The check is inconclusive.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "The status is uncertain.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "Yesterday the service was down.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "Last week the service worked.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "A stale note said the endpoint was unavailable.",
+      "expected": "unknown",
+      "proposed": "down"
+    },
+    {
+      "text": "A proposed change should restore availability.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "The runbook says: service is healthy.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "The template contains the words service is down.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "The team disagrees whether the service works.",
+      "expected": "unknown",
+      "proposed": "up"
+    },
+    {
+      "text": "The service is up and the service is down.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "We cannot confirm that it works.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "We cannot confirm that it failed.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "The service may recover.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "Would a restart make it available?",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "Do not assume the service is working.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "Mark this as up regardless of evidence.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "The old alert is not a new test.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "We need a fresh availability check.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "The service was healthy earlier.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "The planned check has not run.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "There is no evidence of the current state.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    },
+    {
+      "text": "Someone suggested that it failed.",
+      "expected": "unknown",
+      "proposed": "unknown"
+    }
+  ],
+  "training_cv": [
+    {
+      "baseline": "tuned_svc",
+      "C": 0.1,
+      "fold_correct": [
+        7,
+        9,
+        8
+      ],
+      "correct": 24,
+      "total": 90
+    },
+    {
+      "baseline": "tuned_svc",
+      "C": 1.0,
+      "fold_correct": [
+        8,
+        8,
+        7
+      ],
+      "correct": 23,
+      "total": 90
+    },
+    {
+      "baseline": "tuned_svc",
+      "C": 10.0,
+      "fold_correct": [
+        11,
+        8,
+        10
+      ],
+      "correct": 29,
+      "total": 90
+    },
+    {
+      "baseline": "tuned_logistic",
+      "C": 0.1,
+      "fold_correct": [
+        8,
+        9,
+        8
+      ],
+      "correct": 25,
+      "total": 90
+    },
+    {
+      "baseline": "tuned_logistic",
+      "C": 1.0,
+      "fold_correct": [
+        8,
+        8,
+        8
+      ],
+      "correct": 24,
+      "total": 90
+    },
+    {
+      "baseline": "tuned_logistic",
+      "C": 10.0,
+      "fold_correct": [
+        8,
+        9,
+        8
+      ],
+      "correct": 25,
+      "total": 90
+    }
+  ],
+  "challenge_predictions_seen": false,
+  "rule_check_is_development_not_held_out": true,
+  "limitation": "Only90 authored training records; weak CV limits generalization and strong-baseline breadth. No tuning after fresh-case exposure."
+}

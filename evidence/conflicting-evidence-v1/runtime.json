@@ -1,0 +1,10 @@
+{
+  "recorded_at": "2026-10-20T16:23:48.389819+00:00",
+  "python": "3.9.6",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "scikit_learn": "1.6.1",
+  "reported_remote_identity_only": true,
+  "physical_hardware_attested": false,
+  "monetary_cost_measured": false
+}

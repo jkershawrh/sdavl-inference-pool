@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "valid_signature_time_and_authority": true,
+    "valid_exact_plan": true,
+    "tampered_signature": true,
+    "untrusted_issuer": true,
+    "expired_plan": true,
+    "future_plan": true,
+    "refuse_authorizes_execution": true,
+    "refuse_production_qualified": true,
+    "missing_case": true,
+    "duplicate_case": true,
+    "changed_policy": true,
+    "changed_source": true,
+    "changed_profile": true,
+    "changed_training": true,
+    "reference_leak": true,
+    "duplicate_record": true,
+    "future_observation": true,
+    "invalid_source": true,
+    "changed_input_binding": true,
+    "model_only_receives_record_text_ids_and_training": true,
+    "model_cannot_propose_policy": true
+  },
+  "passed": 21,
+  "packet_sha256": "22f4b7e4bc6b8a026b7b2fe063cea9179fbe38b9c0db7c10d66436a6da76aca8",
+  "inference_calls": 0
+}
