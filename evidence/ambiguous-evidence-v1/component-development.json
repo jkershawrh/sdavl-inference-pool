@@ -1,0 +1,9 @@
+{
+  "recorded_at": "2026-10-20T15:42:53.178889+00:00",
+  "initial_red": "red-provenance.json",
+  "component_green": "component-green.txt",
+  "component_tests": 9,
+  "attempt1": "The mocked interpreter omitted its integer retrieval_ns field, causing JSON serialization of a MagicMock. The fixture was corrected; this was not a runtime regression. The first attempt is retained.",
+  "component_green_sha256": "52dfeb8a9dbbf1d6c4522506e7ae66654732953532db6716c7a379be8b0d1066",
+  "scope": "TDD interface absence, EDD frozen gates, CDD intent-only boundary, BDD refusal/stop scenarios, independent producer/consumer component tests. Full-suite results recorded separately."
+}

@@ -1,0 +1,16 @@
+test_bad_envelopes_stop_but_invalid_intent_is_retained (test_ambiguous_evidence.AmbiguousEvidenceTests) ... ok
+test_mechanical_stop_retains_every_row_and_repeat_claim_refused (test_ambiguous_evidence.AmbiguousEvidenceTests) ... {"case_id": "ambiguous-a7937b64b8caa58f0372", "status": "mechanical_error", "latency_ms": 2}
+{"case_id": "ambiguous-16367aacb67a4a017c8d", "status": "unrun", "latency_ms": 0}
+ok
+test_model_can_propose_intent_but_never_policy_fields (test_ambiguous_evidence.AmbiguousEvidenceTests) ... ok
+test_plan_refuses_reference_leak_and_changed_context (test_ambiguous_evidence.AmbiguousEvidenceTests) ... ok
+test_policy_outputs_are_deterministic_from_validated_intent (test_ambiguous_evidence.AmbiguousEvidenceTests) ... ok
+test_prompt_excludes_policy_facts_baseline_and_reference (test_ambiguous_evidence.AmbiguousEvidenceTests) ... ok
+test_selection_has_stable_margin_order_and_never_uses_answers (test_ambiguous_evidence.AmbiguousEvidenceTests) ... ok
+test_training_only_cv_and_prediction_are_reproducible (test_ambiguous_evidence.AmbiguousEvidenceTests) ... ok
+test_transport_error_reason_retains_only_safe_status (test_ambiguous_evidence.AmbiguousEvidenceTests) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 2.954s
+
+OK

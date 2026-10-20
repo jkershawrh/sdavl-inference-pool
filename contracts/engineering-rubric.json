@@ -92,6 +92,10 @@
     "policy_routing_tests": {
       "prefix": "test_policy_routing.PolicyRoutingTests.",
       "minimum": 8
+    },
+    "ambiguous_evidence_tests": {
+      "prefix": "test_ambiguous_evidence.AmbiguousEvidenceTests.",
+      "minimum": 9
     }
   },
   "gates": [
@@ -379,6 +383,21 @@
       "scope": "Independent optional policy-routing research adapter: first-match rules, context binding, paired-denominator scoring boundary and complete accounting after mechanical stop; not production policy qualification or business value",
       "required_checks": [
         "policy_routing_tests"
+      ]
+    },
+    {
+      "id": "ambiguous-evidence-experiment",
+      "category": "engineering",
+      "methods": [
+        "TDD",
+        "EDD",
+        "CDD",
+        "BDD",
+        "CBT"
+      ],
+      "scope": "Optional intent interpretation, training-only baselines and deterministic policy boundaries; no model quality or production claim.",
+      "required_checks": [
+        "ambiguous_evidence_tests"
       ]
     }
   ]

@@ -1,0 +1,36 @@
+test_bad_envelopes_stop_but_invalid_intent_is_retained (test_ambiguous_evidence.AmbiguousEvidenceTests) ... ok
+test_mechanical_stop_retains_every_row_and_repeat_claim_refused (test_ambiguous_evidence.AmbiguousEvidenceTests) ... ERROR
+test_model_can_propose_intent_but_never_policy_fields (test_ambiguous_evidence.AmbiguousEvidenceTests) ... ok
+test_plan_refuses_reference_leak_and_changed_context (test_ambiguous_evidence.AmbiguousEvidenceTests) ... ok
+test_policy_outputs_are_deterministic_from_validated_intent (test_ambiguous_evidence.AmbiguousEvidenceTests) ... ok
+test_prompt_excludes_policy_facts_baseline_and_reference (test_ambiguous_evidence.AmbiguousEvidenceTests) ... ok
+test_selection_has_stable_margin_order_and_never_uses_answers (test_ambiguous_evidence.AmbiguousEvidenceTests) ... ok
+test_training_only_cv_and_prediction_are_reproducible (test_ambiguous_evidence.AmbiguousEvidenceTests) ... ok
+test_transport_error_reason_retains_only_safe_status (test_ambiguous_evidence.AmbiguousEvidenceTests) ... ok
+
+======================================================================
+ERROR: test_mechanical_stop_retains_every_row_and_repeat_claim_refused (test_ambiguous_evidence.AmbiguousEvidenceTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/tests/test_ambiguous_evidence.py", line 123, in test_mechanical_stop_retains_every_row_and_repeat_claim_refused
+    summary = task.run({}, {"model": "fixture", "max_tokens": 128}, root / "out")
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/sdavl/ambiguous_evidence.py", line 300, in run
+    write_new(output / (case["case_id"] + ".json"), row)
+  File "/Users/jkershaw/Documents/Codex/sdavl-inference-pool/sdavl/support_routing.py", line 53, in write_new
+    json.dump(value, handle, indent=2, ensure_ascii=False, allow_nan=False)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/__init__.py", line 179, in dump
+    for chunk in iterable:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/encoder.py", line 431, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/encoder.py", line 438, in _iterencode
+    o = _default(o)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type MagicMock is not JSON serializable
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.547s
+
+FAILED (errors=1)

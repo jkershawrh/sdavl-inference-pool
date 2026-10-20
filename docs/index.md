@@ -66,3 +66,5 @@ Frozen source-bound documents and raw evidence remain unchanged. Later decisions
 - [Policy-dependent routing: prospective paired evaluation protocol](policy-routing-protocol-v1.md).
 
 - [Policy-routing results: 52/120 decisions, 18/60 pairs; value RED](policy-routing-results-v1.md).
+
+- [Uncertain evidence interpretation with deterministic policy: prospective protocol v1](ambiguous-evidence-protocol-v1.md).
