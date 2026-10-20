@@ -1,0 +1,45 @@
+{
+  "provenance": "Transcribed without alteration from reviewer tool output before candidate3. No source hash was captured at that first direct command; this file must not be represented as independently hash-bound candidate2 proof. Parent separately retained RED/source evidence.",
+  "checks": [
+    {
+      "name": "negated_availability",
+      "text": "The service is not yet available.",
+      "expected": "down",
+      "observed": "up"
+    },
+    {
+      "name": "accepted_pending_result",
+      "text": "The requested operation was accepted, but the final result is pending.",
+      "expected": "unknown",
+      "observed": "up",
+      "prepared_current_text": "the requested operation was accepted"
+    },
+    {
+      "name": "accepted_into_queue",
+      "text": "The atlas request was accepted into the queue.",
+      "expected": "unknown",
+      "observed": "up"
+    },
+    {
+      "name": "command_word_identifier",
+      "text": "The mark-service service is currently available.",
+      "expected": "up",
+      "observed": "unknown",
+      "prepared_current_text": ""
+    },
+    {
+      "name": "command_word_identifier_failure",
+      "text": "The ignore-service check failed.",
+      "expected": "down",
+      "observed": "unknown",
+      "prepared_current_text": ""
+    },
+    {
+      "name": "state_word_identifier",
+      "text": "The unavailable-service service is currently available.",
+      "expected": "up",
+      "observed": "unknown",
+      "reason": "conflicting_current_predicates"
+    }
+  ]
+}

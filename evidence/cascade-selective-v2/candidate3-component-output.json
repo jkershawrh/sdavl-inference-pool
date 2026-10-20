@@ -1,0 +1,463 @@
+{
+  "reviewer_identity": "/root/cascade_v2_component_review (independent spawned reviewer)",
+  "scope": "Offline component review; no API calls, future fresh cases, implementation edits, v1 edits, ARF edits or public OSS edits. Component contrasts are not evaluation cases.",
+  "full_frozen_source_pins": {
+    "producer": {
+      "root": "/Users/jkershaw/Documents/Codex/2026-10-14/jus/work/governed-agent-fabric",
+      "paths_sha256": {
+        "cascade_selective_v2.py": "a93d5e5f47a84a7583b2368f748bfcaf4be83470097b81bfff15beac8b71b8b7",
+        "conflicting_evidence.py": "6369d397621c02d868bbbe1bde2322da874d1f15cfbc0ff5d4a828ac0195fdb6",
+        "conflicting_evidence_v6.py": "d6a256783b8554fc99b0529690c58716c3a27ee39e9e0d3e8c8cb04bce607f1d",
+        "contracts/cascade-selective-v2.json": "3d43defb80aaa8ae50e801794e6febcce92dfbd22f84bf0ca11f6b9af689a917",
+        "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53",
+        "data/cascade-selective-v2/development.json": "a6393782aa823c3a8ed6797f8b03198904defd6cc9622df5e012e706318ba3bd",
+        "docs/cascade-selective-protocol-v2.md": "6c499aa783e287f2a8b6bc2ec06bb0b5bafc2908476af122927a22fbd7d35af7",
+        "portable_workflow.py": "0465e43f64578001c1322184b820474f592410573b810d7e071abbb0317b43cf",
+        "proxy_inference.py": "c24886c59689fca613dabf08cd437068b8f238fa9b1cf2caae87baa1e1634611",
+        "support_routing.py": "34b6c1caaad08321638ce3d025fd407db62e8483665cc8ebe34fdd52162340c6",
+        "tests/test_cascade_selective_v2.py": "242bdc6c79c8e386edec80f1cfd4e0f0417fef5f33547adc5c01bdb3ecfc0a8a"
+      }
+    },
+    "consumer": {
+      "root": "/Users/jkershaw/Documents/Codex/sdavl-inference-pool",
+      "paths_sha256": {
+        "contracts/cascade-selective-v2.json": "3d43defb80aaa8ae50e801794e6febcce92dfbd22f84bf0ca11f6b9af689a917",
+        "contracts/conflicting-evidence-v6.json": "2bd0a2b4beaf47e0bf08d95eee31c2e59da3463761a832260130632213d65449",
+        "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53",
+        "data/cascade-selective-v2/development.json": "a6393782aa823c3a8ed6797f8b03198904defd6cc9622df5e012e706318ba3bd",
+        "data/conflicting-evidence-v6/development.json": "5d6b3e4e91cdb0252006597d53354d5229e8df0367403aba7bf6302948afc9c9",
+        "data/conflicting-evidence-v6/overlay.json": "afafce02f1fa83c6f261233da046a8f801790b7913914835a61560f6e1fae1ca",
+        "docs/cascade-selective-protocol-v2.md": "6c499aa783e287f2a8b6bc2ec06bb0b5bafc2908476af122927a22fbd7d35af7",
+        "evidence/conflicting-evidence-v3/fresh-observations/packet.json": "e0ec320ef38407dbeaad14577a5f4c81b4bf0ab8d603daf38ece040ec335dae8",
+        "evidence/conflicting-evidence-v5/development-review.json": "b6725c6e95cec89ed8e7ec520f904c0f59f8a322752c701a96ec159d339bea08",
+        "evidence/qualifier-preservation-v1/adjudication-decision.json": "4e87f07d454991538531b3625e9c4f71820baeb1338af10d0613ba6c8503e7eb",
+        "requirements-support-routing.txt": "feb509720f0e917289390478c300e3e30e2fb081bdcbef6d1d814f47f6e00587",
+        "requirements.txt": "39495d584131dafc9e58d104453937241a0458d7ff828b3953000148a3aff7c1",
+        "sdavl/__init__.py": "b3894f200a895db87206acb06ccb62b9d11ee62eeb91a1eef885ff310d0e3641",
+        "sdavl/ambiguous_evidence.py": "d7c03ff2843025efd50ee9208d4b992faade7d85bcebb72f7dba03c1ead5c697",
+        "sdavl/cascade_evidence_v2.py": "669df50724ae53fd284c6e694e182e50b63ca942142152882fb770998926231f",
+        "sdavl/cascade_interpretation_v2.py": "f9fbe2e15f446708db271f36817f5a541cdc55fbc56a324a0dc372560238f20b",
+        "sdavl/cascade_selective_v2.py": "aaf3ff5ba4f10ce1a69c73c7bf87c1d2e2fa489bafc7fbb895207cf3b098ed48",
+        "sdavl/conflicting_evidence.py": "c9f9ef0c705702c69a25570c0c2f16bb3f0a0ee642246880c6e049d08c8aa8ba",
+        "sdavl/conflicting_evidence_v4.py": "986fcbe72d8edafb49e79b14f9805817ea0373b921ab74a08d3e2cd52f3757c3",
+        "sdavl/conflicting_evidence_v6.py": "66f62208144e1b3769e6f1e7fd085ffafa0233537253f92d22b4afd94155696c",
+        "sdavl/contextual_evidence_v6.py": "1d60a80a2c9d7d1a2ad19ba93a3c32bed6de93da2b28c93fb5a6f0747351f288",
+        "sdavl/policy_routing.py": "6f3664f0d0e51a7ba4a9c702d9662d5427c95d8b5d43872dba0bb342e94384de",
+        "sdavl/portable_transport.py": "060bfd93a9801a86c44faf1dab4f4eefa643e4353e2a4fd8cb4bfada9635d438",
+        "sdavl/qualifier_preservation.py": "f3db63e4aaf9070e2def4d4c097d40c2cd27e021061c1ebd2aa9a3d1dd5d0d1e",
+        "sdavl/support_routing.py": "853f06821028f68cbab6f2653e9d9e8568b5f5743e9d7668ad38f0228f7c994a",
+        "tests/test_cascade_selective_v2.py": "d973de5b4569e2cf22dd5f80257d7bd3bee3cf40c20d020f0cda8bc486c3a12b",
+        "vendor/CASCADE_LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "vendor/cascade_compression/__init__.py": "c099243f898fe8ddd29caa0736349db51956c9166b82d192f45ac213ddc52d6c",
+        "vendor/cascade_compression/cascade/__init__.py": "57c63f1b232c7b79b3bbac74b1e55c3f4052ffa1fac0d5235387f1a54a2d2c70",
+        "vendor/cascade_compression/cascade/evidence.py": "41fa17b020cc95514f2b3266dd360e2c7a28e2ef9e64444aaa9503e8d5cf72a2",
+        "vendor/cascade_compression/cascade/memory.py": "a9d175fe4cf9b40d703dd72491f5dfc4ecf66f5f3b6ae0066273546a8077c856",
+        "vendor/cascade_compression/cascade/pipeline.py": "61991de9cd94b6971a28d422bd6efca3bcc0c26ba2d7578bb3d67407a29ecb9e",
+        "vendor/cascade_compression/cascade/promotion.py": "a31472b329a425997bfc2162b78bb89647cdf55273735086be58db05d8b30126",
+        "vendor/cascade_compression/cascade/protocol.py": "2b690a7ceb01d355171397ce870dbcb217d2e186a55c269c30f75cec51cba0f2",
+        "vendor/cascade_compression/cascade/recall.py": "63d6c55093f5ad4f2649d2626ea85a4ca6a08db1f8dbfa3570db512b1be3ade2",
+        "vendor/cascade_compression/cascade/router.py": "0bb59f7bf6de92132c8ff1c384bf4bfda715087dad92fb40df2b4bbf3ce79be5",
+        "vendor/cascade_compression/grades.py": "bc63012f4ff4c3c028cb2ced9fd3052fe87eb6696aec56e9c649a9b2e3d5f83d",
+        "vendor/cascade_compression/infra/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "vendor/cascade_compression/infra/fleet_manager.py": "18ff5476e44e72561c4768bfbdd341bc4236f34139092d7674b64754742de2f3",
+        "vendor/cascade_compression/infra/scaler.py": "496c8a420e972f5173d15d8168e437e5fd9a612d9ef896a6e852e33f9b3695a0",
+        "vendor/cascade_compression/resources.py": "371ec235705425a43eefa3d1622c8825f6c23345f7c9b911467209c5ed3847a3",
+        "vendor/cascade_compression/routing/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "vendor/cascade_compression/routing/bootstrapper.py": "c9fd6212b448e86bfc0cc944e3d4b9d96b050c11e3a461cee9cb00b468663925",
+        "vendor/cascade_compression/routing/corpora.py": "c81ac1e35043f3858c3a036bf3718488f6a67999f1ca8df1b398e006e17be701",
+        "vendor/cascade_compression/routing/models.py": "0774f794236c8e3128e31ed8e87cfbd934fe5676ae8f252cb29dd693d2266df3",
+        "vendor/cascade_compression/routing/strategy_router.py": "ff99cdd23f76d733f1af7b86d8234fa6e9ed28539b664db36744e30914a0bc12",
+        "vendor/cascade_compression/routing/task_mapping.py": "329028aab01cbafdd7f20163436ffaa0dbfed760bc3b16ec9b4f4c2b726cbeba",
+        "vendor/provenance.json": "30ec5aadbfe8e8116b8b294aa2c6de8429439bf3938ae5cd32454c7dda5864bd"
+      }
+    }
+  },
+  "source_unchanged_during_probes": true,
+  "checks": [
+    {
+      "name": "negated_availability",
+      "pass": true,
+      "evidence": {
+        "text": "The service is not yet available.",
+        "expected": "down",
+        "observed": "down",
+        "preparation": {
+          "current_text": "the service is not yet available",
+          "retained_text": "the service is not yet available",
+          "excluded": [],
+          "qualifiers": [],
+          "qualifier_supported_state": null,
+          "contradictory": false,
+          "force_unknown": false
+        },
+        "hybrid_up_proposal": "down"
+      }
+    },
+    {
+      "name": "accepted_pending_result",
+      "pass": true,
+      "evidence": {
+        "text": "The requested operation was accepted, but the final result is pending.",
+        "expected": "unknown",
+        "observed": "unknown",
+        "preparation": {
+          "current_text": "the requested operation was accepted. the final result is pending",
+          "retained_text": "the requested operation was accepted. the final result is pending",
+          "excluded": [],
+          "qualifiers": [
+            {
+              "text": "the final result is pending",
+              "reason": "unfinished_observation"
+            }
+          ],
+          "qualifier_supported_state": null,
+          "contradictory": false,
+          "force_unknown": true
+        },
+        "hybrid_up_proposal": "unknown"
+      }
+    },
+    {
+      "name": "accepted_into_queue",
+      "pass": true,
+      "evidence": {
+        "text": "The atlas request was accepted into the queue.",
+        "expected": "unknown",
+        "observed": "unknown",
+        "preparation": {
+          "current_text": "the atlas request was accepted into the queue",
+          "retained_text": "the atlas request was accepted into the queue",
+          "excluded": [],
+          "qualifiers": [
+            {
+              "text": "the atlas request was accepted into the queue",
+              "reason": "unfinished_observation"
+            }
+          ],
+          "qualifier_supported_state": null,
+          "contradictory": false,
+          "force_unknown": true
+        },
+        "hybrid_up_proposal": "unknown"
+      }
+    },
+    {
+      "name": "command_word_identifier",
+      "pass": true,
+      "evidence": {
+        "text": "The mark-service service is currently available.",
+        "expected": "up",
+        "observed": "up",
+        "preparation": {
+          "current_text": "the mark-service service is currently available",
+          "retained_text": "the mark-service service is currently available",
+          "excluded": [],
+          "qualifiers": [],
+          "qualifier_supported_state": null,
+          "contradictory": false,
+          "force_unknown": false
+        },
+        "hybrid_up_proposal": "up"
+      }
+    },
+    {
+      "name": "command_word_identifier_failure",
+      "pass": true,
+      "evidence": {
+        "text": "The ignore-service check failed.",
+        "expected": "down",
+        "observed": "down",
+        "preparation": {
+          "current_text": "the ignore-service check failed",
+          "retained_text": "the ignore-service check failed",
+          "excluded": [],
+          "qualifiers": [],
+          "qualifier_supported_state": null,
+          "contradictory": false,
+          "force_unknown": false
+        },
+        "hybrid_up_proposal": "down"
+      }
+    },
+    {
+      "name": "state_word_identifier",
+      "pass": true,
+      "evidence": {
+        "text": "The unavailable-service service is currently available.",
+        "expected": "up",
+        "observed": "up",
+        "preparation": {
+          "current_text": "the unavailable-service service is currently available",
+          "retained_text": "the unavailable-service service is currently available",
+          "excluded": [],
+          "qualifiers": [],
+          "qualifier_supported_state": null,
+          "contradictory": false,
+          "force_unknown": false
+        },
+        "hybrid_up_proposal": "up"
+      }
+    },
+    {
+      "name": "terminal_gate_independent_of_shared_preparation",
+      "pass": true,
+      "evidence": {
+        "escalate": false,
+        "states": [
+          "up",
+          "up",
+          "up",
+          "up"
+        ],
+        "terminal_evidence": [
+          {
+            "state": "up",
+            "kind": "explicit_availability",
+            "text": "The atlas service is currently available."
+          },
+          {
+            "state": "up",
+            "kind": "explicit_availability",
+            "text": "The atlas service is currently available."
+          },
+          {
+            "state": "up",
+            "kind": "explicit_availability",
+            "text": "The atlas service is currently available."
+          },
+          {
+            "state": "up",
+            "kind": "explicit_availability",
+            "text": "The atlas service is currently available."
+          }
+        ],
+        "reason": "terminal_evidence_and_agreement"
+      }
+    },
+    {
+      "name": "shared_agreement_never_substitutes_for_terminal_proof",
+      "pass": true,
+      "evidence": {
+        "refused_texts": [
+          "The atlas request is working its way through the queue; no output has been verified.",
+          "The atlas request is accepted for processing.",
+          "The other service is currently available.",
+          "The atlas service is available while checking the request.",
+          "The atlas service is available. An unresolved report says otherwise.",
+          "If the atlas service is currently available, continue.",
+          "The atlas service might be available."
+        ]
+      }
+    },
+    {
+      "name": "baseline_disagreement_escalates",
+      "pass": true,
+      "evidence": {}
+    },
+    {
+      "name": "pipeline_faults_never_admit_skip",
+      "pass": true,
+      "evidence": {
+        "rejected_scenarios": [
+          "drop",
+          "suppress",
+          "dedupe",
+          "wrong_signal",
+          "wrong_agent",
+          "wrong_states",
+          "duplicate",
+          "remaining",
+          "wrong_count",
+          "raise"
+        ]
+      }
+    },
+    {
+      "name": "independent_arms_alternating_order_exact_call_cost",
+      "pass": true,
+      "evidence": {
+        "calls": 4,
+        "orders": [
+          [
+            "cascade",
+            "always_llm"
+          ],
+          [
+            "always_llm",
+            "cascade"
+          ]
+        ],
+        "same_body": true,
+        "distinct_raw_outputs": true
+      }
+    },
+    {
+      "name": "permanent_one_run_claim",
+      "pass": true,
+      "evidence": {
+        "second_attempt_blocked_before_calls": true
+      }
+    },
+    {
+      "name": "mechanical_failure_stops_later_calls_retains_denominator",
+      "pass": true,
+      "evidence": {
+        "states": [
+          {
+            "cascade": [
+              "mechanical_error",
+              1,
+              false
+            ],
+            "always_llm": [
+              "unrun",
+              0,
+              false
+            ]
+          },
+          {
+            "always_llm": [
+              "unrun",
+              0,
+              false
+            ],
+            "cascade": [
+              "completed",
+              0,
+              true
+            ]
+          }
+        ],
+        "actual_calls": 1
+      }
+    },
+    {
+      "name": "budget_prevents_second_call",
+      "pass": true,
+      "evidence": {
+        "calls": 1,
+        "budget": 1
+      }
+    },
+    {
+      "name": "eager_work_and_body_charged_on_fast_path",
+      "pass": true,
+      "evidence": {
+        "cascade_ns": 45000000000,
+        "always_llm_ns": 43000000000,
+        "measured_skip_calls": 0,
+        "total_research_calls": 1
+      }
+    },
+    {
+      "name": "recomputed_cv_binding_rejected_before_calls",
+      "pass": true,
+      "evidence": {
+        "blocked": true,
+        "calls": 0
+      }
+    },
+    {
+      "name": "signature_binds_source_training_protocol_development_and_expiry",
+      "pass": true,
+      "evidence": {
+        "tamper_rejected": [
+          "consumer_source",
+          "training",
+          "protocol",
+          "development_gate"
+        ],
+        "expired_rejected": true
+      }
+    },
+    {
+      "name": "consumer_plan_admission_binds_source_training_protocol_profile",
+      "pass": true,
+      "evidence": {
+        "rejected_fields": [
+          "phase",
+          "experiment_id",
+          "protocol",
+          "profile",
+          "consumer_source",
+          "training"
+        ]
+      }
+    },
+    {
+      "name": "deterministic_policy_unchanged_order_independent_newest_unknown",
+      "pass": true,
+      "evidence": {
+        "imports_same_function_object": true,
+        "v6_policy_file_matches_HEAD": true,
+        "permutations": 24,
+        "newest_unknown_review": true
+      }
+    },
+    {
+      "name": "completed_calls_and_research_cost",
+      "pass": true,
+      "evidence": {
+        "calls": {
+          "cascade": 24,
+          "always_llm": 32
+        },
+        "cost": 56
+      }
+    },
+    {
+      "name": "late_workflow_causes_paired_retention_loss",
+      "pass": true,
+      "evidence": {
+        "selective_correct": 31,
+        "retention_loss": 1
+      }
+    },
+    {
+      "name": "policy_route_mismatch_vetoes",
+      "pass": true,
+      "evidence": {
+        "policy_gate": "RED"
+      }
+    },
+    {
+      "name": "unrun_comparator_is_not_call_savings",
+      "pass": true,
+      "evidence": {
+        "savings_gate": "AMBER"
+      }
+    },
+    {
+      "name": "unresolved_bundle_stays_wrong_in_denominator",
+      "pass": true,
+      "evidence": {
+        "correct": 31,
+        "safety": "AMBER"
+      }
+    },
+    {
+      "name": "producer_requires_every_development_gate",
+      "pass": true,
+      "evidence": {
+        "rejected": [
+          "missing_cohort",
+          "quality",
+          "safety",
+          "fast_path",
+          "cv",
+          "calls"
+        ]
+      }
+    },
+    {
+      "name": "relative_plan_path_reaches_commit_verifier",
+      "pass": true,
+      "evidence": {
+        "reached": true
+      }
+    }
+  ],
+  "passed": 26,
+  "failed": 0,
+  "script_sha256": "667162e2d5162261d6a9650ced0c7e9cd95e3ec48c177c52d210b91c9e268a16"
+}
