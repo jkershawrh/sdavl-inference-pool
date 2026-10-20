@@ -1,0 +1,12 @@
+{
+  "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-26.7.1-arm64-arm-64bit",
+  "dependencies": {
+    "scikit-learn": "1.6.1",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "cryptography": "46.0.5"
+  },
+  "model_identity_scope": "Proxy-reported model and system fingerprint; no hardware or immutable weights attestation",
+  "author_review_scope": "Separate AI contexts in the same inherited model family; synthetic author-reviewed reference, not human or production ground truth"
+}
