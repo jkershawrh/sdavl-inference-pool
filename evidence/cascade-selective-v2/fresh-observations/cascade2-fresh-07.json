@@ -1,0 +1,274 @@
+{
+  "case_id": "cascade2-fresh-07",
+  "input_sha256": "595a00bb60eab08bc2c3f6edb695cffbd6f115579743d5935b598bffaf8c410c",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "up",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 287583
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2361834
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2091583
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2146750
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the service is operational",
+      "category": "up"
+    },
+    {
+      "current_text": "the current request completed successfully",
+      "category": "up"
+    },
+    {
+      "current_text": "the checkout is operational",
+      "category": "up"
+    },
+    {
+      "current_text": "the residence-card endpoint is unavailable",
+      "category": "down"
+    },
+    {
+      "current_text": "a current export request has completed successfully",
+      "category": "up"
+    },
+    {
+      "current_text": "the locker-access service is operational",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": false,
+    "states": [
+      "up",
+      "up",
+      "down",
+      "up"
+    ],
+    "terminal_evidence": [
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The route-card operation completed successfully."
+      },
+      {
+        "state": "up",
+        "kind": "explicit_availability",
+        "text": "The route-card endpoint is healthy."
+      },
+      {
+        "state": "down",
+        "kind": "terminal_outcome",
+        "text": "The latest route-card-companion probe timed out."
+      },
+      {
+        "state": "up",
+        "kind": "explicit_availability",
+        "text": "The current route-card service is operational."
+      }
+    ],
+    "reason": "terminal_evidence_and_agreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 1,
+      "escalated_count": 0,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [],
+      "decisions": [
+        {
+          "signal_id": "8840feed-acac-55ed-9e3a-07c74cf6f2bb",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "classify",
+          "states": [
+            "up",
+            "up",
+            "down",
+            "up"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": false,
+    "states": [
+      "up",
+      "up",
+      "down",
+      "up"
+    ],
+    "terminal_evidence": [
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The route-card operation completed successfully."
+      },
+      {
+        "state": "up",
+        "kind": "explicit_availability",
+        "text": "The route-card endpoint is healthy."
+      },
+      {
+        "state": "down",
+        "kind": "terminal_outcome",
+        "text": "The latest route-card-companion probe timed out."
+      },
+      {
+        "state": "up",
+        "kind": "explicit_availability",
+        "text": "The current route-card service is operational."
+      }
+    ],
+    "reason": "terminal_evidence_and_agreement"
+  },
+  "baseline_ns": 7480583,
+  "retrieval_ns": 1546292,
+  "gate_ns": 1115708,
+  "body_ns": 237166,
+  "arms": {
+    "cascade": {
+      "result": {
+        "status": "completed",
+        "states": [
+          "up",
+          "up",
+          "down",
+          "up"
+        ],
+        "origin": "deterministic",
+        "routes": {
+          "operations": "available",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 0,
+      "latency_ns": 20300457,
+      "skipped_by_gate": true
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"up\", \"up\", \"down\", \"up\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 464,
+          "total_tokens": 480,
+          "prompt_tokens_details": {
+            "cached_tokens": 279
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "up",
+          "down",
+          "up"
+        ],
+        "raw_states": [
+          "up",
+          "up",
+          "down",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the route-card operation completed successfully",
+            "retained_text": "the route-card operation completed successfully",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the route-card endpoint is healthy",
+            "retained_text": "the route-card endpoint is healthy",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the latest route-card-companion probe timed out",
+            "retained_text": "the latest route-card-companion probe timed out",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current route-card service is operational",
+            "retained_text": "the current route-card service is operational",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "available",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 2709723667,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 2728274041
+}

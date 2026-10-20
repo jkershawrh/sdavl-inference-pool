@@ -1,0 +1,274 @@
+{
+  "case_id": "cascade2-fresh-04",
+  "input_sha256": "14f929e84252dd9853fe2b1e34fb0d5572eda94bf06dd024ff6fd0e7d83172ea",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 525833
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 3960167
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 3130708
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 3125875
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the equipment-return endpoint is offline in this fresh return test",
+      "category": "down"
+    },
+    {
+      "current_text": "the current request completed successfully",
+      "category": "up"
+    },
+    {
+      "current_text": "the endpoint is unhealthy",
+      "category": "down"
+    },
+    {
+      "current_text": "a current export request has completed successfully",
+      "category": "up"
+    },
+    {
+      "current_text": "the current attempt returned successfully",
+      "category": "up"
+    },
+    {
+      "current_text": "the returns endpoint is offline in this check",
+      "category": "down"
+    }
+  ],
+  "selection": {
+    "escalate": false,
+    "states": [
+      "down",
+      "up",
+      "down",
+      "up"
+    ],
+    "terminal_evidence": [
+      {
+        "state": "down",
+        "kind": "explicit_availability",
+        "text": "The book-return endpoint is offline."
+      },
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The book-return-companion operation completed successfully."
+      },
+      {
+        "state": "down",
+        "kind": "explicit_availability",
+        "text": "The current book-return service is unhealthy."
+      },
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The latest book-return query succeeded."
+      }
+    ],
+    "reason": "terminal_evidence_and_agreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 1,
+      "escalated_count": 0,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [],
+      "decisions": [
+        {
+          "signal_id": "5860ff10-9a08-51c3-806b-9bcfee1e3241",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "classify",
+          "states": [
+            "down",
+            "up",
+            "down",
+            "up"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": false,
+    "states": [
+      "down",
+      "up",
+      "down",
+      "up"
+    ],
+    "terminal_evidence": [
+      {
+        "state": "down",
+        "kind": "explicit_availability",
+        "text": "The book-return endpoint is offline."
+      },
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The book-return-companion operation completed successfully."
+      },
+      {
+        "state": "down",
+        "kind": "explicit_availability",
+        "text": "The current book-return service is unhealthy."
+      },
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The latest book-return query succeeded."
+      }
+    ],
+    "reason": "terminal_evidence_and_agreement"
+  },
+  "baseline_ns": 11727500,
+  "retrieval_ns": 2107708,
+  "gate_ns": 1669875,
+  "body_ns": 339958,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"down\", \"up\", \"down\", \"up\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 471,
+          "total_tokens": 487,
+          "prompt_tokens_details": {
+            "cached_tokens": 271
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "up",
+          "down",
+          "up"
+        ],
+        "raw_states": [
+          "down",
+          "up",
+          "down",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the book-return endpoint is offline",
+            "retained_text": "the book-return endpoint is offline",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the book-return-companion operation completed successfully",
+            "retained_text": "the book-return-companion operation completed successfully",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current book-return service is unhealthy",
+            "retained_text": "the current book-return service is unhealthy",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the latest book-return query succeeded",
+            "retained_text": "the latest book-return query succeeded",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "unavailable",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3109403082,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "status": "completed",
+        "states": [
+          "down",
+          "up",
+          "down",
+          "up"
+        ],
+        "origin": "deterministic",
+        "routes": {
+          "operations": "unavailable",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 0,
+      "latency_ns": 31311916,
+      "skipped_by_gate": true
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 3138341458
+}

@@ -1,0 +1,317 @@
+{
+  "case_id": "cascade2-fresh-25",
+  "input_sha256": "89a43663aba2e7aee70a8ba1ec2178f59856b7b5c40378958fdf760ac0c8686d",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2356417
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "review"
+      },
+      "latency_ns": 6136250
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "review"
+      },
+      "latency_ns": 4210750
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3847500
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the current query succeeded and returned the attendance list",
+      "category": "up"
+    },
+    {
+      "current_text": "the latest delivery-slot request has delivered the expected list of times",
+      "category": "up"
+    },
+    {
+      "current_text": "the workshop-attendance inquiry returned the complete attendance list requested for this workshop",
+      "category": "up"
+    },
+    {
+      "current_text": "the permit-drawing-alternate reply included the complete requested drawing with the correct sheet count",
+      "category": "up"
+    },
+    {
+      "current_text": "the membership-proof response never included the requested membership proof",
+      "category": "down"
+    },
+    {
+      "current_text": "the enrollment api has just delivered the requested class list",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "b071f7ba-f2ad-5f56-b4ab-4734b243b8c7"
+      ],
+      "decisions": [
+        {
+          "signal_id": "b071f7ba-f2ad-5f56-b4ab-4734b243b8c7",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "escalate",
+          "states": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement"
+  },
+  "baseline_ns": 18588917,
+  "retrieval_ns": 3499500,
+  "gate_ns": 2077459,
+  "body_ns": 692791,
+  "arms": {
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\":[\"down\",\"unknown\",\"up\",\"up\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 517,
+          "total_tokens": 529,
+          "prompt_tokens_details": {
+            "cached_tokens": 279
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "unknown",
+          "up",
+          "up"
+        ],
+        "raw_states": [
+          "down",
+          "unknown",
+          "up",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the attendee-list reply never included the requested attendee list",
+            "retained_text": "the attendee-list reply never included the requested attendee list",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "the attendee-list team has started an investigation",
+                "reason": "record_qualifier_veto"
+              },
+              {
+                "text": "no current state has been established",
+                "reason": "no_current_observation"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the attendee-list reply included every requested attendee. the expected contact fields",
+            "retained_text": "the attendee-list reply included every requested attendee. the expected contact fields",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the attendee-list-companion requester opened the delivered list and found every requested attendee in it",
+            "retained_text": "the attendee-list-companion requester opened the delivered list and found every requested attendee in it",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "available",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3064088834,
+      "skipped_by_gate": false
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"down\",\"unknown\",\"up\",\"up\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 517,
+          "total_tokens": 529,
+          "prompt_tokens_details": {
+            "cached_tokens": 516
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "unknown",
+          "up",
+          "up"
+        ],
+        "raw_states": [
+          "down",
+          "unknown",
+          "up",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the attendee-list reply never included the requested attendee list",
+            "retained_text": "the attendee-list reply never included the requested attendee list",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "the attendee-list team has started an investigation",
+                "reason": "record_qualifier_veto"
+              },
+              {
+                "text": "no current state has been established",
+                "reason": "no_current_observation"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the attendee-list reply included every requested attendee. the expected contact fields",
+            "retained_text": "the attendee-list reply included every requested attendee. the expected contact fields",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the attendee-list-companion requester opened the delivered list and found every requested attendee in it",
+            "retained_text": "the attendee-list-companion requester opened the delivered list and found every requested attendee in it",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "available",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1146513707,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 4206463500
+}

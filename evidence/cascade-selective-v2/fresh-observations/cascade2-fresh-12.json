@@ -1,0 +1,274 @@
+{
+  "case_id": "cascade2-fresh-12",
+  "input_sha256": "b149a1f0780ab464ebd88ba16085a838630a819afcb51d7140239a1e95583a70",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 703167
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 4703416
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 3330583
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 2701208
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the ferry-space reservation request was refused without producing the required booking record",
+      "category": "down"
+    },
+    {
+      "current_text": "the endpoint is unhealthy",
+      "category": "down"
+    },
+    {
+      "current_text": "the ferry-space reservation was saved. the requested confirmation appeared",
+      "category": "up"
+    },
+    {
+      "current_text": "the service is offline",
+      "category": "down"
+    },
+    {
+      "current_text": "the ferry-space operator is checking the request. no success or failure has been established",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the endpoint is healthy",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": false,
+    "states": [
+      "down",
+      "down",
+      "up",
+      "down"
+    ],
+    "terminal_evidence": [
+      {
+        "state": "down",
+        "kind": "terminal_outcome",
+        "text": "The study-space-companion operation was refused."
+      },
+      {
+        "state": "down",
+        "kind": "explicit_availability",
+        "text": "The study-space endpoint is offline."
+      },
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The latest study-space query succeeded."
+      },
+      {
+        "state": "down",
+        "kind": "explicit_availability",
+        "text": "The current study-space service is unhealthy."
+      }
+    ],
+    "reason": "terminal_evidence_and_agreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 1,
+      "escalated_count": 0,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [],
+      "decisions": [
+        {
+          "signal_id": "adb049c2-a0e1-5325-b473-831447ff9f09",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "classify",
+          "states": [
+            "down",
+            "down",
+            "up",
+            "down"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": false,
+    "states": [
+      "down",
+      "down",
+      "up",
+      "down"
+    ],
+    "terminal_evidence": [
+      {
+        "state": "down",
+        "kind": "terminal_outcome",
+        "text": "The study-space-companion operation was refused."
+      },
+      {
+        "state": "down",
+        "kind": "explicit_availability",
+        "text": "The study-space endpoint is offline."
+      },
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The latest study-space query succeeded."
+      },
+      {
+        "state": "down",
+        "kind": "explicit_availability",
+        "text": "The current study-space service is unhealthy."
+      }
+    ],
+    "reason": "terminal_evidence_and_agreement"
+  },
+  "baseline_ns": 12765334,
+  "retrieval_ns": 2557333,
+  "gate_ns": 2016625,
+  "body_ns": 364125,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"down\",\"down\",\"up\",\"down\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 483,
+          "total_tokens": 495,
+          "prompt_tokens_details": {
+            "cached_tokens": 271
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "down",
+          "up",
+          "down"
+        ],
+        "raw_states": [
+          "down",
+          "down",
+          "up",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the study-space-companion operation was refused",
+            "retained_text": "the study-space-companion operation was refused",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the study-space endpoint is offline",
+            "retained_text": "the study-space endpoint is offline",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the latest study-space query succeeded",
+            "retained_text": "the latest study-space query succeeded",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current study-space service is unhealthy",
+            "retained_text": "the current study-space service is unhealthy",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "unavailable",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 2770284791,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "status": "completed",
+        "states": [
+          "down",
+          "down",
+          "up",
+          "down"
+        ],
+        "origin": "deterministic",
+        "routes": {
+          "operations": "unavailable",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 0,
+      "latency_ns": 36861417,
+      "skipped_by_gate": true
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 2804267583
+}

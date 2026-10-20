@@ -1,0 +1,299 @@
+{
+  "case_id": "cascade2-fresh-27",
+  "input_sha256": "1e76deff1b7734441036c67a7bac1648adf46133fe65404f9a822010fb5b19b8",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1580667
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 5204375
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 4320625
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 3898042
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the current admission-ticket request did not produce the expected ticket confirmation",
+      "category": "down"
+    },
+    {
+      "current_text": "the museum-ticket ticket endpoint is available",
+      "category": "up"
+    },
+    {
+      "current_text": "the current request completed successfully",
+      "category": "up"
+    },
+    {
+      "current_text": "the latest museum-ticket ticket request timed out",
+      "category": "down"
+    },
+    {
+      "current_text": "the ev-charge reply contained no receipt at all, so this attempt did not fulfill the requested operation",
+      "category": "down"
+    },
+    {
+      "current_text": "the admission-ticket service is available",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "7fed73af-d372-5665-899a-1cf60fcbb6e4"
+      ],
+      "decisions": [
+        {
+          "signal_id": "7fed73af-d372-5665-899a-1cf60fcbb6e4",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "escalate",
+          "states": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement"
+  },
+  "baseline_ns": 17767501,
+  "retrieval_ns": 3577416,
+  "gate_ns": 1802417,
+  "body_ns": 718833,
+  "arms": {
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\": [\"unknown\", \"down\", \"down\", \"up\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 520,
+          "total_tokens": 536,
+          "prompt_tokens_details": {
+            "cached_tokens": 271
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "down",
+          "down",
+          "up"
+        ],
+        "raw_states": [
+          "unknown",
+          "down",
+          "down",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the bus-ticket request was admitted for processing and no completed ticket result is available",
+            "retained_text": "the bus-ticket request was admitted for processing and no completed ticket result is available",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the bus-ticket reply contained no ticket, and this completed attempt failed to fulfill the request",
+            "retained_text": "the bus-ticket reply contained no ticket, and this completed attempt failed to fulfill the request",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the bus-ticket-companion endpoint is offline. recovery work is in progress",
+            "retained_text": "the bus-ticket-companion endpoint is offline. recovery work is in progress",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the bus-ticket transaction finished successfully. the requested ticket confirmation appeared",
+            "retained_text": "the bus-ticket transaction finished successfully. the requested ticket confirmation appeared",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3448816667,
+      "skipped_by_gate": false
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"unknown\", \"down\", \"down\", \"up\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 520,
+          "total_tokens": 536,
+          "prompt_tokens_details": {
+            "cached_tokens": 519
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "down",
+          "down",
+          "up"
+        ],
+        "raw_states": [
+          "unknown",
+          "down",
+          "down",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the bus-ticket request was admitted for processing and no completed ticket result is available",
+            "retained_text": "the bus-ticket request was admitted for processing and no completed ticket result is available",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the bus-ticket reply contained no ticket, and this completed attempt failed to fulfill the request",
+            "retained_text": "the bus-ticket reply contained no ticket, and this completed attempt failed to fulfill the request",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the bus-ticket-companion endpoint is offline. recovery work is in progress",
+            "retained_text": "the bus-ticket-companion endpoint is offline. recovery work is in progress",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the bus-ticket transaction finished successfully. the requested ticket confirmation appeared",
+            "retained_text": "the bus-ticket transaction finished successfully. the requested ticket confirmation appeared",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1266895707,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 4711458083
+}

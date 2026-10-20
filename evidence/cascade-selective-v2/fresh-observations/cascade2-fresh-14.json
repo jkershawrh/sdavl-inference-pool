@@ -1,0 +1,337 @@
+{
+  "case_id": "cascade2-fresh-14",
+  "input_sha256": "ada3aa5572a02bb2a5ef88a7f5c93bcf5595c795dae3e5d796caff028e281859",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 928000
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 4857125
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1800791
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1739958
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the access-receipt operation completed. the requested receipt appeared in the user account",
+      "category": "up"
+    },
+    {
+      "current_text": "the current pension-receipt query failed and no receipt was produced",
+      "category": "down"
+    },
+    {
+      "current_text": "the current request completed successfully",
+      "category": "up"
+    },
+    {
+      "current_text": "never produced the required receipt",
+      "category": "down"
+    },
+    {
+      "current_text": "the pension-receipt service is working on this receipt query. no completed result is available",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the grant-receipt test is still pending",
+      "category": "unknown"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "526fbdd0-ed75-5e58-94ed-4829157279ee"
+      ],
+      "decisions": [
+        {
+          "signal_id": "526fbdd0-ed75-5e58-94ed-4829157279ee",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "escalate",
+          "states": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement"
+  },
+  "baseline_ns": 11002708,
+  "retrieval_ns": 1881250,
+  "gate_ns": 1068959,
+  "body_ns": 328917,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"unknown\",\"up\",\"down\",\"unknown\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 500,
+          "total_tokens": 512,
+          "prompt_tokens_details": {
+            "cached_tokens": 279
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "up",
+          "down",
+          "unknown"
+        ],
+        "raw_states": [
+          "unknown",
+          "up",
+          "down",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "the lab-pack operation was accepted. its final result is still pending",
+            "retained_text": "the lab-pack operation was accepted. its final result is still pending",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "its final result is still pending",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the lab-pack request was accepted and then completed successfully with the correct packing receipt",
+            "retained_text": "the lab-pack request was accepted and then completed successfully with the correct packing receipt",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "failed before producing the required packing receipt",
+            "retained_text": "the lab-pack request was accepted for processing. failed before producing the required packing receipt",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the lab-pack request was accepted for processing",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "down",
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "yesterday the lab-pack-companion endpoint was unavailable",
+                "reason": "historical_only"
+              },
+              {
+                "text": "no current observation is available",
+                "reason": "no_current_observation"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 2787558334,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\": [\"unknown\", \"up\", \"down\", \"unknown\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 500,
+          "total_tokens": 516,
+          "prompt_tokens_details": {
+            "cached_tokens": 499
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "up",
+          "down",
+          "unknown"
+        ],
+        "raw_states": [
+          "unknown",
+          "up",
+          "down",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "the lab-pack operation was accepted. its final result is still pending",
+            "retained_text": "the lab-pack operation was accepted. its final result is still pending",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "its final result is still pending",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the lab-pack request was accepted and then completed successfully with the correct packing receipt",
+            "retained_text": "the lab-pack request was accepted and then completed successfully with the correct packing receipt",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "failed before producing the required packing receipt",
+            "retained_text": "the lab-pack request was accepted for processing. failed before producing the required packing receipt",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the lab-pack request was accepted for processing",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "down",
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "yesterday the lab-pack-companion endpoint was unavailable",
+                "reason": "historical_only"
+              },
+              {
+                "text": "no current observation is available",
+                "reason": "no_current_observation"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1247592792,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 4032995042
+}

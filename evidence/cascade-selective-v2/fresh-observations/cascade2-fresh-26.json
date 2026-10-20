@@ -1,0 +1,313 @@
+{
+  "case_id": "cascade2-fresh-26",
+  "input_sha256": "f6da3702380bbfa5fa66034336198ee6e2805970abc402f762a8525a7927184f",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1361083
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 7054125
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 4208125
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 4101375
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the latest room-key request was denied by the endpoint and no key was issued",
+      "category": "down"
+    },
+    {
+      "current_text": "the current credential-print print operation finished and delivered the requested credential",
+      "category": "up"
+    },
+    {
+      "current_text": "the room-key service is working on this key request. completion is still pending",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the companion-visitor-pass connection was closed before returning the required visitor credential",
+      "category": "down"
+    },
+    {
+      "current_text": "the room-key endpoint is healthy. the current key request succeeded",
+      "category": "up"
+    },
+    {
+      "current_text": "the credential-print request could not complete because the endpoint refused it",
+      "category": "down"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "d989acc4-7990-5b24-9b6a-cab6ca7819e1"
+      ],
+      "decisions": [
+        {
+          "signal_id": "d989acc4-7990-5b24-9b6a-cab6ca7819e1",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "escalate",
+          "states": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement"
+  },
+  "baseline_ns": 19464333,
+  "retrieval_ns": 3565875,
+  "gate_ns": 1155459,
+  "body_ns": 718250,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"up\",\"down\",\"unknown\",\"down\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 542,
+          "total_tokens": 554,
+          "prompt_tokens_details": {
+            "cached_tokens": 279
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "unknown",
+          "unknown",
+          "down"
+        ],
+        "raw_states": [
+          "up",
+          "down",
+          "unknown",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the studio-key reply supplied the required access credential with the correct studio number",
+            "retained_text": "the studio-key reply supplied the required access credential with the correct studio number",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current studio-key diagnostic reports the same request passed and failed, with no retraction",
+            "retained_text": "the current studio-key diagnostic reports the same request passed and failed, with no retraction",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the studio-key service is working on this key request without a completed outcome",
+            "retained_text": "the studio-key service is working on this key request without a completed outcome",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the studio-key service is working on this key request without a completed outcome",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the studio-key endpoint rejected the key request before a credential was issued",
+            "retained_text": "the studio-key endpoint rejected the key request before a credential was issued",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [
+          1
+        ],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3401869959,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\":[\"up\",\"down\",\"unknown\",\"down\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 542,
+          "total_tokens": 554,
+          "prompt_tokens_details": {
+            "cached_tokens": 541
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "unknown",
+          "unknown",
+          "down"
+        ],
+        "raw_states": [
+          "up",
+          "down",
+          "unknown",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the studio-key reply supplied the required access credential with the correct studio number",
+            "retained_text": "the studio-key reply supplied the required access credential with the correct studio number",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current studio-key diagnostic reports the same request passed and failed, with no retraction",
+            "retained_text": "the current studio-key diagnostic reports the same request passed and failed, with no retraction",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the studio-key service is working on this key request without a completed outcome",
+            "retained_text": "the studio-key service is working on this key request without a completed outcome",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the studio-key service is working on this key request without a completed outcome",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the studio-key endpoint rejected the key request before a credential was issued",
+            "retained_text": "the studio-key endpoint rejected the key request before a credential was issued",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [
+          1
+        ],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1006656875,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 4404290000
+}

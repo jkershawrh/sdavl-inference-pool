@@ -1,0 +1,274 @@
+{
+  "case_id": "cascade2-fresh-11",
+  "input_sha256": "df4bdc36cadf264c4557949a46da90d78bf85cf2ed467ce2606f5a3a72f40ac0",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 465833
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 3783709
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 2506625
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 2057208
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the parking-credit service is working on the current credit request",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the service is operational",
+      "category": "up"
+    },
+    {
+      "current_text": "the parking-credit credit request was refused on this attempt",
+      "category": "down"
+    },
+    {
+      "current_text": "the recycling-credit request succeeded. the correct credit confirmation appeared",
+      "category": "up"
+    },
+    {
+      "current_text": "the latest water-meter check succeeded",
+      "category": "up"
+    },
+    {
+      "current_text": "the current water-license report says the endpoint is operational. it also says that same endpoint is offline at the same time",
+      "category": "unknown"
+    }
+  ],
+  "selection": {
+    "escalate": false,
+    "states": [
+      "up",
+      "down",
+      "up",
+      "up"
+    ],
+    "terminal_evidence": [
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The water-credit operation completed successfully."
+      },
+      {
+        "state": "down",
+        "kind": "explicit_availability",
+        "text": "The water-credit endpoint is offline."
+      },
+      {
+        "state": "up",
+        "kind": "explicit_availability",
+        "text": "The current water-credit service is operational."
+      },
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The latest water-credit-companion query succeeded."
+      }
+    ],
+    "reason": "terminal_evidence_and_agreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 1,
+      "escalated_count": 0,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [],
+      "decisions": [
+        {
+          "signal_id": "1ffc2245-9749-574e-ac44-a2827f93adf2",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "classify",
+          "states": [
+            "up",
+            "down",
+            "up",
+            "up"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": false,
+    "states": [
+      "up",
+      "down",
+      "up",
+      "up"
+    ],
+    "terminal_evidence": [
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The water-credit operation completed successfully."
+      },
+      {
+        "state": "down",
+        "kind": "explicit_availability",
+        "text": "The water-credit endpoint is offline."
+      },
+      {
+        "state": "up",
+        "kind": "explicit_availability",
+        "text": "The current water-credit service is operational."
+      },
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The latest water-credit-companion query succeeded."
+      }
+    ],
+    "reason": "terminal_evidence_and_agreement"
+  },
+  "baseline_ns": 9688708,
+  "retrieval_ns": 2114125,
+  "gate_ns": 1681250,
+  "body_ns": 375167,
+  "arms": {
+    "cascade": {
+      "result": {
+        "status": "completed",
+        "states": [
+          "up",
+          "down",
+          "up",
+          "up"
+        ],
+        "origin": "deterministic",
+        "routes": {
+          "operations": "review",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 0,
+      "latency_ns": 22539209,
+      "skipped_by_gate": true
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"up\", \"down\", \"up\", \"up\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 503,
+          "total_tokens": 519,
+          "prompt_tokens_details": {
+            "cached_tokens": 271
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "down",
+          "up",
+          "up"
+        ],
+        "raw_states": [
+          "up",
+          "down",
+          "up",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the water-credit operation completed successfully",
+            "retained_text": "the water-credit operation completed successfully",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the water-credit endpoint is offline",
+            "retained_text": "the water-credit endpoint is offline",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current water-credit service is operational",
+            "retained_text": "the current water-credit service is operational",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the latest water-credit-companion query succeeded",
+            "retained_text": "the latest water-credit-companion query succeeded",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3392727084,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 3412855291
+}

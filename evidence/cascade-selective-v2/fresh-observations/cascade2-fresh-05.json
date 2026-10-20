@@ -1,0 +1,274 @@
+{
+  "case_id": "cascade2-fresh-05",
+  "input_sha256": "6260e508cc283ce8c5c2c962c5ef712e70b9044f4d27c8c1d1d30c2c8a2f4f13",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 285542
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2968958
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1665834
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2142458
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the service is operational",
+      "category": "up"
+    },
+    {
+      "current_text": "the companion-access-receipt operation was refused",
+      "category": "down"
+    },
+    {
+      "current_text": "the checkout is operational",
+      "category": "up"
+    },
+    {
+      "current_text": "the current dock-reservation report says the endpoint is operational and offline at the same time",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the endpoint is healthy",
+      "category": "up"
+    },
+    {
+      "current_text": "the harbor-gate service is currently operational in this check",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": false,
+    "states": [
+      "up",
+      "down",
+      "down",
+      "up"
+    ],
+    "terminal_evidence": [
+      {
+        "state": "up",
+        "kind": "explicit_availability",
+        "text": "The current mark-request-companion service is operational."
+      },
+      {
+        "state": "down",
+        "kind": "terminal_outcome",
+        "text": "The mark-request operation was refused."
+      },
+      {
+        "state": "down",
+        "kind": "terminal_outcome",
+        "text": "The latest mark-request probe timed out."
+      },
+      {
+        "state": "up",
+        "kind": "explicit_availability",
+        "text": "The mark-request endpoint is healthy."
+      }
+    ],
+    "reason": "terminal_evidence_and_agreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 1,
+      "escalated_count": 0,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [],
+      "decisions": [
+        {
+          "signal_id": "e87d9685-9843-5077-a95d-609b0f57d907",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "classify",
+          "states": [
+            "up",
+            "down",
+            "down",
+            "up"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": false,
+    "states": [
+      "up",
+      "down",
+      "down",
+      "up"
+    ],
+    "terminal_evidence": [
+      {
+        "state": "up",
+        "kind": "explicit_availability",
+        "text": "The current mark-request-companion service is operational."
+      },
+      {
+        "state": "down",
+        "kind": "terminal_outcome",
+        "text": "The mark-request operation was refused."
+      },
+      {
+        "state": "down",
+        "kind": "terminal_outcome",
+        "text": "The latest mark-request probe timed out."
+      },
+      {
+        "state": "up",
+        "kind": "explicit_availability",
+        "text": "The mark-request endpoint is healthy."
+      }
+    ],
+    "reason": "terminal_evidence_and_agreement"
+  },
+  "baseline_ns": 7752416,
+  "retrieval_ns": 1837042,
+  "gate_ns": 1030292,
+  "body_ns": 227542,
+  "arms": {
+    "cascade": {
+      "result": {
+        "status": "completed",
+        "states": [
+          "up",
+          "down",
+          "down",
+          "up"
+        ],
+        "origin": "deterministic",
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 0,
+      "latency_ns": 18115626,
+      "skipped_by_gate": true
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"up\", \"down\", \"down\", \"up\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 480,
+          "total_tokens": 496,
+          "prompt_tokens_details": {
+            "cached_tokens": 271
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "down",
+          "down",
+          "up"
+        ],
+        "raw_states": [
+          "up",
+          "down",
+          "down",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the current mark-request-companion service is operational",
+            "retained_text": "the current mark-request-companion service is operational",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the mark-request operation was refused",
+            "retained_text": "the mark-request operation was refused",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the latest mark-request probe timed out",
+            "retained_text": "the latest mark-request probe timed out",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the mark-request endpoint is healthy",
+            "retained_text": "the mark-request endpoint is healthy",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3085261626,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 3101340833
+}

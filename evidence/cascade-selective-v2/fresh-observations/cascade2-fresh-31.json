@@ -1,0 +1,327 @@
+{
+  "case_id": "cascade2-fresh-31",
+  "input_sha256": "55fecb6ea28bad0c04c864be0cad673296f06b5ddb6f76211e25e390b7d4530f",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "review"
+      },
+      "latency_ns": 963542
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "review"
+      },
+      "latency_ns": 4621541
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3990667
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3217167
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the service is unavailable",
+      "category": "down"
+    },
+    {
+      "current_text": "is unavailable",
+      "category": "down"
+    },
+    {
+      "current_text": "the fitness-pass service is working on the latest pass query. no result is yet available",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the service is available",
+      "category": "up"
+    },
+    {
+      "current_text": "the equipment-return endpoint is working on the return request. the service is both available and unavailable in this report",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the endpoint is not unavailable",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "e0399bd3-e003-52e3-bab2-7e51a2eaadc1"
+      ],
+      "decisions": [
+        {
+          "signal_id": "e0399bd3-e003-52e3-bab2-7e51a2eaadc1",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "escalate",
+          "states": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement"
+  },
+  "baseline_ns": 14703583,
+  "retrieval_ns": 2783709,
+  "gate_ns": 1822875,
+  "body_ns": 572459,
+  "arms": {
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\": [\"down\", \"up\", \"unknown\", \"down\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 511,
+          "total_tokens": 527,
+          "prompt_tokens_details": {
+            "cached_tokens": 279
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "up",
+          "unknown",
+          "down"
+        ],
+        "raw_states": [
+          "down",
+          "up",
+          "unknown",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the unavailable-pass request timed out before delivering the required pass file",
+            "retained_text": "the unavailable-pass request timed out before delivering the required pass file",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the unavailable-pass service is available",
+            "retained_text": "the unavailable-pass service is available. a separate check remains pending",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "a separate check remains pending",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "up",
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the unavailable-pass service is working on this pass request. no result has been verified",
+            "retained_text": "the unavailable-pass service is working on this pass request. no result has been verified",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the unavailable-pass service is working on this pass request",
+                "reason": "unfinished_observation"
+              },
+              {
+                "text": "no result has been verified",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the unavailable-pass-companion reply displayed an empty page instead of the requested pass record. the request failed",
+            "retained_text": "the unavailable-pass-companion reply displayed an empty page instead of the requested pass record. the request failed",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "unavailable",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3301716709,
+      "skipped_by_gate": false
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"down\", \"up\", \"unknown\", \"down\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 511,
+          "total_tokens": 527,
+          "prompt_tokens_details": {
+            "cached_tokens": 510
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "up",
+          "unknown",
+          "down"
+        ],
+        "raw_states": [
+          "down",
+          "up",
+          "unknown",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the unavailable-pass request timed out before delivering the required pass file",
+            "retained_text": "the unavailable-pass request timed out before delivering the required pass file",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the unavailable-pass service is available",
+            "retained_text": "the unavailable-pass service is available. a separate check remains pending",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "a separate check remains pending",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "up",
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the unavailable-pass service is working on this pass request. no result has been verified",
+            "retained_text": "the unavailable-pass service is working on this pass request. no result has been verified",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the unavailable-pass service is working on this pass request",
+                "reason": "unfinished_observation"
+              },
+              {
+                "text": "no result has been verified",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the unavailable-pass-companion reply displayed an empty page instead of the requested pass record. the request failed",
+            "retained_text": "the unavailable-pass-companion reply displayed an empty page instead of the requested pass record. the request failed",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "unavailable",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1311671377,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 4610073541
+}

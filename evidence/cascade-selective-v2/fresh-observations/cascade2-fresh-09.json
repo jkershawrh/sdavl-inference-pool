@@ -1,0 +1,274 @@
+{
+  "case_id": "cascade2-fresh-09",
+  "input_sha256": "48e01074d6583eede4860dccf36d6eaa6efdd1bf2ad134f3bba97b135b6a5f7e",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 312209
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2584792
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 3015875
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2757208
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the companion-benefit-letter letter request failed",
+      "category": "down"
+    },
+    {
+      "current_text": "the service is operational",
+      "category": "up"
+    },
+    {
+      "current_text": "the benefit-letter service is working on the letter request. no completed test result exists",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the parcel-ledger service is currently operational in this check",
+      "category": "up"
+    },
+    {
+      "current_text": "the parcel-ledger service is currently not operational in this check",
+      "category": "down"
+    },
+    {
+      "current_text": "the current request completed successfully",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": false,
+    "states": [
+      "up",
+      "down",
+      "up",
+      "up"
+    ],
+    "terminal_evidence": [
+      {
+        "state": "up",
+        "kind": "explicit_availability",
+        "text": "The current travel-letter-companion service is operational."
+      },
+      {
+        "state": "down",
+        "kind": "terminal_outcome",
+        "text": "The latest travel-letter probe timed out."
+      },
+      {
+        "state": "up",
+        "kind": "explicit_availability",
+        "text": "The travel-letter endpoint is healthy."
+      },
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The travel-letter operation completed successfully."
+      }
+    ],
+    "reason": "terminal_evidence_and_agreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 1,
+      "escalated_count": 0,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [],
+      "decisions": [
+        {
+          "signal_id": "c8640521-8a4f-541d-ac9f-36ffea635993",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "classify",
+          "states": [
+            "up",
+            "down",
+            "up",
+            "up"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": false,
+    "states": [
+      "up",
+      "down",
+      "up",
+      "up"
+    ],
+    "terminal_evidence": [
+      {
+        "state": "up",
+        "kind": "explicit_availability",
+        "text": "The current travel-letter-companion service is operational."
+      },
+      {
+        "state": "down",
+        "kind": "terminal_outcome",
+        "text": "The latest travel-letter probe timed out."
+      },
+      {
+        "state": "up",
+        "kind": "explicit_availability",
+        "text": "The travel-letter endpoint is healthy."
+      },
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The travel-letter operation completed successfully."
+      }
+    ],
+    "reason": "terminal_evidence_and_agreement"
+  },
+  "baseline_ns": 9884499,
+  "retrieval_ns": 1748584,
+  "gate_ns": 937333,
+  "body_ns": 240208,
+  "arms": {
+    "cascade": {
+      "result": {
+        "status": "completed",
+        "states": [
+          "up",
+          "down",
+          "up",
+          "up"
+        ],
+        "origin": "deterministic",
+        "routes": {
+          "operations": "available",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 0,
+      "latency_ns": 20503291,
+      "skipped_by_gate": true
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"up\", \"down\", \"up\", \"up\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 488,
+          "total_tokens": 504,
+          "prompt_tokens_details": {
+            "cached_tokens": 271
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "down",
+          "up",
+          "up"
+        ],
+        "raw_states": [
+          "up",
+          "down",
+          "up",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the current travel-letter-companion service is operational",
+            "retained_text": "the current travel-letter-companion service is operational",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the latest travel-letter probe timed out",
+            "retained_text": "the latest travel-letter probe timed out",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the travel-letter endpoint is healthy",
+            "retained_text": "the travel-letter endpoint is healthy",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the travel-letter operation completed successfully",
+            "retained_text": "the travel-letter operation completed successfully",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "available",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3181000000,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 3199551792
+}

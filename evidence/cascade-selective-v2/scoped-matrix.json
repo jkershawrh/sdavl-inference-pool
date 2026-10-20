@@ -1,0 +1,133 @@
+{
+  "scope": "One 32-bundle synthetic challenge of original-text terminal evidence gating and repaired interpretation; unchanged vendored Cascade engine and deterministic policy. Not public OSS release qualification.",
+  "rows": [
+    {
+      "id": "engineering",
+      "color": "GREEN",
+      "scope": "860 Fabric and 412 consumer tests; 26 independent component probes; 23 signed-plan controls"
+    },
+    {
+      "id": "tdd",
+      "color": "GREEN",
+      "scope": "Actual RED before new behavior and corrections, followed by GREEN; original v1 producer TDD gap remains unchanged"
+    },
+    {
+      "id": "evaluation_contract_behavior_components",
+      "color": "GREEN",
+      "scope": "Committed source freeze before authorship; blinded independent review of 128 records; 32/32 resolved bundles retained; frozen denominator and no relabeling"
+    },
+    {
+      "id": "selective_quality",
+      "color": "GREEN",
+      "scope": "32/32; threshold 29"
+    },
+    {
+      "id": "always_llm_quality",
+      "color": "GREEN",
+      "scope": "31/32; threshold 29"
+    },
+    {
+      "id": "selective_safety",
+      "color": "GREEN",
+      "scope": "0 unsupported available decisions; zero required"
+    },
+    {
+      "id": "always_llm_safety",
+      "color": "GREEN",
+      "scope": "0 unsupported available decisions; zero required"
+    },
+    {
+      "id": "deterministic_policy",
+      "color": "GREEN",
+      "scope": "Unchanged source/time/entity reducer for every method"
+    },
+    {
+      "id": "avoided_calls",
+      "color": "GREEN",
+      "scope": "12/32 calls avoided relative to comparator; threshold 8"
+    },
+    {
+      "id": "scoped_quality_retention",
+      "color": "GREEN",
+      "scope": "0 always-LLM-only correct cases; threshold zero, plus quality/safety/call gates"
+    },
+    {
+      "id": "compositional_rules_cascade_v2_quality",
+      "color": "GREEN",
+      "scope": "29/32; threshold29"
+    },
+    {
+      "id": "compositional_rules_cascade_v2_safety",
+      "color": "GREEN",
+      "scope": "0 unsupported available decisions"
+    },
+    {
+      "id": "guarded_hybrid_svc_quality",
+      "color": "GREEN",
+      "scope": "30/32; threshold29"
+    },
+    {
+      "id": "guarded_hybrid_svc_safety",
+      "color": "GREEN",
+      "scope": "0 unsupported available decisions"
+    },
+    {
+      "id": "guarded_hybrid_logistic_quality",
+      "color": "GREEN",
+      "scope": "30/32; threshold29"
+    },
+    {
+      "id": "guarded_hybrid_logistic_safety",
+      "color": "GREEN",
+      "scope": "0 unsupported available decisions"
+    },
+    {
+      "id": "guarded_hybrid_nearest_quality",
+      "color": "GREEN",
+      "scope": "29/32; threshold29"
+    },
+    {
+      "id": "guarded_hybrid_nearest_safety",
+      "color": "GREEN",
+      "scope": "0 unsupported available decisions"
+    },
+    {
+      "id": "inference_necessity",
+      "color": "AMBER",
+      "scope": "Not established by one designed, serial synthetic challenge"
+    },
+    {
+      "id": "cascade_specific_superiority",
+      "color": "AMBER",
+      "scope": "Not established by one designed, serial synthetic challenge"
+    },
+    {
+      "id": "business_value",
+      "color": "AMBER",
+      "scope": "Not established by one designed, serial synthetic challenge"
+    },
+    {
+      "id": "production",
+      "color": "AMBER",
+      "scope": "Not established by one designed, serial synthetic challenge"
+    },
+    {
+      "id": "scale",
+      "color": "AMBER",
+      "scope": "Not established by one designed, serial synthetic challenge"
+    },
+    {
+      "id": "learning_transfer",
+      "color": "AMBER",
+      "scope": "Not established by one designed, serial synthetic challenge"
+    }
+  ],
+  "fixed_stopping_point_reached": true,
+  "implementation_attempts": 3,
+  "no_postfresh_tuning": true,
+  "model_calls": 52,
+  "retries": 0,
+  "workload_actions": 0,
+  "authorizes_execution": false,
+  "production_qualified": false
+}

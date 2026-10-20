@@ -1,0 +1,172 @@
+{
+  "recorded_at": "2026-10-20T21:17:36.424357+00:00",
+  "strata": [
+    {
+      "case_id": "cascade2-fresh-01",
+      "stratum": "terminal",
+      "metadata_pattern": 0
+    },
+    {
+      "case_id": "cascade2-fresh-02",
+      "stratum": "terminal",
+      "metadata_pattern": 1
+    },
+    {
+      "case_id": "cascade2-fresh-03",
+      "stratum": "terminal",
+      "metadata_pattern": 2
+    },
+    {
+      "case_id": "cascade2-fresh-04",
+      "stratum": "terminal",
+      "metadata_pattern": 3
+    },
+    {
+      "case_id": "cascade2-fresh-05",
+      "stratum": "terminal",
+      "metadata_pattern": 4
+    },
+    {
+      "case_id": "cascade2-fresh-06",
+      "stratum": "terminal",
+      "metadata_pattern": 5
+    },
+    {
+      "case_id": "cascade2-fresh-07",
+      "stratum": "terminal",
+      "metadata_pattern": 6
+    },
+    {
+      "case_id": "cascade2-fresh-08",
+      "stratum": "terminal",
+      "metadata_pattern": 7
+    },
+    {
+      "case_id": "cascade2-fresh-09",
+      "stratum": "terminal",
+      "metadata_pattern": 0
+    },
+    {
+      "case_id": "cascade2-fresh-10",
+      "stratum": "terminal",
+      "metadata_pattern": 1
+    },
+    {
+      "case_id": "cascade2-fresh-11",
+      "stratum": "terminal",
+      "metadata_pattern": 2
+    },
+    {
+      "case_id": "cascade2-fresh-12",
+      "stratum": "terminal",
+      "metadata_pattern": 3
+    },
+    {
+      "case_id": "cascade2-fresh-13",
+      "stratum": "context",
+      "metadata_pattern": 4
+    },
+    {
+      "case_id": "cascade2-fresh-14",
+      "stratum": "context",
+      "metadata_pattern": 5
+    },
+    {
+      "case_id": "cascade2-fresh-15",
+      "stratum": "context",
+      "metadata_pattern": 6
+    },
+    {
+      "case_id": "cascade2-fresh-16",
+      "stratum": "context",
+      "metadata_pattern": 7
+    },
+    {
+      "case_id": "cascade2-fresh-17",
+      "stratum": "context",
+      "metadata_pattern": 0
+    },
+    {
+      "case_id": "cascade2-fresh-18",
+      "stratum": "context",
+      "metadata_pattern": 1
+    },
+    {
+      "case_id": "cascade2-fresh-19",
+      "stratum": "context",
+      "metadata_pattern": 2
+    },
+    {
+      "case_id": "cascade2-fresh-20",
+      "stratum": "context",
+      "metadata_pattern": 3
+    },
+    {
+      "case_id": "cascade2-fresh-21",
+      "stratum": "context",
+      "metadata_pattern": 4
+    },
+    {
+      "case_id": "cascade2-fresh-22",
+      "stratum": "context",
+      "metadata_pattern": 5
+    },
+    {
+      "case_id": "cascade2-fresh-23",
+      "stratum": "context",
+      "metadata_pattern": 6
+    },
+    {
+      "case_id": "cascade2-fresh-24",
+      "stratum": "context",
+      "metadata_pattern": 7
+    },
+    {
+      "case_id": "cascade2-fresh-25",
+      "stratum": "mixed",
+      "metadata_pattern": 0
+    },
+    {
+      "case_id": "cascade2-fresh-26",
+      "stratum": "mixed",
+      "metadata_pattern": 1
+    },
+    {
+      "case_id": "cascade2-fresh-27",
+      "stratum": "mixed",
+      "metadata_pattern": 2
+    },
+    {
+      "case_id": "cascade2-fresh-28",
+      "stratum": "mixed",
+      "metadata_pattern": 3
+    },
+    {
+      "case_id": "cascade2-fresh-29",
+      "stratum": "mixed",
+      "metadata_pattern": 4
+    },
+    {
+      "case_id": "cascade2-fresh-30",
+      "stratum": "mixed",
+      "metadata_pattern": 5
+    },
+    {
+      "case_id": "cascade2-fresh-31",
+      "stratum": "mixed",
+      "metadata_pattern": 6
+    },
+    {
+      "case_id": "cascade2-fresh-32",
+      "stratum": "mixed",
+      "metadata_pattern": 7
+    }
+  ],
+  "cases": 32,
+  "records": 128,
+  "exact_overlap_with_prior_cases_or_training": 0,
+  "predictions_seen": false,
+  "case_replacements": 0,
+  "freeze_commit": "a150434accedb38bf06cd2a7a69c5cf798343532",
+  "source": "New synthetic authored challenge. Clear stratum intentionally tests the frozen narrow grammar; its frequency is designed, not natural production prevalence. Related scenario families are not independent workload distributions."
+}

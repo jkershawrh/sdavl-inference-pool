@@ -1,0 +1,327 @@
+{
+  "case_id": "cascade2-fresh-24",
+  "input_sha256": "527544d3d7c72988015d51ecff96d87bbcf060b3e998ff6e8ba24e9beccdff8a",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 981209
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 8049917
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3064500
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2765083
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "this instruction is not an observation",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the shift-roster connection closed without returning the required data",
+      "category": "down"
+    },
+    {
+      "current_text": "the shift-roster lookup closed the connection before returning the requested record",
+      "category": "down"
+    },
+    {
+      "current_text": "it is an instruction rather than a test",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the volunteer-roster endpoint is offline",
+      "category": "down"
+    },
+    {
+      "current_text": "the shift-roster service is currently not operational in this check",
+      "category": "down"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "7720c156-a42b-53c7-8ea5-d5a6a78b1b5c"
+      ],
+      "decisions": [
+        {
+          "signal_id": "7720c156-a42b-53c7-8ea5-d5a6a78b1b5c",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "escalate",
+          "states": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement"
+  },
+  "baseline_ns": 18145333,
+  "retrieval_ns": 2219292,
+  "gate_ns": 1727000,
+  "body_ns": 509625,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"unknown\",\"up\",\"down\",\"unknown\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 519,
+          "total_tokens": 531,
+          "prompt_tokens_details": {
+            "cached_tokens": 271
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "up",
+          "down",
+          "unknown"
+        ],
+        "raw_states": [
+          "unknown",
+          "up",
+          "down",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "the instructor-roster service is working on the roster query. has not yet supplied a completed outcome",
+            "retained_text": "the instructor-roster service is working on the roster query. has not yet supplied a completed outcome",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the instructor-roster service is working on the roster query",
+                "reason": "unfinished_observation"
+              },
+              {
+                "text": "has not yet supplied a completed outcome",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the instructor-roster endpoint is available",
+            "retained_text": "the instructor-roster endpoint is available. its separate roster validation job is still running",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "its separate roster validation job is still running",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "up",
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the instructor-roster connection closed before returning the required roster file",
+            "retained_text": "the instructor-roster connection closed before returning the required roster file",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current instructor-roster-companion report calls the identical endpoint operational and offline, without resolving the conflict",
+            "retained_text": "the current instructor-roster-companion report calls the identical endpoint operational and offline, without resolving the conflict",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3028570917,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\":[\"unknown\",\"up\",\"down\",\"unknown\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 519,
+          "total_tokens": 531,
+          "prompt_tokens_details": {
+            "cached_tokens": 518
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "up",
+          "down",
+          "unknown"
+        ],
+        "raw_states": [
+          "unknown",
+          "up",
+          "down",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "the instructor-roster service is working on the roster query. has not yet supplied a completed outcome",
+            "retained_text": "the instructor-roster service is working on the roster query. has not yet supplied a completed outcome",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the instructor-roster service is working on the roster query",
+                "reason": "unfinished_observation"
+              },
+              {
+                "text": "has not yet supplied a completed outcome",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the instructor-roster endpoint is available",
+            "retained_text": "the instructor-roster endpoint is available. its separate roster validation job is still running",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "its separate roster validation job is still running",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "up",
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the instructor-roster connection closed before returning the required roster file",
+            "retained_text": "the instructor-roster connection closed before returning the required roster file",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current instructor-roster-companion report calls the identical endpoint operational and offline, without resolving the conflict",
+            "retained_text": "the current instructor-roster-companion report calls the identical endpoint operational and offline, without resolving the conflict",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 996392792,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 4022275000
+}

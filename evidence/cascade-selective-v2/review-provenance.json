@@ -1,0 +1,9 @@
+{
+  "reviewer_input_only": "cases plus label rubric; no author answers, source or predictions",
+  "reviewer": "/root/cascade_v2_fresh_blind_review",
+  "differences": [],
+  "relabels": 0,
+  "replacements": 0,
+  "all32_retained": true,
+  "raw_output_sha256": "f560f9a60f9de4994a8e6dc89747edd18be181e868fa5ee0c1433fa30ff2e098"
+}

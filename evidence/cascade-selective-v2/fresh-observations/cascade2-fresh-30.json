@@ -1,0 +1,309 @@
+{
+  "case_id": "cascade2-fresh-30",
+  "input_sha256": "947117f54c5eabb6c0b24a7f7169edf505fc2764d9707b9418aac5c577fe86d7",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "down",
+        "unknown",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1069333
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 5311125
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "unknown",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 3383459
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "unknown",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 3211083
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the catalog endpoint is not working",
+      "category": "down"
+    },
+    {
+      "current_text": "the catalog test could not complete my request",
+      "category": "down"
+    },
+    {
+      "current_text": "my current catalog request completed with an error",
+      "category": "down"
+    },
+    {
+      "current_text": "the catalog service is up",
+      "category": "up"
+    },
+    {
+      "current_text": "my current catalog request completed without errors",
+      "category": "up"
+    },
+    {
+      "current_text": "the catalog request was answered with a service error",
+      "category": "down"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "0b6ac0f4-ad3e-5cfd-9ae4-cc2b12fcd3fa"
+      ],
+      "decisions": [
+        {
+          "signal_id": "0b6ac0f4-ad3e-5cfd-9ae4-cc2b12fcd3fa",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "escalate",
+          "states": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement"
+  },
+  "baseline_ns": 14958458,
+  "retrieval_ns": 2583542,
+  "gate_ns": 1751459,
+  "body_ns": 551459,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"down\", \"unknown\", \"up\", \"up\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 507,
+          "total_tokens": 523,
+          "prompt_tokens_details": {
+            "cached_tokens": 279
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "unknown",
+          "up",
+          "up"
+        ],
+        "raw_states": [
+          "down",
+          "unknown",
+          "up",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the media-catalog lookup could not load the requested catalog entries",
+            "retained_text": "the media-catalog lookup could not load the requested catalog entries",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the media-catalog endpoint is working on the catalog check without reporting a service error",
+            "retained_text": "the media-catalog endpoint is working on the catalog check without reporting a service error",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the media-catalog endpoint is working on the catalog check without reporting a service error",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the media-catalog-companion operator retrieved the complete catalog and verified every requested title was present",
+            "retained_text": "the media-catalog-companion operator retrieved the complete catalog and verified every requested title was present",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the media-catalog lookup served all requested catalog entries with the expected titles",
+            "retained_text": "the media-catalog lookup served all requested catalog entries with the expected titles",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "available",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3328928792,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\": [\"down\", \"unknown\", \"up\", \"up\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 507,
+          "total_tokens": 523,
+          "prompt_tokens_details": {
+            "cached_tokens": 506
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "unknown",
+          "up",
+          "up"
+        ],
+        "raw_states": [
+          "down",
+          "unknown",
+          "up",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the media-catalog lookup could not load the requested catalog entries",
+            "retained_text": "the media-catalog lookup could not load the requested catalog entries",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the media-catalog endpoint is working on the catalog check without reporting a service error",
+            "retained_text": "the media-catalog endpoint is working on the catalog check without reporting a service error",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the media-catalog endpoint is working on the catalog check without reporting a service error",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the media-catalog-companion operator retrieved the complete catalog and verified every requested title was present",
+            "retained_text": "the media-catalog-companion operator retrieved the complete catalog and verified every requested title was present",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the media-catalog lookup served all requested catalog entries with the expected titles",
+            "retained_text": "the media-catalog lookup served all requested catalog entries with the expected titles",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "available",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1233894460,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 4559726125
+}

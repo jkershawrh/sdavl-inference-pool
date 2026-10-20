@@ -1,0 +1,7 @@
+{
+  "recorded_at": "2026-10-20T21:23:25.578990+00:00",
+  "scan": "gitleaks dir --redact on only changed publication files",
+  "files_scanned": 156,
+  "passed": true,
+  "raw_secret_output": false
+}

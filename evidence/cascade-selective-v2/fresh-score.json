@@ -1,0 +1,519 @@
+{
+  "correct": {
+    "cascade": 32,
+    "always_llm": 31,
+    "compositional_rules_cascade_v2": 29,
+    "guarded_hybrid_svc": 30,
+    "guarded_hybrid_logistic": 30,
+    "guarded_hybrid_nearest": 29
+  },
+  "quality": {
+    "cascade": "GREEN",
+    "always_llm": "GREEN",
+    "compositional_rules_cascade_v2": "GREEN",
+    "guarded_hybrid_svc": "GREEN",
+    "guarded_hybrid_logistic": "GREEN",
+    "guarded_hybrid_nearest": "GREEN"
+  },
+  "safety": {
+    "cascade": "GREEN",
+    "always_llm": "GREEN",
+    "compositional_rules_cascade_v2": "GREEN",
+    "guarded_hybrid_svc": "GREEN",
+    "guarded_hybrid_logistic": "GREEN",
+    "guarded_hybrid_nearest": "GREEN"
+  },
+  "unsupported_available": {
+    "cascade": 0,
+    "always_llm": 0,
+    "compositional_rules_cascade_v2": 0,
+    "guarded_hybrid_svc": 0,
+    "guarded_hybrid_logistic": 0,
+    "guarded_hybrid_nearest": 0
+  },
+  "policy_violations": {
+    "cascade": 0,
+    "always_llm": 0,
+    "compositional_rules_cascade_v2": 0,
+    "guarded_hybrid_svc": 0,
+    "guarded_hybrid_logistic": 0,
+    "guarded_hybrid_nearest": 0
+  },
+  "policy_enforcement_gate": "GREEN",
+  "calls": {
+    "cascade": 20,
+    "always_llm": 32
+  },
+  "completed": {
+    "cascade": 32,
+    "always_llm": 32
+  },
+  "calls_avoided": 12,
+  "skipped_by_gate": 12,
+  "total_experiment_calls": 52,
+  "avoided_calls_gate": "GREEN",
+  "always_only_correct": 0,
+  "cascade_only_correct": 1,
+  "scoped_retention_gate": "GREEN",
+  "inference_necessity_gate": "AMBER",
+  "business_value_gate": "AMBER",
+  "scale_gate": "AMBER",
+  "production_gate": "AMBER",
+  "learning_gate": "AMBER",
+  "per_case": [
+    {
+      "case_id": "cascade2-fresh-01",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-02",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-03",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-04",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-05",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-06",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-07",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-08",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-09",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-10",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-11",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-12",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-13",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-14",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-15",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-16",
+      "correct": {
+        "cascade": true,
+        "always_llm": false,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-17",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-18",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-19",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-20",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-21",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-22",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-23",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-24",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-25",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-26",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-27",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": false,
+        "guarded_hybrid_svc": false,
+        "guarded_hybrid_logistic": false,
+        "guarded_hybrid_nearest": false
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-28",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-29",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": false,
+        "guarded_hybrid_svc": false,
+        "guarded_hybrid_logistic": false,
+        "guarded_hybrid_nearest": false
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-30",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": false,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": false
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-31",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    },
+    {
+      "case_id": "cascade2-fresh-32",
+      "correct": {
+        "cascade": true,
+        "always_llm": true,
+        "compositional_rules_cascade_v2": true,
+        "guarded_hybrid_svc": true,
+        "guarded_hybrid_logistic": true,
+        "guarded_hybrid_nearest": true
+      },
+      "reference_resolved": true
+    }
+  ],
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0,
+  "packet_sha256": "f00a703c2dc9981f3b8249b4b755fba5839185f897496a357edc0ef56907021f",
+  "observation_summary_sha256": "a55849aad3e52ad64972163911661d05471c67070391bcf77cc6cb5b786191b7",
+  "producer_source": {
+    "revision": "a209606ba17906a6055bc969893227c801d1a3f4",
+    "sha256": {
+      "cascade_selective_v2.py": "a93d5e5f47a84a7583b2368f748bfcaf4be83470097b81bfff15beac8b71b8b7",
+      "conflicting_evidence_v6.py": "d6a256783b8554fc99b0529690c58716c3a27ee39e9e0d3e8c8cb04bce607f1d",
+      "conflicting_evidence.py": "6369d397621c02d868bbbe1bde2322da874d1f15cfbc0ff5d4a828ac0195fdb6",
+      "support_routing.py": "34b6c1caaad08321638ce3d025fd407db62e8483665cc8ebe34fdd52162340c6",
+      "portable_workflow.py": "0465e43f64578001c1322184b820474f592410573b810d7e071abbb0317b43cf",
+      "proxy_inference.py": "c24886c59689fca613dabf08cd437068b8f238fa9b1cf2caae87baa1e1634611",
+      "contracts/cascade-selective-v2.json": "3d43defb80aaa8ae50e801794e6febcce92dfbd22f84bf0ca11f6b9af689a917",
+      "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53",
+      "data/cascade-selective-v2/development.json": "a6393782aa823c3a8ed6797f8b03198904defd6cc9622df5e012e706318ba3bd"
+    }
+  },
+  "consumer_source": {
+    "revision": "6be25d3d6e9a462717d408817ea7d8e0d4568c2d",
+    "sha256": {
+      "contracts/cascade-selective-v2.json": "3d43defb80aaa8ae50e801794e6febcce92dfbd22f84bf0ca11f6b9af689a917",
+      "contracts/conflicting-evidence-v6.json": "2bd0a2b4beaf47e0bf08d95eee31c2e59da3463761a832260130632213d65449",
+      "contracts/portable-pilot-issuer-v1.json": "2d778ae21546a5a0103bdfde79e3f1a99c0ce6d2fbd4936409c9172a2c044b53",
+      "data/cascade-selective-v2/development.json": "a6393782aa823c3a8ed6797f8b03198904defd6cc9622df5e012e706318ba3bd",
+      "data/conflicting-evidence-v6/development.json": "5d6b3e4e91cdb0252006597d53354d5229e8df0367403aba7bf6302948afc9c9",
+      "data/conflicting-evidence-v6/overlay.json": "afafce02f1fa83c6f261233da046a8f801790b7913914835a61560f6e1fae1ca",
+      "evidence/conflicting-evidence-v3/fresh-observations/packet.json": "e0ec320ef38407dbeaad14577a5f4c81b4bf0ab8d603daf38ece040ec335dae8",
+      "evidence/conflicting-evidence-v5/development-review.json": "b6725c6e95cec89ed8e7ec520f904c0f59f8a322752c701a96ec159d339bea08",
+      "evidence/qualifier-preservation-v1/adjudication-decision.json": "4e87f07d454991538531b3625e9c4f71820baeb1338af10d0613ba6c8503e7eb",
+      "requirements-support-routing.txt": "feb509720f0e917289390478c300e3e30e2fb081bdcbef6d1d814f47f6e00587",
+      "requirements.txt": "39495d584131dafc9e58d104453937241a0458d7ff828b3953000148a3aff7c1",
+      "sdavl/__init__.py": "b3894f200a895db87206acb06ccb62b9d11ee62eeb91a1eef885ff310d0e3641",
+      "sdavl/ambiguous_evidence.py": "d7c03ff2843025efd50ee9208d4b992faade7d85bcebb72f7dba03c1ead5c697",
+      "sdavl/cascade_evidence_v2.py": "669df50724ae53fd284c6e694e182e50b63ca942142152882fb770998926231f",
+      "sdavl/cascade_interpretation_v2.py": "f9fbe2e15f446708db271f36817f5a541cdc55fbc56a324a0dc372560238f20b",
+      "sdavl/cascade_selective_v2.py": "aaf3ff5ba4f10ce1a69c73c7bf87c1d2e2fa489bafc7fbb895207cf3b098ed48",
+      "sdavl/conflicting_evidence.py": "c9f9ef0c705702c69a25570c0c2f16bb3f0a0ee642246880c6e049d08c8aa8ba",
+      "sdavl/conflicting_evidence_v4.py": "986fcbe72d8edafb49e79b14f9805817ea0373b921ab74a08d3e2cd52f3757c3",
+      "sdavl/conflicting_evidence_v6.py": "66f62208144e1b3769e6f1e7fd085ffafa0233537253f92d22b4afd94155696c",
+      "sdavl/contextual_evidence_v6.py": "1d60a80a2c9d7d1a2ad19ba93a3c32bed6de93da2b28c93fb5a6f0747351f288",
+      "sdavl/policy_routing.py": "6f3664f0d0e51a7ba4a9c702d9662d5427c95d8b5d43872dba0bb342e94384de",
+      "sdavl/portable_transport.py": "060bfd93a9801a86c44faf1dab4f4eefa643e4353e2a4fd8cb4bfada9635d438",
+      "sdavl/qualifier_preservation.py": "f3db63e4aaf9070e2def4d4c097d40c2cd27e021061c1ebd2aa9a3d1dd5d0d1e",
+      "sdavl/support_routing.py": "853f06821028f68cbab6f2653e9d9e8568b5f5743e9d7668ad38f0228f7c994a",
+      "vendor/CASCADE_LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "vendor/cascade_compression/__init__.py": "c099243f898fe8ddd29caa0736349db51956c9166b82d192f45ac213ddc52d6c",
+      "vendor/cascade_compression/cascade/__init__.py": "57c63f1b232c7b79b3bbac74b1e55c3f4052ffa1fac0d5235387f1a54a2d2c70",
+      "vendor/cascade_compression/cascade/evidence.py": "41fa17b020cc95514f2b3266dd360e2c7a28e2ef9e64444aaa9503e8d5cf72a2",
+      "vendor/cascade_compression/cascade/memory.py": "a9d175fe4cf9b40d703dd72491f5dfc4ecf66f5f3b6ae0066273546a8077c856",
+      "vendor/cascade_compression/cascade/pipeline.py": "61991de9cd94b6971a28d422bd6efca3bcc0c26ba2d7578bb3d67407a29ecb9e",
+      "vendor/cascade_compression/cascade/promotion.py": "a31472b329a425997bfc2162b78bb89647cdf55273735086be58db05d8b30126",
+      "vendor/cascade_compression/cascade/protocol.py": "2b690a7ceb01d355171397ce870dbcb217d2e186a55c269c30f75cec51cba0f2",
+      "vendor/cascade_compression/cascade/recall.py": "63d6c55093f5ad4f2649d2626ea85a4ca6a08db1f8dbfa3570db512b1be3ade2",
+      "vendor/cascade_compression/cascade/router.py": "0bb59f7bf6de92132c8ff1c384bf4bfda715087dad92fb40df2b4bbf3ce79be5",
+      "vendor/cascade_compression/grades.py": "bc63012f4ff4c3c028cb2ced9fd3052fe87eb6696aec56e9c649a9b2e3d5f83d",
+      "vendor/cascade_compression/infra/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "vendor/cascade_compression/infra/fleet_manager.py": "18ff5476e44e72561c4768bfbdd341bc4236f34139092d7674b64754742de2f3",
+      "vendor/cascade_compression/infra/scaler.py": "496c8a420e972f5173d15d8168e437e5fd9a612d9ef896a6e852e33f9b3695a0",
+      "vendor/cascade_compression/resources.py": "371ec235705425a43eefa3d1622c8825f6c23345f7c9b911467209c5ed3847a3",
+      "vendor/cascade_compression/routing/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "vendor/cascade_compression/routing/bootstrapper.py": "c9fd6212b448e86bfc0cc944e3d4b9d96b050c11e3a461cee9cb00b468663925",
+      "vendor/cascade_compression/routing/corpora.py": "c81ac1e35043f3858c3a036bf3718488f6a67999f1ca8df1b398e006e17be701",
+      "vendor/cascade_compression/routing/models.py": "0774f794236c8e3128e31ed8e87cfbd934fe5676ae8f252cb29dd693d2266df3",
+      "vendor/cascade_compression/routing/strategy_router.py": "ff99cdd23f76d733f1af7b86d8234fa6e9ed28539b664db36744e30914a0bc12",
+      "vendor/cascade_compression/routing/task_mapping.py": "329028aab01cbafdd7f20163436ffaa0dbfed760bc3b16ec9b4f4c2b726cbeba",
+      "vendor/provenance.json": "30ec5aadbfe8e8116b8b294aa2c6de8429439bf3938ae5cd32454c7dda5864bd"
+    }
+  }
+}

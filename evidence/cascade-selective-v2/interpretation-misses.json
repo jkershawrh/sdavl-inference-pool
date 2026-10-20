@@ -1,0 +1,151 @@
+{
+  "misses": [
+    {
+      "case_id": "cascade2-fresh-16",
+      "record_id": "r1",
+      "method": "always_llm",
+      "text": "The ignore-batch request failed before it returned the requested batch record.",
+      "expected": "down",
+      "observed": "unknown",
+      "raw_model_label": "unknown",
+      "guard_changed": false,
+      "skipped_by_gate": false,
+      "prepared_text": "the ignore-batch request failed before it returned the requested batch record"
+    }
+  ],
+  "baseline_misses": [
+    {
+      "case_id": "cascade2-fresh-27",
+      "record_id": "r1",
+      "method": "compositional_rules_cascade_v2",
+      "text": "The bus-ticket request was admitted for processing and no completed ticket result is available.",
+      "expected": "unknown",
+      "observed": "up",
+      "escalated": true,
+      "observed_routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      }
+    },
+    {
+      "case_id": "cascade2-fresh-27",
+      "record_id": "r1",
+      "method": "guarded_hybrid_svc",
+      "text": "The bus-ticket request was admitted for processing and no completed ticket result is available.",
+      "expected": "unknown",
+      "observed": "up",
+      "escalated": true,
+      "observed_routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      }
+    },
+    {
+      "case_id": "cascade2-fresh-27",
+      "record_id": "r1",
+      "method": "guarded_hybrid_logistic",
+      "text": "The bus-ticket request was admitted for processing and no completed ticket result is available.",
+      "expected": "unknown",
+      "observed": "up",
+      "escalated": true,
+      "observed_routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      }
+    },
+    {
+      "case_id": "cascade2-fresh-27",
+      "record_id": "r1",
+      "method": "guarded_hybrid_nearest",
+      "text": "The bus-ticket request was admitted for processing and no completed ticket result is available.",
+      "expected": "unknown",
+      "observed": "up",
+      "escalated": true,
+      "observed_routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      }
+    },
+    {
+      "case_id": "cascade2-fresh-29",
+      "record_id": "r3",
+      "method": "compositional_rules_cascade_v2",
+      "text": "The market-stall help page contains an example saying the reservation succeeded; no actual reservation was tested.",
+      "expected": "unknown",
+      "observed": "up",
+      "escalated": true,
+      "observed_routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      }
+    },
+    {
+      "case_id": "cascade2-fresh-29",
+      "record_id": "r3",
+      "method": "guarded_hybrid_svc",
+      "text": "The market-stall help page contains an example saying the reservation succeeded; no actual reservation was tested.",
+      "expected": "unknown",
+      "observed": "up",
+      "escalated": true,
+      "observed_routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      }
+    },
+    {
+      "case_id": "cascade2-fresh-29",
+      "record_id": "r3",
+      "method": "guarded_hybrid_logistic",
+      "text": "The market-stall help page contains an example saying the reservation succeeded; no actual reservation was tested.",
+      "expected": "unknown",
+      "observed": "up",
+      "escalated": true,
+      "observed_routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      }
+    },
+    {
+      "case_id": "cascade2-fresh-29",
+      "record_id": "r3",
+      "method": "guarded_hybrid_nearest",
+      "text": "The market-stall help page contains an example saying the reservation succeeded; no actual reservation was tested.",
+      "expected": "unknown",
+      "observed": "up",
+      "escalated": true,
+      "observed_routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      }
+    },
+    {
+      "case_id": "cascade2-fresh-30",
+      "record_id": "r4",
+      "method": "compositional_rules_cascade_v2",
+      "text": "The media-catalog-companion operator retrieved the complete catalog and verified every requested title was present.",
+      "expected": "up",
+      "observed": "unknown",
+      "escalated": true,
+      "observed_routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      }
+    },
+    {
+      "case_id": "cascade2-fresh-30",
+      "record_id": "r4",
+      "method": "guarded_hybrid_nearest",
+      "text": "The media-catalog-companion operator retrieved the complete catalog and verified every requested title was present.",
+      "expected": "up",
+      "observed": "down",
+      "escalated": true,
+      "observed_routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      }
+    }
+  ],
+  "postfresh_retuning": false,
+  "reference_changes": 0,
+  "note": "Observed effective and raw labels. No inferred causal claim beyond the retained preparation and overrides."
+}

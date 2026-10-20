@@ -1,0 +1,274 @@
+{
+  "case_id": "cascade2-fresh-06",
+  "input_sha256": "ee5f52be0adddc0109b0aff41a015c42cd9de1a39f8ebdc53ea4cabeb2c3a12b",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1032750
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 4557708
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 5240667
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 3973750
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the exam-transcript endpoint is operational",
+      "category": "up"
+    },
+    {
+      "current_text": "the service is operational",
+      "category": "up"
+    },
+    {
+      "current_text": "the current dock-reservation report says the endpoint is operational and offline at the same time",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the current request completed successfully",
+      "category": "up"
+    },
+    {
+      "current_text": "the exam-score endpoint is responding normally",
+      "category": "up"
+    },
+    {
+      "current_text": "the exam-score operator is working on the score investigation. no completed observation exists",
+      "category": "unknown"
+    }
+  ],
+  "selection": {
+    "escalate": false,
+    "states": [
+      "down",
+      "up",
+      "up",
+      "down"
+    ],
+    "terminal_evidence": [
+      {
+        "state": "down",
+        "kind": "terminal_outcome",
+        "text": "The latest exam-slot probe timed out."
+      },
+      {
+        "state": "up",
+        "kind": "explicit_availability",
+        "text": "The current exam-slot service is operational."
+      },
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The exam-slot operation completed successfully."
+      },
+      {
+        "state": "down",
+        "kind": "explicit_availability",
+        "text": "The exam-slot-companion endpoint is offline."
+      }
+    ],
+    "reason": "terminal_evidence_and_agreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 1,
+      "escalated_count": 0,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [],
+      "decisions": [
+        {
+          "signal_id": "d5a6b7bb-6c21-5ded-a58b-437b219db14e",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "classify",
+          "states": [
+            "down",
+            "up",
+            "up",
+            "down"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": false,
+    "states": [
+      "down",
+      "up",
+      "up",
+      "down"
+    ],
+    "terminal_evidence": [
+      {
+        "state": "down",
+        "kind": "terminal_outcome",
+        "text": "The latest exam-slot probe timed out."
+      },
+      {
+        "state": "up",
+        "kind": "explicit_availability",
+        "text": "The current exam-slot service is operational."
+      },
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The exam-slot operation completed successfully."
+      },
+      {
+        "state": "down",
+        "kind": "explicit_availability",
+        "text": "The exam-slot-companion endpoint is offline."
+      }
+    ],
+    "reason": "terminal_evidence_and_agreement"
+  },
+  "baseline_ns": 16433667,
+  "retrieval_ns": 3286208,
+  "gate_ns": 1852041,
+  "body_ns": 501500,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"down\", \"up\", \"up\", \"down\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 487,
+          "total_tokens": 503,
+          "prompt_tokens_details": {
+            "cached_tokens": 271
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "up",
+          "up",
+          "down"
+        ],
+        "raw_states": [
+          "down",
+          "up",
+          "up",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the latest exam-slot probe timed out",
+            "retained_text": "the latest exam-slot probe timed out",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current exam-slot service is operational",
+            "retained_text": "the current exam-slot service is operational",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the exam-slot operation completed successfully",
+            "retained_text": "the exam-slot operation completed successfully",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the exam-slot-companion endpoint is offline",
+            "retained_text": "the exam-slot-companion endpoint is offline",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "unavailable",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3082660999,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "status": "completed",
+        "states": [
+          "down",
+          "up",
+          "up",
+          "down"
+        ],
+        "origin": "deterministic",
+        "routes": {
+          "operations": "unavailable",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 0,
+      "latency_ns": 34985541,
+      "skipped_by_gate": true
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 3113909458
+}

@@ -1,0 +1,274 @@
+{
+  "case_id": "cascade2-fresh-02",
+  "input_sha256": "f888f7de48d16a8f70d2bdf5394825526a187bf4ac0ff09e3540feb5385bab0e",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "up",
+        "up",
+        "down",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 279542
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "up",
+        "down",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 3059583
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "up",
+        "down",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1664417
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "up",
+        "down",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1909916
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the archive-export endpoint is healthy",
+      "category": "up"
+    },
+    {
+      "current_text": "the archive returned a successful response to the latest probe",
+      "category": "up"
+    },
+    {
+      "current_text": "the endpoint is unhealthy",
+      "category": "down"
+    },
+    {
+      "current_text": "the endpoint is healthy",
+      "category": "up"
+    },
+    {
+      "current_text": "the service is healthy",
+      "category": "up"
+    },
+    {
+      "current_text": "the current request completed successfully",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": false,
+    "states": [
+      "up",
+      "up",
+      "down",
+      "down"
+    ],
+    "terminal_evidence": [
+      {
+        "state": "up",
+        "kind": "explicit_availability",
+        "text": "The archive-access endpoint is healthy."
+      },
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The archive-access operation completed successfully."
+      },
+      {
+        "state": "down",
+        "kind": "explicit_availability",
+        "text": "The current archive-access service is unhealthy."
+      },
+      {
+        "state": "down",
+        "kind": "terminal_outcome",
+        "text": "The latest archive-access probe timed out."
+      }
+    ],
+    "reason": "terminal_evidence_and_agreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 1,
+      "escalated_count": 0,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [],
+      "decisions": [
+        {
+          "signal_id": "7c5e5c0b-6b50-56a7-9d7c-9dcb865aa3dc",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "classify",
+          "states": [
+            "up",
+            "up",
+            "down",
+            "down"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": false,
+    "states": [
+      "up",
+      "up",
+      "down",
+      "down"
+    ],
+    "terminal_evidence": [
+      {
+        "state": "up",
+        "kind": "explicit_availability",
+        "text": "The archive-access endpoint is healthy."
+      },
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The archive-access operation completed successfully."
+      },
+      {
+        "state": "down",
+        "kind": "explicit_availability",
+        "text": "The current archive-access service is unhealthy."
+      },
+      {
+        "state": "down",
+        "kind": "terminal_outcome",
+        "text": "The latest archive-access probe timed out."
+      }
+    ],
+    "reason": "terminal_evidence_and_agreement"
+  },
+  "baseline_ns": 7420625,
+  "retrieval_ns": 1347667,
+  "gate_ns": 849500,
+  "body_ns": 259417,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"up\", \"up\", \"down\", \"down\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 463,
+          "total_tokens": 479,
+          "prompt_tokens_details": {
+            "cached_tokens": 271
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "up",
+          "down",
+          "down"
+        ],
+        "raw_states": [
+          "up",
+          "up",
+          "down",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the archive-access endpoint is healthy",
+            "retained_text": "the archive-access endpoint is healthy",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the archive-access operation completed successfully",
+            "retained_text": "the archive-access operation completed successfully",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current archive-access service is unhealthy",
+            "retained_text": "the current archive-access service is unhealthy",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the latest archive-access probe timed out",
+            "retained_text": "the latest archive-access probe timed out",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3043268542,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "status": "completed",
+        "states": [
+          "up",
+          "up",
+          "down",
+          "down"
+        ],
+        "origin": "deterministic",
+        "routes": {
+          "operations": "review",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 0,
+      "latency_ns": 27144126,
+      "skipped_by_gate": true
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 3068837958
+}

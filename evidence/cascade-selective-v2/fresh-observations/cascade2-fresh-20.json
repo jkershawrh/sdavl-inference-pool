@@ -1,0 +1,309 @@
+{
+  "case_id": "cascade2-fresh-20",
+  "input_sha256": "cdfb4c2a31cfbc1ca04695ecaf5c5987bdd35886beafc062f45e1386bcdf21b4",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 997000
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 10392083
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 4624209
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3964750
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the current pension-receipt observation reports that the endpoint is up and down simultaneously",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the current bus-pass observation reports the service online and offline simultaneously",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the current rental-index call completed successfully without reporting any error",
+      "category": "up"
+    },
+    {
+      "current_text": "the current harbor-gate call completed successfully without reporting any error",
+      "category": "up"
+    },
+    {
+      "current_text": "the current shift-roster call completed successfully without reporting any error",
+      "category": "up"
+    },
+    {
+      "current_text": "the current parcel-ledger call completed successfully without reporting any error",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "e77cfdea-edec-50bd-921f-de9346bad0fe"
+      ],
+      "decisions": [
+        {
+          "signal_id": "e77cfdea-edec-50bd-921f-de9346bad0fe",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "escalate",
+          "states": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement"
+  },
+  "baseline_ns": 21881250,
+  "retrieval_ns": 3288583,
+  "gate_ns": 2449875,
+  "body_ns": 607875,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"unknown\",\"down\",\"unknown\",\"up\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 530,
+          "total_tokens": 542,
+          "prompt_tokens_details": {
+            "cached_tokens": 271
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "down",
+          "unknown",
+          "up"
+        ],
+        "raw_states": [
+          "unknown",
+          "down",
+          "unknown",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the current subscription-summary-companion observation reports the endpoint available and unavailable simultaneously",
+            "retained_text": "the current subscription-summary-companion observation reports the endpoint available and unavailable simultaneously",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the current subscription-summary query timed out before the summary appeared",
+            "retained_text": "the current subscription-summary query timed out before the summary appeared",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the subscription-summary operator is working on the latest summary check without reporting any error",
+            "retained_text": "the subscription-summary operator is working on the latest summary check without reporting any error",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the subscription-summary operator is working on the latest summary check without reporting any error",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the subscription-summary request completed successfully and delivered the full requested summary",
+            "retained_text": "the subscription-summary request completed successfully and delivered the full requested summary",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3370880541,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\":[\"unknown\",\"down\",\"unknown\",\"up\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 530,
+          "total_tokens": 542,
+          "prompt_tokens_details": {
+            "cached_tokens": 529
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "down",
+          "unknown",
+          "up"
+        ],
+        "raw_states": [
+          "unknown",
+          "down",
+          "unknown",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the current subscription-summary-companion observation reports the endpoint available and unavailable simultaneously",
+            "retained_text": "the current subscription-summary-companion observation reports the endpoint available and unavailable simultaneously",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the current subscription-summary query timed out before the summary appeared",
+            "retained_text": "the current subscription-summary query timed out before the summary appeared",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the subscription-summary operator is working on the latest summary check without reporting any error",
+            "retained_text": "the subscription-summary operator is working on the latest summary check without reporting any error",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the subscription-summary operator is working on the latest summary check without reporting any error",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the subscription-summary request completed successfully and delivered the full requested summary",
+            "retained_text": "the subscription-summary request completed successfully and delivered the full requested summary",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1053884416,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 4420911500
+}

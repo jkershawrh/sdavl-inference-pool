@@ -1,0 +1,274 @@
+{
+  "case_id": "cascade2-fresh-03",
+  "input_sha256": "9b9c09684f07f6dce68b0ed5061e54a8d23c97b4253c8c5441f651080dbc8d9b",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 524458
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 3902083
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 2815041
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 2523083
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the service is operational",
+      "category": "up"
+    },
+    {
+      "current_text": "the current dock-reservation report says the endpoint is operational and offline at the same time",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the venue-access service currently refuses the submitted badge",
+      "category": "down"
+    },
+    {
+      "current_text": "the current request completed successfully",
+      "category": "up"
+    },
+    {
+      "current_text": "the venue-access service has recovered. the fresh badge check succeeded",
+      "category": "up"
+    },
+    {
+      "current_text": "the venue-access service is up and down in this same unresolved observation",
+      "category": "unknown"
+    }
+  ],
+  "selection": {
+    "escalate": false,
+    "states": [
+      "down",
+      "up",
+      "up",
+      "down"
+    ],
+    "terminal_evidence": [
+      {
+        "state": "down",
+        "kind": "terminal_outcome",
+        "text": "The latest venue-map-companion probe timed out."
+      },
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The venue-map operation completed successfully."
+      },
+      {
+        "state": "up",
+        "kind": "explicit_availability",
+        "text": "The current venue-map service is operational."
+      },
+      {
+        "state": "down",
+        "kind": "explicit_availability",
+        "text": "The venue-map endpoint is offline."
+      }
+    ],
+    "reason": "terminal_evidence_and_agreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 1,
+      "escalated_count": 0,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [],
+      "decisions": [
+        {
+          "signal_id": "a25fe4a3-6bc6-5bf4-910a-63c8b3fa4eaf",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "classify",
+          "states": [
+            "down",
+            "up",
+            "up",
+            "down"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": false,
+    "states": [
+      "down",
+      "up",
+      "up",
+      "down"
+    ],
+    "terminal_evidence": [
+      {
+        "state": "down",
+        "kind": "terminal_outcome",
+        "text": "The latest venue-map-companion probe timed out."
+      },
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The venue-map operation completed successfully."
+      },
+      {
+        "state": "up",
+        "kind": "explicit_availability",
+        "text": "The current venue-map service is operational."
+      },
+      {
+        "state": "down",
+        "kind": "explicit_availability",
+        "text": "The venue-map endpoint is offline."
+      }
+    ],
+    "reason": "terminal_evidence_and_agreement"
+  },
+  "baseline_ns": 10821000,
+  "retrieval_ns": 2410125,
+  "gate_ns": 1764125,
+  "body_ns": 390625,
+  "arms": {
+    "cascade": {
+      "result": {
+        "status": "completed",
+        "states": [
+          "down",
+          "up",
+          "up",
+          "down"
+        ],
+        "origin": "deterministic",
+        "routes": {
+          "operations": "review",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 0,
+      "latency_ns": 24617416,
+      "skipped_by_gate": true
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"down\",\"up\",\"up\",\"down\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 492,
+          "total_tokens": 504,
+          "prompt_tokens_details": {
+            "cached_tokens": 279
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "up",
+          "up",
+          "down"
+        ],
+        "raw_states": [
+          "down",
+          "up",
+          "up",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the latest venue-map-companion probe timed out",
+            "retained_text": "the latest venue-map-companion probe timed out",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the venue-map operation completed successfully",
+            "retained_text": "the venue-map operation completed successfully",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current venue-map service is operational",
+            "retained_text": "the current venue-map service is operational",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the venue-map endpoint is offline",
+            "retained_text": "the venue-map endpoint is offline",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 2830270416,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 2852132083
+}

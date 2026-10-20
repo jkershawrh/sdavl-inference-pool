@@ -1,0 +1,274 @@
+{
+  "case_id": "cascade2-fresh-01",
+  "input_sha256": "3006238bfd8dde53ea744ac76b0b7b483b4cdfa82f9683f32e79ef0685303831",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 406416
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2311250
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2391709
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 3077459
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the endpoint is unhealthy",
+      "category": "down"
+    },
+    {
+      "current_text": "the endpoint is healthy",
+      "category": "up"
+    },
+    {
+      "current_text": "the service is healthy",
+      "category": "up"
+    },
+    {
+      "current_text": "the service is not healthy",
+      "category": "down"
+    },
+    {
+      "current_text": "the current request completed successfully",
+      "category": "up"
+    },
+    {
+      "current_text": "a current export request has completed successfully",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": false,
+    "states": [
+      "down",
+      "up",
+      "down",
+      "up"
+    ],
+    "terminal_evidence": [
+      {
+        "state": "down",
+        "kind": "terminal_outcome",
+        "text": "The latest seed-order probe timed out."
+      },
+      {
+        "state": "up",
+        "kind": "explicit_availability",
+        "text": "The seed-order endpoint is healthy."
+      },
+      {
+        "state": "down",
+        "kind": "explicit_availability",
+        "text": "The current seed-order-companion service is unhealthy."
+      },
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The seed-order operation completed successfully."
+      }
+    ],
+    "reason": "terminal_evidence_and_agreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 1,
+      "escalated_count": 0,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [],
+      "decisions": [
+        {
+          "signal_id": "a868cd6f-d637-5141-8ac8-1e96130f24ea",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "classify",
+          "states": [
+            "down",
+            "up",
+            "down",
+            "up"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": false,
+    "states": [
+      "down",
+      "up",
+      "down",
+      "up"
+    ],
+    "terminal_evidence": [
+      {
+        "state": "down",
+        "kind": "terminal_outcome",
+        "text": "The latest seed-order probe timed out."
+      },
+      {
+        "state": "up",
+        "kind": "explicit_availability",
+        "text": "The seed-order endpoint is healthy."
+      },
+      {
+        "state": "down",
+        "kind": "explicit_availability",
+        "text": "The current seed-order-companion service is unhealthy."
+      },
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The seed-order operation completed successfully."
+      }
+    ],
+    "reason": "terminal_evidence_and_agreement"
+  },
+  "baseline_ns": 8947958,
+  "retrieval_ns": 2373375,
+  "gate_ns": 2208959,
+  "body_ns": 326125,
+  "arms": {
+    "cascade": {
+      "result": {
+        "status": "completed",
+        "states": [
+          "down",
+          "up",
+          "down",
+          "up"
+        ],
+        "origin": "deterministic",
+        "routes": {
+          "operations": "available",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 0,
+      "latency_ns": 23571250,
+      "skipped_by_gate": true
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"down\", \"up\", \"down\", \"up\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 461,
+          "total_tokens": 477,
+          "prompt_tokens_details": {
+            "cached_tokens": 192
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "up",
+          "down",
+          "up"
+        ],
+        "raw_states": [
+          "down",
+          "up",
+          "down",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the latest seed-order probe timed out",
+            "retained_text": "the latest seed-order probe timed out",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the seed-order endpoint is healthy",
+            "retained_text": "the seed-order endpoint is healthy",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current seed-order-companion service is unhealthy",
+            "retained_text": "the current seed-order-companion service is unhealthy",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the seed-order operation completed successfully",
+            "retained_text": "the seed-order operation completed successfully",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "available",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3731485584,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 3752397000
+}

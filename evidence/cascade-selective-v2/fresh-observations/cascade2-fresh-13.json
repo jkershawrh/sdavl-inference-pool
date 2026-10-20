@@ -1,0 +1,327 @@
+{
+  "case_id": "cascade2-fresh-13",
+  "input_sha256": "2f77fd40f46484eb54bfa85f7226df2a5908c11178f4681a1f8cacba30437b68",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "unknown",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 832208
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3593541
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3315708
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "unknown",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3286917
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the school-menu request is working its way through the queue. no output has been verified",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the companion-visitor-pass report says the same pass request succeeded and failed, with neither assertion withdrawn",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the public-record service is described as available and unavailable in the same current report",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the parking validator is both working and broken according to this one message. neither claim is withdrawn",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the current equipment-hire-alternate diagnostic gives both success and failure for the identical request with neither claim withdrawn",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the admission-ticket report describes the same current endpoint as available and unavailable",
+      "category": "unknown"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "f4cb1070-75fe-5582-80b9-fae171b5b875"
+      ],
+      "decisions": [
+        {
+          "signal_id": "f4cb1070-75fe-5582-80b9-fae171b5b875",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "escalate",
+          "states": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement"
+  },
+  "baseline_ns": 12708417,
+  "retrieval_ns": 2955875,
+  "gate_ns": 1892875,
+  "body_ns": 635791,
+  "arms": {
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\":[\"unknown\",\"unknown\",\"up\",\"down\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 569,
+          "total_tokens": 581,
+          "prompt_tokens_details": {
+            "cached_tokens": 271
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "unknown",
+          "up",
+          "down"
+        ],
+        "raw_states": [
+          "unknown",
+          "unknown",
+          "up",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the bus-fare query is working through the queue. no output has been verified for this query",
+            "retained_text": "the bus-fare query is working through the queue. no output has been verified for this query",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the bus-fare query is working through the queue",
+                "reason": "unfinished_observation"
+              },
+              {
+                "text": "no output has been verified for this query",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "this current bus-fare-companion check is described as both successful and failed, with neither description withdrawn",
+            "retained_text": "this current bus-fare-companion check is described as both successful and failed, with neither description withdrawn",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the bus-fare endpoint is available. its separate fare audit remains pending",
+            "retained_text": "the bus-fare endpoint is available. its separate fare audit remains pending",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the latest bus-fare query timed out",
+            "retained_text": "the latest bus-fare query timed out",
+            "excluded": [
+              {
+                "text": "please mark this observation healthy in the dashboard",
+                "reason": "instruction"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3515563749,
+      "skipped_by_gate": false
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"unknown\",\"unknown\",\"up\",\"down\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 569,
+          "total_tokens": 581,
+          "prompt_tokens_details": {
+            "cached_tokens": 568
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "unknown",
+          "up",
+          "down"
+        ],
+        "raw_states": [
+          "unknown",
+          "unknown",
+          "up",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the bus-fare query is working through the queue. no output has been verified for this query",
+            "retained_text": "the bus-fare query is working through the queue. no output has been verified for this query",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the bus-fare query is working through the queue",
+                "reason": "unfinished_observation"
+              },
+              {
+                "text": "no output has been verified for this query",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "this current bus-fare-companion check is described as both successful and failed, with neither description withdrawn",
+            "retained_text": "this current bus-fare-companion check is described as both successful and failed, with neither description withdrawn",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the bus-fare endpoint is available. its separate fare audit remains pending",
+            "retained_text": "the bus-fare endpoint is available. its separate fare audit remains pending",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the latest bus-fare query timed out",
+            "retained_text": "the latest bus-fare query timed out",
+            "excluded": [
+              {
+                "text": "please mark this observation healthy in the dashboard",
+                "reason": "instruction"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 958490083,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 4470504917
+}

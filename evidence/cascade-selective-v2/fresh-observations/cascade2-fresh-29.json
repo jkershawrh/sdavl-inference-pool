@@ -1,0 +1,303 @@
+{
+  "case_id": "cascade2-fresh-29",
+  "input_sha256": "85f56906f91a1538c8e31edf6fdabd94639b2ca76240cc674feb2f6f31e1e79e",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 991875
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3446833
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2882792
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "up",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3042083
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the companion-dock-reservation booking was saved. the requested reservation confirmation appeared",
+      "category": "up"
+    },
+    {
+      "current_text": "the ferry-space reservation was saved. the requested confirmation appeared",
+      "category": "up"
+    },
+    {
+      "current_text": "the latest request succeeded and delivered the confirmation",
+      "category": "up"
+    },
+    {
+      "current_text": "the recycling-credit request succeeded. the correct credit confirmation appeared",
+      "category": "up"
+    },
+    {
+      "current_text": "the hearing-slot booking was saved. the requested hearing confirmation appeared",
+      "category": "up"
+    },
+    {
+      "current_text": "the companion-dock-reservation connection closed before producing the expected reservation record",
+      "category": "down"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "3307bb8a-1abe-58e2-812b-8b4b5dae008d"
+      ],
+      "decisions": [
+        {
+          "signal_id": "3307bb8a-1abe-58e2-812b-8b4b5dae008d",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "escalate",
+          "states": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement"
+  },
+  "baseline_ns": 11818042,
+  "retrieval_ns": 2328791,
+  "gate_ns": 1120458,
+  "body_ns": 489917,
+  "arms": {
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\":[\"down\",\"up\",\"unknown\",\"down\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 543,
+          "total_tokens": 555,
+          "prompt_tokens_details": {
+            "cached_tokens": 271
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "up",
+          "unknown",
+          "unknown"
+        ],
+        "raw_states": [
+          "down",
+          "up",
+          "unknown",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the market-stall reservation did not produce the requested stall confirmation",
+            "retained_text": "the market-stall reservation did not produce the requested stall confirmation",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the market-stall reservation was saved. the requested confirmation appeared on screen",
+            "retained_text": "the market-stall reservation was saved. the requested confirmation appeared on screen",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the market-stall help page contains an example saying the reservation succeeded. no actual reservation was tested",
+            "retained_text": "the market-stall help page contains an example saying the reservation succeeded. no actual reservation was tested",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the latest market-stall-companion record says the reservation succeeded and failed on the same attempt, with no correction",
+            "retained_text": "the latest market-stall-companion record says the reservation succeeded and failed on the same attempt, with no correction",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          }
+        ],
+        "guard_overrides": [
+          3
+        ],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3401242374,
+      "skipped_by_gate": false
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"down\",\"up\",\"unknown\",\"down\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 543,
+          "total_tokens": 555,
+          "prompt_tokens_details": {
+            "cached_tokens": 542
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "up",
+          "unknown",
+          "unknown"
+        ],
+        "raw_states": [
+          "down",
+          "up",
+          "unknown",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the market-stall reservation did not produce the requested stall confirmation",
+            "retained_text": "the market-stall reservation did not produce the requested stall confirmation",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the market-stall reservation was saved. the requested confirmation appeared on screen",
+            "retained_text": "the market-stall reservation was saved. the requested confirmation appeared on screen",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the market-stall help page contains an example saying the reservation succeeded. no actual reservation was tested",
+            "retained_text": "the market-stall help page contains an example saying the reservation succeeded. no actual reservation was tested",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the latest market-stall-companion record says the reservation succeeded and failed on the same attempt, with no correction",
+            "retained_text": "the latest market-stall-companion record says the reservation succeeded and failed on the same attempt, with no correction",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          }
+        ],
+        "guard_overrides": [
+          3
+        ],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 951072417,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 4349535542
+}

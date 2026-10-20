@@ -1,0 +1,355 @@
+{
+  "case_id": "cascade2-fresh-22",
+  "input_sha256": "8b9c531617daf10001fe4cc69346697700e16d6c5bef3397454e392e4ed00a52",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 698500
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 9040292
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3777083
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3260917
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the service is unavailable",
+      "category": "down"
+    },
+    {
+      "current_text": "the service is available",
+      "category": "up"
+    },
+    {
+      "current_text": "the service is healthy",
+      "category": "up"
+    },
+    {
+      "current_text": "is unavailable",
+      "category": "down"
+    },
+    {
+      "current_text": "the equipment-return endpoint is working on the return request. the service is both available and unavailable in this report",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the service is not healthy",
+      "category": "down"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "3ba54027-db14-57e4-87ba-31882e693f81"
+      ],
+      "decisions": [
+        {
+          "signal_id": "3ba54027-db14-57e4-87ba-31882e693f81",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "escalate",
+          "states": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement"
+  },
+  "baseline_ns": 18072083,
+  "retrieval_ns": 2986000,
+  "gate_ns": 2240417,
+  "body_ns": 505959,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"up\",\"down\",\"unknown\",\"unknown\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 480,
+          "total_tokens": 492,
+          "prompt_tokens_details": {
+            "cached_tokens": 271
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "down",
+          "unknown",
+          "unknown"
+        ],
+        "raw_states": [
+          "up",
+          "down",
+          "unknown",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "the canteen-order service is healthy",
+            "retained_text": "the canteen-order service is healthy",
+            "excluded": [
+              {
+                "text": "an independent stock audit is still running",
+                "reason": "uncertain_or_nonobservational"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the canteen-order service is unavailable",
+            "retained_text": "the canteen-order service is unavailable. the repair check has not yet finished",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the repair check has not yet finished",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "down",
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "the canteen-order-companion training example says that an order succeeded",
+                "reason": "quoted_conversation"
+              },
+              {
+                "text": "this is a hypothetical example rather than a live order",
+                "reason": "quoted_conversation"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the canteen-order service is working its way through this order request. no result is yet available",
+            "retained_text": "the canteen-order service is working its way through this order request. no result is yet available",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the canteen-order service is working its way through this order request",
+                "reason": "unfinished_observation"
+              },
+              {
+                "text": "no result is yet available",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 2952755376,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\": [\"up\", \"down\", \"unknown\", \"unknown\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 480,
+          "total_tokens": 496,
+          "prompt_tokens_details": {
+            "cached_tokens": 479
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "down",
+          "unknown",
+          "unknown"
+        ],
+        "raw_states": [
+          "up",
+          "down",
+          "unknown",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "the canteen-order service is healthy",
+            "retained_text": "the canteen-order service is healthy",
+            "excluded": [
+              {
+                "text": "an independent stock audit is still running",
+                "reason": "uncertain_or_nonobservational"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the canteen-order service is unavailable",
+            "retained_text": "the canteen-order service is unavailable. the repair check has not yet finished",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the repair check has not yet finished",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "down",
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "the canteen-order-companion training example says that an order succeeded",
+                "reason": "quoted_conversation"
+              },
+              {
+                "text": "this is a hypothetical example rather than a live order",
+                "reason": "quoted_conversation"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the canteen-order service is working its way through this order request. no result is yet available",
+            "retained_text": "the canteen-order service is working its way through this order request. no result is yet available",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the canteen-order service is working its way through this order request",
+                "reason": "unfinished_observation"
+              },
+              {
+                "text": "no result is yet available",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1275579459,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 4224888875
+}

@@ -1,0 +1,317 @@
+{
+  "case_id": "cascade2-fresh-18",
+  "input_sha256": "495ad67cf75927ad1994511fba9ca8f6f0ffd8471846640f0bb51c88129ccca0",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1498917
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 5104416
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 4077167
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "down",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3757167
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the current admission-ticket request did not produce the expected ticket confirmation",
+      "category": "down"
+    },
+    {
+      "current_text": "the recycling-credit request returned a blank response rather than the requested confirmation. this attempt failed",
+      "category": "down"
+    },
+    {
+      "current_text": "the sports-court service is working on a reservation query. has not yet supplied a completed result",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the admission-ticket service is available",
+      "category": "up"
+    },
+    {
+      "current_text": "a fresh service request completed and delivered its confirmation",
+      "category": "up"
+    },
+    {
+      "current_text": "the current request completed successfully",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "409bf76d-a350-508d-99a9-9bcfccb734b7"
+      ],
+      "decisions": [
+        {
+          "signal_id": "409bf76d-a350-508d-99a9-9bcfccb734b7",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "escalate",
+          "states": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement"
+  },
+  "baseline_ns": 16592958,
+  "retrieval_ns": 3671375,
+  "gate_ns": 1170666,
+  "body_ns": 668084,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"unknown\",\"down\",\"unknown\",\"up\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 536,
+          "total_tokens": 548,
+          "prompt_tokens_details": {
+            "cached_tokens": 271
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "down",
+          "unknown",
+          "up"
+        ],
+        "raw_states": [
+          "unknown",
+          "down",
+          "unknown",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the reading-room service is working on the admission query. it has not yet provided a completed result",
+            "retained_text": "the reading-room service is working on the admission query. it has not yet provided a completed result",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the reading-room service is working on the admission query",
+                "reason": "unfinished_observation"
+              },
+              {
+                "text": "it has not yet provided a completed result",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the reading-room lookup returned a blank response instead of the requested admission confirmation. the lookup failed",
+            "retained_text": "the reading-room lookup returned a blank response instead of the requested admission confirmation. the lookup failed",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the same current reading-room admission attempt is reported as successful and unsuccessful, without a correction",
+            "retained_text": "the same current reading-room admission attempt is reported as successful and unsuccessful, without a correction",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the reading-room lookup supplied the complete requested admission confirmation",
+            "retained_text": "the reading-room lookup supplied the complete requested admission confirmation",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3431970876,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\":[\"unknown\",\"down\",\"unknown\",\"up\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 536,
+          "total_tokens": 548,
+          "prompt_tokens_details": {
+            "cached_tokens": 535
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "unknown",
+          "down",
+          "unknown",
+          "up"
+        ],
+        "raw_states": [
+          "unknown",
+          "down",
+          "unknown",
+          "up"
+        ],
+        "preparation": [
+          {
+            "current_text": "the reading-room service is working on the admission query. it has not yet provided a completed result",
+            "retained_text": "the reading-room service is working on the admission query. it has not yet provided a completed result",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the reading-room service is working on the admission query",
+                "reason": "unfinished_observation"
+              },
+              {
+                "text": "it has not yet provided a completed result",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the reading-room lookup returned a blank response instead of the requested admission confirmation. the lookup failed",
+            "retained_text": "the reading-room lookup returned a blank response instead of the requested admission confirmation. the lookup failed",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the same current reading-room admission attempt is reported as successful and unsuccessful, without a correction",
+            "retained_text": "the same current reading-room admission attempt is reported as successful and unsuccessful, without a correction",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": true,
+            "force_unknown": true
+          },
+          {
+            "current_text": "the reading-room lookup supplied the complete requested admission confirmation",
+            "retained_text": "the reading-room lookup supplied the complete requested admission confirmation",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1138942666,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 4566612416
+}

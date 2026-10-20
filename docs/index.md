@@ -14,6 +14,9 @@ Frozen source-bound documents and raw evidence remain unchanged. Later decisions
 
 ## Versioned protocols and component specifications
 
+- [Cascade selective repair: frozen protocol v2](cascade-selective-protocol-v2.md)
+- [Cascade selective repair: fresh results v2](cascade-selective-results-v2.md)
+
 - [Cascade selective escalation: frozen protocol v1](cascade-selective-protocol-v1.md)
 - [Cascade selective escalation: fresh results v1](cascade-selective-results-v1.md)
 

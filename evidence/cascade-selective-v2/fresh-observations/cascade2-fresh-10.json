@@ -1,0 +1,274 @@
+{
+  "case_id": "cascade2-fresh-10",
+  "input_sha256": "25d7e309f96712af1048911acfa8c7a285160a942f76752ba10afabcf42cfc54",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 537459
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 5231083
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 2961750
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 2587000
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the endpoint is unhealthy",
+      "category": "down"
+    },
+    {
+      "current_text": "the current request completed successfully",
+      "category": "up"
+    },
+    {
+      "current_text": "the service is offline",
+      "category": "down"
+    },
+    {
+      "current_text": "the companion-supplier-badge service is working on the badge check. no completed measurement exists",
+      "category": "unknown"
+    },
+    {
+      "current_text": "the supplier-badge connection ended without returning the requested badge document",
+      "category": "down"
+    },
+    {
+      "current_text": "a current export request has completed successfully",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": false,
+    "states": [
+      "down",
+      "down",
+      "up",
+      "down"
+    ],
+    "terminal_evidence": [
+      {
+        "state": "down",
+        "kind": "explicit_availability",
+        "text": "The event-badge endpoint is offline."
+      },
+      {
+        "state": "down",
+        "kind": "terminal_outcome",
+        "text": "The latest event-badge probe timed out."
+      },
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The event-badge operation completed successfully."
+      },
+      {
+        "state": "down",
+        "kind": "explicit_availability",
+        "text": "The current event-badge service is unhealthy."
+      }
+    ],
+    "reason": "terminal_evidence_and_agreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 1,
+      "escalated_count": 0,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [],
+      "decisions": [
+        {
+          "signal_id": "0c1d9620-e63e-53d9-a2a5-0386dde01f8d",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "classify",
+          "states": [
+            "down",
+            "down",
+            "up",
+            "down"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": false,
+    "states": [
+      "down",
+      "down",
+      "up",
+      "down"
+    ],
+    "terminal_evidence": [
+      {
+        "state": "down",
+        "kind": "explicit_availability",
+        "text": "The event-badge endpoint is offline."
+      },
+      {
+        "state": "down",
+        "kind": "terminal_outcome",
+        "text": "The latest event-badge probe timed out."
+      },
+      {
+        "state": "up",
+        "kind": "terminal_outcome",
+        "text": "The event-badge operation completed successfully."
+      },
+      {
+        "state": "down",
+        "kind": "explicit_availability",
+        "text": "The current event-badge service is unhealthy."
+      }
+    ],
+    "reason": "terminal_evidence_and_agreement"
+  },
+  "baseline_ns": 12330124,
+  "retrieval_ns": 1985584,
+  "gate_ns": 1583541,
+  "body_ns": 404708,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"down\", \"down\", \"up\", \"down\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 478,
+          "total_tokens": 494,
+          "prompt_tokens_details": {
+            "cached_tokens": 279
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "down",
+          "down",
+          "up",
+          "down"
+        ],
+        "raw_states": [
+          "down",
+          "down",
+          "up",
+          "down"
+        ],
+        "preparation": [
+          {
+            "current_text": "the event-badge endpoint is offline",
+            "retained_text": "the event-badge endpoint is offline",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the latest event-badge probe timed out",
+            "retained_text": "the latest event-badge probe timed out",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the event-badge operation completed successfully",
+            "retained_text": "the event-badge operation completed successfully",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the current event-badge service is unhealthy",
+            "retained_text": "the current event-badge service is unhealthy",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3031097792,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "status": "completed",
+        "states": [
+          "down",
+          "down",
+          "up",
+          "down"
+        ],
+        "origin": "deterministic",
+        "routes": {
+          "operations": "review",
+          "customer_triage": "unavailable"
+        }
+      },
+      "calls": 0,
+      "latency_ns": 31764207,
+      "skipped_by_gate": true
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 3060512458
+}

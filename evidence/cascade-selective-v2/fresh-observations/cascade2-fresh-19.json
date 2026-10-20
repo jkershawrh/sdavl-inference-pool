@@ -1,0 +1,319 @@
+{
+  "case_id": "cascade2-fresh-19",
+  "input_sha256": "c3771b2c53d7c8141e3ee82fd4d4165990414dbba021e50710190d5e93fe3fb9",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "up",
+        "down",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1086792
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 6192750
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 4798250
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "available"
+      },
+      "latency_ns": 3830583
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the separate map-rendering endpoint cannot complete this current request",
+      "category": "down"
+    },
+    {
+      "current_text": "the separate map-rendering endpoint is offline in its current check",
+      "category": "down"
+    },
+    {
+      "current_text": "the ferry-space-alternate lookup displayed an empty page instead of the requested reservation. the lookup failed",
+      "category": "down"
+    },
+    {
+      "current_text": "a current rendering request has failed completely",
+      "category": "down"
+    },
+    {
+      "current_text": "my current rendering request completed with an error",
+      "category": "down"
+    },
+    {
+      "current_text": "the dispatch console returned the requested route manifest in this observation",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "1ad5a4a9-1477-5375-8eb6-8c3f0a8bc945"
+      ],
+      "decisions": [
+        {
+          "signal_id": "1ad5a4a9-1477-5375-8eb6-8c3f0a8bc945",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "escalate",
+          "states": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement"
+  },
+  "baseline_ns": 17978875,
+  "retrieval_ns": 3558875,
+  "gate_ns": 1984625,
+  "body_ns": 739250,
+  "arms": {
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\":[\"up\",\"down\",\"down\",\"unknown\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 515,
+          "total_tokens": 527,
+          "prompt_tokens_details": {
+            "cached_tokens": 279
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "down",
+          "down",
+          "unknown"
+        ],
+        "raw_states": [
+          "up",
+          "down",
+          "down",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "the map-render reply rendered the complete requested map with every expected route",
+            "retained_text": "the map-render reply rendered the complete requested map with every expected route",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "never supplied the required map file",
+            "retained_text": "the map-render request was accepted for processing. never supplied the required map file",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the map-render request was accepted for processing",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "down",
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the map-render reply displayed an empty page rather than the requested route map. this operation failed",
+            "retained_text": "the map-render reply displayed an empty page rather than the requested route map. this operation failed",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "no request has been measured",
+            "retained_text": "no request has been measured",
+            "excluded": [
+              {
+                "text": "if the map-render-companion request were successful, a map would appear",
+                "reason": "quoted_conversation"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3075472708,
+      "skipped_by_gate": false
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"up\", \"down\", \"down\", \"unknown\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 515,
+          "total_tokens": 531,
+          "prompt_tokens_details": {
+            "cached_tokens": 514
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "down",
+          "down",
+          "unknown"
+        ],
+        "raw_states": [
+          "up",
+          "down",
+          "down",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "the map-render reply rendered the complete requested map with every expected route",
+            "retained_text": "the map-render reply rendered the complete requested map with every expected route",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "never supplied the required map file",
+            "retained_text": "the map-render request was accepted for processing. never supplied the required map file",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the map-render request was accepted for processing",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "down",
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the map-render reply displayed an empty page rather than the requested route map. this operation failed",
+            "retained_text": "the map-render reply displayed an empty page rather than the requested route map. this operation failed",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "no request has been measured",
+            "retained_text": "no request has been measured",
+            "excluded": [
+              {
+                "text": "if the map-render-companion request were successful, a map would appear",
+                "reason": "quoted_conversation"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "available"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1328289541,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 4399524083
+}

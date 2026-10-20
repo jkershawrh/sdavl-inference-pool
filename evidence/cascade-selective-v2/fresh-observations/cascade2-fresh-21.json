@@ -1,0 +1,355 @@
+{
+  "case_id": "cascade2-fresh-21",
+  "input_sha256": "a8051d2ce66503d0f1e9db06694c09d50d971566652c2af1015235a10633a74c",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 512542
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2930041
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2605084
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2003584
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the current check passed. the card was issued",
+      "category": "up"
+    },
+    {
+      "current_text": "the test passed",
+      "category": "up"
+    },
+    {
+      "current_text": "the latest check passed. the slot was reserved",
+      "category": "up"
+    },
+    {
+      "current_text": "the current export probe accepted the request",
+      "category": "up"
+    },
+    {
+      "current_text": "the current rendering probe accepted the request",
+      "category": "up"
+    },
+    {
+      "current_text": "the current fitness-pass request was refused",
+      "category": "down"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "f4e55d76-7efd-598c-9c62-a299567dba4a"
+      ],
+      "decisions": [
+        {
+          "signal_id": "f4e55d76-7efd-598c-9c62-a299567dba4a",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "escalate",
+          "states": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement"
+  },
+  "baseline_ns": 8902166,
+  "retrieval_ns": 1744167,
+  "gate_ns": 1481125,
+  "body_ns": 609375,
+  "arms": {
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\": [\"up\", \"down\", \"unknown\", \"unknown\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 478,
+          "total_tokens": 494,
+          "prompt_tokens_details": {
+            "cached_tokens": 271
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "down",
+          "unknown",
+          "unknown"
+        ],
+        "raw_states": [
+          "up",
+          "down",
+          "unknown",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "the current request passed. the requested pass was issued",
+            "retained_text": "the current request passed. the requested pass was issued",
+            "excluded": [
+              {
+                "text": "an archived desk-pass note reported failure",
+                "reason": "historical_only"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the desk-pass endpoint is down",
+            "retained_text": "the desk-pass endpoint is down. a technician is still working on its repair",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "a technician is still working on its repair",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "down",
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the desk-pass-companion request was accepted into the queue. its result is still pending",
+            "retained_text": "the desk-pass-companion request was accepted into the queue. its result is still pending",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the desk-pass-companion request was accepted into the queue",
+                "reason": "unfinished_observation"
+              },
+              {
+                "text": "its result is still pending",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "an archived desk-pass transcript said the endpoint was working",
+                "reason": "historical_only"
+              },
+              {
+                "text": "there is no current measurement",
+                "reason": "no_current_observation"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3049824333,
+      "skipped_by_gate": false
+    },
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\": [\"up\", \"down\", \"unknown\", \"unknown\"]}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 478,
+          "total_tokens": 494,
+          "prompt_tokens_details": {
+            "cached_tokens": 477
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "down",
+          "unknown",
+          "unknown"
+        ],
+        "raw_states": [
+          "up",
+          "down",
+          "unknown",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "the current request passed. the requested pass was issued",
+            "retained_text": "the current request passed. the requested pass was issued",
+            "excluded": [
+              {
+                "text": "an archived desk-pass note reported failure",
+                "reason": "historical_only"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the desk-pass endpoint is down",
+            "retained_text": "the desk-pass endpoint is down. a technician is still working on its repair",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "a technician is still working on its repair",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "down",
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the desk-pass-companion request was accepted into the queue. its result is still pending",
+            "retained_text": "the desk-pass-companion request was accepted into the queue. its result is still pending",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the desk-pass-companion request was accepted into the queue",
+                "reason": "unfinished_observation"
+              },
+              {
+                "text": "its result is still pending",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          },
+          {
+            "current_text": "",
+            "retained_text": "",
+            "excluded": [
+              {
+                "text": "an archived desk-pass transcript said the endpoint was working",
+                "reason": "historical_only"
+              },
+              {
+                "text": "there is no current measurement",
+                "reason": "no_current_observation"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1190946709,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "cascade",
+    "always_llm"
+  ],
+  "case_wall_ns": 4238505750
+}

@@ -1,0 +1,337 @@
+{
+  "case_id": "cascade2-fresh-32",
+  "input_sha256": "9ce67b324861d650e3eaa961942f883f0831dd4fe9e39c609c2aff5b467549c4",
+  "baselines": {
+    "compositional_rules_cascade_v2": {
+      "states": [
+        "up",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1715125
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 6062125
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 4075250
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "up",
+        "down",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3914583
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the loading-manifest request returned the expected manifest",
+      "category": "up"
+    },
+    {
+      "current_text": "the dispatch console returned the requested route manifest in this observation",
+      "category": "up"
+    },
+    {
+      "current_text": "the loading-manifest request ended without receiving any document",
+      "category": "down"
+    },
+    {
+      "current_text": "the current request completed successfully",
+      "category": "up"
+    },
+    {
+      "current_text": "the loading-manifest diagnostic showed the label healthy after the current completed check",
+      "category": "up"
+    },
+    {
+      "current_text": "a current export request has completed successfully",
+      "category": "up"
+    }
+  ],
+  "selection": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement",
+    "pipeline": {
+      "total_signals": 1,
+      "classified_count": 0,
+      "escalated_count": 1,
+      "dropped_count": 0,
+      "suppressed_count": 0,
+      "deduped_count": 0,
+      "remaining": [
+        "128db15a-1855-5eaf-9813-ed4cf84cac5e"
+      ],
+      "decisions": [
+        {
+          "signal_id": "128db15a-1855-5eaf-9813-ed4cf84cac5e",
+          "agent": "terminal-evidence-gate-v2",
+          "outcome": "escalate",
+          "states": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ]
+        }
+      ]
+    }
+  },
+  "simple_gate": {
+    "escalate": true,
+    "states": [
+      "unknown",
+      "unknown",
+      "unknown",
+      "unknown"
+    ],
+    "terminal_evidence": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "reason": "no_terminal_proof_or_disagreement"
+  },
+  "baseline_ns": 17831208,
+  "retrieval_ns": 3539292,
+  "gate_ns": 2012958,
+  "body_ns": 729125,
+  "arms": {
+    "always_llm": {
+      "result": {
+        "raw_content": "{\"states\":[\"up\",\"up\",\"down\",\"unknown\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 503,
+          "total_tokens": 515,
+          "prompt_tokens_details": {
+            "cached_tokens": 271
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "up",
+          "down",
+          "unknown"
+        ],
+        "raw_states": [
+          "up",
+          "up",
+          "down",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "the current request succeeded and returned the expected manifest",
+            "retained_text": "the current request succeeded and returned the expected manifest",
+            "excluded": [
+              {
+                "text": "yesterday the print-manifest-companion endpoint failed",
+                "reason": "historical_only"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the print-manifest operation completed successfully and delivered the requested manifest",
+            "retained_text": "the print-manifest operation completed successfully and delivered the requested manifest",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "it never produced the requested manifest",
+            "retained_text": "the print-manifest operation was accepted for processing. it never produced the requested manifest",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the print-manifest operation was accepted for processing",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "down",
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the print-manifest operation was accepted into the queue. its final result remains pending",
+            "retained_text": "the print-manifest operation was accepted into the queue. its final result remains pending",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the print-manifest operation was accepted into the queue",
+                "reason": "unfinished_observation"
+              },
+              {
+                "text": "its final result remains pending",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 3724753626,
+      "skipped_by_gate": false
+    },
+    "cascade": {
+      "result": {
+        "raw_content": "{\"states\":[\"up\",\"up\",\"down\",\"unknown\"]}",
+        "usage": {
+          "completion_tokens": 12,
+          "prompt_tokens": 503,
+          "total_tokens": 515,
+          "prompt_tokens_details": {
+            "cached_tokens": 502
+          }
+        },
+        "reported_model": "qwen3-4b-instruct-2507-cpu",
+        "reported_system_fingerprint": "b11610-091b6a7fc",
+        "status": "completed",
+        "states": [
+          "up",
+          "up",
+          "down",
+          "unknown"
+        ],
+        "raw_states": [
+          "up",
+          "up",
+          "down",
+          "unknown"
+        ],
+        "preparation": [
+          {
+            "current_text": "the current request succeeded and returned the expected manifest",
+            "retained_text": "the current request succeeded and returned the expected manifest",
+            "excluded": [
+              {
+                "text": "yesterday the print-manifest-companion endpoint failed",
+                "reason": "historical_only"
+              }
+            ],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the print-manifest operation completed successfully and delivered the requested manifest",
+            "retained_text": "the print-manifest operation completed successfully and delivered the requested manifest",
+            "excluded": [],
+            "qualifiers": [],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "it never produced the requested manifest",
+            "retained_text": "the print-manifest operation was accepted for processing. it never produced the requested manifest",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the print-manifest operation was accepted for processing",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": "down",
+            "contradictory": false,
+            "force_unknown": false
+          },
+          {
+            "current_text": "the print-manifest operation was accepted into the queue. its final result remains pending",
+            "retained_text": "the print-manifest operation was accepted into the queue. its final result remains pending",
+            "excluded": [],
+            "qualifiers": [
+              {
+                "text": "the print-manifest operation was accepted into the queue",
+                "reason": "unfinished_observation"
+              },
+              {
+                "text": "its final result remains pending",
+                "reason": "unfinished_observation"
+              }
+            ],
+            "qualifier_supported_state": null,
+            "contradictory": false,
+            "force_unknown": true
+          }
+        ],
+        "guard_overrides": [],
+        "routes": {
+          "operations": "review",
+          "customer_triage": "review"
+        }
+      },
+      "calls": 1,
+      "latency_ns": 1746025291,
+      "skipped_by_gate": false
+    }
+  },
+  "arm_order": [
+    "always_llm",
+    "cascade"
+  ],
+  "case_wall_ns": 5466554208
+}
