@@ -1,0 +1,59 @@
+{
+  "recorded_at": "2026-10-20T18:54:48.228144+00:00",
+  "tests": [
+    {
+      "repository": "governed-agent-fabric",
+      "tests": 849,
+      "path": "evidence/conflicting-evidence-v5/full-suite.txt",
+      "sha256": "fd8a0543b1b49cd9d7de2f0f6639b164f542e2c1cc46aafdea7c734a8d98666d",
+      "result": "PASS"
+    },
+    {
+      "repository": "sdavl-inference-pool",
+      "tests": 359,
+      "path": "evidence/conflicting-evidence-v5/engineering-final/tests.txt",
+      "sha256": "5850041d192d419b0ad927d435ea6dfe4b04f8eb5cde777c91515131c5f7545e",
+      "result": "PASS"
+    }
+  ],
+  "consumer_engineering_category": "GREEN",
+  "source_checks": {
+    "fabric:data/conflicting-evidence-v5/overlay.json": true,
+    "fabric:evidence/conflicting-evidence-v5/development-review.json": true,
+    "fabric:evidence/qualifier-preservation-v1/adjudication-decision.json": true,
+    "fabric:conflicting_evidence_v5.py": true,
+    "fabric:conflicting_evidence.py": true,
+    "fabric:support_routing.py": true,
+    "fabric:portable_workflow.py": true,
+    "fabric:proxy_inference.py": true,
+    "fabric:contracts/conflicting-evidence-v5.json": true,
+    "fabric:evidence/conflicting-evidence-v3/cases.json": true,
+    "fabric:contracts/portable-pilot-issuer-v1.json": true,
+    "fabric:data/conflicting-evidence-v5/development.json": true,
+    "consumer:data/conflicting-evidence-v5/overlay.json": true,
+    "consumer:evidence/conflicting-evidence-v5/development-review.json": true,
+    "consumer:evidence/qualifier-preservation-v1/adjudication-decision.json": true,
+    "consumer:sdavl/judged_evidence_v5.py": true,
+    "consumer:sdavl/qualifier_preservation.py": true,
+    "consumer:sdavl/conflicting_evidence_v4.py": true,
+    "consumer:sdavl/conflicting_evidence_v5.py": true,
+    "consumer:sdavl/conflicting_evidence.py": true,
+    "consumer:sdavl/ambiguous_evidence.py": true,
+    "consumer:sdavl/support_routing.py": true,
+    "consumer:sdavl/policy_routing.py": true,
+    "consumer:sdavl/portable_transport.py": true,
+    "consumer:contracts/conflicting-evidence-v5.json": true,
+    "consumer:contracts/portable-pilot-issuer-v1.json": true,
+    "consumer:evidence/conflicting-evidence-v3/fresh-observations/packet.json": true,
+    "consumer:data/conflicting-evidence-v5/development.json": true,
+    "consumer:requirements.txt": true,
+    "consumer:requirements-support-routing.txt": true
+  },
+  "signed_plan_controls": 27,
+  "policy_grid_decisions": 1782,
+  "all_passed": true,
+  "fresh_predictions_seen": false,
+  "workload_calls": 0,
+  "production_qualified": false,
+  "authorizes_execution": false
+}
