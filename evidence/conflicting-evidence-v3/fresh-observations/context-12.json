@@ -1,0 +1,162 @@
+{
+  "case_id": "context-12",
+  "input_sha256": "6efecbdf3f04bacd34d29ad4cccad886d64f203fca94b62ce9ca9605cd575638",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"unknown\", \"unknown\", \"down\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 349,
+      "total_tokens": 365,
+      "prompt_tokens_details": {
+        "cached_tokens": 211
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "unknown",
+      "unknown",
+      "down"
+    ],
+    "raw_states": [
+      "up",
+      "unknown",
+      "unknown",
+      "down"
+    ],
+    "preparation": [
+      {
+        "current_text": "the customs-document endpoint has recovered and accepted the new upload",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the customs-document endpoint might be working, but the observation is unverified",
+            "reason": "uncertain_or_nonobservational"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "copying an archived customs-document note",
+            "reason": "historical_only"
+          },
+          {
+            "text": "'the upload worked'",
+            "reason": "historical_context"
+          },
+          {
+            "text": "no current upload was attempted",
+            "reason": "no_current_observation"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "the customs-document endpoint is currently refusing uploads",
+        "excluded": [],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 2652,
+  "retrieval_ns": 779708,
+  "baselines": {
+    "compositional_rules_v3": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 163167
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1666042
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1330042
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "unknown",
+        "unknown",
+        "down"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 886500
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "",
+      "category": "unknown"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    }
+  ],
+  "finished_at": "2026-10-20T17:28:18.572392+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

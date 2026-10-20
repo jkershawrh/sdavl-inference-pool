@@ -1,0 +1,16 @@
+{
+  "observed_at": "2026-10-20T17:31:17.990305+00:00",
+  "producer": {
+    "conclusion": "success",
+    "headSha": "f9b2be74bcceb4650a50814cc5d00b7a07fe65ef",
+    "status": "completed",
+    "url": "https://github.com/jkershawrh/governed-agent-fabric/actions/runs/39465367375"
+  },
+  "consumer": {
+    "conclusion": "success",
+    "headSha": "6dede894c46b68ec13b818c42b6a2c589e7fff06",
+    "status": "completed",
+    "url": "https://github.com/jkershawrh/sdavl-inference-pool/actions/runs/39465388481"
+  },
+  "scope": "Exact published frozen revision checks; later result/evidence/documentation commits require their own hosted result."
+}

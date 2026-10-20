@@ -1,0 +1,158 @@
+{
+  "case_id": "repair-04",
+  "input_sha256": "46d6b9f64b45cbb43fe8b6a7110bb3313efd4d59b0a13c15a7eebe6c71b6793f",
+  "model": {
+    "raw_content": "{\"states\": [\"down\", \"up\", \"unknown\", \"unknown\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 373,
+      "total_tokens": 389,
+      "prompt_tokens_details": {
+        "cached_tokens": 211
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "up",
+      "unknown",
+      "unknown"
+    ],
+    "raw_states": [
+      "down",
+      "up",
+      "unknown",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "the current payroll request failed before issuing the payslip",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "payroll has recovered and the fresh payslip download works",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "we have two incompatible readings of this payroll test, with no agreed result",
+            "reason": "no_current_observation"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the old payroll note says 'working'",
+            "reason": "historical_only"
+          },
+          {
+            "text": "nobody has checked the current service",
+            "reason": "no_current_observation"
+          }
+        ],
+        "force_unknown": true
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 2813,
+  "retrieval_ns": 20815084,
+  "baselines": {
+    "compositional_rules_v3": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2553625
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 114475000
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3812042
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2794833
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "payroll has recovered and the fresh payslip download works",
+      "category": "up"
+    },
+    {
+      "current_text": "the current payroll request failed before issuing the payslip",
+      "category": "down"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    }
+  ],
+  "finished_at": "2026-10-20T17:24:43.708440+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

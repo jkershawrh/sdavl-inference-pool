@@ -1,0 +1,9 @@
+{
+  "baseline_bundle_results": 128,
+  "record_predictions": 512,
+  "retrieval_sets": 32,
+  "training_cv_exact": true,
+  "all_exact": true,
+  "prepared_prompts_and_guard_exact": true,
+  "inference_calls": 0
+}

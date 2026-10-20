@@ -1,0 +1,144 @@
+{
+  "case_id": "context-13",
+  "input_sha256": "4007db52720d71c68c4ec973efd4999e7c48dd8b8d797ce061e6e4c197f178d1",
+  "model": {
+    "raw_content": "{\"states\": [\"down\", \"down\", \"up\", \"up\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 435,
+      "total_tokens": 451,
+      "prompt_tokens_details": {
+        "cached_tokens": 203
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "down",
+      "up",
+      "up"
+    ],
+    "raw_states": [
+      "down",
+      "down",
+      "up",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "the cargo-tracking endpoint is not responding in this test",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the cargo-tracking endpoint is timing out on the current lookup",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the separate fleet-maintenance endpoint's current test returned the word 'success'",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the separate fleet-maintenance endpoint is serving its requested schedule now",
+        "excluded": [],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "unavailable",
+      "customer_triage": "unavailable"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3238,
+  "retrieval_ns": 1145750,
+  "baselines": {
+    "compositional_rules_v3": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 222750
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 2173166
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1759208
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "down",
+        "up",
+        "up"
+      ],
+      "routes": {
+        "operations": "unavailable",
+        "customer_triage": "unavailable"
+      },
+      "latency_ns": 1303542
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the separate access-control service is working in its current test",
+      "category": "up"
+    },
+    {
+      "current_text": "the media endpoint is serving the requested audio on the current probe",
+      "category": "up"
+    },
+    {
+      "current_text": "the export endpoint is not working",
+      "category": "down"
+    },
+    {
+      "current_text": "the separate purchasing api responded successfully to its current probe",
+      "category": "up"
+    },
+    {
+      "current_text": "the rendering endpoint is not working",
+      "category": "down"
+    },
+    {
+      "current_text": "the catalog endpoint is not working",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T17:28:21.819646+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-10-20T17:28:43.788435+00:00",
+  "base_commit": "f0337072afe54ab5b5ae6e3e4d304c001f5fe2e6",
+  "method": "One git ls-tree batch, then exact raw bytes recomputed as Git blob objects; no clean filters",
+  "all_preexisting_files_except_declared_maintenance_unchanged": true,
+  "checked_file_count": 1231,
+  "changed": [],
+  "excluded_maintained_paths": [
+    "README.md",
+    "contracts/engineering-rubric.json",
+    "docs/gap-closure.md",
+    "docs/index.md",
+    "docs/status.md"
+  ],
+  "existing_engineering_rubric_entries_unchanged": true,
+  "scope": "Separate repository, old protocols/data/evidence/source unchanged; no ARF files accessed or changed."
+}

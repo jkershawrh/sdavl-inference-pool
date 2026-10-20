@@ -1,0 +1,149 @@
+{
+  "case_id": "repair-01",
+  "input_sha256": "f602058bf0d511a7d59e346aed40af326affd27ce04fb1a781f5624a12680c59",
+  "model": {
+    "raw_content": "{\"states\": [\"down\", \"up\", \"down\", \"up\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 441,
+      "total_tokens": 457,
+      "prompt_tokens_details": {
+        "cached_tokens": 154
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "up",
+      "down",
+      "up"
+    ],
+    "raw_states": [
+      "down",
+      "up",
+      "down",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "the invoice api is rejecting the submitted invoice with http 503",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "a replacement invoice request has just yielded its confirmation number",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "my current invoice lookup cannot connect to the endpoint",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "now i submitted a new invoice and received the receipt",
+        "excluded": [
+          {
+            "text": "yesterday invoice submission failed",
+            "reason": "historical_only"
+          }
+        ],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 4193,
+  "retrieval_ns": 2151750,
+  "baselines": {
+    "compositional_rules_v3": {
+      "states": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 299625
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2990084
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 14225291
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 4439000
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the invoice api is rejecting the submitted invoice with http 503",
+      "category": "down"
+    },
+    {
+      "current_text": "a replacement invoice request has just yielded its confirmation number",
+      "category": "up"
+    },
+    {
+      "current_text": "now i submitted a new invoice and received the receipt",
+      "category": "up"
+    },
+    {
+      "current_text": "my current invoice lookup cannot connect to the endpoint",
+      "category": "down"
+    },
+    {
+      "current_text": "the current record-export lookup yielded its confirmation number",
+      "category": "up"
+    },
+    {
+      "current_text": "the current room-booking lookup yielded its confirmation number",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T17:24:34.099788+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

@@ -1,0 +1,144 @@
+{
+  "case_id": "repair-13",
+  "input_sha256": "765bcd9bd409a56148c8a1664cfd666d302ea70cb576fd4155429b87d3a187ed",
+  "model": {
+    "raw_content": "{\"states\": [\"up\", \"down\", \"up\", \"down\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 457,
+      "total_tokens": 473,
+      "prompt_tokens_details": {
+        "cached_tokens": 211
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "up",
+      "down",
+      "up",
+      "down"
+    ],
+    "raw_states": [
+      "up",
+      "down",
+      "up",
+      "down"
+    ],
+    "preparation": [
+      {
+        "current_text": "the records-search api returned the requested archive entries in this check",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the unrelated image-resizing service is currently failing its test",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "i can use the records-search api to retrieve the requested entry now",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the unrelated image-resizing service cannot load its sample image",
+        "excluded": [],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3204,
+  "retrieval_ns": 1477833,
+  "baselines": {
+    "compositional_rules_v3": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 417834
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2975208
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2387000
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1645042
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the unrelated image-resizing service cannot load its sample image",
+      "category": "down"
+    },
+    {
+      "current_text": "the unrelated image-resizing service is currently failing its test",
+      "category": "down"
+    },
+    {
+      "current_text": "i can use the records-search api to retrieve the requested entry now",
+      "category": "up"
+    },
+    {
+      "current_text": "the records-search api returned the requested archive entries in this check",
+      "category": "up"
+    },
+    {
+      "current_text": "the current archive-search api for 2024 records returned the requested file",
+      "category": "up"
+    },
+    {
+      "current_text": "the archive-search portal served the requested page in this check",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T17:25:11.370305+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

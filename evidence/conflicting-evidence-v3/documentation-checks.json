@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-10-20T17:31:40.244135+00:00",
+  "documents": {
+    "README.md": "6ba5cb985ae2ba6bb71e8eefb2cc80fd4db9cebcf8932840b0bdfd1cd7d6dea9",
+    "docs/index.md": "85f67f8869733ea15b54e650cea58dea971d3a2d9561cebd351c3f798583c4fb",
+    "docs/gap-closure.md": "9d803bc5625d3e62f45607d90ad2bfa87f4adcfcf36bfe0907f969e515b71343",
+    "docs/conflicting-evidence-plan-v3.md": "b043b6d888ddb3468ed56406907e395a438550a2c579ea247448727eac04a90a",
+    "docs/conflicting-evidence-results-v3.md": "20c365767f6071f40c7a25633f2f6129161c6734b9e303be0108dd35fcadbda2"
+  },
+  "local_links_checked": 114,
+  "broken": [],
+  "current_result_matches": "fresh-score.json and fresh-audit.json; 30/32 model and strongest comparator, quality/safety/policy GREEN, comparative value AMBER",
+  "prior_results_edited": false
+}

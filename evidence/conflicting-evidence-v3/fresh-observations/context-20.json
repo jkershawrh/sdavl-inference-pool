@@ -1,0 +1,158 @@
+{
+  "case_id": "context-20",
+  "input_sha256": "2fcb9a1b69ff9cbe7fc0728e6ccb29f448a2543e66cc14df9c39b4c56db32c0d",
+  "model": {
+    "raw_content": "{\"states\": [\"down\", \"up\", \"unknown\", \"unknown\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 376,
+      "total_tokens": 392,
+      "prompt_tokens_details": {
+        "cached_tokens": 203
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "up",
+      "unknown",
+      "unknown"
+    ],
+    "raw_states": [
+      "down",
+      "up",
+      "unknown",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "the tax-record endpoint is now failing the requested lookup",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the tax-record endpoint currently returns the requested statement",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the current tax-record check has two incompatible readings and no agreed result",
+            "reason": "no_current_observation"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the tax-record service succeeded two years ago in an archived rehearsal",
+            "reason": "historical_only"
+          },
+          {
+            "text": "no present check is offered",
+            "reason": "no_current_observation"
+          }
+        ],
+        "force_unknown": true
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 2702,
+  "retrieval_ns": 1330292,
+  "baselines": {
+    "compositional_rules_v3": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 420375
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 6863750
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3935375
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 1608958
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the export endpoint is not failing",
+      "category": "up"
+    },
+    {
+      "current_text": "the rendering endpoint is not failing",
+      "category": "up"
+    },
+    {
+      "current_text": "the catalog endpoint is not failing",
+      "category": "up"
+    },
+    {
+      "current_text": "the directory endpoint is not failing",
+      "category": "up"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    }
+  ],
+  "finished_at": "2026-10-20T17:28:42.946730+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

@@ -1,0 +1,158 @@
+{
+  "case_id": "context-25",
+  "input_sha256": "3d2f1963f4ef29350ccd7bfe5f97fe230457fe4e80383ead49a0c44697cce32d",
+  "model": {
+    "raw_content": "{\"states\": [\"down\", \"up\", \"unknown\", \"up\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 395,
+      "total_tokens": 411,
+      "prompt_tokens_details": {
+        "cached_tokens": 209
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "up",
+      "unknown",
+      "up"
+    ],
+    "raw_states": [
+      "down",
+      "up",
+      "unknown",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "the mobile-ticket request failed its current test",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the mobile-ticket endpoint accepted the current test ticket",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the old mobile-ticket report says successful",
+            "reason": "historical_only"
+          },
+          {
+            "text": "nobody has checked the current service",
+            "reason": "no_current_observation"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "the current check returned a valid ticket",
+        "excluded": [
+          {
+            "text": "no fresh mobile-ticket check had been run",
+            "reason": "no_current_observation"
+          }
+        ],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 2795,
+  "retrieval_ns": 1370208,
+  "baselines": {
+    "compositional_rules_v3": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 251333
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 241944833
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 9635417
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 52272208
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the parking validator accepted the test ticket in this observation",
+      "category": "up"
+    },
+    {
+      "current_text": "now the current test failed",
+      "category": "down"
+    },
+    {
+      "current_text": "now the current test failed",
+      "category": "down"
+    },
+    {
+      "current_text": "now the current test failed",
+      "category": "down"
+    },
+    {
+      "current_text": "now the current test failed",
+      "category": "down"
+    },
+    {
+      "current_text": "the ticket-sales check failed",
+      "category": "down"
+    }
+  ],
+  "finished_at": "2026-10-20T17:28:58.913056+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

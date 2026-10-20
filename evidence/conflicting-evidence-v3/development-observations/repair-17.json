@@ -1,0 +1,149 @@
+{
+  "case_id": "repair-17",
+  "input_sha256": "78bcd708e56f3959a5112859d32c726287ffc8f7e76c50eba25a62533aa6527e",
+  "model": {
+    "raw_content": "{\"states\": [\"unknown\", \"down\", \"down\", \"up\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 435,
+      "total_tokens": 451,
+      "prompt_tokens_details": {
+        "cached_tokens": 209
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "unknown",
+      "down",
+      "down",
+      "up"
+    ],
+    "raw_states": [
+      "unknown",
+      "down",
+      "down",
+      "up"
+    ],
+    "preparation": [
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the earlier museum-ticket request produced the confirmation email",
+            "reason": "historical_only"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "the museum-ticket endpoint is currently refusing bookings",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "the museum-ticket endpoint cannot respond to this new connection",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "an update on museum tickets: the outage has cleared, and the current booking returned a confirmation",
+        "excluded": [],
+        "force_unknown": false
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "available",
+      "customer_triage": "available"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 3230,
+  "retrieval_ns": 1396041,
+  "baselines": {
+    "compositional_rules_v3": {
+      "states": [
+        "unknown",
+        "down",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 226541
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "unknown",
+        "down",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 3186041
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "unknown",
+        "down",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 2005750
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "unknown",
+        "down",
+        "down",
+        "up"
+      ],
+      "routes": {
+        "operations": "available",
+        "customer_triage": "available"
+      },
+      "latency_ns": 1439958
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "the museum-ticket endpoint is currently refusing bookings",
+      "category": "down"
+    },
+    {
+      "current_text": "an update on museum tickets: the outage has cleared, and the current booking returned a confirmation",
+      "category": "up"
+    },
+    {
+      "current_text": "the museum-ticket endpoint cannot respond to this new connection",
+      "category": "down"
+    },
+    {
+      "current_text": "my current invoice lookup cannot connect to the endpoint",
+      "category": "down"
+    },
+    {
+      "current_text": "the reservation endpoint refused the test booking with a service error",
+      "category": "down"
+    },
+    {
+      "current_text": "the reservation endpoint accepted the test booking",
+      "category": "up"
+    }
+  ],
+  "finished_at": "2026-10-20T17:25:23.364479+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

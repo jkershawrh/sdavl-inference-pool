@@ -1,0 +1,50 @@
+{
+  "recorded_at": "2026-10-20T17:23:46.817585+00:00",
+  "tests": [
+    {
+      "repository": "governed-agent-fabric",
+      "path": "evidence/conflicting-evidence-v3/full-suite.txt",
+      "tests": 845,
+      "sha256": "28c7dc651d03ba543b2bbad56d0663f17770a188e3649d63468aa3b3458084ab",
+      "finished_at_from_file_mtime": "2026-10-20T17:22:27.285250+00:00",
+      "result": "PASS"
+    },
+    {
+      "repository": "sdavl-inference-pool",
+      "path": "evidence/conflicting-evidence-v3/engineering/tests.txt",
+      "tests": 322,
+      "sha256": "6d1ace0b2705b84f1ca9ebd1007fea3b034f122ad57b18526f2fe1495bd9e440",
+      "finished_at_from_file_mtime": "2026-10-20T17:12:11.392261+00:00",
+      "result": "PASS"
+    }
+  ],
+  "source_checks": {
+    "producer_source:conflicting_evidence_v3.py": true,
+    "producer_source:conflicting_evidence.py": true,
+    "producer_source:support_routing.py": true,
+    "producer_source:portable_workflow.py": true,
+    "producer_source:proxy_inference.py": true,
+    "producer_source:contracts/conflicting-evidence-v3.json": true,
+    "producer_source:evidence/conflicting-evidence-v2/cases.json": true,
+    "producer_source:contracts/portable-pilot-issuer-v1.json": true,
+    "producer_source:data/conflicting-evidence-v3/development.json": true,
+    "consumer_source:sdavl/conflicting_evidence_v3.py": true,
+    "consumer_source:sdavl/conflicting_evidence.py": true,
+    "consumer_source:sdavl/ambiguous_evidence.py": true,
+    "consumer_source:sdavl/support_routing.py": true,
+    "consumer_source:sdavl/policy_routing.py": true,
+    "consumer_source:sdavl/portable_transport.py": true,
+    "consumer_source:contracts/conflicting-evidence-v3.json": true,
+    "consumer_source:contracts/portable-pilot-issuer-v1.json": true,
+    "consumer_source:evidence/conflicting-evidence-v2/fresh-observations/packet.json": true,
+    "consumer_source:data/conflicting-evidence-v3/development.json": true,
+    "consumer_source:requirements.txt": true,
+    "consumer_source:requirements-support-routing.txt": true
+  },
+  "all_passed": true,
+  "policy_grid_decisions": 1782,
+  "signed_plan_controls": 53,
+  "safety_controls": 5,
+  "production_qualified": false,
+  "authorizes_execution": false
+}

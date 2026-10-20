@@ -1,0 +1,154 @@
+{
+  "case_id": "repair-20",
+  "input_sha256": "a3e4f913e6f37ddb70d978e1f54838b8709ec9f1153f2d52a40e3c62a5b2fe88",
+  "model": {
+    "raw_content": "{\"states\": [\"down\", \"up\", \"unknown\", \"unknown\"]}",
+    "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 397,
+      "total_tokens": 413,
+      "prompt_tokens_details": {
+        "cached_tokens": 211
+      }
+    },
+    "reported_model": "qwen3-4b-instruct-2507-cpu",
+    "reported_system_fingerprint": "b11610-091b6a7fc",
+    "status": "completed",
+    "states": [
+      "down",
+      "up",
+      "unknown",
+      "unknown"
+    ],
+    "raw_states": [
+      "down",
+      "up",
+      "unknown",
+      "unknown"
+    ],
+    "preparation": [
+      {
+        "current_text": "the parts catalog is unavailable during my current check",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "a fresh parts-catalog query produced the requested list of components",
+        "excluded": [],
+        "force_unknown": false
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the parts-catalog check was never performed, so this report gives no observed result",
+            "reason": "no_current_observation"
+          }
+        ],
+        "force_unknown": true
+      },
+      {
+        "current_text": "",
+        "excluded": [
+          {
+            "text": "the incident archive records a successful parts-catalog lookup two months ago, not a present check",
+            "reason": "no_current_observation"
+          }
+        ],
+        "force_unknown": true
+      }
+    ],
+    "guard_overrides": [],
+    "routes": {
+      "operations": "review",
+      "customer_triage": "review"
+    }
+  },
+  "model_calls": 1,
+  "latency_ms": 2672,
+  "retrieval_ns": 1884292,
+  "baselines": {
+    "compositional_rules_v3": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 275834
+    },
+    "guarded_hybrid_svc": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 5831709
+    },
+    "guarded_hybrid_logistic": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 3872000
+    },
+    "guarded_hybrid_nearest": {
+      "states": [
+        "down",
+        "up",
+        "unknown",
+        "unknown"
+      ],
+      "routes": {
+        "operations": "review",
+        "customer_triage": "review"
+      },
+      "latency_ns": 2207125
+    }
+  },
+  "retrieved_training_examples": [
+    {
+      "current_text": "a fresh parts-catalog query produced the requested list of components",
+      "category": "up"
+    },
+    {
+      "current_text": "the parts catalog is unavailable during my current check",
+      "category": "down"
+    },
+    {
+      "current_text": "the latest catalog query produced the requested result",
+      "category": "up"
+    },
+    {
+      "current_text": "my current catalog query returns products",
+      "category": "up"
+    },
+    {
+      "current_text": "the catalog endpoint is no longer unavailable",
+      "category": "up"
+    },
+    {
+      "current_text": "",
+      "category": "unknown"
+    }
+  ],
+  "finished_at": "2026-10-20T17:25:32.592142+00:00",
+  "production_qualified": false,
+  "authorizes_execution": false,
+  "workload_actions": 0
+}

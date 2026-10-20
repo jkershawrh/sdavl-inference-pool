@@ -1,0 +1,6 @@
+{
+  "result": "Overbroad assertion corrected",
+  "changed_preexisting_file": "contracts/engineering-rubric.json",
+  "reason": "Maintained validation rubric adds required v3 test group and gate; historical rubric entries are unchanged. Initial all-files-except-guides assumption was too broad.",
+  "runtime_or_evidence_changed_during_check": false
+}
