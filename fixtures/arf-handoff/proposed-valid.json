@@ -5,7 +5,7 @@
   "preference_rank": 1,
   "status": "active",
   "authorizes_execution": false,
-  "receipt_sha256": "ff7067e6d02f33f131d8d60c9866f4aa93a8aef2bdd18e57f55287369edc8db0",
+  "receipt_sha256": "1e34015557deaabbc3c3403ebc2a2bb0e74dbec67a894f1dae4b33977d6bfc30",
   "scope": {
     "source_repository": "fixture://producer",
     "source_revision": "fixture-001",
@@ -22,7 +22,10 @@
     "prompt_sha256": "cf07194ee232eb531e15f690000d19846dea69cf05504782658afcfacb9228a2",
     "verifier_sha256": "88c9eae68eb300b2971a2bec9e5a26ff4179fd661d6b7d861e4c6557b9aaee14",
     "dataset_sha256": "b277fd623676a525c29b9eb155afc8c9010681814ceafb2d7627f47b9a232576",
-    "rubric_sha256": "49672f0ef3b3a542b3b86b475936cc9adf1ddf60369e9b120ba33900294c99d8"
+    "rubric_sha256": "49672f0ef3b3a542b3b86b475936cc9adf1ddf60369e9b120ba33900294c99d8",
+    "transport_base_url": "https://api.enmaas.devshift.net/v1",
+    "transport_credential_source": "env:ENMAAS_KEY",
+    "test_visibility": "hidden"
   },
   "qualification": {
     "observed_at": "2026-10-15T11:00:00Z",
