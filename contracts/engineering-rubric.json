@@ -116,6 +116,10 @@
     "qualifier_preservation_tests": {
       "prefix": "test_qualifier_preservation.QualifierPreservationTests.",
       "minimum": 15
+    },
+    "fleet_profile_tests": {
+      "prefix": "test_fleet_profile.FleetProfileTests.",
+      "minimum": 20
     }
   },
   "gates": [
@@ -484,6 +488,13 @@
       "methods": ["TDD", "EDD", "CDD", "BDD", "CBT"],
       "scope": "Offline optional qualifier preservation with unchanged deterministic policy. No fresh inference, revised historical labels, or production qualification.",
       "required_checks": ["qualifier_preservation_tests"]
+    },
+    {
+      "id": "fleet-profile-registration",
+      "category": "engineering",
+      "methods": ["TDD", "CDD", "BDD", "CBT"],
+      "scope": "Versioned fleet-llm-d inference-pool profile rendering with retained cascade-selective-v2 evidence binding and explicit learn/authority limits, reference-checked against unmodified fleet-llm-d CRD and Go contracts; no live-endpoint, capacity, production or learning claim.",
+      "required_checks": ["fleet_profile_tests"]
     }
   ]
 }
