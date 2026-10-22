@@ -1,0 +1,25 @@
+test_cli_writes_each_document_exactly_once (tests.test_fleet_profile.FleetProfileTests) ... ok
+test_consumer_source_drift_fails_closed (tests.test_fleet_profile.FleetProfileTests) ... ok
+test_declared_gate_colors_cannot_drift_from_the_retained_score (tests.test_fleet_profile.FleetProfileTests) ... ok
+test_declared_results_cannot_drift_from_the_retained_score (tests.test_fleet_profile.FleetProfileTests) ... ok
+test_dishonest_limit_claims_cannot_parse (tests.test_fleet_profile.FleetProfileTests) ... ok
+test_evidence_file_digests_bind_the_retained_files (tests.test_fleet_profile.FleetProfileTests) ... ok
+test_fleet_manifest_matches_the_v1beta1_pool_contract (tests.test_fleet_profile.FleetProfileTests) ... ok
+test_fleet_manifest_never_fabricates_authority_or_endpoints (tests.test_fleet_profile.FleetProfileTests) ... ok
+test_inference_provider_projection_matches_the_grid_contract (tests.test_fleet_profile.FleetProfileTests) ... ok
+test_iteration_pin_honesty_invariants_are_required (tests.test_fleet_profile.FleetProfileTests) ... ok
+test_limits_declare_the_learn_phase_not_implemented (tests.test_fleet_profile.FleetProfileTests) ... ok
+test_missing_consumer_source_fails_closed (tests.test_fleet_profile.FleetProfileTests) ... ok
+test_provider_set_member_matches_the_routing_contract (tests.test_fleet_profile.FleetProfileTests) ... ok
+test_published_contract_loads_into_the_typed_model (tests.test_fleet_profile.FleetProfileTests) ... ok
+test_render_verifies_evidence_before_producing_documents (tests.test_fleet_profile.FleetProfileTests) ... ok
+test_score_digest_must_match_the_retained_score_file (tests.test_fleet_profile.FleetProfileTests) ... ok
+test_selection_binding_names_the_measured_gate (tests.test_fleet_profile.FleetProfileTests) ... ok
+test_typed_model_round_trips_the_published_instance_exactly (tests.test_fleet_profile.FleetProfileTests) ... ok
+test_unmeasured_gate_colors_cannot_parse (tests.test_fleet_profile.FleetProfileTests) ... ok
+test_verify_evidence_binds_the_retained_cascade_result (tests.test_fleet_profile.FleetProfileTests) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.086s
+
+OK

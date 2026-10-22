@@ -149,6 +149,7 @@ Run the original operations and candidate-memory examples with `.venv/bin/python
 ## Repository guide
 
 - `sdavl/capability_selection.py`: workload-neutral capability and capacity selection.
+- `sdavl/fleet_profile.py`: fleet-llm-d inference-pool profile rendering with retained evidence binding; registration proposes, never executes.
 - `sdavl/admission.py`: optional single-host reservation, dispatch-intent and recovery experiment.
 - `sdavl/clause_workload.py`: optional three-way classification request and answer adapter.
 - `sdavl/document_workload.py`: document request adapter and reference-based answer verifier.

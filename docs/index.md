@@ -10,6 +10,7 @@ Frozen source-bound documents and raw evidence remain unchanged. Later decisions
 - [Workload-Side Inference](../README.md)
 - [Draft capability-record consumer](capability-record-draft.md)
 - [Current status and gap-closure plan](gap-closure.md)
+- [SDAVL fleet inference-pool profile: deployment readiness](FLEET_PROFILE.md)
 - [Workload-Side Inference](product-definition.md)
 
 ## Versioned protocols and component specifications

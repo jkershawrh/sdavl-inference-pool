@@ -1,0 +1,36 @@
+{
+  "id": "fleet-profile-v1",
+  "recorded_at": "2026-10-22T00:00:00Z",
+  "baseline_revision": "07c4e89c5c0cb27c70f33f57d62945d94fbaf631",
+  "hypothesis": "SDAVL's measured selective-repair selection can be packaged as a deployable fleet-llm-d inference-pool profile that consumes only fleet-llm-d's existing public contracts (FleetInferencePool v1beta1 CRD, grid.praxis-proxy.io/v1alpha1 InferenceProvider CRD, routing.FleetPoolInfo), with the learn phase and every unproven claim explicitly unparsable as implemented.",
+  "falsifier": "A rendered manifest missing a contract-required field, any fabricated authorization/endpoint/capacity claim, any drift between declared results and the retained cascade-selective-v2 evidence, or any required fleet-llm-d modification.",
+  "contract": {
+    "schema_version": "sdavl.fleet-profile/v1",
+    "path": "contracts/fleet-profile-v1.json",
+    "typed_model": "sdavl.fleet_profile.FleetProfile",
+    "honesty_invariants": "learn_implemented/authorizes_execution/production_qualified/live_endpoint_included/capacity_or_scale_claim are Literal[False]; gate colors are Literal-bound to the measured GREEN/AMBER set"
+  },
+  "tdd": {
+    "red": {
+      "command": ".venv/bin/python -m unittest tests.test_fleet_profile",
+      "artifact": "tdd-red.txt",
+      "reason": "ImportError: fleet_profile module absent (the intended missing behavior)"
+    },
+    "green": {
+      "command": ".venv/bin/python -m unittest tests.test_fleet_profile -v",
+      "artifact": "tdd-green.txt",
+      "tests": 20
+    }
+  },
+  "component_boundaries": {
+    "contract": "load_profile parses the published instance exactly (round-trip equality); dishonest mutations do not parse",
+    "evidence": "verify_pin_honesty, verify_consumer_sources, verify_score_binding, verify_declared_results, verify_file_digests each fail closed independently on synthetic tampering",
+    "rendering": "fleet_inference_pool_manifest, inference_provider_manifest, provider_set_member match the reference-checked fleet-llm-d shapes and never fabricate authority or endpoints",
+    "cli": "render verifies evidence before producing documents; output files are write-once"
+  },
+  "rubric_gate": "fleet-profile-registration (engineering; required check fleet_profile_tests, minimum 20)",
+  "full_suite_observation": "443 tests, 20 new and passing; the 14 failures present on the baseline revision (8 test_arf_handoff_fixture digest mismatches, 6 test_validation_outcomes collector assertions) are unchanged by this work and predate the branch",
+  "fleet_llm_d_modifications": "none; the reference repository was studied only",
+  "authorizes_execution": false,
+  "production_qualified": false
+}
