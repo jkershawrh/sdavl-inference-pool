@@ -1,0 +1,96 @@
+{
+  "schema_version": "sdavl.fleet-profile/v1",
+  "profile_id": "sdavl-selective-evidence-interpretation",
+  "task_kind": "evidence-state-interpretation",
+  "rubric_revision": "cascade-selective-experiment/v2",
+  "selection": {
+    "policy": "terminal-evidence-and-baseline-agreement",
+    "module": "sdavl.cascade_selective_v2",
+    "gate_function": "select",
+    "fail_open": true,
+    "baselines": [
+      "compositional_rules_cascade_v2",
+      "guarded_hybrid_svc",
+      "guarded_hybrid_logistic",
+      "guarded_hybrid_nearest"
+    ],
+    "behavior": "Escalate to the interpretation model unless every original record in a four-record bundle independently matches the anchored terminal-evidence grammar for its exact entity and all four frozen baselines agree on all record states; any pipeline error, unrecognized record or disagreement escalates. The unchanged deterministic policy reducer resolves routes; interpretation never executes workload actions."
+  },
+  "evidence": {
+    "experiment_id": "cascade-selective-v2",
+    "iteration_pin": "evidence/cascade-selective-v2/iteration-pin.json",
+    "score": "evidence/cascade-selective-v2/fresh-score.json",
+    "protocol": "contracts/cascade-selective-v2.json",
+    "measured_profile_binding": {
+      "profile_id": "rac-qwen3-4b-cpu-pilot-v1",
+      "model": "qwen3-4b-instruct-2507-cpu"
+    },
+    "results": {
+      "cases": 32,
+      "cascade_correct": 32,
+      "always_llm_correct": 31,
+      "cascade_calls": 20,
+      "always_llm_calls": 32,
+      "calls_avoided": 12
+    },
+    "gate_colors": {
+      "scoped_retention_gate": "GREEN",
+      "avoided_calls_gate": "GREEN",
+      "policy_enforcement_gate": "GREEN",
+      "inference_necessity_gate": "AMBER",
+      "business_value_gate": "AMBER",
+      "scale_gate": "AMBER",
+      "production_gate": "AMBER",
+      "learning_gate": "AMBER"
+    },
+    "evidence_sha256": {
+      "evidence/cascade-selective-v2/iteration-pin.json": "f84fd53eeac4518c3e5618df208716dca11f4b56ba13235b75082b4deb4cd74a",
+      "evidence/cascade-selective-v2/fresh-score.json": "576d9a06902fbd884fc382841d8d6a963640d3ecd93f86c500a7fb8ef0f168d0",
+      "contracts/cascade-selective-v2.json": "3d43defb80aaa8ae50e801794e6febcce92dfbd22f84bf0ca11f6b9af689a917"
+    },
+    "scope_note": "One designed synthetic 32-case cohort with independent blinded AI review, not human or production ground truth; scoped sample retention, not population noninferiority; call avoidance is measured on this cohort, not a production savings estimate."
+  },
+  "limits": {
+    "learn_implemented": false,
+    "authorizes_execution": false,
+    "production_qualified": false,
+    "live_endpoint_included": false,
+    "capacity_or_scale_claim": false,
+    "declared_gaps": [
+      "The SDAVL Learn phase is not implemented: no connected learning loop, no automatic promotion, no model training (roadmap Phase 3).",
+      "Generic production dispatch is unimplemented; selection outputs remain proposals with authorizes_execution=false.",
+      "No live serving endpoint is included; binding a runtime to the declared target port is an operator step.",
+      "No measured capacity, concurrency, tenant-fairness or scale evidence exists for this profile.",
+      "The evidence cohort's clear-stratum proportion is designed, not observed production prevalence."
+    ]
+  },
+  "fleet_registration": {
+    "fleet_api_version": "fleet.llm-d.ai/v1beta1",
+    "grid_api_version": "grid.praxis-proxy.io/v1alpha1",
+    "pool_name": "sdavl-selective-evidence-interpretation",
+    "home_fleet_example": "sdavl-research-fleet",
+    "model": {
+      "name": "sdavl/selective-evidence-interpretation",
+      "source": "github.com/jkershawrh/sdavl-inference-pool",
+      "version": "cascade-selective-v2"
+    },
+    "serving": {
+      "target": "inferencePool",
+      "target_ports": [8080]
+    },
+    "infrastructure_provider": "DirectAgent",
+    "provider_kind": "External",
+    "backend_kind": "sdavl-selective-v2",
+    "model_capabilities": ["evidence-state-interpretation"],
+    "prerequisites": [
+      "An operator binds a serving runtime to the declared target port; this profile includes no live endpoint and fabricates none.",
+      "fleet-llm-d v1beta1 admission requires a homeFleet identity and, for actuation, an EAK authorization grant with audience fleet-llm-d; this profile supplies neither.",
+      "PlacementPolicy, FleetRoutingPolicy and metrics endpoints are operator-bound fleet resources; none is invented here."
+    ]
+  },
+  "wiring": {
+    "provider_set_path": "FleetInferencePool -> fleet controller CRD watcher -> pool repository -> routing.FleetPoolInfo -> RoutingProvider.Sync -> grid.praxis-proxy.io/v1alpha1 InferenceProvider",
+    "routing_providers": ["praxis", "llm-d-router"],
+    "reference_only": "fleet-llm-d is consumed as an unmodified reference; registering this profile requires no fleet-llm-d change."
+  }
+}
