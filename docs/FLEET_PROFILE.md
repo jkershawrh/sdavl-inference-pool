@@ -3,8 +3,9 @@
 This page records what the [fleet profile](../contracts/fleet-profile-v1.json) deploys, the
 measured evidence it is bound to, its declared limits, and the concrete wiring steps into
 [fleet-llm-d](https://github.com/jkershawrh/fleet-llm-d). It is a registration artifact: it
-proposes a provider profile and never authorizes execution. It corresponds to roadmap Phase 2
-item 2.3 (SDAVL promoted from evidence to component).
+proposes a provider profile and never authorizes execution. Its engineering gate is
+`fleet-profile-registration` (GREEN), and its status is recorded under
+[What is implemented](gap-closure.md) in the current status.
 
 ## What the profile deploys
 
@@ -134,7 +135,8 @@ Proposed for fleet-llm-d, deliberately **not** made (reference-only repo):
 
 ## What Phase 3 adds
 
-The connected Learn phase (roadmap 3.3): candidate lessons evaluated on fresh cases before
+The connected Learn phase (the README roadmap's "Learning that transfers" item; gap-closure
+product gate 4): candidate lessons evaluated on fresh cases before
 any promotion, with evaluation data separate from tuning. When that lands with retained
 learning-transfer evidence, the profile's `learn_implemented` flag flips — which requires a
 new profile version, since `sdavl.fleet-profile/v1` types the flag as `false` — along with a
@@ -150,8 +152,10 @@ provider profile. What is not deployable — and is declared as such on every ar
 live serving endpoint, execution authority, capacity or scale qualification, and the Learn
 phase. Two further honest notes: (1) the evidence is a designed synthetic cohort, so fleet
 operators must treat routing eligibility, not workload prevalence, as what it establishes;
-(2) at the time of this branch, `main` carries 14 pre-existing test failures unrelated to
-this profile (eight `test_arf_handoff_fixture` digest mismatches and six
-`test_validation_outcomes` collector assertions, both committed ahead of their repairs), so
-the repository-wide engineering aggregate is RED until those land; the
-`fleet-profile-registration` gate itself is GREEN and introduces no new failures.
+(2) the fourteen pre-existing test failures this profile was committed alongside (eight
+`test_arf_handoff_fixture` digest mismatches and six `test_validation_outcomes` collector
+assertions, both committed ahead of their repairs) were repaired on December 9, 2026 —
+[collector-integrity-repair-v1](../evidence/collector-integrity-repair-v1/record.json) retains
+the complete passing 443-test validation, engineering and process GREEN, product gates
+unchanged AMBER — so the repository-wide engineering aggregate is GREEN from that repair
+onward; the `fleet-profile-registration` gate was GREEN throughout.
