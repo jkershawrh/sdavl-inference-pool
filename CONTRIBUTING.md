@@ -28,6 +28,17 @@ Keep engineering correctness, process provenance and product validation separate
 
 See the [rubric and validation protocol](docs/engineering-validation.md). Keep operational captures, credentials and runtime memory out of Git; retain vendored licenses and source hashes. New workloads use the same generic selector and their own contracts and verifiers. No particular evidence producer or serving platform is required.
 
+## Versioning and frozen sources
+
+Experiment iterations are frozen at measurement: a run's modules, contracts, labels and thresholds stay byte-identical after its evidence is retained, and the retained pins verify that byte identity. Never edit a frozen module in place — including for style cleanups, unused imports or superseded helper shapes; any byte change silently invalidates the measured binding the pin exists to prove.
+
+New work layers instead of copying:
+
+- Version-independent harness code (transport, request and answer plumbing, validation and scoring) belongs in shared modules consumed by import, as `sdavl/cascade_evidence_v2.py` consumes `conflicting_evidence_v6`. The full fork-copies in the older v2–v4 lineage are legacy, not a pattern to follow.
+- Versioned scientific content (interpretation grammars, gates, protocol-bound behavior) remains one module per iteration. A defect found in a measured module travels as a forward-frozen source for the next iteration: commit the RED probes first, implement the reviewed source, and leave every measured byte unchanged until a preregistered run binds the new revision. `sdavl/cascade_interpretation_v3.py` with `tests/test_cascade_interpretation_v3.py` is the worked example.
+- A forward-frozen source is bound by no claim until its own iteration runs and pins its evidence. Deliberately dormant forward sources (for example `sdavl/qualifier_preservation.py`) are retained for a future protocol, not dead code to prune.
+- Duplicating the harness around a new interpretation module repeats the measured mistake of the v2–v4 lineage; reuse the shared modules and keep the versioned grammar the only copied science.
+
 ## Repository workflow
 
 For this project, commit approved changes directly to `main` and push normally. Do not create PRs unless the owner asks. Fetch first, preserve concurrent changes, run relevant checks and never force-push main. Protected-branch rules still apply if configured later.

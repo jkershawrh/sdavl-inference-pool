@@ -135,7 +135,7 @@ Read the [experiment protocol](docs/document-experiment-protocol.md), [results](
 
 ## Run locally
 
-Tested with Python 3.9.6 and the pinned dependencies in `requirements.txt`. From the repository root:
+Tested with Python 3.9.6 and the pinned dependencies in `requirements.txt`; CI runs the same 3.9 series. From the repository root:
 
 ```sh
 python3 -m venv .venv
@@ -176,7 +176,7 @@ The [current status and gap-closure plan](docs/gap-closure.md) tracks the eviden
 
 ## Engineering and evaluation discipline
 
-We use **TDD** (test-driven development), **EDD** (evaluation-driven development), **CDD** (contract-driven development), **BDD** (behavior-driven development) and **CBT** (independent component checks, following the existing repository convention). The [contribution rules](CONTRIBUTING.md) require declared hypotheses and baselines, versioned contracts, observable scenarios, retained test-first evidence and component boundary checks.
+We use **TDD** (test-driven development), **EDD** (evaluation-driven development), **CDD** (contract-driven development), **BDD** (behavior-driven development) and **CBT** (independent component checks, following the existing repository convention). The [contribution rules](CONTRIBUTING.md) require declared hypotheses and baselines, versioned contracts, observable scenarios, retained test-first evidence and component boundary checks. Frozen experiment sources are never edited after measurement; harness code is shared by layered import and defects travel as forward-frozen sources for the next iteration.
 
 The [machine-readable rubric](contracts/engineering-rubric.json) reports **GREEN** for complete scoped evidence, **RED** for a demonstrated required failure and **AMBER** for missing or insufficient evidence. Failures cannot be averaged away. Passing synthetic software checks does not establish model quality, business value, scale or learning transfer, and no grade grants execution authority.
 
