@@ -32,6 +32,15 @@ from sdavl.transfer_experiment import (
 )
 
 RETAINED_RESULT = ROOT / 'evidence/learning-transfer-v1/result.json'
+_CACHE = {}
+
+
+def measured_report():
+    # The frozen replay is deterministic and read-only out-of-band: run it once
+    # per process, exactly as the scale and fairness smoke caches do.
+    if 'report' not in _CACHE:
+        _CACHE['report'] = run()
+    return _CACHE['report']
 
 
 class FrozenTransferFixtureTests(unittest.TestCase):
@@ -115,7 +124,7 @@ class FrozenTransferFixtureTests(unittest.TestCase):
 class TransferArmBehaviorTests(unittest.TestCase):
     def setUp(self):
         self.data = load_frozen()
-        self.report = run()
+        self.report = measured_report()
         self.per_case = {row['case_id']: row for row in self.report['measurement']['per_case']}
         self.analysis = {entry['lesson_id']: entry
                          for entry in self.report['measurement']['lesson_analysis']}
