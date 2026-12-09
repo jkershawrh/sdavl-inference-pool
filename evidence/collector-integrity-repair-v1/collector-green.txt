@@ -1,0 +1,9 @@
+# Captured 2026-12-09 after the repair, at the working revision of the repair
+# commit itself.
+# Command: .venv/bin/python -m unittest discover -s tests -p 'test_validation*.py'
+
+.........................
+----------------------------------------------------------------------
+Ran 25 tests in 1.872s
+
+OK

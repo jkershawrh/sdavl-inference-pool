@@ -5,14 +5,14 @@
   "validator": "command_center.capability_handoff.validate_handoff (arf! repository)",
   "consumer_compatibility": "UNPROVEN: this repository's selector accepts capability-record/v0alpha1-synthetic only. These fixtures exercise arf!'s proposed measured-capability-handoff/v0-proposed boundary; no record has been forwarded between repositories.",
   "fixture_sha256": {
-    "execution-authority.json": "d5a785071f3e28cb9ff08413bfe9812f0d4cba0ef6fa1f1aa320de3a4bbc57c5",
-    "expiry.json": "36a1176b61646c8e8df9f07dd3531b7984364428973efa3424d02b238150ab7f",
-    "failed-quality.json": "f3ade6a625765f3917aa3c5d78d0a1a1d8b2703b89ef6bc24b0098abbb9d444b",
-    "proposed-valid.json": "1e9778a9c5d46cba0c17dbc5d9e50539dc2811d4893b54f20b851e15763215af",
-    "receipt.json": "ff7067e6d02f33f131d8d60c9866f4aa93a8aef2bdd18e57f55287369edc8db0",
-    "revoked.json": "cb85362a63b54c61ea6f4bb0ea33c3e1b73cce2e0930fceaf5e0cf1f319e8985",
-    "synthetic-version.json": "7f1648342e43725723d8c5cdc631c459987105c1fb6195357d96a5ee94530197",
-    "wrong-target.json": "054caaf617d00514792832b0ce2913ba22c5f4e25a743e6fa6ce737867ae2830"
+    "execution-authority.json": "62f8a9e693c0a6f35513e7afe5528769c2ba649db3fd6b364fdf76d39571f26f",
+    "expiry.json": "8af12d12c56949c880dbf72a39483e18490f87221883a43625274deb04c14631",
+    "failed-quality.json": "ac57c9cb9c03386d7efe87acc726e57bf8d48fef1cf05c6555e9274cb4a89aa0",
+    "proposed-valid.json": "09848dd194746af067b40d8e5e96d224845fd8994e92b9ac759488070a827ee0",
+    "receipt.json": "1e34015557deaabbc3c3403ebc2a2bb0e74dbec67a894f1dae4b33977d6bfc30",
+    "revoked.json": "2469106fd7e51305d2b129d50bca8ffc474ee68473b8de9012d5f7eb95bd7850",
+    "synthetic-version.json": "413a0c0d8aebb685acae9949947d86f7f032c92157d3e8e8002e5c24467d2ca5",
+    "wrong-target.json": "8708da5978b9e0f9cb1f7e8a2b92f9930b12e4f0b90e14ff11381a0bc34ef924"
   },
   "positive": "proposed-valid.json + receipt.json",
   "negative": [

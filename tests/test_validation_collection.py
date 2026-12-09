@@ -42,7 +42,11 @@ class CollectionIntegrity(unittest.TestCase):
                 pass
         report = self.collected(Cases)
         self.assertEqual('RED', report['categories']['engineering'])
-        self.assertIsNone(report['test_outcomes'][Cases('test_never_run').id()])
+        # Attributed per the Unittest outcome integrity repair
+        # (docs/engineering-validation.md): a class fixture failure marks
+        # its discovered descendants failed — never passed, never silently
+        # unknown.
+        self.assertIs(False, report['test_outcomes'][Cases('test_never_run').id()])
 
     def test_success_has_observed_parent_completion(self):
         class Cases(unittest.TestCase):

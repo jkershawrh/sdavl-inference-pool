@@ -14,7 +14,8 @@
     "red": {
       "command": ".venv/bin/python -m unittest tests.test_fleet_profile",
       "artifact": "tdd-red.txt",
-      "reason": "ImportError: fleet_profile module absent (the intended missing behavior)"
+      "reason": "ImportError: fleet_profile module absent (the intended missing behavior)",
+      "recaptured": "2026-12-09 at revision 6b7ef779ce2f33e809075aff755d5e48e4f8c0a6 in a detached worktree: the original run's output was retained as an empty artifact, so tdd-red.txt now carries a verbatim re-run of the recorded command with a provenance header"
     },
     "green": {
       "command": ".venv/bin/python -m unittest tests.test_fleet_profile -v",

@@ -1,0 +1,99 @@
+# Re-captured 2026-12-09: the pre-repair runs' outputs were retained only in the
+# untracked runs/ directory, so the RED states are reproduced here verbatim by
+# re-running the same command at the pinned baseline revision.
+# Command: .venv/bin/python -m unittest discover -s tests -p 'test_arf_handoff_fixture.py'
+# Revision: 59fc92c (detached worktree; baseline immediately before the repair)
+
+...
+======================================================================
+FAIL: test_every_fixture_matches_the_manifest_digest (test_arf_handoff_fixture.ArfHandoffFixturePairChecks) (fixture='execution-authority.json')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/qh/kgyp2lln3nb8t1rt2yc1rr4w0000gn/T/opencode/sdavl-base-red/tests/test_arf_handoff_fixture.py", line 22, in test_every_fixture_matches_the_manifest_digest
+    self.assertEqual(sha256((FIXTURES / name).read_bytes()).hexdigest(), digest)
+AssertionError: '62f8a9e693c0a6f35513e7afe5528769c2ba649db3fd6b364fdf76d39571f26f' != 'd5a785071f3e28cb9ff08413bfe9812f0d4cba0ef6fa1f1aa320de3a4bbc57c5'
+- 62f8a9e693c0a6f35513e7afe5528769c2ba649db3fd6b364fdf76d39571f26f
++ d5a785071f3e28cb9ff08413bfe9812f0d4cba0ef6fa1f1aa320de3a4bbc57c5
+
+
+======================================================================
+FAIL: test_every_fixture_matches_the_manifest_digest (test_arf_handoff_fixture.ArfHandoffFixturePairChecks) (fixture='expiry.json')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/qh/kgyp2lln3nb8t1rt2yc1rr4w0000gn/T/opencode/sdavl-base-red/tests/test_arf_handoff_fixture.py", line 22, in test_every_fixture_matches_the_manifest_digest
+    self.assertEqual(sha256((FIXTURES / name).read_bytes()).hexdigest(), digest)
+AssertionError: '8af12d12c56949c880dbf72a39483e18490f87221883a43625274deb04c14631' != '36a1176b61646c8e8df9f07dd3531b7984364428973efa3424d02b238150ab7f'
+- 8af12d12c56949c880dbf72a39483e18490f87221883a43625274deb04c14631
++ 36a1176b61646c8e8df9f07dd3531b7984364428973efa3424d02b238150ab7f
+
+
+======================================================================
+FAIL: test_every_fixture_matches_the_manifest_digest (test_arf_handoff_fixture.ArfHandoffFixturePairChecks) (fixture='failed-quality.json')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/qh/kgyp2lln3nb8t1rt2yc1rr4w0000gn/T/opencode/sdavl-base-red/tests/test_arf_handoff_fixture.py", line 22, in test_every_fixture_matches_the_manifest_digest
+    self.assertEqual(sha256((FIXTURES / name).read_bytes()).hexdigest(), digest)
+AssertionError: 'ac57c9cb9c03386d7efe87acc726e57bf8d48fef1cf05c6555e9274cb4a89aa0' != 'f3ade6a625765f3917aa3c5d78d0a1a1d8b2703b89ef6bc24b0098abbb9d444b'
+- ac57c9cb9c03386d7efe87acc726e57bf8d48fef1cf05c6555e9274cb4a89aa0
++ f3ade6a625765f3917aa3c5d78d0a1a1d8b2703b89ef6bc24b0098abbb9d444b
+
+
+======================================================================
+FAIL: test_every_fixture_matches_the_manifest_digest (test_arf_handoff_fixture.ArfHandoffFixturePairChecks) (fixture='proposed-valid.json')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/qh/kgyp2lln3nb8t1rt2yc1rr4w0000gn/T/opencode/sdavl-base-red/tests/test_arf_handoff_fixture.py", line 22, in test_every_fixture_matches_the_manifest_digest
+    self.assertEqual(sha256((FIXTURES / name).read_bytes()).hexdigest(), digest)
+AssertionError: '09848dd194746af067b40d8e5e96d224845fd8994e92b9ac759488070a827ee0' != '1e9778a9c5d46cba0c17dbc5d9e50539dc2811d4893b54f20b851e15763215af'
+- 09848dd194746af067b40d8e5e96d224845fd8994e92b9ac759488070a827ee0
++ 1e9778a9c5d46cba0c17dbc5d9e50539dc2811d4893b54f20b851e15763215af
+
+
+======================================================================
+FAIL: test_every_fixture_matches_the_manifest_digest (test_arf_handoff_fixture.ArfHandoffFixturePairChecks) (fixture='receipt.json')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/qh/kgyp2lln3nb8t1rt2yc1rr4w0000gn/T/opencode/sdavl-base-red/tests/test_arf_handoff_fixture.py", line 22, in test_every_fixture_matches_the_manifest_digest
+    self.assertEqual(sha256((FIXTURES / name).read_bytes()).hexdigest(), digest)
+AssertionError: '1e34015557deaabbc3c3403ebc2a2bb0e74dbec67a894f1dae4b33977d6bfc30' != 'ff7067e6d02f33f131d8d60c9866f4aa93a8aef2bdd18e57f55287369edc8db0'
+- 1e34015557deaabbc3c3403ebc2a2bb0e74dbec67a894f1dae4b33977d6bfc30
++ ff7067e6d02f33f131d8d60c9866f4aa93a8aef2bdd18e57f55287369edc8db0
+
+
+======================================================================
+FAIL: test_every_fixture_matches_the_manifest_digest (test_arf_handoff_fixture.ArfHandoffFixturePairChecks) (fixture='revoked.json')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/qh/kgyp2lln3nb8t1rt2yc1rr4w0000gn/T/opencode/sdavl-base-red/tests/test_arf_handoff_fixture.py", line 22, in test_every_fixture_matches_the_manifest_digest
+    self.assertEqual(sha256((FIXTURES / name).read_bytes()).hexdigest(), digest)
+AssertionError: '2469106fd7e51305d2b129d50bca8ffc474ee68473b8de9012d5f7eb95bd7850' != 'cb85362a63b54c61ea6f4bb0ea33c3e1b73cce2e0930fceaf5e0cf1f319e8985'
+- 2469106fd7e51305d2b129d50bca8ffc474ee68473b8de9012d5f7eb95bd7850
++ cb85362a63b54c61ea6f4bb0ea33c3e1b73cce2e0930fceaf5e0cf1f319e8985
+
+
+======================================================================
+FAIL: test_every_fixture_matches_the_manifest_digest (test_arf_handoff_fixture.ArfHandoffFixturePairChecks) (fixture='synthetic-version.json')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/qh/kgyp2lln3nb8t1rt2yc1rr4w0000gn/T/opencode/sdavl-base-red/tests/test_arf_handoff_fixture.py", line 22, in test_every_fixture_matches_the_manifest_digest
+    self.assertEqual(sha256((FIXTURES / name).read_bytes()).hexdigest(), digest)
+AssertionError: '413a0c0d8aebb685acae9949947d86f7f032c92157d3e8e8002e5c24467d2ca5' != '7f1648342e43725723d8c5cdc631c459987105c1fb6195357d96a5ee94530197'
+- 413a0c0d8aebb685acae9949947d86f7f032c92157d3e8e8002e5c24467d2ca5
++ 7f1648342e43725723d8c5cdc631c459987105c1fb6195357d96a5ee94530197
+
+
+======================================================================
+FAIL: test_every_fixture_matches_the_manifest_digest (test_arf_handoff_fixture.ArfHandoffFixturePairChecks) (fixture='wrong-target.json')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/qh/kgyp2lln3nb8t1rt2yc1rr4w0000gn/T/opencode/sdavl-base-red/tests/test_arf_handoff_fixture.py", line 22, in test_every_fixture_matches_the_manifest_digest
+    self.assertEqual(sha256((FIXTURES / name).read_bytes()).hexdigest(), digest)
+AssertionError: '8708da5978b9e0f9cb1f7e8a2b92f9930b12e4f0b90e14ff11381a0bc34ef924' != '054caaf617d00514792832b0ce2913ba22c5f4e25a743e6fa6ce737867ae2830'
+- 8708da5978b9e0f9cb1f7e8a2b92f9930b12e4f0b90e14ff11381a0bc34ef924
++ 054caaf617d00514792832b0ce2913ba22c5f4e25a743e6fa6ce737867ae2830
+
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.040s
+
+FAILED (failures=8)

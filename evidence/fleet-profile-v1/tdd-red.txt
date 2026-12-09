@@ -1,0 +1,24 @@
+# Re-captured 2026-12-09 at the pinned test-first revision: the RED run for the
+# fleet-profile TDD record was originally documented in record.json but its output
+# artifact was retained empty. This is a verbatim re-run of the recorded command
+# at the recorded baseline revision.
+# Command: .venv/bin/python -m unittest tests.test_fleet_profile
+# Revision: 6b7ef77 (detached worktree; test assertions committed before the module existed)
+
+E
+======================================================================
+ERROR: test_fleet_profile (unittest.loader._FailedTest)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_fleet_profile
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/unittest/loader.py", line 154, in loadTestsFromName
+    module = __import__(module_name)
+  File "/private/var/folders/qh/kgyp2lln3nb8t1rt2yc1rr4w0000gn/T/opencode/sdavl-tdd-red/tests/test_fleet_profile.py", line 11, in <module>
+    from sdavl import fleet_profile
+ImportError: cannot import name 'fleet_profile' from 'sdavl' (/private/var/folders/qh/kgyp2lln3nb8t1rt2yc1rr4w0000gn/T/opencode/sdavl-tdd-red/sdavl/__init__.py)
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

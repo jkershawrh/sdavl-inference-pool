@@ -1,0 +1,62 @@
+# Re-captured 2026-12-09: the pre-repair runs' outputs were retained only in the
+# untracked runs/ directory, so the RED states are reproduced here verbatim by
+# re-running the same command at the pinned baseline revision.
+# Command: .venv/bin/python -m unittest discover -s tests -p 'test_validation*.py'
+# Revision: 59fc92c (detached worktree; baseline immediately before the repair)
+
+......................F
+======================================================================
+FAIL: test_fixture_errors_are_attributed_to_affected_class_ancestors (test_validation_outcomes.CollectorOutcomeTests) (kind='setup_class_error')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/qh/kgyp2lln3nb8t1rt2yc1rr4w0000gn/T/opencode/sdavl-base-red/tests/test_validation_outcomes.py", line 177, in test_fixture_errors_are_attributed_to_affected_class_ancestors
+    self.assertIs(False, report['test_outcomes'][parent])
+AssertionError: False is not None
+
+======================================================================
+FAIL: test_fixture_errors_are_attributed_to_affected_class_ancestors (test_validation_outcomes.CollectorOutcomeTests) (kind='teardown_class_error')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/qh/kgyp2lln3nb8t1rt2yc1rr4w0000gn/T/opencode/sdavl-base-red/tests/test_validation_outcomes.py", line 177, in test_fixture_errors_are_attributed_to_affected_class_ancestors
+    self.assertIs(False, report['test_outcomes'][parent])
+AssertionError: False is not True
+
+======================================================================
+FAIL: test_fixture_errors_are_attributed_to_affected_class_ancestors (test_validation_outcomes.CollectorOutcomeTests) (kind='setup_module_error')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/qh/kgyp2lln3nb8t1rt2yc1rr4w0000gn/T/opencode/sdavl-base-red/tests/test_validation_outcomes.py", line 177, in test_fixture_errors_are_attributed_to_affected_class_ancestors
+    self.assertIs(False, report['test_outcomes'][parent])
+AssertionError: False is not None
+
+======================================================================
+FAIL: test_fixture_errors_are_attributed_to_affected_class_ancestors (test_validation_outcomes.CollectorOutcomeTests) (kind='teardown_module_error')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/qh/kgyp2lln3nb8t1rt2yc1rr4w0000gn/T/opencode/sdavl-base-red/tests/test_validation_outcomes.py", line 177, in test_fixture_errors_are_attributed_to_affected_class_ancestors
+    self.assertIs(False, report['test_outcomes'][parent])
+AssertionError: False is not True
+
+======================================================================
+FAIL: test_unattributed_result_error_vetoes_global_and_component_success (test_validation_outcomes.CollectorOutcomeTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/qh/kgyp2lln3nb8t1rt2yc1rr4w0000gn/T/opencode/sdavl-base-red/tests/test_validation_outcomes.py", line 193, in test_unattributed_result_error_vetoes_global_and_component_success
+    self.assertEqual('RED', rows['affected']['color'])
+AssertionError: 'RED' != 'GREEN'
+- RED
++ GREEN
+
+
+======================================================================
+FAIL: test_unfinished_or_duplicated_inventory_never_passes (test_validation_outcomes.CollectorOutcomeTests) (kind='duplicate_inventory')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/qh/kgyp2lln3nb8t1rt2yc1rr4w0000gn/T/opencode/sdavl-base-red/tests/test_validation_outcomes.py", line 209, in test_unfinished_or_duplicated_inventory_never_passes
+    self.assertIsNot(True, rows['regression']['observations']['all_tests'])
+AssertionError: unexpectedly identical: True
+
+----------------------------------------------------------------------
+Ran 25 tests in 1.782s
+
+FAILED (failures=6)

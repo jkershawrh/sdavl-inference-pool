@@ -1,0 +1,48 @@
+{
+  "schema_version": "review-repair-evidence/v1",
+  "recorded_at": "2026-12-09T00:00:00Z",
+  "baseline_revision": "59fc92c6c8c8a4e30590026134e96c243c7c8734",
+  "finding": "Deep-dive review: the 07c4e89 collector outcome-integrity probes remained RED at HEAD because the specified collector semantics were never implemented, and the 9490fcd arf handoff fixture recapture left all eight manifest digests stale",
+  "hypothesis": "Implementing the committed outcome-integrity specification in the collector (fixture failures attributed to every discovered descendant, unattributable unsuccessful events vetoing every component, incomplete inventory never producing a passing all_tests, and retained test_inventory/test_events with a discovered-parent test_outcomes denominator) plus regenerating the manifest digests for the retained fixture bytes restores engineering GREEN without editing any frozen historical result",
+  "falsifier": "Any 07c4e89 probe assertion still failing; any regression elsewhere in the 443-test suite; the validation command exiting nonzero for --require engineering; or any frozen historical result being edited",
+  "commands": {
+    "red_collector": ".venv/bin/python -m unittest discover -s tests -p 'test_validation*.py' (at revision 59fc92c)",
+    "red_arf": ".venv/bin/python -m unittest discover -s tests -p 'test_arf_handoff_fixture.py' (at revision 59fc92c)",
+    "green_collector": ".venv/bin/python -m unittest discover -s tests -p 'test_validation*.py'",
+    "full": ".venv/bin/python -m sdavl.validation --output-dir runs/engineering-green-2026-12-09 --require engineering"
+  },
+  "red": {
+    "collector_tests": 25,
+    "collector_failures": 6,
+    "arf_failures": 8,
+    "full_suite_tests": 443,
+    "full_suite_failures": 14
+  },
+  "green": {
+    "collector_tests": 25,
+    "collector_failures": 0,
+    "arf_failures": 0,
+    "full_suite_tests": 443,
+    "full_suite_failures": 0
+  },
+  "full_test_count": 443,
+  "full_exit_code": 0,
+  "categories": {
+    "engineering": "GREEN",
+    "process": "GREEN",
+    "product": "AMBER"
+  },
+  "spec": "docs/engineering-validation.md, section 'Unittest outcome integrity repair (2026-10-18)', committed with the RED probes in 07c4e89",
+  "superseded_assertion": "tests/test_validation_collection.py test_setup_failure_never_marks_unrun_tests_passed expects the attributed False outcome per the committed specification; the pre-repair None expectation is superseded by that specification, not by this record",
+  "recapture_note": "Baseline RED artifacts are verbatim re-runs at the pinned revision in a detached worktree, captured 2026-12-09 with provenance headers; the original run outputs were retained only in the untracked runs/ directory (runs/fleet-profile-final/tests.txt)",
+  "authorizes_execution": false,
+  "production_qualified": false,
+  "artifact_sha256": {
+    "collector-red.txt": "b91a85e9f871dc8478cdd872618d41fd05107b57fa855e59bbba467ac8a17313",
+    "arf-manifest-red.txt": "bca0407d874294ae1aa71f6ecae8b2712576d50e33d2844a5798871bdc7c0af8",
+    "collector-green.txt": "5d510e0889caebc2a6637ac1c5b696f368924746f47502c7d18a78b7cb661f10",
+    "engineering-final/tests.txt": "ca8ccc3b2a902644258c820c52364614943cfe49695990c03906a700d83aaabe",
+    "engineering-final/matrix.json": "5040a3bdd1a7e3d82c8eb3a27860968715ae3926b3b957ee8de493eae46781e2",
+    "engineering-final/document-experiment.json": "1a998f030f64e740e10065e53f07ebd79e6f4e7a60e92ce87531cb963abf1bbf"
+  }
+}
