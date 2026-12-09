@@ -1,0 +1,18 @@
+# Captured 2026-12-09 after the v3 grammar implementation, in the same tree
+# as the green commit.
+# Command: .venv/bin/python -m unittest tests.test_cascade_interpretation_v3 -v
+
+test_hedged_records_are_excluded_not_interpreted (tests.test_cascade_interpretation_v3.HedgeCoverageTests) ... ok
+test_instructions_and_quotations_are_still_excluded (tests.test_cascade_interpretation_v3.HedgeCoverageTests) ... ok
+test_pending_does_not_erase_independent_availability (tests.test_cascade_interpretation_v3.HedgeCoverageTests) ... ok
+test_previously_covered_hedges_stay_unknown (tests.test_cascade_interpretation_v3.HedgeCoverageTests) ... ok
+test_process_model_overrides_hedged_promotions (tests.test_cascade_interpretation_v3.HedgeCoverageTests) ... ok
+test_queued_and_pending_phrasings_stay_unknown (tests.test_cascade_interpretation_v3.HedgeCoverageTests) ... ok
+test_uncovered_hedge_words_cannot_be_promoted (tests.test_cascade_interpretation_v3.HedgeCoverageTests) ... ok
+test_unhedged_terminal_assertions_still_resolve (tests.test_cascade_interpretation_v3.HedgeCoverageTests) ... ok
+test_unknown_proposal_labels_are_rejected (tests.test_cascade_interpretation_v3.HedgeCoverageTests) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.247s
+
+OK

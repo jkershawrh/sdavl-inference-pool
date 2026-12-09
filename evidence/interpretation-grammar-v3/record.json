@@ -1,0 +1,34 @@
+{
+  "id": "interpretation-grammar-v3",
+  "recorded_at": "2026-12-09T00:00:00Z",
+  "baseline_revision": "d985697f53fccf325523a54a29b4bfcbdd4473ec",
+  "finding_source": "Deep-dive review 2026-12-09: sdavl.cascade_interpretation_v2.guard_state('maybe the service is up', 'up') returned 'up' on the frozen module; 'possibly' and 'hopefully' behaved the same while 'might', 'may' and 'probably' correctly forced unknown.",
+  "hypothesis": "A v3 grammar identical to the measured v2 grammar except that maybe, possibly and hopefully join the uncertainty filter keeps every covered v2 behavior while forcing hedged records unknown, with explicit pattern literals replacing v2's cross-module string surgery.",
+  "falsifier": "Any v3 probe failing; any behavior divergence from the measured v2 grammar beyond the three added hedge words; or any byte change to the pinned measured sources (verified byte-identical by the retained cascade-selective-v2 iteration pin through the passing fleet-profile checks).",
+  "contract": {
+    "module": "sdavl/cascade_interpretation_v3.py",
+    "tests": "tests/test_cascade_interpretation_v3.py",
+    "tests_count": 9,
+    "bound_by": "none; frozen ahead of a preregistered v3 protocol and run",
+    "module_override_hook": "CASCADE_V3_SEMANTIC_MODULE"
+  },
+  "tdd": {
+    "red": {
+      "command": ".venv/bin/python -m unittest tests.test_cascade_interpretation_v3",
+      "artifact": "tdd-red.txt",
+      "reason": "ModuleNotFoundError: sdavl.cascade_interpretation_v3 absent (the intended missing behavior)"
+    },
+    "green": {
+      "command": ".venv/bin/python -m unittest tests.test_cascade_interpretation_v3 -v",
+      "artifact": "tdd-green.txt",
+      "tests": 9
+    }
+  },
+  "measured_binding": {
+    "pinned_sources_unchanged": true,
+    "note": "The retained cascade-selective-v2 iteration pin and the fleet profile continue to bind sdavl.cascade_interpretation_v2 and its frozen constants byte-identically; the measured 32/32 result and every published claim remain attached to that revision. No claim in this repository binds v3 until a new preregistered cascade iteration runs with it and pins its own evidence."
+  },
+  "scope": "Grammar behavior probes on authored text fixtures only; not a model-quality, live-evaluation or coverage guarantee beyond the pinned cases.",
+  "authorizes_execution": false,
+  "production_qualified": false
+}
