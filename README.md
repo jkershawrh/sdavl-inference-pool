@@ -135,7 +135,7 @@ Read the [experiment protocol](docs/document-experiment-protocol.md), [results](
 
 ## Run locally
 
-Tested with Python 3.9.6 and the pinned dependencies in `requirements.txt`; CI runs the same 3.9 series. From the repository root:
+Tested locally with Python 3.9.6 and the pinned dependencies in `requirements.txt`. CI gates the same suite on Python 3.12: hosted `ubuntu-26.04` runners no longer provide the 3.9 series, so local development and hosted verification intentionally differ and both are gated. From the repository root:
 
 ```sh
 python3 -m venv .venv
