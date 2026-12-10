@@ -12,7 +12,7 @@ Use TDD, EDD, CDD, BDD and CBT together. EDD means **evaluation-driven developme
 
 ## Complete a change
 
-Run `python -m sdavl.validation --output-dir runs/NEW-RUN --require engineering` from the repository root using the pinned dependencies. The directory must not already exist. Inspect the full matrix, not only the exit code. CI runs the same command on pushes, including main.
+Run `python -m sdavl.validation --output-dir runs/NEW-RUN --require engineering` from the repository root using the pinned dependencies. The directory must not already exist. Inspect the full matrix, not only the exit code. CI runs the same command on pushes and pull requests, including main.
 
 Record the hypothesis, contract/version, scenario and test mapping, RED/GREEN artifacts where applicable, evaluation result, contrary cases and remaining AMBER gates. Preserve all planned cases, including refusals, errors, timeouts and review outcomes, in the denominator. Never edit frozen labels or thresholds to make a result pass; create an explicitly revised protocol and retain the previous result.
 

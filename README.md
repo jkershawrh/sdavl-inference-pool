@@ -152,6 +152,8 @@ Run the original operations and candidate-memory examples with `.venv/bin/python
 
 - `sdavl/capability_selection.py`: workload-neutral capability and capacity selection.
 - `sdavl/fleet_profile.py`: fleet-llm-d inference-pool profile rendering with retained evidence binding; registration proposes, never executes.
+- `sdavl/cascade_selective_v2.py`, `sdavl/cascade_evidence_v2.py`, `sdavl/cascade_interpretation_v2.py`: the measured selective-repair selection, harness and interpretation grammar bound by the retained cascade-selective-v2 evidence; never edited after measurement.
+- `sdavl/cascade_interpretation_v3.py`: forward-frozen hedge-coverage grammar for the next cascade iteration (maybe, possibly, hopefully force unknown); bound by no measurement until its preregistered protocol runs.
 - `sdavl/admission.py`: optional single-host reservation, dispatch-intent and recovery experiment.
 - `sdavl/clause_workload.py`: optional three-way classification request and answer adapter.
 - `sdavl/document_workload.py`: document request adapter and reference-based answer verifier.
